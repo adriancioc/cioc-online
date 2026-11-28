@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Samsung AI Recompose: Change Photo Angles After You Shoot</title>
+    <link>https://cioc.online/en/posts/2026-11-28-samsung-recompose-ai-camera-feature/</link>
+    <guid>https://cioc.online/en/posts/2026-11-28-samsung-recompose-ai-camera-feature/</guid>
+    <description>Samsung is testing an AI Recompose feature in One UI 9.5, allowing users to adjust the perspective and angle of photos using 3D depth mapping.</description>
+    <media:content url="https://cioc.online/assets/images/2026-11-28-samsung-recompose-ai-camera-feature_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple vs OpenAI: The Legal War Escalates</title>
     <link>https://cioc.online/en/posts/2026-11-28-apple-openai-legal-war/</link>
     <guid>https://cioc.online/en/posts/2026-11-28-apple-openai-legal-war/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-11-27-best-black-friday-tech-deals-2026/</guid>
     <description>A look at the major tech discounts this Black Friday 2026, focusing on MacBook M6 deals and smart home gadgets available in the US market.</description>
     <media:content url="https://cioc.online/assets/images/2026-11-27-best-black-friday-tech-deals-2026_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Intel Forced to Cede 10% Stake to US Government</title>
-    <link>https://cioc.online/en/posts/2026-11-27-intel-forced-stake-us-government/</link>
-    <guid>https://cioc.online/en/posts/2026-11-27-intel-forced-stake-us-government/</guid>
-    <description>Leaked court documents reveal how the Trump administration coerced Intel into handing over a 10% equity stake to secure CHIPS Act funding.</description>
-    <media:content url="https://cioc.online/assets/images/2026-11-27-intel-forced-stake-us-government_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

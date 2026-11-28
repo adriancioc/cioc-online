@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-11-28-samsung-recompose-ai-camera-feature/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T18:54:58+00:00</news:publication_date>
+      <news:title>Samsung AI Recompose: Change Photo Angles After You Shoot</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-11-28-samsung-recompose-ai-camera-feature/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-28T18:54:58+00:00</news:publication_date>
+      <news:title>Samsung testează AI Recompose: Schimbă unghiul pozelor după captură</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-11-28-apple-openai-legal-war/</loc>
     <news:news>
       <news:publication>
@@ -747,138 +769,6 @@
       </news:publication>
       <news:publication_date>2026-11-27T08:00:53+00:00</news:publication_date>
       <news:title>Volvo actualizează XC60 și XC90: Baterii mai mari pentru 2028</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-26-midnight-diner-netflix-silent-return/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T21:00:00+00:00</news:publication_date>
-      <news:title>Midnight Diner Returns to Netflix: A Hidden Gem</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-26-midnight-diner-netflix-silent-return/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T21:00:00+00:00</news:publication_date>
-      <news:title>Midnight Diner revine pe Netflix: De ce este greu de găsit</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-26-samsung-global-goals-impact-review/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T21:00:00+00:00</news:publication_date>
-      <news:title>Samsung Global Goals: Turning Galaxy Phones into Charity Tools</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-26-samsung-global-goals-impact-review/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T21:00:00+00:00</news:publication_date>
-      <news:title>Samsung Global Goals: Cum poți ajuta prin telefonul tău</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-26-nvidia-pauses-asia-server-shipments/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T20:03:54+00:00</news:publication_date>
-      <news:title>Nvidia Pauses AI Server Shipments to Southeast Asia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-26-nvidia-pauses-asia-server-shipments/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T20:03:54+00:00</news:publication_date>
-      <news:title>Nvidia suspendă livrările de cipuri AI către Asia de Sud-Est</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-26-nvidia-jensen-huang-spy-scandal/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T20:00:00+00:00</news:publication_date>
-      <news:title>The Nvidia Scandal: Is Jensen Huang at the Center of a Spy Plot?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-26-nvidia-jensen-huang-spy-scandal/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T20:00:00+00:00</news:publication_date>
-      <news:title>Scandalul Nvidia: Este Jensen Huang implicat într-o rețea de spionaj?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-26-x-launches-parental-controls/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T19:31:50+00:00</news:publication_date>
-      <news:title>X Finally Launches Parental Controls for Teens</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-26-x-launches-parental-controls/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T19:31:50+00:00</news:publication_date>
-      <news:title>X introduce în sfârșit control parental pentru adolescenți</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-26-garmin-forerunner-265s-black-friday-deal/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T19:00:00+00:00</news:publication_date>
-      <news:title>Is the Garmin Forerunner 265S Deal Worth It?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-26-garmin-forerunner-265s-black-friday-deal/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26T19:00:00+00:00</news:publication_date>
-      <news:title>Garmin Forerunner 265S: Merită importat la reducere?</news:title>
     </news:news>
   </url>
 </urlset>
