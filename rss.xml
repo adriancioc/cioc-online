@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>A vintage iPod nano can now run iOS in an unofficial port</title>
+    <link>https://cioc.online/en/posts/2026-11-29-ipod-nano-seventh-generation-runs-ios/</link>
+    <guid>https://cioc.online/en/posts/2026-11-29-ipod-nano-seventh-generation-runs-ios/</guid>
+    <description>An unofficial software project allows the seventh-generation iPod nano to run classic versions of iOS. Discover the technical details and risks.</description>
+    <media:content url="https://cioc.online/assets/images/2026-11-29-ipod-nano-seventh-generation-runs-ios_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>The best Cyber Monday TV deals featured by The Verge</title>
     <link>https://cioc.online/en/posts/2026-11-29-best-cyber-monday-tv-deals-verge/</link>
     <guid>https://cioc.online/en/posts/2026-11-29-best-cyber-monday-tv-deals-verge/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-11-28-meta-india-protests-police-action/</guid>
     <description>Tensions rise in India as police use water cannons on protesters outside Meta offices over alleged censorship and political suppression.</description>
     <media:content url="https://cioc.online/assets/images/2026-11-28-meta-india-protests-police-action_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Black Friday Is Over: Which Tech Deals Are Still Active</title>
-    <link>https://cioc.online/en/posts/2026-11-28-black-friday-deals-still-active/</link>
-    <guid>https://cioc.online/en/posts/2026-11-28-black-friday-deals-still-active/</guid>
-    <description>Black Friday has officially passed, but many tech deals are still live. Here is what you should know before Cyber Monday hits.</description>
-    <media:content url="https://cioc.online/assets/images/2026-11-28-black-friday-deals-still-active_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

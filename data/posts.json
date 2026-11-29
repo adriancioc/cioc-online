@@ -1,5 +1,40 @@
 [
   {
+    "slug": "2026-11-29-ipod-nano-seventh-generation-runs-ios",
+    "slug_ro": "ipod-nano-7-ruleaza-ios-modificare",
+    "url": "https://www.macrumors.com/2026/11/29/ipod-nano-can-finally-run-ios/",
+    "category": "GADGETURI",
+    "virality_score": 8,
+    "focus_keyword_ro": "ipod nano ios",
+    "focus_keyword_en": "ipod nano ios port",
+    "title_ro": "Un iPod nano vechi de ani buni a ajuns să ruleze iOS",
+    "title_en": "A vintage iPod nano can now run iOS in an unofficial port",
+    "summary": "An unofficial software project allows the seventh-generation iPod nano to run classic versions of iOS. Discover the technical details and risks.",
+    "summary_ro": "Un proiect neoficial aduce sistemul iOS pe iPod nano de generația a 7-a. Află cum funcționează portarea și ce riscuri majore există.",
+    "summary_en": "An unofficial software project allows the seventh-generation iPod nano to run classic versions of iOS. Discover the technical details and risks.",
+    "body_ro": "<h2>O nouă viață pentru un clasic uitat</h2><p>Lumea pasionaților de tehnologie retro a fost luată prin surprindere de un nou proiect hardware și software neoficial. Un dezvoltator independent a reușit performanța de a instala și rula sistemul de operare iOS pe un iPod nano de generația a șaptea, lansat inițial de Apple în urmă cu mai bine de un deceniu.</p><p>Dispozitivul, cunoscut pentru designul său extrem de subțire și ecranul compact de 2,5 inci, rula în mod normal un sistem închis, asemănător vizual cu iOS 6, dar lipsit de suport pentru aplicații de iPhone. Noua modificare deschide ușa către o serie de versiuni clasice ale sistemului de operare mobil.</p><h2>Cum a fost posibilă această portare extremă</h2><p>Realizarea tehnică este cu atât mai impresionantă cu cât iPod nano dispune de doar 64MB de memorie RAM. Proiectul folosește un kernel modificat și tehnici complexe de compresie a memoriei pentru a menține sistemul stabil în limitele hardware extrem de restrânse ale gadgetului.</p><p>Interfața a fost redimensionată pentru a se potrivi pe ecranul cu rezoluție de 240x432 pixeli, iar pornirea se face prin intermediul unei platforme homebrew numite NanoApps. Chiar și fără Wi-Fi nativ, dispozitivul poate fi conectat la rețea folosind un hotspot Bluetooth.</p><h2>Riscuri majore și oprirea temporară a descărcărilor</h2><p>În ciuda succesului viral de pe rețelele de socializare, experimentul vine cu probleme majore. Timpii de pornire pot varia de la un minut la peste zece minute, iar blocajele sunt frecvente. Mai mult, unii testeri au raportat dispozitive blocate definitiv la logo-ul Apple fără posibilitatea unei restaurări clasice.</p><p>Din cauza riscului ridicat de corupție a memoriei flash, dezvoltatorul a retras temporar fișierele de descărcare și recomandă evitarea instalării până la lansarea unor unelte oficiale de recuperare.</p>",
+    "body_en": "<h2>A surprising twist for Apple's smallest music player</h2><p>The retro tech community has been buzzing over a remarkable unofficial modification that brings iOS to Apple's seventh-generation iPod nano. Released back in 2012, the ultra-slim device originally ran a closed operating system that resembled iOS 6 visually but lacked support for actual iPhone apps.</p><p>Now, a developer known as \"New Frontier 0x\" has created a bootable port that allows the tiny hardware to load everything from early iPhone OS versions up to iOS 10, turning the music player into a miniature iOS device.</p><h2>Under the hood of an impossible port</h2><p>Running a modern smartphone OS on hardware with just 64MB of RAM sounds like an impossible task. The project achieves this by utilizing a modified kernel alongside aggressive memory compression techniques.</p><p>The user interface has been adapted to fit the device's 240-by-432-pixel display, launching through a homebrew platform called NanoApps. Remarkably, the port can even route internet access to the nano via a Bluetooth hotspot, despite the lack of built-in Wi-Fi.</p><h2>Bugs, boot times, and pulled downloads</h2><p>While demonstration videos show classic apps and games running on the tiny screen, the port is far from a smooth daily driver. Boot times can stretch past ten minutes for newer iOS versions, and crashes are widespread.</p><p>More critically, several users have reported devices getting permanently stuck at the boot logo with standard recovery methods failing. The developer has temporarily removed download links while investigating flash-storage corruption issues.</p>",
+    "highlights_ro": [
+      "Un dezvoltator a creat un soft neoficial prin care iPod nano 7 poate rula versiuni clasice de iOS.",
+      "Proiectul cere o serie de compromisuri tehnice și există riscul de blocare permanentă a dispozitivului.",
+      "O mostră de nostalgie fascinantă, dar total nerecomandată pe dispozitivele de zi cu zi."
+    ],
+    "highlights_en": [
+      "A developer has successfully ported classic versions of iOS to Apple's seventh-generation iPod nano.",
+      "The project squeezes the OS into just 64MB of RAM using compression and a modified kernel.",
+      "Downloads have been temporarily pulled due to risks of storage corruption and bricking."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-11-29T18:10:38+00:00",
+    "source_names": [
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-11-29-ipod-nano-seventh-generation-runs-ios_1.jpg",
+      "assets/images/2026-11-29-ipod-nano-seventh-generation-runs-ios_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-11-29-best-cyber-monday-tv-deals-verge",
     "slug_ro": "reduceri-televizoare-cyber-monday-the-verge",
     "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
