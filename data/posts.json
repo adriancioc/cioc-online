@@ -256,29 +256,29 @@
     ]
   },
   {
-    "slug": "2026-11-28-samsung-recompose-ai-camera-feature",
+    "slug": "2026-11-28-samsung-recompose-ai-3d-photos",
     "slug_ro": "samsung-recompose-ai-foto-3d",
     "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
     "category": "AI",
     "virality_score": 8,
-    "focus_keyword_ro": "Samsung AI Recompose",
-    "focus_keyword_en": "Samsung AI Recompose",
-    "title_ro": "Samsung testează AI Recompose: Schimbă unghiul pozelor după captură",
-    "title_en": "Samsung AI Recompose: Change Photo Angles After You Shoot",
-    "summary": "Samsung is testing an AI Recompose feature in One UI 9.5, allowing users to adjust the perspective and angle of photos using 3D depth mapping.",
-    "summary_ro": "Samsung pregătește funcția AI Recompose pentru One UI 9.5, permițând modificarea perspectivei și unghiului fotografiilor deja realizate prin procesare 3D.",
-    "summary_en": "Samsung is testing an AI Recompose feature in One UI 9.5, allowing users to adjust the perspective and angle of photos using 3D depth mapping.",
-    "body_ro": "<h2>Revoluție în editarea foto pe Samsung</h2><p>Samsung pare să pregătească o schimbare majoră pentru utilizatorii de telefoane Galaxy. În codul versiunii beta a interfeței One UI 9.5, a fost descoperită o funcție numită <strong>AI Recompose</strong>, care promite să schimbe radical modul în care edităm fotografiile deja realizate. Această unealtă nu se limitează la simple filtre, ci vizează manipularea perspectivei și a unghiului de fotografiere post-captură.</p><h2>Cum funcționează magia 3D</h2><p>Conform informațiilor apărute, funcția face parte din aplicația Photo Editor și se bazează pe o componentă numită <em>Spatial Core</em>. Aceasta transformă fotografia într-o randare 3D folosind o hartă de adâncime (depth map). Odată procesată, utilizatorul poate trage cu un deget pentru a schimba perspectiva, sau poate folosi gesturi pentru a apropia sau depărta obiectele din fundal.</p><p>Procesul nu se oprește local pe dispozitiv. Pentru a completa spațiile goale care apar atunci când schimbi unghiul unei poze, Samsung va trimite imaginea către cloud, unde inteligența artificială generativă va completa pixelii lipsă, oferind un rezultat natural și coerent.</p><h2>Impactul pentru utilizatorii din România</h2><p>Deși funcția este încă în stadiu de testare, integrarea ei în One UI 9.5 sugerează o lansare oficială în viitorul apropiat pentru modelele de top. Pentru utilizatorii din România, acest lucru înseamnă că telefoanele Samsung devin instrumente de editare mult mai puternice, capabile să salveze cadre care altfel ar fi fost șterse din cauza unei încadrări greșite.</p><p>Rămâne de văzut cât de rapid va fi procesul de editare în cloud și dacă această funcție va fi disponibilă gratuit sau va necesita un abonament Samsung AI. Este un pas înainte clar în democratizarea editării foto profesionale, punând tehnologii complexe direct în mâinile utilizatorilor obișnuiți.</p>",
-    "body_en": "<h2>A New Era for Mobile Photography</h2><p>Samsung is reportedly working on a game-changing feature for its One UI interface. Recent code discoveries in the One UI 9.5 beta reveal a tool called <strong>AI Recompose</strong>, which allows users to change the angle and perspective of photos after they have already been taken. This goes far beyond standard cropping or rotation, utilizing 3D rendering to reshape the scene.</p><h2>The Technology Behind Recompose</h2><p>The feature is integrated into Samsung's Photo Editor app and relies on a dedicated <em>Spatial Core</em>. By creating a depth map of the image, the software turns the 2D photo into a 3D rendering. Users can then drag to change the perspective, pan, zoom, or rotate the scene. When the perspective shift creates empty areas, the image is sent to the cloud, where generative AI fills in the gaps, ensuring the final result looks seamless.</p><h2>What This Means for Users</h2><p>While still in the beta phase, AI Recompose represents a massive shift in how we approach mobile photography. It essentially allows users to fix framing errors after the fact, turning mediocre shots into perfectly composed images. For Samsung users, this could mean less time worrying about the perfect angle in the moment and more flexibility during the editing process.</p><p>The reliance on cloud-based generative AI raises questions about processing times and potential subscription models. However, if Samsung manages to make this feature intuitive and fast, it will undoubtedly set a new standard for smartphone camera software, pushing the boundaries of what is possible with computational photography.</p>",
+    "focus_keyword_ro": "Samsung Recompose AI",
+    "focus_keyword_en": "Samsung Recompose AI",
+    "title_ro": "Samsung Recompose: Schimbă unghiul pozelor tale folosind AI",
+    "title_en": "Samsung Recompose: Change Photo Angles with AI",
+    "summary": "Samsung is testing a new Recompose feature in One UI 9.5, allowing users to adjust photo perspectives using AI and 3D depth mapping.",
+    "summary_ro": "Samsung testează funcția Recompose în One UI 9.5. Află cum vei putea schimba perspectiva pozelor deja făcute folosind inteligența artificială.",
+    "summary_en": "Samsung is testing a new Recompose feature in One UI 9.5, allowing users to adjust photo perspectives using AI and 3D depth mapping.",
+    "body_ro": "<h2>Revoluția editării foto pe Samsung</h2><p>Samsung se pregătește să ducă editarea foto la un alt nivel. Conform unor descoperiri recente în codul beta pentru One UI 9.5, gigantul sud-coreean lucrează la o funcție numită <strong>Recompose</strong>. Aceasta promite să schimbe radical modul în care interacționăm cu fotografiile deja realizate, permițându-ne să modificăm perspectiva și unghiul acestora.</p><h2>Cum funcționează tehnologia 3D</h2><p>Spre deosebire de instrumentele actuale de editare care doar decupează sau mută obiecte, Recompose pare să utilizeze o abordare bazată pe spațialitate. Aplicația ar folosi un modul numit <strong>Spatial Core</strong> pentru a transforma fotografia într-o randare 3D, bazându-se pe o hartă de adâncime. Astfel, utilizatorii vor putea glisa cu un deget pentru a schimba perspectiva sau folosi gesturi pentru a apropia sau depărta obiectele din fundal.</p><h2>Procesare în cloud și AI generativ</h2><p>Odată ce utilizatorul a definit noua perspectivă, imaginea este trimisă către cloud. Aici, inteligența artificială generativă intervine pentru a completa zonele care devin vizibile în urma schimbării unghiului, asigurând o integrare naturală a fundalului. Această funcție completează suita Photo Assistant deja existentă pe dispozitivele Samsung.</p><h2>Disponibilitate și impact</h2><p>Deși funcția se află în stadiul de testare, aceasta ar putea fi lansată oficial odată cu următoarea iterație majoră a interfeței One UI. Pentru utilizatorii din România, acest lucru înseamnă că telefoanele din seria Galaxy S și modelele pliabile ar putea deveni studiouri foto portabile extrem de capabile. Rămâne de văzut cât de precis va fi rezultatul final și dacă procesarea în cloud va fi disponibilă gratuit sau va necesita un abonament.</p>",
+    "body_en": "<h2>The Future of Mobile Photo Editing</h2><p>Samsung is pushing the boundaries of mobile photography with a new feature discovered in the beta code for One UI 9.5. Known as <strong>Recompose</strong>, this tool aims to let users change the perspective and angle of photos long after they have been taken. This goes far beyond simple cropping or object removal, entering the realm of 3D spatial manipulation.</p><h2>Leveraging Spatial Core Technology</h2><p>The core of this technology seems to rely on a separate <strong>Spatial Core</strong> application. By generating a depth map of the original image, the software creates a 3D rendering. Users can then manipulate this space using intuitive gestures—dragging to change perspective or pinching to zoom and pan. This gives the photographer a second chance to frame the perfect shot.</p><h2>Generative AI Integration</h2><p>Once the desired angle is adjusted, the image is sent to the cloud. Generative AI then takes over to fill in the gaps created by the new perspective. This is a complex task that requires significant computational power, explaining the reliance on cloud processing. It is a logical evolution of the current Photo Assistant tools found on modern Galaxy devices.</p><h2>What This Means for Users</h2><p>While still in the testing phase, Recompose could redefine the expectations for smartphone cameras. For users in Europe and globally, this means that a slightly off-center shot might no longer be a reason to delete a photo. While we await the official rollout, it is clear that Samsung is betting heavily on AI to keep its hardware competitive against rivals like Google and Apple.</p>",
     "highlights_ro": [
-      "Samsung testează funcția AI Recompose în beta-ul One UI 9.5 pentru editare foto.",
-      "Tehnologia folosește hărți de adâncime și procesare în cloud pentru a schimba perspectiva 3D.",
-      "O inovație utilă care ar putea elimina nevoia de a reface cadrele ratate."
+      "Samsung testează funcția Recompose în One UI 9.5 pentru a schimba unghiul pozelor post-captură.",
+      "Funcția folosește un model 3D și procesare în cloud pentru a completa zonele lipsă.",
+      "O inovație care ar putea face editarea foto pe mobil mult mai flexibilă decât până acum."
     ],
     "highlights_en": [
-      "Samsung is testing the AI Recompose feature in the One UI 9.5 beta.",
-      "The tool uses depth maps and cloud-based generative AI to alter photo perspective.",
-      "A significant leap in mobile photography editing capabilities."
+      "Samsung is testing a new Recompose feature in One UI 9.5 to adjust photo angles post-capture.",
+      "The feature uses 3D rendering and generative AI in the cloud to fill in missing gaps.",
+      "It represents a significant leap in mobile photography editing capabilities."
     ],
     "story_type": "rumor_leak",
     "published_at": "2026-11-28T18:54:58+00:00",
@@ -286,8 +286,8 @@
       "The Verge"
     ],
     "images": [
-      "assets/images/2026-11-28-samsung-recompose-ai-camera-feature_1.jpg",
-      "assets/images/2026-11-28-samsung-recompose-ai-camera-feature_2.jpg"
+      "assets/images/2026-11-28-samsung-recompose-ai-3d-photos_1.jpg",
+      "assets/images/2026-11-28-samsung-recompose-ai-3d-photos_2.jpg"
     ]
   },
   {
