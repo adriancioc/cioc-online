@@ -53,7 +53,7 @@
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-11-29T15:50:32+00:00</news:publication_date>
-      <news:title>Apple Cyber Monday Deals: US Market vs Global Reality</news:title>
+      <news:title>Apple Cyber Monday Deals: A Reality Check</news:title>
     </news:news>
   </url>
   <url>
@@ -64,7 +64,7 @@
         <news:language>ro</news:language>
       </news:publication>
       <news:publication_date>2026-11-29T15:50:32+00:00</news:publication_date>
-      <news:title>Cyber Monday Apple: Reducerile din SUA nu ajung în România</news:title>
+      <news:title>Cyber Monday 2026: Cele mai bune oferte Apple în SUA</news:title>
     </news:news>
   </url>
   <url>
@@ -813,50 +813,6 @@
       </news:publication>
       <news:publication_date>2026-11-27T19:44:19+00:00</news:publication_date>
       <news:title>Atenție: Oura Ring șterge datele de sănătate pe Android 11</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-27-black-friday-macbook-pro-m6-proled/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T17:27:01+00:00</news:publication_date>
-      <news:title>Black Friday Deals: M6 and PROLED MacBook Pro Discounts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-27-black-friday-macbook-pro-m6-proled/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T17:27:01+00:00</news:publication_date>
-      <news:title>Reduceri Black Friday: MacBook Pro M6 și PROLED la preț redus</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-27-iphone-18-and-air-2-rumors/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T17:21:07+00:00</news:publication_date>
-      <news:title>iPhone 18 and iPhone Air 2: Early Leaks and Expectations</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-27-iphone-18-and-air-2-rumors/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T17:21:07+00:00</news:publication_date>
-      <news:title>iPhone 18 și iPhone Air 2: Primele detalii despre viitoarele modele</news:title>
     </news:news>
   </url>
 </urlset>
