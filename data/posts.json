@@ -38,6 +38,41 @@
     ]
   },
   {
+    "slug": "2026-11-29-starlink-used-in-iran-attacks",
+    "slug_ro": "starlink-folosit-in-atacuri-iran",
+    "url": "https://www.theverge.com/science/1045688/iran-starlink-war",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "Starlink securitate",
+    "focus_keyword_en": "Starlink security breach",
+    "title_ro": "Starlink, folosit în atacuri împotriva bazelor SUA: Ce s-a întâmplat",
+    "title_en": "Starlink reportedly used in attacks against US military bases",
+    "summary": "Reports suggest Iran used Starlink satellites for strikes on US military bases. SpaceX has responded with strict identity verification requirements.",
+    "summary_ro": "Raportări alarmante indică utilizarea Starlink de către Iran în atacuri asupra bazelor americane. Elon Musk a impus restricții stricte.",
+    "summary_en": "Reports suggest Iran used Starlink satellites for strikes on US military bases. SpaceX has responded with strict identity verification requirements.",
+    "body_ro": "<h2>O problemă de securitate globală</h2><p>Tehnologia Starlink, concepută pentru a aduce internet în zone izolate, a devenit un punct central de tensiune geopolitică. Rapoarte recente indică faptul că terminalele SpaceX au fost utilizate de Iran pentru a facilita atacuri asupra bazelor militare americane din Orientul Mijlociu. Această situație a provocat o reacție dură din partea lui Elon Musk, care a fost descris ca fiind „furios” la aflarea veștilor.</p><h2>Restricții impuse de SpaceX</h2><p>Ca răspuns la aceste breșe de securitate, SpaceX a fost nevoită să intervină rapid. Compania a impus cerințe stricte de verificare a identității pentru toți clienții care achiziționează și activează terminale Starlink. Mai mult, programul de revânzare indirectă, care permitea distribuitorilor autorizați să vândă terminale către sub-revânzători, a fost suspendat temporar pentru a opri piața gri.</p><h2>Provocarea tehnologiei dual-use</h2><p>Aceasta nu este prima dată când sistemul Starlink este implicat în conflicte. SpaceX a fost nevoită anterior să intervină și în cazul utilizării sistemului de către forțele ruse în Ucraina. Problema fundamentală rămâne rețeaua complexă de revânzători, care face aproape imposibilă monitorizarea în timp real a locației și a utilizatorului final pentru fiecare terminal activat.</p><p>Pentru utilizatorii din România și Europa, acest incident subliniază importanța reglementărilor stricte privind exportul și utilizarea tehnologiilor dual-use. În timp ce Starlink rămâne o soluție excelentă pentru conectivitate în zone rurale sau pentru situații de urgență, controlul asupra acestor terminale în zonele de conflict rămâne o provocare logistică și etică imensă pentru SpaceX.</p><p>Rămâne de văzut cum va evolua politica de securitate a SpaceX în viitor și dacă aceste măsuri de verificare vor fi suficiente pentru a preveni utilizarea abuzivă a rețelei de sateliți în scopuri militare. Securitatea digitală nu mai este doar o problemă de software, ci una care implică direct infrastructura hardware globală.</p>",
+    "body_en": "<h2>A growing security crisis</h2><p>Starlink, the satellite internet service designed to connect the unconnected, has found itself at the center of a major geopolitical storm. Recent reports suggest that Starlink terminals were utilized by Iran to aid in strikes against American military bases across the Middle East. This development reportedly left SpaceX CEO Elon Musk furious, triggering an immediate internal crackdown.</p><h2>SpaceX tightens the screws</h2><p>In response to the abuse of its system, SpaceX has moved to tighten control over its global distribution network. The company has implemented strict identity-verification requirements for anyone purchasing or activating a terminal. Furthermore, the company has paused its Indirect Reselling Program, which previously allowed authorized distributors to sell hardware to sub-resellers, a loophole that fueled a grey market for the service.</p><h2>The dual-use dilemma</h2><p>This is not the first time SpaceX has faced such challenges. The company previously had to intervene to restrict Russian use of its satellite system in Ukraine. The core issue lies in the complexity of the resale network, which makes it incredibly difficult to track the end-user of every single terminal in real-time. The grey market has effectively allowed military actors to bypass standard security protocols.</p><p>For the broader tech community, this incident raises critical questions about the responsibility of private companies in maintaining the security of their infrastructure. While Starlink provides unparalleled connectivity, its dual-use nature makes it a high-value target for misuse in conflict zones. The logistical challenge of policing thousands of terminals across borders is proving to be a massive hurdle for SpaceX.</p><p>As the situation develops, the focus will remain on whether these new verification measures are sufficient to prevent further misuse. The intersection of private aerospace technology and military operations is becoming increasingly volatile, and SpaceX's ability to manage this will define the future of its global operations.</p>",
+    "highlights_ro": [
+      "Iranul a utilizat terminale Starlink pentru a coordona atacuri asupra bazelor militare americane din Orientul Mijlociu.",
+      "SpaceX a suspendat programul de revânzare indirectă și a impus verificări stricte de identitate pentru utilizatori.",
+      "Incidentele ridică semne de întrebare majore privind controlul tehnologiei dual-use în zone de conflict."
+    ],
+    "highlights_en": [
+      "Iran allegedly used Starlink terminals to coordinate strikes on US military bases in the Middle East.",
+      "SpaceX suspended its indirect reseller program and mandated strict identity checks for all users.",
+      "The incident highlights the massive challenges of controlling dual-use satellite technology in war zones."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-11-29T16:07:29+00:00",
+    "source_names": [
+      "The Verge"
+    ],
+    "images": [
+      "assets/images/2026-11-29-starlink-used-in-iran-attacks_1.jpg",
+      "assets/images/2026-11-29-starlink-used-in-iran-attacks_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-11-29-apple-cyber-monday-deals-analysis",
     "slug_ro": "oferte-cyber-monday-apple-sua",
     "url": "https://www.macrumors.com/2026/11/29/best-cyber-week-apple-deals/",
