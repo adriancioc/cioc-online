@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>How GoPro Built a Global Action Camera Empire</title>
+    <link>https://cioc.online/en/posts/2026-11-29-gopro-rise-and-history/</link>
+    <guid>https://cioc.online/en/posts/2026-11-29-gopro-rise-and-history/</guid>
+    <description>We explore the rise of GoPro, from Nick Woodman&#x27;s vision to the company that changed how we capture our lives through action cameras.</description>
+    <media:content url="https://cioc.online/assets/images/2026-11-29-gopro-rise-and-history_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Uber and Nuro Enter Waymo’s Turf: The Autonomous Race</title>
     <link>https://cioc.online/en/posts/2026-11-29-uber-nuro-autonomous-future/</link>
     <guid>https://cioc.online/en/posts/2026-11-29-uber-nuro-autonomous-future/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-11-28-alexa-photo-frame-review/</guid>
     <description>Amazon&#x27;s new Alexa Photo Frame promises a clean, ad-free experience for your photos. We test if it&#x27;s the smart frame you&#x27;ve been waiting for.</description>
     <media:content url="https://cioc.online/assets/images/2026-11-28-alexa-photo-frame-review_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>How to calibrate your new TV for the best picture quality</title>
-    <link>https://cioc.online/en/posts/2026-11-28-optimize-new-tv-settings/</link>
-    <guid>https://cioc.online/en/posts/2026-11-28-optimize-new-tv-settings/</guid>
-    <description>Don&#x27;t settle for factory defaults. Follow these essential steps to optimize your new TV&#x27;s picture settings for a cinematic experience.</description>
-    <media:content url="https://cioc.online/assets/images/2026-11-28-optimize-new-tv-settings_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
