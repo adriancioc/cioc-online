@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-11-29-best-cyber-monday-deals-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T12:21:28+00:00</news:publication_date>
+      <news:title>Best Cyber Monday 2026 Deals: What to Buy Now</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-11-29-best-cyber-monday-deals-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T12:21:28+00:00</news:publication_date>
+      <news:title>Cele mai bune oferte Cyber Monday 2026: Ce merită atenția ta</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-11-28-apple-iphone-duo-repair-policy-change/</loc>
     <news:news>
       <news:publication>
@@ -813,50 +835,6 @@
       </news:publication>
       <news:publication_date>2026-11-27T13:48:42+00:00</news:publication_date>
       <news:title>Probleme în producția iPhone 18: Apple riscă stocuri limitate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-27-best-black-friday-tech-deals-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T12:39:32+00:00</news:publication_date>
-      <news:title>Black Friday 2026: Tech Deals Analysis</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-27-best-black-friday-tech-deals-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T12:39:32+00:00</news:publication_date>
-      <news:title>Black Friday 2026: Analiza ofertelor tech din SUA</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-27-intel-forced-stake-us-government/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T12:05:01+00:00</news:publication_date>
-      <news:title>Intel Forced to Cede 10% Stake to US Government</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-27-intel-forced-stake-us-government/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T12:05:01+00:00</news:publication_date>
-      <news:title>Intel sub presiune: Cum a preluat guvernul SUA 10% din companie</news:title>
     </news:news>
   </url>
 </urlset>
