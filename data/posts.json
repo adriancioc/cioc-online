@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-11-29-uber-nuro-autonomous-future",
+    "slug_ro": "uber-nuro-si-viitorul-autonom",
+    "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+    "category": "TECH",
+    "virality_score": 6,
+    "focus_keyword_ro": "masini autonome",
+    "focus_keyword_en": "autonomous vehicles",
+    "title_ro": "Uber și Nuro intră pe teritoriul Waymo: Viitorul autonom se accelerează",
+    "title_en": "Uber and Nuro Enter Waymo’s Turf: The Autonomous Race",
+    "summary": "Uber and Nuro begin testing driverless Lucid Gravity SUVs in San Francisco, challenging Waymo's dominance in the autonomous ride-hailing market.",
+    "summary_ro": "Uber și Nuro încep testele cu vehicule autonome Lucid Gravity în San Francisco, intensificând competiția cu Waymo în sectorul ride-hailing.",
+    "summary_en": "Uber and Nuro begin testing driverless Lucid Gravity SUVs in San Francisco, challenging Waymo's dominance in the autonomous ride-hailing market.",
+    "body_ro": "<h2>O nouă eră pentru ride-hailing-ul autonom</h2><p>Peisajul transportului urban trece printr-o transformare radicală. În timp ce atenția publicului a fost concentrată pe lideri precum Waymo, noi jucători precum Uber și Nuro încep să își consolideze prezența pe piața vehiculelor autonome. Recent, cele două companii au început testele cu SUV-uri Lucid Gravity complet autonome pe drumurile publice din San Francisco, un oraș care a devenit poligonul principal pentru tehnologiile de mobilitate ale viitorului.</p><h2>Competiția se intensifică în San Francisco</h2><p>San Francisco rămâne centrul de dezvoltare pentru vehiculele autonome, însă saturația de mașini fără șofer începe să ridice semne de întrebare privind acceptarea publică. Uber a început deja să integreze servicii de ride-hailing autonom, precum Zoox, în aplicația sa, iar extinderea flotei de vehicule Lucid Gravity marchează un pas important către o comercializare la scară largă, planificată pentru anul viitor.</p><p>În paralel, Waymo, considerat pionierul acestui sector, se confruntă cu provocări operaționale. Recent, compania a fost nevoită să suspende serviciile din cauza condițiilor meteo extreme și a riscului de inundații, demonstrând că tehnologia autonomă încă întâmpină dificultăți în fața factorilor de mediu imprevizibili.</p><h2>Impactul asupra pieței și reglementărilor</h2><p>Dincolo de testele din SUA, industria auto globală urmărește cu atenție aceste evoluții. Producători precum Ford investesc masiv în tehnologii conexe, cum ar fi sistemele de propulsie prin satelit, în timp ce startup-uri precum Harbinger atrag finanțări de peste 100 de milioane de dolari pentru camioane electrice. Aceste mișcări indică o schimbare de paradigmă în transportul de mărfuri și persoane.</p><p>În Europa, reglementările precum AI Act vor juca un rol crucial în modul în care aceste tehnologii vor fi adoptate. Deși testele actuale sunt concentrate în Statele Unite, lecțiile învățate din aceste experimente urbane vor fundamenta cadrul legislativ și tehnic pentru viitoarele soluții de mobilitate autonomă pe continentul european.</p>",
+    "body_en": "<h2>The Escalating Race for Autonomous Mobility</h2><p>The landscape of urban transportation is shifting rapidly as major players vie for dominance in the autonomous vehicle sector. Uber and Nuro have officially begun testing driverless Lucid Gravity SUVs on public roads in San Francisco, signaling a direct challenge to established players like Waymo. This move represents a significant step in the evolution of ride-hailing, as companies look to scale their autonomous fleets for commercial deployment next year.</p><h2>Operational Challenges and Market Dynamics</h2><p>While the prospect of autonomous ride-hailing is exciting, it is not without its hurdles. Waymo, the industry leader, has faced recent setbacks, including software recalls and a temporary suspension of services in San Francisco due to severe storms and flooding. These operational issues highlight the ongoing challenges of deploying autonomous technology in real-world urban environments where weather and infrastructure can be unpredictable.</p><p>The activity is not limited to ride-hailing. The broader mobility sector is seeing massive investment, with Ford backing satellite propulsion startups and electric truck companies like Harbinger securing significant financing. These developments suggest that the future of transportation is not just about moving people, but also about the underlying infrastructure and logistics that support autonomous systems.</p><h2>Global Implications and Future Outlook</h2><p>As these companies continue to refine their technology, the focus is shifting toward public acceptance and regulatory compliance. In the European Union, the implementation of the AI Act will be a critical factor in how these autonomous technologies are eventually integrated into urban centers. While the current testing ground is primarily in the United States, the data gathered from these deployments will undoubtedly shape the future of autonomous mobility worldwide, influencing safety standards and operational frameworks for years to come.</p>",
+    "highlights_ro": [
+      "Uber și Nuro au început testele cu SUV-uri autonome Lucid Gravity pe drumurile publice din San Francisco.",
+      "Waymo a suspendat temporar serviciile în San Francisco din cauza condițiilor meteo severe.",
+      "Competiția pe piața vehiculelor autonome se intensifică, punând presiune pe reglementări și siguranță."
+    ],
+    "highlights_en": [
+      "Uber and Nuro are testing driverless Lucid Gravity SUVs on public roads in San Francisco.",
+      "Waymo paused operations in San Francisco due to severe weather and flooding concerns.",
+      "The autonomous vehicle industry is scaling rapidly despite operational and regulatory hurdles."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-11-29T17:06:00+00:00",
+    "source_names": [
+      "TechCrunch"
+    ],
+    "images": [
+      "assets/images/2026-11-29-uber-nuro-autonomous-future_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-11-29-shokz-openrun-pro-2-cyber-monday",
     "slug_ro": "reducere-shokz-openrun-pro-2-black",
     "url": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale",
