@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-11-29-airpods-max-record-low-cyber-monday/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T14:38:20+00:00</news:publication_date>
+      <news:title>AirPods Max Drop to Record Low $399 for Cyber Monday</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-11-29-airpods-max-record-low-cyber-monday/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T14:38:20+00:00</news:publication_date>
+      <news:title>AirPods Max 2 la preț minim de Cyber Monday: Detalii și preț RO</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-11-29-best-cyber-monday-deals-2026/</loc>
     <news:news>
       <news:publication>
@@ -769,72 +791,6 @@
       </news:publication>
       <news:publication_date>2026-11-27T15:46:16+00:00</news:publication_date>
       <news:title>GTA VI pe Mac: Cum rulează jocul prin proiecte neoficiale</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-27-careme-wins-international-emmy/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T14:30:59+00:00</news:publication_date>
-      <news:title>Apple TV&#x27;s &#x27;Carême&#x27; Wins International Emmy Award</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-27-careme-wins-international-emmy/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T14:30:59+00:00</news:publication_date>
-      <news:title>Serialul Carême de pe Apple TV a câștigat un premiu Emmy</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-27-black-friday-2026-tech-deals-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T14:30:00+00:00</news:publication_date>
-      <news:title>Black Friday 2026: Are these tech deals actually worth it?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-27-black-friday-2026-tech-deals-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T14:30:00+00:00</news:publication_date>
-      <news:title>Black Friday 2026: Merită să cumperi laptopuri și gadgeturi acum?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-27-iphone-18-production-delays/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T13:48:42+00:00</news:publication_date>
-      <news:title>iPhone 18 Production Delays Could Impact Launch Inventory</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-27-iphone-18-production-delays/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T13:48:42+00:00</news:publication_date>
-      <news:title>Probleme în producția iPhone 18: Apple riscă stocuri limitate</news:title>
     </news:news>
   </url>
 </urlset>
