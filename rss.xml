@@ -19,6 +19,13 @@
     <media:content url="https://cioc.online/assets/images/2026-11-29-gta-6-snapmatic-instagram-quests-guide_1.jpg" medium="image" />
   </item>
   <item>
+    <title>The AO3 Outage: Lessons in Digital Security and Data Privacy</title>
+    <link>https://cioc.online/en/posts/2026-11-29-ao3-security-outage-lessons/</link>
+    <guid>https://cioc.online/en/posts/2026-11-29-ao3-security-outage-lessons/</guid>
+    <description>Archive of Our Own was offline for 17 days due to a security incident. Here is what happened to user data and the community response.</description>
+    <media:content url="https://cioc.online/assets/images/2026-11-29-ao3-security-outage-lessons_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Best Cyber Monday 2026 Deals: What to Buy Now</title>
     <link>https://cioc.online/en/posts/2026-11-29-best-cyber-monday-deals-2026/</link>
     <guid>https://cioc.online/en/posts/2026-11-29-best-cyber-monday-deals-2026/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-11-27-ipad-mini-2026-black-friday-deal/</guid>
     <description>The 2026 iPad Mini gets a $100 discount in the US. Is the OLED screen and IP67 rating worth the price? Our analysis of the latest Apple tablet.</description>
     <media:content url="https://cioc.online/assets/images/2026-11-27-ipad-mini-2026-black-friday-deal_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Allstate Facing Major 5-Day System Outage</title>
-    <link>https://cioc.online/en/posts/2026-11-27-allstate-major-outage-analysis/</link>
-    <guid>https://cioc.online/en/posts/2026-11-27-allstate-major-outage-analysis/</guid>
-    <description>Allstate&#x27;s digital services have been down for five days. We analyze the impact on customers and the fragility of modern corporate IT infrastructure.</description>
-    <media:content url="https://cioc.online/assets/images/2026-11-27-allstate-major-outage-analysis_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

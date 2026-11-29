@@ -73,6 +73,41 @@
     ]
   },
   {
+    "slug": "2026-11-29-ao3-security-outage-lessons",
+    "slug_ro": "cazul-ao3-securitate-date-fanfiction",
+    "url": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
+    "category": "SECURITATE",
+    "virality_score": 8,
+    "focus_keyword_ro": "securitate AO3",
+    "focus_keyword_en": "AO3 security incident",
+    "title_ro": "Cazul AO3: Ce ne-a învățat outage-ul de 17 zile despre securitate",
+    "title_en": "The AO3 Outage: Lessons in Digital Security and Data Privacy",
+    "summary": "Archive of Our Own was offline for 17 days due to a security incident. Here is what happened to user data and the community response.",
+    "summary_ro": "Archive of Our Own a fost offline 17 zile din cauza unui incident de securitate. Află ce date au fost expuse și cum a reacționat comunitatea.",
+    "summary_en": "Archive of Our Own was offline for 17 days due to a security incident. Here is what happened to user data and the community response.",
+    "body_ro": "<h2>O lecție dură despre fragilitatea internetului</h2><p>Recent, platforma Archive of Our Own (AO3), cel mai mare hub global pentru fanfiction, a trecut printr-o perioadă de 17 zile de indisponibilitate totală. Acest eveniment a scos la iveală nu doar dependența comunității de acest spațiu creativ, ci și vulnerabilitățile critice ale infrastructurilor digitale non-profit.</p><h2>Ce s-a întâmplat cu adevărat?</h2><p>Totul a început pe 29 octombrie, când echipa OTW (Organization for Transformative Works) a anunțat o mentenanță de rutină. Rapid, situația a escaladat, iar platforma a confirmat un incident de securitate. Spre deosebire de alte platforme comerciale, AO3 funcționează pe bază de voluntariat și cod open-source, ceea ce a îngreunat procesul de recuperare.</p><p>Deși baza de date cu cele 18 milioane de creații literare nu a fost ștearsă, riscul major a vizat datele utilizatorilor. Deși AO3 nu colectează nume reale, baza de date conține adrese de e-mail, adrese IP și versiuni hash ale parolelor. Această expunere reprezintă un risc semnificativ pentru utilizatorii care refolosesc parolele pe alte platforme.</p><h2>Reacția comunității și dilemele etice</h2><p>În absența accesului la site, utilizatorii au recurs la soluții disperate pentru a-și salva operele preferate. S-au creat arhive pe Google Drive și s-a apelat masiv la Internet Archive. Totuși, acest proces a generat tensiuni: mulți autori s-au opus distribuirii necontrolate a conținutului lor, temându-se că aceste date ar putea fi folosite pentru antrenarea modelelor de AI fără consimțământ.</p><p>Acest incident ne arată cât de fragilă este „memoria” internetului. Când o platformă bazată pe voluntari cade, nu avem un plan de rezervă corporatist. Pentru utilizatorii din România și din întreaga lume, cazul AO3 este un semnal de alarmă: securitatea datelor personale, chiar și pe site-uri de nișă, trebuie tratată cu maximă seriozitate.</p><h2>Concluzii pentru utilizatori</h2><p>Dacă ai un cont pe AO3 sau pe platforme similare, este esențial să folosești o parolă unică și autentificarea în doi pași, acolo unde este disponibilă. Incidentul AO3 demonstrează că nicio platformă, indiferent de scopul ei non-profit, nu este imună la atacuri cibernetice. Protejarea identității digitale rămâne responsabilitatea fiecăruia dintre noi.</p>",
+    "body_en": "<h2>A Hard Lesson on Digital Fragility</h2><p>The recent 17-day outage of Archive of Our Own (AO3) sent shockwaves through the fanfiction community. As one of the internet's most beloved non-profit creative hubs, its sudden disappearance highlighted the critical vulnerabilities inherent in volunteer-managed digital infrastructure.</p><h2>The Anatomy of the Incident</h2><p>What began as a routine maintenance announcement on October 29th quickly spiraled into a confirmed security incident. The Organization for Transformative Works (OTW), which manages AO3, had to take the site offline to investigate. Unlike corporate-backed platforms, AO3 relies on open-source code and a dedicated team of volunteers, which complicated the restoration process.</p><p>The primary concern was not the loss of the 18 million works hosted on the platform, but the potential compromise of user data. While AO3 does not collect real names, its database includes email addresses, IP addresses, and hashed passwords. For users who reuse passwords across multiple sites, this poses a significant security risk.</p><h2>Community Response and Ethical Tensions</h2><p>During the downtime, users scrambled to save their favorite works using Google Drive folders and the Internet Archive. However, this sparked a heated debate regarding intellectual property and AI. Many authors were uncomfortable with their work being distributed outside of AO3’s control, fearing it might be scraped to train AI models without their consent.</p><p>This incident serves as a stark reminder of how fragile digital archives are. When a non-profit platform goes down, there is no corporate safety net. For the global user base, the AO3 outage is a wake-up call regarding the importance of personal data security, even on niche platforms.</p><h2>Security Takeaways</h2><p>If you have an account on AO3 or similar platforms, it is imperative to use a unique, strong password and enable two-factor authentication wherever possible. The AO3 incident proves that no platform, regardless of its non-profit status, is immune to cyberattacks. Protecting your digital identity is an ongoing responsibility that requires constant vigilance.</p>",
+    "highlights_ro": [
+      "Platforma AO3 a fost indisponibilă timp de 17 zile în urma unui incident de securitate nespecificat.",
+      "Deși conținutul literar a rămas intact, baza de date cu adrese de e-mail și parole hash ar fi putut fi compromisă.",
+      "Evenimentul subliniază vulnerabilitatea arhivelor digitale gestionate de voluntari în fața atacurilor cibernetice."
+    ],
+    "highlights_en": [
+      "AO3 faced a 17-day outage following an undisclosed security incident.",
+      "While creative works remained safe, user databases containing emails and hashed passwords were at risk.",
+      "The event highlights the fragility of volunteer-run digital archives in the face of cyber threats."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-11-29T13:00:00+00:00",
+    "source_names": [
+      "The Verge"
+    ],
+    "images": [
+      "assets/images/2026-11-29-ao3-security-outage-lessons_1.jpg",
+      "assets/images/2026-11-29-ao3-security-outage-lessons_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-11-29-best-cyber-monday-deals-2026",
     "slug_ro": "cele-mai-bune-oferte-cyber-monday",
     "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
