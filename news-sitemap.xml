@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-11-29-apple-cyber-monday-deals-analysis/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T15:50:32+00:00</news:publication_date>
+      <news:title>Apple Cyber Monday Deals: US Market vs Global Reality</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-11-29-apple-cyber-monday-deals-analysis/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T15:50:32+00:00</news:publication_date>
+      <news:title>Cyber Monday Apple: Reducerile din SUA nu ajung în România</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-11-29-airpods-max-record-low-cyber-monday/</loc>
     <news:news>
       <news:publication>
@@ -769,72 +791,6 @@
       </news:publication>
       <news:publication_date>2026-11-27T17:21:07+00:00</news:publication_date>
       <news:title>iPhone 18 și iPhone Air 2: Primele detalii despre viitoarele modele</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-27-apple-store-brisbane-reopening/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T16:53:31+00:00</news:publication_date>
-      <news:title>Apple Store in Brisbane Reopens With New Design</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-27-apple-store-brisbane-reopening/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T16:53:31+00:00</news:publication_date>
-      <news:title>Apple Store din Brisbane se redeschide cu un design nou</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-27-apple-black-friday-deals-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T16:30:37+00:00</news:publication_date>
-      <news:title>Apple Black Friday 2026: Are the Deals Worth It?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-27-apple-black-friday-deals-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T16:30:37+00:00</news:publication_date>
-      <news:title>Black Friday 2026: Merită ofertele Apple din SUA?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-27-gta-vi-on-apple-silicon-macs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T15:46:16+00:00</news:publication_date>
-      <news:title>GTA VI on Mac: The Reality of Unofficial Community Projects</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-27-gta-vi-on-apple-silicon-macs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27T15:46:16+00:00</news:publication_date>
-      <news:title>GTA VI pe Mac: Cum rulează jocul prin proiecte neoficiale</news:title>
     </news:news>
   </url>
 </urlset>
