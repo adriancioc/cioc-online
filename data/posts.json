@@ -187,6 +187,40 @@
     ]
   },
   {
+    "slug": "2026-11-30-us-court-paper-only-cyberattack",
+    "slug_ro": "sistem-judiciar-sua-offline-atac-cibernetic",
+    "url": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings",
+    "category": "SECURITATE",
+    "virality_score": 6,
+    "focus_keyword_ro": "atac cibernetic sistem judiciar",
+    "focus_keyword_en": "cyberattack court system",
+    "title_ro": "Atac cibernetic major: Un tribunal din SUA revine la dosare pe hârtie",
+    "title_en": "US Court Forced to Paper-Only After Cyberattack",
+    "summary": "Cook County Circuit Court switches to manual paper filings following a major cybersecurity incident. Read the full analysis.",
+    "summary_ro": "Un tribunal din Cook County, SUA, a fost forțat să revină la procesarea manuală a dosarelor după un incident cibernetic. Află detaliile aici.",
+    "summary_en": "Cook County Circuit Court switches to manual paper filings following a major cybersecurity incident. Read the full analysis.",
+    "body_ro": "<h2>Infrastructura digitală, vulnerabilă în fața atacurilor</h2><p>Într-o lume tot mai dependentă de cloud și baze de date centralizate, un incident recent din Statele Unite ne reamintește cât de fragilă poate fi tehnologia. Tribunalul Cook County din Illinois a fost nevoit să suspende complet sistemele digitale de gestionare a cazurilor, revenind la procesarea manuală, pe hârtie, a tuturor documentelor juridice.</p><h2>Ce s-a întâmplat exact?</h2><p>Problemele au început în timpul sărbătorii de Ziua Recunoștinței, când un atac cibernetic a vizat portalul online al instanței. Deși oficialii au declarat că datele personale ale utilizatorilor nu au fost compromise, sistemul de management a rămas nefuncțional. Această măsură de urgență a intrat în vigoare luni, 30 noiembrie, afectând toate tipurile de dosare depuse la tribunal.</p><p>Oficialii au precizat că, deși audierile vor continua conform programului stabilit, întârzierile în procesarea documentelor sunt inevitabile. Mariyana T. Spyropoulos, grefierul instanței, a subliniat că echipele tehnice lucrează intens pentru restaurarea funcționalității, însă nu a fost oferit un termen clar pentru revenirea la normal.</p><h2>Lecția dependenței digitale</h2><p>Acest incident nu este singular. Recent, am asistat la situații similare în care companii mari au fost nevoite să recurgă la tehnologii analogice, precum faxul, pentru a-și menține operațiunile în timpul unor căderi masive ale serviciilor cloud. Cazul din Cook County evidențiază necesitatea unor planuri de recuperare în caz de dezastru care să includă, paradoxal, metode tradiționale de lucru.</p><p>Pentru cetățenii din România, acest eveniment servește drept un avertisment privind importanța securității cibernetice la nivel instituțional. Digitalizarea serviciilor publice este un pas necesar, dar acesta trebuie însoțit de protocoale de protecție robuste și sisteme de backup care să prevină blocajele totale în cazul unor atacuri de tip ransomware sau breșe de securitate.</p><p>În timp ce autoritățile americane continuă investigațiile, comunitatea tech urmărește cu atenție evoluția situației. Rămâne de văzut cât timp va fi necesar pentru ca sistemul judiciar din Cook County să redevină complet digitalizat și ce măsuri de securitate suplimentare vor fi implementate pentru a preveni repetarea unui astfel de scenariu.</p>",
+    "body_en": "<h2>Digital Infrastructure Under Siege</h2><p>In an era where digital transformation is the standard for public institutions, a major incident in the United States serves as a stark reminder of the risks involved. The Cook County Circuit Court has been forced to revert to paper-only operations after a cybersecurity incident knocked its primary case management system offline.</p><h2>The Scope of the Incident</h2><p>The outage, which began during the Thanksgiving holiday, targeted the court’s online portal. While the clerk’s office has confirmed that user personal information remains secure, the impact on daily operations has been significant. As of Monday, November 30th, all case types are being processed manually, creating a bottleneck that affects legal professionals and the public alike.</p><p>Clerk Mariyana T. Spyropoulos stated that while essential services are being maintained, delays are expected. The court is working to restore system functionality, but no specific timeline has been provided. This shift to analog processes highlights the resilience—and the inefficiency—of paper-based systems when digital infrastructure fails.</p><h2>The Fragility of Modern Systems</h2><p>This event follows a growing trend of major outages, such as the recent Microsoft 365 issues, which forced businesses worldwide to rely on legacy communication methods like fax machines. The Cook County situation is a case study in the necessity of robust disaster recovery planning.</p><p>For global observers, this serves as a critical lesson for government bodies and private enterprises alike. Digitalization is not just about moving data to the cloud; it is about ensuring that systems are resilient enough to withstand sophisticated cyber threats. Without comprehensive security protocols and redundant backup systems, public institutions remain vulnerable to disruptions that can halt the wheels of justice.</p><p>As the investigation continues, the tech community is watching closely to see how the court handles the restoration of its digital services. The incident underscores the ongoing battle between cybersecurity defenses and the increasing sophistication of digital attacks, proving that even the most advanced systems are only as strong as their weakest link.</p>",
+    "highlights_ro": [
+      "Un atac cibernetic a scos din funcțiune sistemul de management al dosarelor din Cook County.",
+      "Toate procedurile sunt procesate manual pe hârtie până la remedierea problemelor tehnice.",
+      "Incidentul subliniază fragilitatea infrastructurii digitale în fața amenințărilor moderne."
+    ],
+    "highlights_en": [
+      "Cook County court systems went offline due to a targeted cyberattack.",
+      "Operations have reverted to manual paper-based filing for all case types.",
+      "The incident highlights the risks of total reliance on digital infrastructure."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-11-30T10:35:46+00:00",
+    "source_names": [
+      "The Verge"
+    ],
+    "images": [
+      "assets/images/2026-11-30-us-court-paper-only-cyberattack_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-11-30-astrobase-reusable-rockets-india",
     "slug_ro": "astrobase-rachete-reutilizabile-india",
     "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
