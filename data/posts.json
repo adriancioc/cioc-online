@@ -104,6 +104,40 @@
     ]
   },
   {
+    "slug": "2026-11-29-ai-secret-dating-recordings",
+    "slug_ro": "ai-folosit-pentru-inregistrarea-intalnirilor",
+    "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+    "category": "SECURITATE",
+    "virality_score": 8,
+    "focus_keyword_ro": "AI inregistrare intalniri",
+    "focus_keyword_en": "AI dating recordings privacy",
+    "title_ro": "Nu folosi AI pentru a-ți înregistra secret întâlnirile",
+    "title_en": "Don't use AI to secretly record your dates",
+    "summary": "A man was banned from Hinge for secretly recording dates to get AI feedback. Here is why using AI for surveillance is a major ethical failure.",
+    "summary_ro": "Un utilizator a fost banat de pe Hinge după ce și-a înregistrat secret întâlnirile pentru a primi feedback de la AI. Află de ce este o idee proastă.",
+    "summary_en": "A man was banned from Hinge for secretly recording dates to get AI feedback. Here is why using AI for surveillance is a major ethical failure.",
+    "body_ro": "<h2>AI și viața personală: O linie roșie</h2><p>Recent, un caz bizar a ieșit la iveală în New York, ridicând semne de întrebare serioase despre limitele etice ale inteligenței artificiale. Un utilizator, obsedat de optimizarea vieții sale amoroase, a început să folosească aplicații de transcriere precum Granola pentru a-și înregistra secret întâlnirile. Scopul? Să încarce transcrierile în chatbot-ul Claude de la Anthropic pentru a obține un „raport de inteligență post-întâlnire”.</p><p>Deși tehnologia ne poate ajuta să devenim mai eficienți la job, aplicarea ei în relațiile interumane este o cu totul altă discuție. În acest caz, utilizatorul a fost banat de pe platforme precum Hinge și Tinder, probabil ca urmare a acestui comportament care a șocat partenerele sale odată ce au aflat adevărul.</p><h2>Legal vs. Etic: De ce contează</h2><p>În statul New York, înregistrarea conversațiilor este legală dacă una dintre părți consimte — adică înregistratorul. Totuși, faptul că ceva este legal nu înseamnă că este și acceptabil. Partenerele sale au descris experiența ca fiind „bizară” și „înfiorătoare”. Încrederea este fundamentul oricărei relații, iar introducerea unui algoritm ca „arbitru” al conversațiilor private este o încălcare flagrantă a intimității.</p><p>Mai mult, utilizarea AI pentru a analiza comportamentul uman în timp real transformă o interacțiune autentică într-un experiment de laborator. Este un avertisment clar pentru toți cei care cred că AI-ul poate „repara” interacțiunile sociale: uneori, tehnologia ne îndepărtează mai mult decât ne apropie.</p><h2>Consecințele pentru utilizatori</h2><p>Dincolo de banarea de pe aplicațiile de dating, acest caz subliniază o problemă mai mare: responsabilitatea dezvoltatorilor de AI. Deși companii precum Anthropic sau OpenAI nu încurajează astfel de practici, utilizarea lor în scopuri de supraveghere ascunsă devine o provocare pentru moderarea conținutului și politicile de utilizare.</p><p>Dacă te gândești să folosești AI pentru a-ți „îmbunătăți” viața socială, gândește-te de două ori. Autenticitatea nu poate fi simulată, iar riscul de a fi exclus din comunitățile digitale — sau de a pierde respectul celor din jur — este mult prea mare. Tehnologia ar trebui să ne ajute să comunicăm mai bine, nu să ne spioneze partenerii.</p>",
+    "body_en": "<h2>The dark side of AI optimization</h2><p>A recent profile by the New York Times has sparked a heated debate about the intersection of AI and personal privacy. A man, referred to as Kyle, took his obsession with self-optimization to an extreme level by secretly recording his dates. He used the transcription app Granola to capture conversations and then fed the transcripts into Anthropic’s Claude to receive a post-date intelligence report.</p><p>This story serves as a stark reminder that just because we have the tools to analyze every aspect of our lives, it doesn't mean we should. The backlash was swift, resulting in Kyle being banned from Hinge and other Match-owned dating platforms.</p><h2>The ethics of consent</h2><p>While New York is a one-party consent state, making the recordings technically legal, the social and ethical implications are profound. When his dates found out, they were understandably shocked and disturbed. One partner noted that she could not date someone who trusts AI more than human intuition.</p><p>The issue here is not just about the technology, but about the erosion of trust. By turning a date into a data-gathering exercise, the user effectively removed the human element from the interaction. AI is intended to be a tool for productivity, not a tool for surveillance or manipulation in interpersonal relationships.</p><h2>A warning for the future</h2><p>As AI tools become more integrated into our daily lives, we will see more of these edge cases where technology clashes with social norms. Companies like Anthropic and OpenAI are constantly updating their terms of service, but ultimately, the responsibility lies with the user.</p><p>If you are looking to improve your social skills, there are better ways than using AI to spy on your dates. Authenticity is the cornerstone of any healthy relationship. Using AI to 'hack' your dating life is not just creepy—it is a fast track to being isolated from the very platforms you are trying to master. Remember, technology should bridge the gap between people, not create a digital barrier.</p>",
+    "highlights_ro": [
+      "Un bărbat a folosit aplicația Granola și Claude pentru a analiza înregistrările audio ale întâlnirilor sale.",
+      "Deși legal în New York, practica a fost considerată inacceptabilă social, ducând la banarea sa de pe Hinge și Tinder.",
+      "Etica AI depășește legea: înregistrarea fără consimțământ distruge încrederea și încalcă intimitatea."
+    ],
+    "highlights_en": [
+      "A user secretly recorded dates using Granola and analyzed them with Claude for dating advice.",
+      "The practice led to a permanent ban from Match-owned apps like Hinge and Tinder.",
+      "While legal in some jurisdictions, recording without consent is a massive ethical breach."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-11-29T21:29:31+00:00",
+    "source_names": [
+      "TechCrunch"
+    ],
+    "images": [
+      "assets/images/2026-11-29-ai-secret-dating-recordings_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-11-29-lip-critic-theft-world-review",
     "slug_ro": "lip-critic-theft-world-recenzie",
     "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
