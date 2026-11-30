@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-11-29-future-of-wearable-tech",
+    "slug_ro": "viitorul-tehnologiei-pe-piele",
+    "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+    "category": "TECH",
+    "virality_score": 8,
+    "focus_keyword_ro": "tehnologie wearable",
+    "focus_keyword_en": "wearable technology",
+    "title_ro": "Viitorul tehnologiei: De la lentile smart la bandaje inteligente",
+    "title_en": "The Future of Wearable Tech: Smart Lenses and Bio-Bandages",
+    "summary": "Wearable tech is moving closer to the human body. Xpanceo and Grapheal are developing smart contact lenses and bio-sensing bandages for health monitoring.",
+    "summary_ro": "Tehnologia devine parte din corpul uman. Xpanceo și Grapheal inovează cu lentile smart și bandaje care monitorizează sănătatea în timp real.",
+    "summary_en": "Wearable tech is moving closer to the human body. Xpanceo and Grapheal are developing smart contact lenses and bio-sensing bandages for health monitoring.",
+    "body_ro": "<h2>Tehnologia devine o extensie a corpului uman</h2><p>Ne-am obișnuit cu ceasurile și inelele inteligente, dar viitorul tehnologiei wearable promite să fie mult mai intim. Startup-uri precum Xpanceo și Grapheal explorează o frontieră nouă: dispozitivele care se integrează direct cu pielea sau ochii noștri. În cadrul Dubai Future Week, aceste companii au prezentat viziuni care ar putea schimba modul în care gestionăm sănătatea și interacționăm cu lumea digitală.</p><h2>Lentilele smart: Realitate augmentată direct pe retină</h2><p>Xpanceo, o companie cu sediul în Dubai, lucrează la o lentilă de contact inteligentă care promite să combine afișarea de imagini (AR), conectivitatea și monitorizarea sănătății într-un singur dispozitiv minuscul. Fondatorii plănuiesc să dezvăluie un prototip complet integrat la începutul anului 2027. Spre deosebire de ochelarii AR, care pot fi voluminoși, lentila smart ar oferi o interfață continuă, fără a distrage utilizatorul de la mediul fizic.</p><h2>Bandajele inteligente și monitorizarea medicală</h2><p>Pe de altă parte, Grapheal se concentrează pe aplicații medicale vitale. Bandajul lor inteligent, echipat cu biosenzori pe bază de grafen, poate monitoriza starea unei răni fără a fi nevoie de schimbarea pansamentului. Acesta comunică prin NFC direct cu telefonul medicului sau al pacientului, oferind date despre pH, temperatură și semne timpurii de infecție. Această tehnologie ar putea revoluționa tratamentul ulcerelor diabetice și al rănilor post-chirurgicale.</p><h2>Provocările viitorului</h2><p>Deși inovația este fascinantă, rămâne întrebarea fundamentală: suntem pregătiți să purtăm tehnologia atât de aproape de corpul nostru? Dincolo de barierele tehnice, companiile trebuie să treacă prin procese riguroase de reglementare, precum cele impuse de FDA și FCC, estimând o lansare comercială pe scară largă spre sfârșitul deceniului. Integrarea acestor dispozitive în viața cotidiană va depinde nu doar de eficiența lor, ci și de acceptarea socială a unei tehnologii care devine, la propriu, o parte din noi.</p>",
+    "body_en": "<h2>Technology is becoming a part of the human body</h2><p>We have become accustomed to smartwatches and rings, but the future of wearable technology promises to be much more intimate. Startups like Xpanceo and Grapheal are exploring a new frontier: devices that integrate directly with our skin or eyes. At Dubai Future Week, these companies presented visions that could change how we manage health and interact with the digital world.</p><h2>Smart Lenses: Augmented Reality on the Retina</h2><p>Xpanceo, a Dubai-based company, is working on a smart contact lens that promises to combine image display (AR), connectivity, and health monitoring into a single tiny device. The founders plan to unveil a fully integrated prototype in early 2027. Unlike AR glasses, which can be bulky, the smart lens would offer a continuous interface without distracting the user from the physical environment.</p><h2>Smart Bandages and Medical Monitoring</h2><p>On the other hand, Grapheal is focusing on vital medical applications. Their smart bandage, equipped with graphene-based biosensors, can monitor the state of a wound without the need to change the dressing. It communicates via NFC directly with the doctor's or patient's phone, providing data on pH, temperature, and early signs of infection. This technology could revolutionize the treatment of diabetic ulcers and post-surgical wounds.</p><h2>The Challenges Ahead</h2><p>While the innovation is fascinating, the fundamental question remains: are we ready to wear technology that close to our bodies? Beyond the technical barriers, companies must go through rigorous regulatory processes, such as those imposed by the FDA and FCC, with a large-scale commercial launch estimated toward the end of the decade. The integration of these devices into daily life will depend not only on their efficiency but also on the social acceptance of technology that literally becomes a part of us.</p>",
+    "highlights_ro": [
+      "Xpanceo și Grapheal dezvoltă dispozitive care interfațează direct cu corpul uman, trecând dincolo de ceasurile inteligente.",
+      "Lentilele smart și bandajele cu grafen vor intra în faze de testare și producție între 2027 și 2030.",
+      "cioc.online consideră că integrarea invazivă va fi marea provocare etică și de confort a următorului deceniu."
+    ],
+    "highlights_en": [
+      "Xpanceo and Grapheal are pioneering wearable tech that interfaces directly with human skin and eyes.",
+      "Smart contact lenses and graphene-based bandages are slated for development and testing between 2027 and 2030.",
+      "cioc.online believes the biggest hurdle for this tech will be human comfort and ethical adoption."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-11-29T21:54:57+00:00",
+    "source_names": [
+      "TechCrunch"
+    ],
+    "images": [
+      "assets/images/2026-11-29-future-of-wearable-tech_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-11-29-ipod-nano-seventh-generation-runs-ios",
     "slug_ro": "ipod-nano-7-ruleaza-ios-modificare",
     "url": "https://www.macrumors.com/2026/11/29/ipod-nano-can-finally-run-ios/",
