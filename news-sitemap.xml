@@ -112,6 +112,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-11-29-runescape-security-breach-update-password/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T20:02:26+00:00</news:publication_date>
+      <news:title>Major RuneScape Security Breach: Change Your Password Now</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-11-29-runescape-security-breach-update-password/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T20:02:26+00:00</news:publication_date>
+      <news:title>Breach de securitate major în RuneScape: Schimbă-ți parola acum</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-11-29-spacex-denies-starlink-iran-usage/</loc>
     <news:news>
       <news:publication>
@@ -967,50 +989,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T12:00:20+00:00</news:publication_date>
       <news:title>Review Kindle Paperwhite 2026: Butoane fizice, dar la ce preț?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-28-homepod-mini-2-red-leak/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T03:50:47+00:00</news:publication_date>
-      <news:title>HomePod mini 2 (PRODUCT)RED: Apple Revives Iconic Colorway</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-28-homepod-mini-2-red-leak/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T03:50:47+00:00</news:publication_date>
-      <news:title>HomePod mini 2 (PRODUCT)RED: Apple revine la culoarea iconică</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-28-m5-macbook-air-black-friday-deal/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T03:30:00+00:00</news:publication_date>
-      <news:title>M5 MacBook Air Black Friday Deal: Is It Worth It?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-28-m5-macbook-air-black-friday-deal/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T03:30:00+00:00</news:publication_date>
-      <news:title>Reducere MacBook Air M5: Merită efortul de import?</news:title>
     </news:news>
   </url>
 </urlset>

@@ -177,6 +177,41 @@
     ]
   },
   {
+    "slug": "2026-11-29-runescape-security-breach-update-password",
+    "slug_ro": "breach-securitate-runescape-schimba-parola",
+    "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "breach securitate RuneScape",
+    "focus_keyword_en": "RuneScape security breach",
+    "title_ro": "Breach de securitate major în RuneScape: Schimbă-ți parola acum",
+    "title_en": "Major RuneScape Security Breach: Change Your Password Now",
+    "summary": "Jagex confirms a security breach affecting millions of RuneScape accounts. Learn what data was exposed and how to secure your account immediately.",
+    "summary_ro": "Jagex a confirmat un atac cibernetic asupra RuneScape. Află ce date au fost expuse și cum să-ți protejezi contul imediat.",
+    "summary_en": "Jagex confirms a security breach affecting millions of RuneScape accounts. Learn what data was exposed and how to secure your account immediately.",
+    "body_ro": "<h2>Atac cibernetic masiv asupra platformei RuneScape</h2><p>Jagex, dezvoltatorul din spatele popularului joc RuneScape, a confirmat un incident de securitate major care a pus în pericol datele a milioane de jucători. Sistemele companiei au fost ținta unui acces neautorizat, forțând echipa tehnică să scoată jocul offline sâmbătă pentru a izola breșa și a securiza infrastructura.</p><p>Conform comunicatului oficial, atacatorii au reușit să acceseze baze de date ce conțin adrese de e-mail, parole stocate sub formă de hash și token-uri de autentificare. Deși parolele sunt criptate, riscul ca acestea să fie decriptate prin atacuri de tip brute-force nu poate fi ignorat, motiv pentru care Jagex a emis o alertă urgentă pentru întreaga comunitate.</p><h2>Ce trebuie să faci imediat pentru a-ți proteja contul</h2><p>Dacă ești jucător de RuneScape sau Old School RuneScape, prioritatea ta zero este schimbarea parolei. Chiar dacă Jagex susține că datele de plată și informațiile bancare nu au fost compromise, un cont accesat poate duce la pierderea progresului sau la utilizarea identității tale în campanii de phishing.</p><ul><li><strong>Schimbă parola:</strong> Accesează site-ul oficial și setează o parolă unică și complexă.</li><li><strong>Verifică 2FA:</strong> Autentificarea în doi pași a fost dezactivată temporar. După logare, reconfigurează aplicația de autentificare.</li><li><strong>Atenție la phishing:</strong> Fii extrem de precaut cu e-mailurile care par a veni de la Jagex în următoarele zile.</li></ul><h2>Impactul asupra jucătorilor și compensații</h2><p>Jagex a menționat că serviciile au fost restabilite, însă utilizatorii vor trebui să folosească autentificarea prin e-mail pentru a accesa conturile până la reconfigurarea metodelor 2FA preferate. Compania a promis că va oferi detalii suplimentare despre cum intenționează să compenseze jucătorii pentru timpul pierdut și pentru disconfortul creat.</p><p>Deși nu au fost raportate scurgeri de date financiare, acest incident servește drept un memento dur despre importanța igienei digitale. Utilizarea unui manager de parole și activarea autentificării multi-factor rămân cele mai bune metode de apărare în fața unor astfel de breșe, care, din păcate, devin tot mai frecvente în industria jocurilor video.</p>",
+    "body_en": "<h2>Massive Security Breach Hits RuneScape</h2><p>Jagex, the developer behind the iconic MMORPG RuneScape, has confirmed a significant security breach that has put the data of millions of players at risk. The company's systems were targeted by unauthorized actors, forcing the studio to take both RuneScape and Old School RuneScape offline this past Saturday to contain the incident and secure their infrastructure.</p><p>According to the official statement, hackers managed to access databases containing player email addresses, hashed passwords, and authenticator tokens. While Jagex emphasizes that hashed passwords are difficult to decrypt, they are urging all players to take immediate precautions to prevent account takeovers.</p><h2>Immediate Steps to Secure Your Account</h2><p>If you are a RuneScape player, the time to act is now. While Jagex claims that no payment details or sensitive game information were exposed, an compromised account is a major security liability. Follow these steps to ensure your account remains safe:</p><ul><li><strong>Update your password:</strong> Log in to the official website and change your password to something unique and strong.</li><li><strong>Reset 2FA:</strong> Two-factor authentication has been temporarily disabled. Once you log in, you must re-enable your preferred authenticator app.</li><li><strong>Beware of phishing:</strong> Expect a surge in targeted phishing emails. Never click links in suspicious emails claiming to be from Jagex support.</li></ul><h2>What Comes Next for Players</h2><p>Jagex has restored services, but the transition back to normal will require users to re-authenticate their accounts. The company has pledged to make things right for the time lost, promising more information later this week regarding potential compensation for the player base.</p><p>This incident serves as a stark reminder of the vulnerabilities inherent in online gaming platforms. Even with robust security measures, breaches can happen. The best defense remains vigilance: never reuse passwords across different services and always keep your multi-factor authentication active once the system allows you to re-enable it. Stay tuned to official channels for further updates from the Jagex security team.</p>",
+    "highlights_ro": [
+      "Jagex a confirmat accesul neautorizat la sistemele RuneScape, expunând adrese de e-mail și parole criptate.",
+      "Serviciile au fost restabilite, dar autentificarea 2FA a fost resetată temporar pentru siguranța utilizatorilor.",
+      "Schimbă parola imediat și fii atent la tentativele de phishing; Jagex promite compensații pentru timpul pierdut."
+    ],
+    "highlights_en": [
+      "Jagex confirmed unauthorized access to RuneScape systems, exposing email addresses and hashed passwords.",
+      "Services are back online, but 2FA has been temporarily disabled for all users as a precaution.",
+      "Change your password immediately and watch out for phishing attempts; compensation details coming soon."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-11-29T20:02:26+00:00",
+    "source_names": [
+      "The Verge"
+    ],
+    "images": [
+      "assets/images/2026-11-29-runescape-security-breach-update-password_1.jpg",
+      "assets/images/2026-11-29-runescape-security-breach-update-password_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-11-29-spacex-denies-starlink-iran-usage",
     "slug_ro": "spacex-neaga-utilizarea-starlink-iran",
     "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
