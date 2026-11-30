@@ -151,6 +151,40 @@
     ]
   },
   {
+    "slug": "2026-11-30-nvidia-expands-export-compliance-programs",
+    "slug_ro": "nvidia-isi-intareste-controlul-exporturilor",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+    "category": "SECURITATE",
+    "virality_score": 6,
+    "focus_keyword_ro": "NVIDIA control exporturi",
+    "focus_keyword_en": "NVIDIA export controls",
+    "title_ro": "NVIDIA își extinde programele de securitate și control al exporturilor",
+    "title_en": "NVIDIA Expands National Security and Export Control Compliance",
+    "summary": "NVIDIA announces enhanced compliance programs and Fleet Intelligence tools to monitor global GPU deployment and prevent unauthorized technology access.",
+    "summary_ro": "NVIDIA anunță noi măsuri stricte pentru monitorizarea tehnologiei sale la nivel global, implementând instrumente avansate de audit pentru securitate.",
+    "summary_en": "NVIDIA announces enhanced compliance programs and Fleet Intelligence tools to monitor global GPU deployment and prevent unauthorized technology access.",
+    "body_ro": "<h2>O nouă eră a conformității pentru NVIDIA</h2><p>Într-o mișcare strategică ce subliniază importanța tehnologiei sale în peisajul geopolitic actual, NVIDIA a anunțat extinderea programelor sale de conformitate privind securitatea națională și controlul exporturilor. Această decizie vizează o supraveghere mult mai riguroasă a modului în care hardware-ul de calcul accelerat este vândut, implementat și accesat la nivel mondial.</p><p>Jensen Huang, CEO-ul NVIDIA, a subliniat că protejarea securității naționale a SUA și menținerea leadership-ului tehnologic sunt priorități fundamentale. Compania nu doar că își ajustează politicile interne, dar colaborează strâns cu Administrația și Congresul pentru a se asigura că tehnologia americană rămâne protejată în fața riscurilor de deturnare sau utilizare necorespunzătoare.</p><h2>Fleet Intelligence: Monitorizarea GPU-urilor în timp real</h2><p>Un element central al noii strategii este extinderea utilizării instrumentului <strong>Fleet Intelligence</strong>. Acesta a fost conceput pentru a permite clienților să verifice identitatea și locația fizică a produselor NVIDIA. Pentru furnizorii de cloud din afara SUA, utilizarea acestui instrument devine obligatorie, facilitând auditurile necesare pentru Biroul de Industrie și Securitate (BIS).</p><p>În prezent, Fleet Intelligence monitorizează deja peste 100.000 de GPU-uri în centre de date din întreaga lume. NVIDIA a confirmat că va continua să efectueze verificări post-livrare la sediile clienților, asigurându-se că produsele rămân în regiunile autorizate pentru utilizare.</p><h2>Protecții avansate pentru accesul în cloud</h2><p>Pe lângă monitorizarea fizică, NVIDIA implementează noile reguli ale Departamentului de Comerț al SUA privind accesul la distanță la resursele de calcul. Această măsură este esențială într-o lume în care infrastructura cloud devine principala cale de acces la super-inteligență. NVIDIA lucrează activ cu partenerii din industrie pentru a se asigura că infrastructura construită în regiunile aprobate respectă standardele de securitate în continuă evoluție.</p><p>Această inițiativă nu este doar un exercițiu birocratic, ci o schimbare de paradigmă pentru modul în care companiile tech gestionează riscurile geopolitice. Prin crearea unor noi roluri de conducere dedicate securității și conformității, NVIDIA își asumă un rol proactiv în protejarea ecosistemului de inteligență artificială, echilibrând inovația cu responsabilitatea globală.</p>",
+    "body_en": "<h2>Strengthening Global Compliance</h2><p>NVIDIA has officially announced a significant expansion of its national security and export control compliance programs. This initiative is designed to strengthen the oversight of how its high-performance technology is sold, deployed, and accessed worldwide. As AI hardware becomes increasingly critical, NVIDIA is integrating deep compliance functions across its global sales, operations, and finance teams.</p><p>CEO Jensen Huang stated that protecting U.S. national security while advancing technological leadership remains a core priority. By working closely with Congress and the Administration, NVIDIA aims to establish clear limits on chip exports to countries of concern, adapting these safeguards as technology evolves to maintain a competitive edge.</p><h2>The Role of Fleet Intelligence</h2><p>A key component of this expanded compliance framework is <strong>Fleet Intelligence</strong>, a secure tool introduced in 2025. This platform enables customers to verify the identity and location of their products for BIS audits. For non-US Neocloud providers, the use of this tool is now a requirement, ensuring that NVIDIA can track the deployment of over 100,000 datacenter GPUs currently in the field.</p><p>NVIDIA is also reinforcing its commitment to post-shipment verifications. By conducting on-site checks at customer facilities, the company ensures that its products remain within permitted jurisdictions, effectively combating potential smuggling and diversion risks.</p><h2>Remote Access and Future Security</h2><p>In response to evolving regulations, NVIDIA is implementing new U.S. Department of Commerce rules regarding remote cloud access. This is a critical step in managing how global infrastructure is utilized. NVIDIA is actively collaborating across the industry to comply with these rules while continuing to build American-led infrastructure in every approved region.</p><p>By elevating compliance and security to the senior leadership level, NVIDIA is signaling that it views national security as a fundamental pillar of its business strategy. This proactive approach ensures that the company can continue to lead in super-intelligence and accelerated computing while navigating the complex geopolitical landscape of the 21st century.</p>",
+    "highlights_ro": [
+      "NVIDIA extinde programele de conformitate pentru a preveni utilizarea neautorizată a cipurilor sale.",
+      "Se introduce instrumentul Fleet Intelligence pentru auditarea locației GPU-urilor în centrele de date.",
+      "O mișcare strategică pentru a alinia operațiunile globale la politicile de securitate națională ale SUA."
+    ],
+    "highlights_en": [
+      "NVIDIA is tightening oversight on how its AI hardware is sold and accessed globally.",
+      "The Fleet Intelligence tool is now mandatory for non-US cloud providers to track GPU location.",
+      "The company is aligning with US national security policies to protect technological leadership."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-11-30T14:00:00+00:00",
+    "source_names": [
+      "NVIDIA Newsroom"
+    ],
+    "images": [
+      "assets/images/2026-11-30-nvidia-expands-export-compliance-programs_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-11-30-apple-unveils-new-red-collection",
     "slug_ro": "apple-lanseaza-noua-colectie-red",
     "url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
