@@ -112,6 +112,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-11-30-apple-music-replay-2026-and-all/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T15:29:05+00:00</news:publication_date>
+      <news:title>Apple Music Replay 2026 and All Time Dashboard Released</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-11-30-apple-music-replay-2026-and-all/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T15:29:05+00:00</news:publication_date>
+      <news:title>Apple Music Replay 2026 și noul panou All Time au fost lansate</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-11-30-google-search-ai-training-control/</loc>
     <news:news>
       <news:publication>
@@ -1231,28 +1253,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T18:15:00+00:00</news:publication_date>
       <news:title>Nimble SharePower: Bateria externă modulară la reducere</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-28-apple-openai-legal-war/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T17:46:47+00:00</news:publication_date>
-      <news:title>Apple vs OpenAI: The Legal War Escalates</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-28-apple-openai-legal-war/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T17:46:47+00:00</news:publication_date>
-      <news:title>Război total între Apple și OpenAI: acuzații grave de spionaj</news:title>
     </news:news>
   </url>
 </urlset>
