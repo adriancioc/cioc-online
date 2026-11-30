@@ -77,6 +77,41 @@
     ]
   },
   {
+    "slug": "2026-11-30-nvidia-builds-ai-factories-israel",
+    "slug_ro": "nvidia-construieste-fabrici-ai-israel",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+    "category": "AI",
+    "virality_score": 6,
+    "focus_keyword_ro": "NVIDIA fabrici AI Israel",
+    "focus_keyword_en": "NVIDIA AI factories Israel",
+    "title_ro": "NVIDIA construiește fabrici AI masive în Israel până în 2030",
+    "title_en": "NVIDIA Powers Massive AI Infrastructure Buildout in Israel",
+    "summary": "NVIDIA is deploying over 200,000 GPUs in Israel by 2030, partnering with local firms to build massive AI factories for research and enterprise.",
+    "summary_ro": "NVIDIA anunță o investiție majoră în infrastructura AI din Israel, cu peste 200.000 de GPU-uri noi pentru cercetare și startup-uri.",
+    "summary_en": "NVIDIA is deploying over 200,000 GPUs in Israel by 2030, partnering with local firms to build massive AI factories for research and enterprise.",
+    "body_ro": "<h2>O nouă eră a infrastructurii AI în Israel</h2><p>NVIDIA a anunțat oficial un plan ambițios de extindere a infrastructurii de inteligență artificială în Israel, colaborând cu parteneri locali și internaționali precum Crusoe, Highrise AI, Nebius și SDS AI. Această inițiativă nu este doar o simplă achiziție de hardware, ci o construcție masivă de „fabrici AI” care vor deveni coloana vertebrală a inovației tehnologice în regiune.</p><p>Până în 2030, peste 200.000 de unități GPU NVIDIA vor fi puse în funcțiune, alături de procesoarele Grace și Vera. Această capacitate de calcul va permite cercetătorilor, startup-urilor și marilor companii să dezvolte modele AI complexe, să descopere noi tratamente medicale și să inoveze în domenii precum robotica și securitatea cibernetică.</p><h2>Tehnologia din spatele fabricilor AI</h2><p>Fabricile AI nu sunt doar centre de date obișnuite. Ele integrează platforma NVIDIA DSX, care optimizează consumul de energie și performanța per megawatt. Echipamentele includ cele mai noi platforme NVIDIA Grace Blackwell și Vera Rubin, alături de rețelistică de mare viteză prin switch-urile Quantum-X800 și Spectrum-6. Această arhitectură este concepută pentru a oferi cel mai mic cost per token, un factor esențial în scalarea modelelor lingvistice mari.</p><ul><li><strong>Crusoe:</strong> Implementează zeci de mii de GPU-uri Rubin pentru a susține dezvoltarea modelelor frontieră.</li><li><strong>Nebius:</strong> Utilizează peste 200 de megawați capacitate contractată pentru a oferi acces local la calcul accelerat.</li><li><strong>SDS AI:</strong> Se concentrează pe scalarea către 100.000 de GPU-uri până în 2029, oferind infrastructură completă pentru echipele locale și internaționale.</li></ul><h2>Impactul asupra economiei și cercetării</h2><p>Paolo Guglielmini, vicepreședinte EMEA la NVIDIA, a subliniat că aceste fabrici transformă energia și datele în inteligență, motorul noii creșteri economice. Pentru Israel, acest proiect consolidează poziția de „startup nation”, oferind inginerilor și cercetătorilor locali resursele necesare pentru a concura la nivel global. Această infrastructură va permite dezvoltarea de soluții avansate direct la sursă, reducând latența și crescând eficiența operațională pentru companiile care au nevoie de putere de calcul brută.</p><p>În timp ce restul lumii se luptă pentru acces la capacități de calcul, Israelul își asigură prin acest parteneriat o poziție strategică. Rămâne de văzut cum se vor reflecta aceste investiții în prețurile serviciilor cloud pentru startup-urile europene, dar direcția este clară: viitorul AI se construiește pe infrastructură fizică extrem de performantă.</p>",
+    "body_en": "<h2>Scaling AI Infrastructure in Israel</h2><p>NVIDIA has officially announced a massive AI infrastructure buildout in Israel, partnering with global and local leaders like Crusoe, Highrise AI, Nebius, and SDS AI. This project, spanning through 2030, aims to deploy over 200,000 NVIDIA GPUs, alongside Grace and Vera CPUs, to create a network of AI factories capable of running the next generation of frontier models.</p><p>These AI factories are designed as foundational infrastructure for the AI era, providing the massive computing capacity required by countries and industries to develop and run AI at scale. By integrating NVIDIA Quantum-X800 InfiniBand and Spectrum-X Ethernet, these facilities will provide the low-latency, high-bandwidth connectivity necessary for training the most demanding AI workloads.</p><h2>Advanced Hardware and Efficiency</h2><p>The buildout features the full-stack NVIDIA DSX platform, which combines accelerated computing, networking, and storage through extreme co-design. This approach is critical for maximizing token performance per megawatt, ensuring that the infrastructure is not only powerful but also energy-efficient.</p><ul><li><strong>Next-Gen Platforms:</strong> Deployment includes NVIDIA Grace Blackwell and Vera Rubin platforms.</li><li><strong>Strategic Partners:</strong> Crusoe, Nebius, and SDS AI are leading the physical implementation of these clusters.</li><li><strong>Networking:</strong> Utilization of Spectrum-6 102.4Tb/s switches and Quantum-X800 InfiniBand ensures top-tier communication between nodes.</li></ul><h2>The Strategic Importance</h2><p>According to NVIDIA, these AI factories will turn energy and data into intelligence, powering economic growth for the region. For Israel, this means providing local researchers, startups, and enterprises with the compute capacity to develop AI locally rather than relying on remote, international clusters. This initiative is expected to accelerate breakthroughs in cybersecurity, healthcare, and life sciences, solidifying Israel's role as a global leader in AI innovation.</p><p>As these factories come online in phases through 2030, the project will create high-value jobs and foster a robust ecosystem where local talent can build and deploy intelligence at scale. For the global AI market, this represents a significant increase in available compute, potentially lowering the barrier to entry for complex model training and production inference.</p>",
+    "highlights_ro": [
+      "NVIDIA va desfășura peste 200.000 de GPU-uri de ultimă generație în Israel până în 2030.",
+      "Proiectul vizează accelerarea cercetării în medicină, robotică și securitate cibernetică.",
+      "Cioc.online consideră acest pas drept o consolidare critică a independenței tehnologice regionale."
+    ],
+    "highlights_en": [
+      "NVIDIA to deploy over 200,000 advanced GPUs in Israel by 2030.",
+      "Focus on medical research, robotics, and large-scale AI model development.",
+      "Cioc.online verdict: A strategic move to secure regional AI sovereignty."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-11-30T17:00:00+00:00",
+    "source_names": [
+      "NVIDIA Newsroom"
+    ],
+    "images": [
+      "assets/images/2026-11-30-nvidia-builds-ai-factories-israel_1.jpg",
+      "assets/images/2026-11-30-nvidia-builds-ai-factories-israel_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-11-30-apple-podcasts-replay-2026-launch",
     "slug_ro": "apple-podcasts-replay-2026",
     "url": "https://www.apple.com/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
