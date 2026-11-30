@@ -38,6 +38,44 @@
     ]
   },
   {
+    "slug": "2026-11-30-grapheneos-15-months-review",
+    "slug_ro": "grapheneos-experienta-utilizare-android",
+    "url": "https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/",
+    "category": "SECURITATE",
+    "virality_score": 7,
+    "focus_keyword_ro": "GrapheneOS",
+    "focus_keyword_en": "GrapheneOS",
+    "title_ro": "După 15 luni de GrapheneOS: De ce nu mă mai întorc la Android",
+    "title_en": "15 Months with GrapheneOS: Why I Won't Go Back to Stock Android",
+    "summary": "After 15 months of using GrapheneOS on Pixel devices, here is why I'm ditching stock Android for good.",
+    "summary_ro": "Am testat GrapheneOS timp de 15 luni pe Pixel. Află de ce acest sistem de operare axat pe securitate a devenit alegerea mea principală.",
+    "summary_en": "After 15 months of using GrapheneOS on Pixel devices, here is why I'm ditching stock Android for good.",
+    "body_ro": "<h2>Control total asupra telefonului tău</h2><p>Timp de 15 luni, am înlocuit Android-ul standard cu GrapheneOS. Rezultatul? Nu mă mai întorc la varianta stock. Deși mulți consideră acest sistem de operare ca fiind unul pentru hackeri sau pentru utilizatori paranoici, realitatea este mult mai pragmatică. GrapheneOS este, în esență, o versiune de Android (AOSP) curățată de serviciile Google invazive.</p><h2>Ce aduce GrapheneOS în plus?</h2><p>Interfața este identică cu cea pe care o cunoști deja. Diferența majoră este sub capotă. Aplicațiile Google nu mai au privilegii speciale la nivel de sistem. Dacă alegi să le instalezi, acestea rulează într-un mediu izolat (sandboxed), fără a avea acces la datele tale personale sau la istoricul de navigare. Practic, telefonul funcționează conform termenilor tăi, nu ai companiilor care vor să colecteze date.</p><h2>Disponibilitate și limitări</h2><p>În prezent, GrapheneOS rulează impecabil pe majoritatea telefoanelor Google Pixel (începând cu seria 6). O veste mare pentru piața europeană este colaborarea cu Motorola. Modelul Motorola Signature 27 va oferi suport oficial pentru acest sistem, ceea ce ar putea aduce securitatea avansată către un public mai larg. Totuși, trebuie să fii conștient de un compromis major: lipsa suportului nativ pentru Google Wallet/plăți contactless, ceea ce te obligă să porți cardul fizic în portofel.</p><h2>Merită efortul?</h2><p>Dacă ești un utilizator care pune preț pe intimitate și vrei să scapi de monitorizarea constantă a marilor corporații, GrapheneOS este cea mai bună soluție. Nu este un sistem pentru toată lumea, dar pentru cei care înțeleg importanța datelor personale, este un upgrade necesar. În articolul complet de pe cioc.online, am detaliat pașii de instalare și cum poți configura aplicațiile bancare pentru a funcționa fără probleme pe acest sistem securizat.</p>",
+    "body_en": "<h2>Taking Back Control of Your Mobile Life</h2><p>After 15 months of daily-driving GrapheneOS, I have reached a conclusion: I am not going back to stock Android. While often mischaracterized as an OS for hackers, GrapheneOS is actually a highly refined, privacy-hardened version of the Android Open Source Project (AOSP) that feels just like the phone you are used to, but without the surveillance.</p><h2>Under the Hood: Security First</h2><p>The beauty of GrapheneOS lies in its transparency. Google apps and services are not welded into the OS with special privileges. Instead, they are entirely optional and sandboxed. This means that if you choose to use them, they cannot access your system-level data or track your behavior across other apps. It feels like a phone that operates on your terms, not the manufacturer's.</p><h2>The Hardware Landscape</h2><p>Currently, the Google Pixel lineup (from the Pixel 6 onwards) is the gold standard for GrapheneOS. However, the project is expanding. Motorola has announced that its upcoming flagship, the Motorola Signature 27, will support GrapheneOS. This partnership is a significant step toward bringing hardened security to a wider audience. The main trade-off remains the lack of tap-to-pay (NFC payments), which is a hurdle for those accustomed to using their phone as a wallet.</p><h2>Is It For You?</h2><p>If you are tired of the constant data collection and want to reclaim your digital privacy, GrapheneOS is the most practical solution available. It is not about being a hacker; it is about being a conscious consumer. For those interested in making the switch, I have compiled a guide on cioc.online covering the installation process and how to maintain functionality for essential banking apps while keeping your privacy intact.</p>",
+    "highlights_ro": [
+      "GrapheneOS oferă o experiență Android familiară, dar cu un strat avansat de securitate și control total asupra permisiunilor.",
+      "Disponibil oficial pe seria Google Pixel și, în curând, pe noul Motorola Signature 27.",
+      "Verdict: Ideal pentru cei care vor intimitate reală, deși pierzi funcția de plată cu telefonul (NFC/Google Wallet)."
+    ],
+    "highlights_en": [
+      "GrapheneOS provides a hardened, privacy-focused Android experience without sacrificing usability.",
+      "Currently supported on Google Pixel devices, with Motorola Signature 27 support coming soon.",
+      "Verdict: The best choice for privacy-conscious users, despite the lack of tap-to-pay features."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-11-30T12:00:18+00:00",
+    "source_names": [
+      "Ars Technica"
+    ],
+    "images": [
+      "assets/images/2026-11-30-grapheneos-15-months-review_1.jpg",
+      "assets/images/2026-11-30-grapheneos-15-months-review_2.jpg",
+      "assets/images/2026-11-30-grapheneos-15-months-review_3.jpg",
+      "assets/images/2026-11-30-grapheneos-15-months-review_4.jpg",
+      "assets/images/2026-11-30-grapheneos-15-months-review_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-11-30-apple-earpods-usb-c-deal",
     "slug_ro": "apple-earpods-usb-c-reducere",
     "url": "https://www.theverge.com/gadgets/1046222/apple-usbc-earpods-wired-earbuds-cyber-monday-deal-sale",
