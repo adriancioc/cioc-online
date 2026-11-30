@@ -79,6 +79,41 @@
     ]
   },
   {
+    "slug": "2026-11-30-google-search-ai-training-control",
+    "slug_ro": "google-control-antrenare-ai-search",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "category": "AI",
+    "virality_score": 9,
+    "focus_keyword_ro": "control date Google AI",
+    "focus_keyword_en": "Google AI training opt-out",
+    "title_ro": "Google îți dă control: Refuză antrenarea AI cu istoricul tău",
+    "title_en": "Google Adds Opt-Out for AI Training from Search History",
+    "summary": "Google is rolling out new controls allowing users to opt out of having their search history used for generative AI model training.",
+    "summary_ro": "Google introduce setări noi pentru a opri utilizarea istoricului de căutare în antrenarea modelelor AI. Află cum să îți protejezi datele.",
+    "summary_en": "Google is rolling out new controls allowing users to opt out of having their search history used for generative AI model training.",
+    "body_ro": "<h2>Control mai bun asupra datelor tale</h2><p>Google a anunțat o schimbare majoră în modul în care gestionează datele utilizatorilor pentru antrenarea modelelor de inteligență artificială. Noua setare, integrată în istoricul serviciilor de căutare, oferă utilizatorilor posibilitatea de a opta pentru excluderea activității lor din procesele de antrenare a modelelor generative.</p><p>Această actualizare vizează serviciile principale, inclusiv Google Search, Maps și Shopping. Până acum, utilizatorii aveau opțiuni limitate de a separa istoricul de navigare de utilizarea acestuia în scopuri de dezvoltare AI. Această mișcare vine pe fondul presiunilor tot mai mari privind confidențialitatea datelor în Uniunea Europeană.</p><h2>Cum funcționează setarea</h2><p>Noua opțiune nu dezactivează istoricul de căutare în sine, ci doar utilizarea acestuia pentru îmbunătățirea modelelor AI. Utilizatorii vor putea accesa pagina dedicată Search Services History pentru a activa sau dezactiva acest comutator. Google a menționat că implementarea va fi graduală, desfășurându-se pe parcursul următoarelor luni la nivel global.</p><p>Este important de reținut că această setare se aplică activității viitoare. Datele care au fost deja utilizate pentru antrenarea modelelor existente nu pot fi „șterse” din arhitectura acestora, ceea ce ridică întrebări despre eficacitatea pe termen lung a acestor controale.</p><h2>De ce contează pentru utilizatorii din România</h2><p>Pentru utilizatorii din România, această funcție este un pas înainte în alinierea la standardele GDPR și AI Act. Deși Google a fost adesea criticat pentru opacitatea colectării datelor, oferirea unui buton de „opt-out” este un răspuns direct la cerințele pieței europene.</p><p>Recomandăm tuturor utilizatorilor să verifice setările contului Google imediat ce funcția devine disponibilă. Chiar dacă AI-ul promite experiențe personalizate, dreptul de a refuza contribuția involuntară la antrenarea algoritmilor este esențial pentru menținerea controlului asupra identității digitale.</p>",
+    "body_en": "<h2>New Privacy Controls for Google Users</h2><p>Google is finally addressing user concerns regarding the use of personal search data for training generative AI models. A new setting is being introduced that allows users to keep their search history enabled while opting out of having that data used to train future AI systems.</p><p>This update covers a wide range of Google services, including Search, Maps, and Shopping. By decoupling search history from AI training, Google is providing a layer of transparency that has been requested by privacy advocates and regulators alike for quite some time.</p><h2>What the Update Changes</h2><p>The new control is designed to be granular. Users will be able to manage these settings directly through their Search Services History page. It is important to note that this setting only applies to future activities. Once the update is live, any new search queries or interactions will be excluded from the training data pool if the user chooses to opt out.</p><p>The rollout is scheduled to happen over the coming months. Users should keep an eye on their account settings dashboard to ensure they have the latest options available. This move is part of a broader trend by major tech companies to provide more agency to users in the age of AI.</p><h2>The European Perspective</h2><p>For users in Europe, this is a welcome development. With the strict requirements of the EU AI Act and GDPR, tech giants are under increasing pressure to prove that they are not harvesting user data without explicit consent. While this opt-out is a positive step, the burden of managing these settings still falls on the individual user.</p><p>We advise users to review their privacy settings periodically. As AI models become more integrated into our daily workflows, understanding how our data is being utilized is no longer optional—it is a fundamental part of maintaining digital autonomy in a connected world.</p>",
+    "highlights_ro": [
+      "Google lansează o setare care permite excluderea istoricului de căutare din antrenarea modelelor AI.",
+      "Funcția va fi disponibilă global în următoarele luni, fără costuri suplimentare pentru utilizatori.",
+      "Este un pas necesar pentru transparență, dar controlul granular rămâne responsabilitatea utilizatorului."
+    ],
+    "highlights_en": [
+      "Google is introducing a granular setting to exclude search history from AI training.",
+      "The feature covers Google Search, Maps, and Shopping activity.",
+      "The rollout is global and will be completed over the coming months."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-11-30T15:00:00+00:00",
+    "source_names": [
+      "Google The Keyword"
+    ],
+    "images": [
+      "assets/images/2026-11-30-google-search-ai-training-control_1.jpg",
+      "assets/images/2026-11-30-google-search-ai-training-control_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-11-30-apple-siri-ai-publisher-deals",
     "slug_ro": "apple-siri-ai-parteneriate-presa",
     "url": "https://www.macrumors.com/2026/11/30/news-deals-to-improve-siri-ai/",
