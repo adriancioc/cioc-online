@@ -24,6 +24,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-11-30-apple-antitrust-chile-app-store/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T11:10:25+00:00</news:publication_date>
+      <news:title>Apple Faces $80M Antitrust Lawsuit in Chile Over App Store</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-11-30-apple-antitrust-chile-app-store/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T11:10:25+00:00</news:publication_date>
+      <news:title>Apple, forțată să deschidă App Store în Chile? Amenzi uriașe</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-11-30-astrobase-reusable-rockets-india/</loc>
     <news:news>
       <news:publication>
@@ -1099,28 +1121,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T13:00:00+00:00</news:publication_date>
       <news:title>Cum să setezi corect noul tău televizor pentru cea mai bună imagine</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-28-2026-kindle-paperwhite-review/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T12:00:20+00:00</news:publication_date>
-      <news:title>2026 Kindle Paperwhite Review: Physical Buttons Return</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-28-2026-kindle-paperwhite-review/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T12:00:20+00:00</news:publication_date>
-      <news:title>Review Kindle Paperwhite 2026: Butoane fizice, dar la ce preț?</news:title>
     </news:news>
   </url>
 </urlset>

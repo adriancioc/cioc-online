@@ -38,6 +38,41 @@
     ]
   },
   {
+    "slug": "2026-11-30-apple-antitrust-chile-app-store",
+    "slug_ro": "apple-presiuni-antitrust-chile",
+    "url": "https://www.macrumors.com/2026/11/30/apple-could-allow-rival-app-stores-in-chile/",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "Apple App Store antitrust Chile",
+    "focus_keyword_en": "Apple antitrust Chile App Store",
+    "title_ro": "Apple, forțată să deschidă App Store în Chile? Amenzi uriașe",
+    "title_en": "Apple Faces $80M Antitrust Lawsuit in Chile Over App Store",
+    "summary": "Apple is being sued in Chile for anti-competitive practices. Regulators demand third-party app stores and alternative payments.",
+    "summary_ro": "Apple riscă amenzi de 80 milioane dolari în Chile pentru practici anticoncurențiale. Se repetă scenariul DMA din Uniunea Europeană?",
+    "summary_en": "Apple is being sued in Chile for anti-competitive practices. Regulators demand third-party app stores and alternative payments.",
+    "body_ro": "<h2>Apple sub presiune: Cazul Chile</h2><p>Gigantul din Cupertino se confruntă cu o nouă provocare juridică majoră, de data aceasta în Chile. Autoritatea de reglementare a concurenței din această țară a inițiat o acțiune legală împotriva Apple, acuzând compania de practici anticoncurențiale care durează de cel puțin șapte ani. Această mișcare vine ca un ecou al reglementărilor DMA (Digital Markets Act) din Uniunea Europeană, demonstrând că modelul închis al ecosistemului iOS este tot mai contestat la nivel global.</p><h2>Ce reproșează autoritățile chiliene?</h2><p>Fiscalía Nacional Económica (FNE) susține că Apple limitează în mod nejustificat modul în care dezvoltatorii își distribuie aplicațiile și vând conținut digital. Printre principalele acuzații se numără:</p><ul><li>Interdicția de a instala aplicații din surse externe App Store.</li><li>Obligativitatea utilizării sistemului de plată Apple, care percepe comisioane de 15% sau 30%.</li><li>Restricționarea comunicării către utilizatori privind metodele alternative de plată.</li></ul><p>Regulatorul consideră că aceste reguli blochează competiția și forțează dezvoltatorii să accepte condiții financiare oneroase, afectând în final prețul plătit de consumatorul final.</p><h2>Amenzi și impactul asupra utilizatorilor</h2><p>Miza financiară este considerabilă, autoritățile solicitând o amendă de peste 80 de milioane de dolari. Mai importantă decât suma este însă cerința ca Apple să permită magazine de aplicații concurente și descărcări directe de pe site-urile web, similar cu ceea ce am văzut deja în Europa. Apple a declarat că va coopera cu autoritățile, argumentând în continuare că regulile sale stricte sunt necesare pentru siguranța utilizatorilor, o poziție pe care regulatorul chilian o consideră nesustenabilă în contextul actual al pieței.</p><h2>Concluzia cioc.online</h2><p>Deși Apple încearcă să mențină controlul total, cazul din Chile subliniază o tendință clară: monopolul asupra distribuției de software pe mobil este pe cale de dispariție. Pentru utilizatorii din România și Europa, acest lucru confirmă că presiunea legislativă este singura cale prin care ecosistemul Apple poate deveni cu adevărat deschis și competitiv. Rămâne de văzut dacă tribunalul chilian va impune schimbări imediate sau dacă Apple va reuși să amâne inevitabilul prin recursuri prelungite.</p>",
+    "body_en": "<h2>Apple's App Store Model Challenged in Chile</h2><p>Apple is facing a significant antitrust challenge in Chile, as the country's competition regulator, Fiscalía Nacional Económica (FNE), has filed a case against the tech giant. The regulator is seeking a fine exceeding $80 million, accusing Apple of unfairly restricting app distribution and digital content sales since 2019. This legal battle mirrors the ongoing antitrust scrutiny Apple faces in the European Union and other jurisdictions.</p><h2>Core Allegations Against Apple</h2><p>The FNE's complaint focuses on Apple's tight control over the iPhone ecosystem. Key issues include:</p><ul><li>The prohibition of sideloading and third-party app stores.</li><li>The mandate to use Apple's proprietary payment system for digital goods.</li><li>Restrictions preventing developers from informing users about cheaper payment alternatives.</li></ul><p>Regulators argue that these policies stifle competition and force developers into a commission structure of 15% to 30%, which ultimately hurts consumers by limiting choice and potentially increasing prices.</p><h2>The Road Ahead</h2><p>The regulator is demanding that Apple allow competing app stores and direct downloads from websites, alongside safeguards to prevent the company from introducing new fees that could undermine these changes. Apple has stated it will cooperate with authorities, while continuing to argue that its ecosystem is necessary for user security and that it competes fairly with Android. The tribunal will now determine if Apple has violated competition law.</p><h2>The Global Perspective</h2><p>This case is part of a broader global trend where governments are questioning the dominance of mobile platform gatekeepers. While Apple has made concessions in the EU due to the Digital Markets Act, it remains resistant to similar changes in other regions. For users, this signifies a potential shift toward a more open landscape, though the legal process in Chile is likely to be lengthy. We will continue to monitor how these developments impact Apple's global strategy and whether it will lead to further fragmentation of the App Store model.</p>",
+    "highlights_ro": [
+      "Autoritățile din Chile au dat în judecată Apple pentru controlul abuziv asupra distribuției de aplicații și sistemelor de plată.",
+      "Regulatorul cere deschiderea către magazine terțe și metode alternative de plată, sub amenințarea unei amenzi de peste 80 milioane USD.",
+      "Apple susține că regulile protejează utilizatorii, dar presiunea globală pentru un ecosistem deschis devine tot mai greu de ignorat."
+    ],
+    "highlights_en": [
+      "Chile's competition regulator has sued Apple, seeking over $80 million in fines for unfair App Store practices.",
+      "The case challenges Apple's ban on third-party stores and mandatory in-app payment commissions.",
+      "Apple maintains its rules are for user safety, but global regulatory pressure continues to mount."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-11-30T11:10:25+00:00",
+    "source_names": [
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-11-30-apple-antitrust-chile-app-store_1.jpg",
+      "assets/images/2026-11-30-apple-antitrust-chile-app-store_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-11-30-astrobase-reusable-rockets-india",
     "slug_ro": "astrobase-rachete-reutilizabile-india",
     "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
