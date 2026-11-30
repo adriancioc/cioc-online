@@ -222,7 +222,7 @@
     </news:news>
   </url>
   <url>
-    <loc>https://cioc.online/en/posts/2026-11-30-apple-announces-new-red-products/</loc>
+    <loc>https://cioc.online/en/posts/2026-11-30-apple-announces-five-new-red-products/</loc>
     <news:news>
       <news:publication>
         <news:name>DC — Daniel Cioc</news:name>
@@ -233,14 +233,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://cioc.online/posts/2026-11-30-apple-announces-new-red-products/</loc>
+    <loc>https://cioc.online/posts/2026-11-30-apple-announces-five-new-red-products/</loc>
     <news:news>
       <news:publication>
         <news:name>DC — Daniel Cioc</news:name>
         <news:language>ro</news:language>
       </news:publication>
       <news:publication_date>2026-11-30T13:27:00+00:00</news:publication_date>
-      <news:title>Apple lansează cinci noi produse (RED) pentru Ziua Mondială SIDA</news:title>
+      <news:title>Apple lansează cinci produse (RED) noi: Ce trebuie să știi</news:title>
     </news:news>
   </url>
   <url>
@@ -1121,138 +1121,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T21:15:00+00:00</news:publication_date>
       <news:title>Reduceri Govee: Merită luminile smart de exterior?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-28-anthropic-denies-claude-sabotage-claims/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T20:45:00+00:00</news:publication_date>
-      <news:title>Anthropic Denies Claims That Claude Is Trained to Sabotage Work</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-28-anthropic-denies-claude-sabotage-claims/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T20:45:00+00:00</news:publication_date>
-      <news:title>Anthropic neagă acuzațiile: Claude nu sabotează munca utilizatorilor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-28-tech-girlie-nail-guide/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T20:15:00+00:00</news:publication_date>
-      <news:title>The Tech Girlie Guide to Perfect Press-On Nails</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-28-tech-girlie-nail-guide/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T20:15:00+00:00</news:publication_date>
-      <news:title>Manichiura tech: Cum să obții look-ul din pozele de review-uri</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-28-shrek-5-backlash-animation-style/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T20:04:57+00:00</news:publication_date>
-      <news:title>Shrek 5 Backlash: Fans Hate the New Character Design</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-28-shrek-5-backlash-animation-style/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T20:04:57+00:00</news:publication_date>
-      <news:title>Controversa Shrek 5: Fanii sunt revoltați de noul look al personajelor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-28-birdbuddy-black-friday-deals-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T19:15:00+00:00</news:publication_date>
-      <news:title>Birdbuddy Black Friday Deals: Are They Worth It?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-28-birdbuddy-black-friday-deals-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T19:15:00+00:00</news:publication_date>
-      <news:title>Reduceri Birdbuddy: Merită noile hrănitori inteligente?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-28-samsung-recompose-ai-3d-photos/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T18:54:58+00:00</news:publication_date>
-      <news:title>Samsung Recompose: Change Photo Angles with AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-28-samsung-recompose-ai-3d-photos/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T18:54:58+00:00</news:publication_date>
-      <news:title>Samsung Recompose: Schimbă unghiul pozelor tale folosind AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-28-nimble-sharepower-modular-power-bank-deal/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T18:15:00+00:00</news:publication_date>
-      <news:title>Nimble SharePower: The Modular Power Bank Deal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-28-nimble-sharepower-modular-power-bank-deal/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T18:15:00+00:00</news:publication_date>
-      <news:title>Nimble SharePower: Bateria externă modulară la reducere</news:title>
     </news:news>
   </url>
 </urlset>
