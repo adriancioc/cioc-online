@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-11-30-apple-podcasts-replay-launched/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T15:59:04+00:00</news:publication_date>
+      <news:title>Apple Podcasts Replay: Your 2026 Listening Stats</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-11-30-apple-podcasts-replay-launched/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T15:59:04+00:00</news:publication_date>
+      <news:title>Apple Podcasts Replay: Cum îți vezi statistica anuală</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-11-30-apple-unveils-new-red-collection/</loc>
     <news:news>
       <news:publication>
@@ -1055,116 +1077,6 @@
       </news:publication>
       <news:publication_date>2026-11-28T17:15:00+00:00</news:publication_date>
       <news:title>Google Pixel 11 Pro la reducere: Merită atenția în România?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-28-rival-new-womens-sports-app/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T16:43:39+00:00</news:publication_date>
-      <news:title>Rival: A New App Dedicated to Women’s Sports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-28-rival-new-womens-sports-app/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T16:43:39+00:00</news:publication_date>
-      <news:title>Rival: O nouă aplicație dedicată exclusiv sportului feminin</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-28-what-verge-readers-bought-black-friday/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T16:17:05+00:00</news:publication_date>
-      <news:title>What Verge Readers Bought During Black Friday</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-28-what-verge-readers-bought-black-friday/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T16:17:05+00:00</news:publication_date>
-      <news:title>Ce au cumpărat cititorii The Verge de Black Friday?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-28-meta-india-protests-police-action/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T16:04:47+00:00</news:publication_date>
-      <news:title>Meta India Offices Hit by Protests and Police Water Cannons</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-28-meta-india-protests-police-action/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T16:04:47+00:00</news:publication_date>
-      <news:title>Proteste violente la birourile Meta din India: Poliția intervine</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-28-black-friday-deals-still-active/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T15:17:57+00:00</news:publication_date>
-      <news:title>Black Friday Is Over: Which Tech Deals Are Still Active</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-28-black-friday-deals-still-active/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T15:17:57+00:00</news:publication_date>
-      <news:title>Black Friday a trecut: Ce reduceri mai poți prinde în acest weekend</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-28-apple-black-friday-deals-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T15:07:22+00:00</news:publication_date>
-      <news:title>Apple Black Friday Deals: Are They Worth the Hype?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-28-apple-black-friday-deals-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T15:07:22+00:00</news:publication_date>
-      <news:title>Black Friday 2026: Cele mai bune oferte Apple din SUA</news:title>
     </news:news>
   </url>
 </urlset>
