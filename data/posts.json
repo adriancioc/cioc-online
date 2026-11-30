@@ -356,6 +356,44 @@
     ]
   },
   {
+    "slug": "2026-11-29-trump-backed-wlfi-token-crashes",
+    "slug_ro": "token-ul-world-liberty-financial-prabusire",
+    "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+    "category": "TECH",
+    "virality_score": 7,
+    "focus_keyword_ro": "World Liberty Financial",
+    "focus_keyword_en": "World Liberty Financial",
+    "title_ro": "Token-ul World Liberty Financial, susținut de Trump, s-a prăbușit",
+    "title_en": "Trump-backed World Liberty Financial token crashes",
+    "summary": "The WLFI token, associated with the Trump family, has lost 95% of its value. Here is how they scrambled to save a loan by dumping Ethereum.",
+    "summary_ro": "Token-ul WLFI, asociat familiei Trump, a pierdut 95% din valoare. Află cum a fost salvat un împrumut prin vânzarea masivă de Ethereum.",
+    "summary_en": "The WLFI token, associated with the Trump family, has lost 95% of its value. Here is how they scrambled to save a loan by dumping Ethereum.",
+    "body_ro": "<h2>O cădere liberă pentru proiectul crypto al familiei Trump</h2><p>Piața criptomonedelor a fost martora unei noi episoade de volatilitate extremă, de data aceasta vizând World Liberty Financial, startup-ul crypto promovat intens de familia Trump. Token-ul nativ al platformei, WLFI, a înregistrat o scădere drastică de 50% într-o singură noapte, continuând un trend descendent care a șters peste 95% din valoarea sa de la maximul istoric.</p><h2>Probleme de lichiditate și vânzări masive de Ethereum</h2><p>Situația a devenit critică atunci când platforma a fost nevoită să își securizeze un împrumut garantat cu propriile token-uri WLFI. Pentru a evita lichidarea, World Liberty Financial a recurs la o măsură disperată: vânzarea majorității rezervelor sale de Ethereum. Această mișcare a pus o presiune suplimentară pe piață, demonstrând riscurile majore asociate cu proiectele care se bazează pe active proprii extrem de volatile drept colateral.</p><h2>Intervenția Binance și haosul pe piața futures</h2><p>Binance, cel mai mare exchange de criptomonede din lume, a intervenit prin închiderea automată a pozițiilor de tip „perpetual futures” pentru WLFI, atât pe partea de long, cât și pe cea de short. Compania a explicat că această măsură a fost luată ca răspuns la volatilitatea extremă. Din păcate pentru mulți investitori, poziții care păreau profitabile înainte de închiderea forțată au rezultat în pierderi reale în momentul decontării.</p><h2>Ce înseamnă acest lucru pentru investitori?</h2><p>Acest incident subliniază din nou fragilitatea proiectelor crypto care se bazează pe hype politic sau pe mecanisme de finanțare netransparente. În timp ce World Liberty Financial susține că a reușit să își stabilizeze împrumutul, încrederea investitorilor rămâne la un nivel minim. Pentru utilizatorii din România și Europa, acest caz servește drept un avertisment dur cu privire la riscurile investițiilor în active digitale speculative, mai ales în contextul reglementărilor stricte MiCA care vizează protejarea consumatorilor împotriva unor astfel de scenarii.</p>",
+    "body_en": "<h2>A sharp decline for the Trump-backed crypto project</h2><p>The cryptocurrency market has witnessed another episode of extreme volatility, this time targeting World Liberty Financial, the crypto startup co-founded by the Trump family. The platform’s native token, WLFI, saw a sharp drop of approximately 50% overnight, continuing a downward trend that has wiped out more than 95% of its value from its all-time high.</p><h2>Liquidity issues and massive Ethereum sell-offs</h2><p>The situation turned critical when the platform had to secure a loan backed by its own WLFI tokens. To avoid liquidation, World Liberty Financial resorted to a desperate measure: selling off most of its Ethereum holdings. This move put additional pressure on the market, illustrating the major risks associated with projects that rely on their own highly volatile assets as collateral.</p><h2>Binance intervention and futures market chaos</h2><p>Binance, the world's largest crypto exchange, intervened by automatically closing perpetual futures positions for WLFI on both the long and short sides. The company stated that this action was taken in response to extreme market volatility. Unfortunately for many investors, positions that appeared profitable prior to the forced closure resulted in losses upon settlement.</p><h2>What this means for the crypto landscape</h2><p>This incident highlights the fragility of crypto projects that rely on political hype or opaque financing mechanisms. While World Liberty Financial claims it has successfully shored up its loan, investor confidence remains at an all-time low. For users in the EU and beyond, this case serves as a harsh warning regarding the risks of investing in speculative digital assets, especially as regulatory frameworks like MiCA aim to protect consumers from such scenarios.</p>",
+    "highlights_ro": [
+      "Token-ul WLFI a scăzut cu 50% într-o singură noapte, pierzând 95% din valoarea maximă istorică.",
+      "Compania a fost nevoită să vândă rezervele de Ethereum pentru a acoperi un împrumut garantat cu WLFI.",
+      "Binance a închis forțat pozițiile futures din cauza volatilității extreme, cauzând pierderi investitorilor."
+    ],
+    "highlights_en": [
+      "The WLFI token dropped 50% overnight, losing 95% of its all-time high value.",
+      "The company had to sell most of its Ethereum holdings to shore up a loan backed by WLFI.",
+      "Binance force-closed futures positions due to extreme market volatility."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-11-29T18:38:49+00:00",
+    "source_names": [
+      "TechCrunch"
+    ],
+    "images": [
+      "assets/images/2026-11-29-trump-backed-wlfi-token-crashes_1.jpg",
+      "assets/images/2026-11-29-trump-backed-wlfi-token-crashes_2.jpg",
+      "assets/images/2026-11-29-trump-backed-wlfi-token-crashes_3.jpg",
+      "assets/images/2026-11-29-trump-backed-wlfi-token-crashes_4.jpg",
+      "assets/images/2026-11-29-trump-backed-wlfi-token-crashes_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-11-29-visionquest-wandavision-trilogy-review",
     "slug_ro": "visionquest-final-trilogiei-wandavision",
     "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
