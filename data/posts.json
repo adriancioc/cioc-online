@@ -1,5 +1,40 @@
 [
   {
+    "slug": "2026-11-30-astrobase-reusable-rockets-india",
+    "slug_ro": "astrobase-rachete-reutilizabile-india",
+    "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+    "category": "TECH",
+    "virality_score": 6,
+    "focus_keyword_ro": "Astrobase rachete reutilizabile",
+    "focus_keyword_en": "Astrobase reusable rockets",
+    "title_ro": "Astrobase atrage 75 milioane USD pentru rachete reutilizabile",
+    "title_en": "Astrobase Raises $75M to Build SpaceX-Style Reusable Rockets",
+    "summary": "Indian startup Astrobase secures $75M in Series A funding to develop reusable rockets using advanced propulsion technology.",
+    "summary_ro": "Startup-ul indian Astrobase vrea să concureze cu SpaceX. Află cum plănuiesc să construiască rachete reutilizabile cu tehnologie avansată.",
+    "summary_en": "Indian startup Astrobase secures $75M in Series A funding to develop reusable rockets using advanced propulsion technology.",
+    "body_ro": "<h2>O nouă provocare pentru SpaceX din India</h2><p>Piața spațială privată devine tot mai aglomerată, iar India își propune să joace un rol central. Startup-ul Astrobase a anunțat recent atragerea unei finanțări de 75 de milioane de dolari în cadrul unei runde Series A. Obiectivul este ambițios: dezvoltarea unor rachete reutilizabile care să utilizeze arhitecturi de propulsie similare cu celebrele motoare Raptor de la SpaceX.</p><p>Fondată în 2024 de Neeraj Khandelwal și Devakumar Thammisetty, compania din Bengaluru vizează lansarea primului vehicul orbital până la începutul anului 2029. Cu această nouă infuzie de capital, Astrobase a ajuns la un total de 84 de milioane de dolari investiți, fiind evaluată, conform surselor din piață, la aproape jumătate de miliard de dolari.</p><h2>Tehnologie de ultimă oră: Motorul Everest</h2><p>Elementul central al strategiei Astrobase este motorul Everest, o unitate criogenică de 800 kilonewtoni alimentată cu metan și oxigen lichid. Această tehnologie utilizează arderea în flux complet, o metodă complexă care îmbunătățește eficiența și durabilitatea componentelor, esențiale pentru refolosirea rachetelor. Un aspect inovator este faptul că aproximativ 80% din motor este realizat prin printare 3D, ceea ce ar putea reduce semnificativ costurile de producție.</p><p>Spre deosebire de rachetele tradiționale, Astrobase a ales oțelul inoxidabil ca material principal pentru structura rachetei, o decizie care amintește de designul Starship-ului dezvoltat de SpaceX. Compania intenționează să construiască o infrastructură masivă de testare în Andhra Pradesh și o fabrică lângă aeroportul din Bengaluru, pregătindu-se pentru o producție de până la 50 de motoare pe an până în 2029.</p><h2>Competiția globală și viitorul spațial</h2><p>Deși entuziasmul este mare, provocările rămân pe măsură. Astrobase nu a finalizat încă un test complet de aprindere la sol (hot-fire test) pentru motorul integrat, iar Khandelwal recunoaște că eșecurile sunt o parte inerentă a dezvoltării în acest sector. În plus, piața este deja dominată de jucători precum SpaceX, iar alte startup-uri americane și indiene, precum EtherealX, urmăresc obiective similare.</p><p>Avantajul competitiv pe care îl mizează investitorii, precum Peak XV Partners, este costul forței de muncă și talentul ingineresc din India, care ar putea fi la jumătate față de cel din Occident. Totuși, Astrobase trebuie să demonstreze că poate transforma acest avantaj teoretic într-o realitate operațională. Până la finalizarea testelor și obținerea accesului la un poligon de lansare, compania rămâne într-o fază critică de dezvoltare, dar cu resurse financiare solide pentru următorii ani.</p>",
+    "body_en": "<h2>A New Challenger in the Space Race</h2><p>The private space industry is heating up as India’s Astrobase announces a $75 million Series A funding round. The startup, based in Bengaluru, is setting its sights on building reusable rockets that utilize propulsion architectures reminiscent of SpaceX’s Raptor engines. With this latest investment, the two-year-old company has reached a total of $84 million in equity capital, with industry insiders suggesting a valuation near half a billion dollars.</p><p>Founded in 2024 by Neeraj Khandelwal and former ISRO scientist Devakumar Thammisetty, Astrobase is developing medium-lift rockets designed to carry satellites into orbit. The company has set an ambitious target for its first orbital launch in early 2029, backed by a growing workforce and plans for significant manufacturing infrastructure.</p><h2>The Everest Engine and 3D Printing</h2><p>At the heart of Astrobase’s technology is the 'Everest' engine, an 800-kilonewton cryogenic propulsion system. It uses liquid oxygen and methane with full-flow staged combustion, a sophisticated design intended to maximize efficiency and engine lifespan. A key differentiator for the startup is its reliance on 3D printing, with roughly 80% of the engine components being manufactured in-house using additive manufacturing techniques.</p><p>The company is also opting for stainless steel as its primary structural material, mirroring the design philosophy seen in SpaceX’s Starship. By establishing a 360-acre testing site in Andhra Pradesh and a dedicated manufacturing facility, Astrobase aims to scale production to 50 engines per year by the end of the decade.</p><h2>Market Outlook and Challenges</h2><p>Despite the strong financial backing from firms like Peak XV Partners, the road ahead is fraught with technical hurdles. Astrobase has yet to complete a full-scale integrated engine hot-fire test, a critical milestone in rocket development. Furthermore, they are entering a market where SpaceX has already established dominance and other startups like Stoke Space and EtherealX are competing for the same satellite launch demand.</p><p>The primary thesis for investors is the cost-efficiency of Indian aerospace engineering talent, which could potentially drive launch costs significantly lower than global averages. However, Astrobase has yet to prove this cost advantage in practice. As they move through their current campaign, the startup will need to navigate the complexities of rocket engineering while building a customer base for their future launch services.</p>",
+    "highlights_ro": [
+      "Astrobase a strâns 75 milioane USD în runda Series A pentru a dezvolta rachete reutilizabile.",
+      "Compania vizează prima lansare orbitală în 2029, folosind motoare cu metan și oxigen lichid.",
+      "Tehnologia lor se bazează pe motoare printate 3D, similar cu abordarea SpaceX."
+    ],
+    "highlights_en": [
+      "Astrobase raised $75 million to develop reusable launch vehicles.",
+      "The startup aims for its first orbital launch by early 2029.",
+      "Their Everest engine uses methane and liquid oxygen with 3D-printed components."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-11-30T00:00:00+00:00",
+    "source_names": [
+      "TechCrunch"
+    ],
+    "images": [
+      "assets/images/2026-11-30-astrobase-reusable-rockets-india_1.jpg",
+      "assets/images/2026-11-30-astrobase-reusable-rockets-india_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-11-29-future-of-wearable-tech",
     "slug_ro": "viitorul-tehnologiei-pe-piele",
     "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
