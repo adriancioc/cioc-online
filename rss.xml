@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>ChatGPT Plus vs Gemini Advanced: Which is better?</title>
+    <link>https://cioc.online/en/posts/2026-12-01-chatgpt-plus-vs-gemini-advanced-comparison/</link>
+    <guid>https://cioc.online/en/posts/2026-12-01-chatgpt-plus-vs-gemini-advanced-comparison/</guid>
+    <description>We compare ChatGPT Plus and Gemini Advanced to help you decide which AI subscription is worth your money.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-01-chatgpt-plus-vs-gemini-advanced-comparison_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>3 Hidden Android Settings to Save Battery Life Today</title>
     <link>https://cioc.online/en/posts/2026-12-01-hidden-android-battery-settings/</link>
     <guid>https://cioc.online/en/posts/2026-12-01-hidden-android-battery-settings/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-11-30-apple-siri-ai-publisher-deals/</guid>
     <description>Apple strikes commercial deals with global publishers to improve Siri AI accuracy. Here is how the new citation system works.</description>
     <media:content url="https://cioc.online/assets/images/2026-11-30-apple-siri-ai-publisher-deals_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>NVIDIA Expands National Security and Export Compliance Programs</title>
-    <link>https://cioc.online/en/posts/2026-11-30-nvidia-expands-export-compliance/</link>
-    <guid>https://cioc.online/en/posts/2026-11-30-nvidia-expands-export-compliance/</guid>
-    <description>NVIDIA announces enhanced compliance and security measures for global chip exports to strengthen national security oversight.</description>
-    <media:content url="https://cioc.online/assets/images/2026-11-30-nvidia-expands-export-compliance_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
