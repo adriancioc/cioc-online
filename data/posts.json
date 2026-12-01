@@ -146,6 +146,44 @@
     ]
   },
   {
+    "slug": "2026-11-30-apple-brings-back-red-products",
+    "slug_ro": "apple-revine-cu-produse-red",
+    "url": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+    "category": "GADGETURI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Apple (PRODUCT)RED",
+    "focus_keyword_en": "Apple (PRODUCT)RED",
+    "title_ro": "Apple revine cu produse (PRODUCT)RED după o pauză de 3 ani",
+    "title_en": "Apple Returns with (PRODUCT)RED After Three-Year Hiatus",
+    "summary": "Apple launches new (PRODUCT)RED editions for Apple Watch Series 12, AirPods, and AirTag. Learn about the impact and the new design details.",
+    "summary_ro": "Apple lansează ediții speciale (PRODUCT)RED pentru Apple Watch Series 12, AirPods și AirTag. Află ce aduc nou și cum susțin Fondul Global.",
+    "summary_en": "Apple launches new (PRODUCT)RED editions for Apple Watch Series 12, AirPods, and AirTag. Learn about the impact and the new design details.",
+    "body_ro": "<h2>Apple readuce culoarea roșie în portofoliul său</h2><p>După o pauză neașteptată de trei ani, Apple a anunțat revenirea produselor sub brandul (PRODUCT)RED. Această inițiativă, lansată în parteneriat cu The Global Fund, vizează strângerea de fonduri pentru combaterea HIV/SIDA, tuberculoză și malarie. Noile ediții includ Apple Watch Series 12, AirPods Pro 3, AirPods Max 2 și AirTag.</p><h2>Ce aduc nou aceste ediții speciale?</h2><p>Din punct de vedere tehnic, dispozitivele rămân identice cu variantele standard disponibile deja pe piață. Apple a pus accent pe design: Apple Watch Series 12 vine cu o carcasă din titan natural, gravură (RED) pe spate și o curea sport personalizată. AirPods și AirTag-ul primesc detalii roșii specifice, păstrând funcționalitățile premium cu care ne-au obișnuit utilizatorii.</p><h2>Impactul social și disponibilitatea</h2><p>Apple a anunțat că va dona 5 dolari către The Global Fund pentru fiecare achiziție efectuată pe site-ul oficial, în magazinele Apple sau prin aplicația Apple Store, în perioada imediat următoare, până vineri. Compania și-a stabilit un prag maxim de donație de 3 milioane de dolari pentru această campanie.</p><p>De la debutul parteneriatului în 2006, Apple a contribuit semnificativ la programele de testare și prevenție HIV, ajutând milioane de mame să prevină transmiterea virusului către nou-născuți. Deși Apple nu a explicat motivul pauzei de trei ani în lansarea acestor produse, revenirea lor este un semnal pozitiv pentru comunitatea care susține această cauză globală.</p><h2>Verdictul Cioc Online</h2><p>Dacă ești în căutarea unor funcții noi, edițiile (PRODUCT)RED nu oferă nimic diferit față de modelele standard. Totuși, dacă plănuiai oricum o achiziție, alegerea variantei roșii este o modalitate simplă de a susține o cauză umanitară fără costuri suplimentare. Produsele sunt deja disponibile pentru comandă, iar stocurile vor fi limitate pe măsură ce campania se apropie de final.</p>",
+    "body_en": "<h2>Apple Revives the (PRODUCT)RED Lineup</h2><p>After a surprising three-year hiatus, Apple has officially brought back its (PRODUCT)RED initiative. This long-standing partnership with The Global Fund aims to raise money for HIV/AIDS, tuberculosis, and malaria programs. The new lineup includes the Apple Watch Series 12, AirPods Pro 3, AirPods Max 2, and the AirTag.</p><h2>Design and Hardware Details</h2><p>While the internal specifications remain identical to the standard versions, the (RED) editions focus on aesthetic distinction. The Apple Watch Series 12 features a natural titanium case with a specific (RED) engraving on the back, paired with a custom sport band. The AirPods and AirTag also receive red-colored detailing, offering a unique look for users who want to stand out while supporting a global cause.</p><h2>The Global Fund Partnership</h2><p>Apple has committed to donating $5 to The Global Fund for every purchase made through its official channels until Friday, with a total donation cap of $3 million. Since 2006, Apple's contributions have been instrumental in providing HIV testing and prevention services globally, helping millions of HIV-positive mothers prevent transmission to their infants.</p><p>The company did not provide a specific reason for the three-year break in releasing (RED) devices, but the return of the collection serves as a reminder of Apple's long-term commitment to these humanitarian efforts. The products are currently available for purchase through Apple's website and retail stores.</p><h2>Cioc Online Verdict</h2><p>These (PRODUCT)RED devices are essentially cosmetic upgrades. If you are already in the market for a new Apple Watch or AirPods, choosing the red version is a great way to contribute to a vital cause without paying a premium. There is no change in pricing, making it a zero-cost way for consumers to participate in the charitable campaign.</p>",
+    "highlights_ro": [
+      "Apple a relansat gama (PRODUCT)RED după o pauză de trei ani, incluzând Apple Watch Series 12, AirPods Pro 3 și AirTag.",
+      "Prețurile sunt identice cu modelele standard, iar Apple donează 5 dolari per achiziție până vineri, în limita a 3 milioane USD.",
+      "O inițiativă nobilă, dar care nu aduce funcții hardware noi, ci doar un finisaj estetic distinctiv pentru fanii cauzei."
+    ],
+    "highlights_en": [
+      "Apple has relaunched the (PRODUCT)RED line after a three-year break, featuring the Apple Watch Series 12, AirPods Pro 3, and AirTag.",
+      "Pricing remains the same as standard models, with a $5 donation per purchase up to a $3 million cap.",
+      "A stylish way to support The Global Fund, though hardware specs remain unchanged."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-11-30T21:27:12+00:00",
+    "source_names": [
+      "Ars Technica"
+    ],
+    "images": [
+      "assets/images/2026-11-30-apple-brings-back-red-products_1.jpg",
+      "assets/images/2026-11-30-apple-brings-back-red-products_2.jpg",
+      "assets/images/2026-11-30-apple-brings-back-red-products_3.jpg",
+      "assets/images/2026-11-30-apple-brings-back-red-products_4.jpg",
+      "assets/images/2026-11-30-apple-brings-back-red-products_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-11-30-anthropic-delays-ai-model-training",
     "slug_ro": "anthropic-amana-antrenarea-modelelor-ai",
     "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
