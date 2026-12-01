@@ -300,6 +300,42 @@
     ]
   },
   {
+    "slug": "2026-11-30-how-ai-changed-black-friday-shopping",
+    "slug_ro": "cum-a-schimbat-ai-ul-cumparaturile",
+    "url": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
+    "category": "TECH",
+    "virality_score": 5,
+    "focus_keyword_ro": "shopping AI Black Friday",
+    "focus_keyword_en": "AI shopping trends Black Friday",
+    "title_ro": "Cum a schimbat AI-ul cumpărăturile de Black Friday în 2026",
+    "title_en": "How AI Changed Black Friday Shopping Trends in 2026",
+    "summary": "Google insights reveal how AI and Gemini have transformed Black Friday shopping into a research-driven experience.",
+    "summary_ro": "Google analizează cum AI-ul a transformat Black Friday. Consumatorii folosesc Gemini pentru cercetare și comparații, nu doar pentru reduceri.",
+    "summary_en": "Google insights reveal how AI and Gemini have transformed Black Friday shopping into a research-driven experience.",
+    "body_ro": "<h2>Cum a transformat AI-ul experiența Black Friday</h2><p>Black Friday 2026 a marcat o schimbare majoră în modul în care consumatorii abordează reducerile. Conform datelor oficiale publicate de Google, utilizatorii nu mai caută doar prețuri mici, ci folosesc inteligența artificială pentru a lua decizii informate. Gemini a devenit un asistent personal pentru cumpărături, capabil să proceseze cerințe complexe.</p><p>În loc de căutări simple, utilizatorii au început să descrie personalitatea destinatarilor sau contextul utilizării produselor. De exemplu, căutările de tipul „cadou sub 75 de dolari pentru un tată care iubește cafeaua și joacă pickleball” au devenit norma. Această schimbare indică un cumpărător mult mai selectiv, care preferă să lase AI-ul să compare specificațiile tehnice și recenziile în locul lor.</p><h2>Interesul pentru magazinele fizice rămâne ridicat</h2><p>Deși AI-ul domină cercetarea, experiența fizică nu a dispărut. Google a raportat o creștere de 110% a căutărilor pentru „ridicare în aceeași zi” (same day pickup), demonstrând că tehnologia este folosită pentru a pregăti vizita în magazin. Oamenii vor să știe exact ce stocuri există înainte de a pleca de acasă, o tendință care forțează retailerii să își actualizeze datele în timp real.</p><h2>Ce înseamnă acest lucru pentru retaileri</h2><p>Pentru branduri, mesajul este clar: vizibilitatea în era AI depinde de calitatea informațiilor oferite. Algoritmii au nevoie de descrieri precise, politici de retur clare și actualizări constante ale stocurilor pentru a conecta produsele cu utilizatorii potriviți. Companiile care nu oferă aceste date structurate riscă să fie ignorate de asistenții AI, pierzând astfel o parte semnificativă din traficul de cumpărături.</p><p>În timp ce Black Friday a trecut, sezonul sărbătorilor continuă, iar rolul AI-ului în procesul de achiziție va deveni și mai pronunțat. Consumatorii români pot observa deja cum platformele locale încep să adopte tehnologii similare, deși adaptarea la piața noastră rămâne mult mai lentă față de cea din Statele Unite.</p>",
+    "body_en": "<h2>The Shift Toward AI-Driven Shopping</h2><p>Black Friday 2026 has provided a clear window into how AI is reshaping consumer behavior. According to Google, the traditional impulse-buying model is being replaced by a research-heavy process powered by Gemini. Shoppers are no longer just hunting for deals; they are using AI to weigh tradeoffs, compare options, and vet products thoroughly.</p><p>The shift is evident in the way people search. Instead of simple keywords, users are now describing the personality and interests of the people they are buying for. This conversational approach allows shoppers to find highly specific gifts that match the recipient's lifestyle, effectively turning AI into a personal holiday shopper.</p><h2>Bridging the Gap Between Online and Offline</h2><p>Despite the digital shift, physical retail remains a crucial part of the holiday season. Google reported a 110% year-over-year increase in searches for same-day pickup, suggesting that technology is being used to streamline the in-store experience. Consumers are using search tools to verify stock availability before heading out, making real-time data more important than ever.</p><h2>The Future of Retail Visibility</h2><p>For retailers, the takeaway is simple: AI visibility is the new SEO. To be recommended by AI assistants, brands must provide accurate product descriptions, clear return policies, and real-time inventory updates. The more precise the data, the easier it is for AI to connect products with ready-to-buy shoppers.</p><p>As we move deeper into the holiday season, the reliance on AI for smart decision-making will only grow. Retailers that fail to adapt their digital infrastructure to these new standards risk losing out on the most discerning segment of the market, regardless of how competitive their pricing might be.</p>",
+    "highlights_ro": [
+      "Google a publicat date despre cum AI-ul (Gemini) a preluat rolul de asistent personal pentru cumpărături.",
+      "Consumatorii au trecut de la impuls la cercetare detaliată folosind interogări complexe în limbaj natural.",
+      "Verdict: AI-ul devine noul standard în retail, forțând brandurile să ofere date mai precise pentru a fi găsite."
+    ],
+    "highlights_en": [
+      "Google data shows AI has become the primary tool for holiday shopping research and product comparisons.",
+      "Consumers are using natural language queries to find specific gifts rather than impulse buying.",
+      "Verdict: Retailers must prioritize structured data to remain visible in AI-driven search results."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-11-30T19:00:00+00:00",
+    "source_names": [
+      "Google The Keyword"
+    ],
+    "images": [
+      "assets/images/2026-11-30-how-ai-changed-black-friday-shopping_1.jpg",
+      "assets/images/2026-11-30-how-ai-changed-black-friday-shopping_2.jpg",
+      "assets/images/2026-11-30-how-ai-changed-black-friday-shopping_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-11-30-anthropic-delays-ai-model-training",
     "slug_ro": "anthropic-amana-antrenarea-modelelor-ai",
     "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
