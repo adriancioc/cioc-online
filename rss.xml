@@ -75,6 +75,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-01-eight-sleep-bricking-issue_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Google Authenticator iOS Crash: What You Need to Know</title>
+    <link>https://cioc.online/en/posts/2026-12-01-google-authenticator-ios-crash/</link>
+    <guid>https://cioc.online/en/posts/2026-12-01-google-authenticator-ios-crash/</guid>
+    <description>Google Authenticator version 5.2.2 is crashing on iOS 27. Do not delete the app to avoid losing your 2FA codes. Here is the latest on the situation.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-01-google-authenticator-ios-crash_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Cyber Monday Deals: Bose and Asus ROG Flow Z13 Analysis</title>
     <link>https://cioc.online/en/posts/2026-12-01-cyber-monday-bose-asus-deals-analysis/</link>
     <guid>https://cioc.online/en/posts/2026-12-01-cyber-monday-bose-asus-deals-analysis/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-11-30-apple-music-replay-2026-and-all/</guid>
     <description>Apple debuts Apple Music Replay 2026 with a redesigned highlight reel and the new Replay All Time dashboard for lifetime listening history.</description>
     <media:content url="https://cioc.online/assets/images/2026-11-30-apple-music-replay-2026-and-all_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google Adds AI Training Opt-Out for Search History</title>
-    <link>https://cioc.online/en/posts/2026-11-30-google-ai-training-opt-out/</link>
-    <guid>https://cioc.online/en/posts/2026-11-30-google-ai-training-opt-out/</guid>
-    <description>Google is rolling out a new setting that lets you keep your search history while opting out of having your data used to train generative AI models.</description>
-    <media:content url="https://cioc.online/assets/images/2026-11-30-google-ai-training-opt-out_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

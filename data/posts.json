@@ -354,6 +354,44 @@
     ]
   },
   {
+    "slug": "2026-12-01-google-authenticator-ios-crash",
+    "slug_ro": "google-authenticator-crash-ios",
+    "url": "https://9to5google.com/2026/11/30/google-authenticator-ios-crash/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "Google Authenticator crash iOS",
+    "focus_keyword_en": "Google Authenticator crash iOS",
+    "title_ro": "Google Authenticator nu mai funcționează pe iOS: Ce trebuie să faci",
+    "title_en": "Google Authenticator iOS Crash: What You Need to Know",
+    "summary": "Google Authenticator version 5.2.2 is crashing on iOS 27. Do not delete the app to avoid losing your 2FA codes. Here is the latest on the situation.",
+    "summary_ro": "Cea mai recentă actualizare Google Authenticator pentru iOS blochează accesul la codurile 2FA. Află cum să eviți pierderea datelor și ce soluții există.",
+    "summary_en": "Google Authenticator version 5.2.2 is crashing on iOS 27. Do not delete the app to avoid losing your 2FA codes. Here is the latest on the situation.",
+    "body_ro": "<h2>Probleme critice pentru utilizatorii de iPhone</h2><p>Dacă folosești Google Authenticator pe iPhone, este momentul să fii extrem de precaut. O actualizare recentă, versiunea 5.2.2, a transformat aplicația esențială de securitate într-un instrument inutilizabil pentru mii de utilizatori. Aplicația se închide forțat imediat după deschidere, blocând accesul la codurile 2FA necesare pentru autentificarea în conturi bancare, servicii guvernamentale și platforme de business.</p><h2>De ce nu trebuie să ștergi aplicația</h2><p>Cea mai mare greșeală pe care o poți face în acest moment este să dezinstalezi aplicația în speranța că o reinstalare va rezolva problema. Mulți utilizatori stochează codurile 2FA local, fără a folosi sincronizarea în cloud a Google. Dacă ștergi aplicația, vei pierde definitiv accesul la acele chei de autentificare, ceea ce înseamnă că vei fi blocat permanent din conturile respective.</p><p><strong>Recomandări imediate:</strong></p><ul><li>Nu șterge aplicația sub nicio formă.</li><li>Verifică dacă ai coduri de backup salvate în afara dispozitivului.</li><li>Așteaptă un update oficial din partea Google în App Store.</li></ul><h2>Impactul asupra utilizatorilor din România</h2><p>Problema pare să fie legată de compatibilitatea cu iOS 27, afectând diverse modele de iPhone. În România, unde securitatea digitală devine tot mai importantă, acest incident subliniază fragilitatea dependenței de o singură metodă de autentificare. Dacă ești blocat, singura soluție viabilă în acest moment este să cauți codurile de recuperare (recovery codes) pe care majoritatea serviciilor le oferă la configurarea inițială a 2FA.</p><h2>Noutăți Google Translate</h2><p>În timp ce Authenticator cauzează probleme, Google a actualizat și aplicația Translate la versiunea 10.49. Aceasta aduce noul logo cu gradient, deja prezent în versiunea web, dar nu introduce funcționalități noi. Este o schimbare pur estetică, ce contrastează puternic cu instabilitatea tehnică a aplicației de securitate.</p>",
+    "body_en": "<h2>Critical Failure in Google Authenticator</h2><p>A major bug has hit Google Authenticator for iOS. Following the release of version 5.2.2, users running iOS 27 are reporting that the app crashes immediately upon launch. This is not just a minor annoyance; it is a significant security hurdle that is preventing users from accessing their 2FA-protected accounts, including corporate servers and banking services.</p><h2>The Danger of Deletion</h2><p>While it is tempting to delete and reinstall the app to fix the crash, you must refrain from doing so. If you have not enabled Google's cloud sync feature, your authentication tokens are stored locally on your device. Deleting the application will permanently erase these tokens, effectively locking you out of your accounts forever unless you have alternative recovery methods.</p><p><strong>Best practices until a fix arrives:</strong></p><ul><li>Keep the app installed and wait for an App Store update.</li><li>Check your physical records for 2FA recovery codes.</li><li>Monitor the official Google support forums for updates.</li></ul><h2>Technical Context</h2><p>Reports suggest the issue may stem from a compatibility conflict with Apple's UIScene lifecycle requirements in iOS 27. While Google has not officially confirmed the root cause, the volume of reports—exceeding 300 in support threads—indicates a widespread issue. Unlike the Authenticator app, the Android version remains unaffected by these crashes.</p><h2>Google Translate Update</h2><p>Amidst the security chaos, Google has also rolled out version 10.49 of Google Translate for iOS. This update introduces the new gradient-style logo, aligning the mobile app with the web interface. Unlike the Authenticator update, this change is purely aesthetic and does not introduce any functional improvements or bug fixes.</p>",
+    "highlights_ro": [
+      "Versiunea 5.2.2 a aplicației Google Authenticator cauzează crash-uri imediate pe dispozitivele cu iOS 27.",
+      "Utilizatorii sunt blocați din conturile protejate 2FA; nu există încă un patch oficial de la Google.",
+      "Nu șterge aplicația! Riscul de a pierde codurile stocate local (nesincronizate) este critic."
+    ],
+    "highlights_en": [
+      "Version 5.2.2 of Google Authenticator is crashing immediately upon launch on iOS 27 devices.",
+      "Users are locked out of critical 2FA-protected accounts; no official fix is available yet.",
+      "Do not delete the app! You risk losing all locally stored, non-synced authentication tokens."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-01T04:12:05+00:00",
+    "source_names": [
+      "9to5Google",
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-01-google-authenticator-ios-crash_1.jpg",
+      "assets/images/2026-12-01-google-authenticator-ios-crash_2.jpg",
+      "assets/images/2026-12-01-google-authenticator-ios-crash_3.jpg",
+      "assets/images/2026-12-01-google-authenticator-ios-crash_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-01-cyber-monday-bose-asus-deals-analysis",
     "slug_ro": "reduceri-cyber-monday-bose-asus-rog",
     "url": "https://www.theverge.com/gadgets/1047576/bose-quietcomfort-headphones-gen-2-cyber-monday-2026-deal-sale",
