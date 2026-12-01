@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-01-ipad-mini-oled-vs-ipad-air/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:53:04.705417+00:00</news:publication_date>
+      <news:title>iPad mini OLED vs iPad Air: Which one is worth your money?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-01-ipad-mini-oled-vs-ipad-air/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:53:04.705417+00:00</news:publication_date>
+      <news:title>iPad mini OLED vs iPad Air: Pe care merită să dai banii în 2026?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-01-3-iphone-privacy-settings-to-turn/</loc>
     <news:news>
       <news:publication>
