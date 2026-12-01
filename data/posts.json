@@ -582,39 +582,37 @@
   {
     "slug": "2026-11-30-ios-27-3-beta-3-features",
     "slug_ro": "ios-27-3-beta-3-noutati",
-    "url": "https://www.macrumors.com/2026/11/30/apple-releases-ios-27-3-beta-3/",
+    "url": "https://9to5mac.com/2026/11/30/apple-releases-ios-27-3-beta-3-for-iphone/",
     "category": "APLICAȚII",
-    "virality_score": 8,
-    "focus_keyword_ro": "iOS 27.3 noutati",
-    "focus_keyword_en": "iOS 27.3 beta features",
-    "title_ro": "iOS 27.3 Beta 3: Siri AI vine pe HomePod mini 2 și funcții noi",
-    "title_en": "iOS 27.3 Beta 3: Siri AI for HomePod mini 2 and New Features",
-    "summary": "Apple releases iOS 27.3 Beta 3. Discover Siri AI support for HomePod mini 2, new Safari features, and advanced audio tools for Apple Watch.",
-    "summary_ro": "Apple lansează iOS 27.3 Beta 3. Află totul despre Siri AI pe HomePod mini 2, noul layout Safari și funcțiile audio pentru Apple Watch.",
-    "summary_en": "Apple releases iOS 27.3 Beta 3. Discover Siri AI support for HomePod mini 2, new Safari features, and advanced audio tools for Apple Watch.",
-    "body_ro": "<h2>iOS 27.3 Beta 3 aduce schimbări majore pentru ecosistemul Apple</h2><p>Apple a lansat a treia versiune beta pentru iOS 27.3 și iPadOS 27.3, marcând un pas important către lansarea publică programată pentru luna decembrie. Această actualizare nu este doar o simplă corecție de erori, ci introduce funcționalități care schimbă modul în care interacționăm cu dispozitivele noastre.</p><p>Cea mai notabilă schimbare în Safari este introducerea unui layout cu tab-uri verticale, care pot fi mutate în partea stângă a ecranului pentru o mai bună organizare. De asemenea, a fost adăugat un mod Adaptive Dark Mode pentru paginile web, care ajustează automat contrastul site-urilor luminoase atunci când modul întunecat este activat.</p><h2>Siri AI pe HomePod mini 2</h2><p>O veste mult așteptată este integrarea Siri AI pe HomePod mini 2. Deși boxa inteligentă are resurse hardware limitate (2GB RAM), aceasta va procesa cererile complexe prin intermediul unui iPhone sau iPad compatibil cu Apple Intelligence. Utilizatorii vor putea beneficia de conversații naturale, răspunsuri detaliate și un control mai inteligent al casei conectate.</p><h2>Funcții noi pentru Apple Watch</h2><p>Utilizatorii de Apple Watch Series 12 și Apple Watch Ultra 4 primesc două funcții de Audio Intelligence: <strong>Live Rewind</strong> și <strong>Siri Recap</strong>. Live Rewind permite transcrierea ultimelor 15 secunde dintr-o conversație prin dubla apăsare a Digital Crown, în timp ce Siri Recap generează note rezumative ale discuțiilor purtate pe parcursul zilei.</p><p>Aceste funcții, alături de îmbunătățirile aduse aplicației Health și noilor capabilități de editare foto, confirmă direcția Apple de a integra AI-ul în fiecare aspect al utilizării zilnice. Rămâne de văzut cât de eficient va fi consumul bateriei pe dispozitivele mai vechi după instalarea versiunii finale în decembrie.</p>",
-    "body_en": "<h2>iOS 27.3 Beta 3 Brings Major Ecosystem Upgrades</h2><p>Apple has released the third beta of iOS 27.3 and iPadOS 27.3, signaling that the software is nearing its official public launch in December. This update introduces significant refinements to the Safari browser and expands the capabilities of the Apple Intelligence suite across multiple devices.</p><p>Safari users will notice a new Vertical Tabs layout option, allowing tabs to be pinned to the left side of the display for improved productivity. Additionally, the new Adaptive Dark Mode for Safari automatically darkens light-themed websites when the system-wide Dark Mode is toggled on, providing a more consistent viewing experience.</p><h2>Siri AI Comes to HomePod mini 2</h2><p>One of the most anticipated features is the arrival of Siri AI on the HomePod mini 2. Despite the device's hardware constraints, it leverages paired iPhones or iPads to process complex personal requests. This allows users to enjoy natural conversations, detailed answers, and enhanced smart home automation, fulfilling a promise made by Apple at the device's introduction.</p><h2>Audio Intelligence for Apple Watch</h2><p>The update also brings new Audio Intelligence features to the Apple Watch Series 12 and Apple Watch Ultra 4. <strong>Live Rewind</strong> enables users to double-press the Digital Crown to instantly transcribe the last 15 seconds of audio, while <strong>Siri Recap</strong> creates summary notes from conversations throughout the day.</p><p>These updates, combined with the return of the updated Health app and new features like Selfie Sing for Apple Music, demonstrate Apple's continued commitment to embedding AI into the core user experience. Developers can download these betas now via the Settings app, with a full public rollout expected before the end of the year.</p>",
+    "virality_score": 9,
+    "focus_keyword_ro": "iOS 27.3 beta 3",
+    "focus_keyword_en": "iOS 27.3 beta 3",
+    "title_ro": "iOS 27.3 Beta 3: Apple aduce Siri AI pe HomePod și un nou design 2FA",
+    "title_en": "iOS 27.3 Beta 3: Siri AI on HomePod and 2FA Redesign",
+    "summary": "Apple releases iOS 27.3 beta 3. Discover the new Siri AI support for HomePod mini 2, redesigned 2FA flow, and updated Health app features.",
+    "summary_ro": "Apple lansează iOS 27.3 beta 3. Află noutățile despre Siri AI pe HomePod mini 2, noua aplicație Health și redesign-ul pentru autentificarea în doi pași.",
+    "summary_en": "Apple releases iOS 27.3 beta 3. Discover the new Siri AI support for HomePod mini 2, redesigned 2FA flow, and updated Health app features.",
+    "body_ro": "<h2>iOS 27.3 Beta 3: Ce aduce nou pentru utilizatorii de iPhone</h2><p>Apple continuă dezvoltarea sistemului său de operare mobil, lansând iOS 27.3 beta 3 pentru dezvoltatori. Acest update nu este doar o simplă corecție de erori, ci aduce funcționalități mult așteptate care schimbă modul în care interacționăm cu dispozitivele din ecosistemul Apple.</p><p>Cea mai importantă noutate este activarea oficială a Siri AI pe HomePod mini 2. Deși funcția a fost anunțată la lansarea boxei inteligente, aceasta a întârziat să apară până acum. Utilizatorii care dețin un iPhone compatibil cu Apple Intelligence pot acum să acceseze capabilitățile avansate ale Siri direct de pe HomePod, transformând experiența de utilizare a casei inteligente.</p><h2>Redesign pentru securitate și sănătate</h2><p>iOS 27.3 aduce o schimbare vizuală majoră pentru procesul de autentificare în doi pași (2FA). Apple a regândit complet fereastra pop-up care apare atunci când te conectezi de pe un dispozitiv nou, oferind o interfață mai clară și mai intuitivă. Acest lucru ajută utilizatorii să înțeleagă mai bine ce se întâmplă și ce pași trebuie să urmeze pentru a-și securiza contul.</p><p>În plus, aplicația Health a primit un redesign complet. Aceasta include acum secțiunea Insights, care centralizează tendințele de sănătate, și funcția Longevity, care utilizează datele de la Apple Watch pentru a oferi o comparație a „vârstei biologice”.</p><h2>Alte îmbunătățiri și disponibilitate</h2><p>Pe lângă funcțiile menționate, iOS 27.3 beta 3 introduce:</p><ul><li>Capacitatea Siri AI de a utiliza pagini web întregi din Safari ca context pentru întrebări.</li><li>Îmbunătățiri pentru Apple News+ și planuri de antrenament în Apple Fitness+.</li><li>Tab-uri verticale în Safari și un mod Adaptive Dark Mode mai eficient.</li><li>Personalizări suplimentare pentru ceasul din modul StandBy.</li></ul><p>Pentru a instala versiunea beta, utilizatorii trebuie să acceseze Setări > General > Actualizare software > Actualizări beta. Deși este tentant să testezi noile funcții, recomandăm prudență, deoarece versiunile beta pot conține erori care pot afecta stabilitatea dispozitivului. Versiunea finală a iOS 27.3 va fi lansată pentru toți utilizatorii în viitorul apropiat, fiind inclusă gratuit în actualizarea standard a sistemului de operare.</p>",
+    "body_en": "<h2>iOS 27.3 Beta 3: Key Updates for iPhone Users</h2><p>Apple has officially released iOS 27.3 beta 3 for developers, bringing a host of new features that enhance the intelligence and security of the iPhone ecosystem. This update marks a significant milestone in Apple's software roadmap, particularly regarding the integration of its AI-powered assistant.</p><p>The most notable addition is the long-awaited support for Siri AI on the HomePod mini 2. While the feature was a key selling point at the device's launch, it remained dormant until this beta release. Users with an Apple Intelligence-compatible iPhone can now leverage advanced Siri capabilities directly through their smart speaker, significantly improving home automation workflows.</p><h2>Security and Health App Overhaul</h2><p>Security is a top priority in this release, with Apple introducing a complete redesign of the two-factor authentication (2FA) flow. The new interface provides clearer guidance and a more modern layout, making it easier for users to verify login attempts on unrecognized devices. This design overhaul is part of a broader UI refresh that also affects the Calendar app and StandBy mode.</p><p>Furthermore, the Health app has been redesigned to better surface data. The new Insights tab aggregates health trends, while the Longevity feature provides a health age comparison based on Apple Watch metrics, giving users a more holistic view of their well-being.</p><h2>Additional Features and Availability</h2><p>Beyond the major changes, iOS 27.3 beta 3 includes several quality-of-life improvements:</p><ul><li>Siri AI can now use entire Safari webpages as context for queries.</li><li>Expanded Apple News+ puzzle availability.</li><li>New vertical tab management in Safari and Adaptive Dark Mode.</li><li>Gym Strength plans integrated into Apple Fitness+.</li></ul><p>To install the developer beta, users can navigate to Settings > General > Software Update > Beta Updates. While the beta offers early access to these features, users should be aware that pre-release software may contain bugs. The stable version of iOS 27.3 is expected to roll out globally in the coming weeks as a free update for all compatible iPhone models.</p>",
     "highlights_ro": [
-      "Apple a lansat a treia versiune beta pentru iOS 27.3, iPadOS și watchOS 27.3.",
-      "HomePod mini 2 primește suport Siri AI, iar Apple Watch Series 12 capătă funcții audio avansate.",
-      "Lansarea oficială pentru public este programată pentru luna decembrie."
+      "Apple a lansat iOS 27.3 beta 3, aducând Siri AI pe HomePod mini 2 și un redesign pentru 2FA.",
+      "Update-ul va fi disponibil gratuit pentru toți utilizatorii de iPhone compatibile în următoarele săptămâni.",
+      "iOS 27.3 este un pas major pentru integrarea AI în ecosistemul Apple, oferind funcții mai inteligente și o interfață mai curată."
     ],
     "highlights_en": [
-      "Apple seeded the third beta of iOS 27.3 and iPadOS 27.3 to developers.",
-      "HomePod mini 2 now supports Siri AI, while Apple Watch gets new audio intelligence tools.",
-      "The final public release is expected to arrive in December."
+      "Apple released iOS 27.3 beta 3, enabling Siri AI on HomePod mini 2 and updating authentication flows.",
+      "The update will be available to all compatible iPhones worldwide in the coming weeks.",
+      "iOS 27.3 marks a significant step forward in Apple's AI integration across its hardware ecosystem."
     ],
-    "story_type": "general_tech",
-    "published_at": "2026-11-30T21:36:48+00:00",
+    "story_type": "official_launch",
+    "published_at": "2026-11-30T21:33:48+00:00",
     "source_names": [
-      "MacRumors"
+      "9to5Mac"
     ],
     "images": [
       "assets/images/2026-11-30-ios-27-3-beta-3-features_1.jpg",
       "assets/images/2026-11-30-ios-27-3-beta-3-features_2.jpg",
-      "assets/images/2026-11-30-ios-27-3-beta-3-features_3.jpg",
-      "assets/images/2026-11-30-ios-27-3-beta-3-features_4.jpg",
-      "assets/images/2026-11-30-ios-27-3-beta-3-features_5.jpg"
+      "assets/images/2026-11-30-ios-27-3-beta-3-features_3.jpg"
     ]
   },
   {
