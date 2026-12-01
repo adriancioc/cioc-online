@@ -145,6 +145,13 @@
     <media:content url="https://cioc.online/assets/images/2026-11-30-siri-ai-integrates-global-news_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Amazon Challenges Microsoft and Google with AI Quick Suite</title>
+    <link>https://cioc.online/en/posts/2026-11-30-amazon-launches-ai-productivity-suite/</link>
+    <guid>https://cioc.online/en/posts/2026-11-30-amazon-launches-ai-productivity-suite/</guid>
+    <description>Amazon introduces Quick Docs, Sheets, and Slides, an AI-native productivity suite designed to compete with Google Workspace and Microsoft 365.</description>
+    <media:content url="https://cioc.online/assets/images/2026-11-30-amazon-launches-ai-productivity-suite_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple Announces Five New (RED) Products for World AIDS Day</title>
     <link>https://cioc.online/en/posts/2026-11-30-apple-announces-five-new-red-products/</link>
     <guid>https://cioc.online/en/posts/2026-11-30-apple-announces-five-new-red-products/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-11-30-astrobase-reusable-rockets-india/</guid>
     <description>Astrobase raised $75M to build reusable rockets. Learn how the Indian startup plans to disrupt the space industry with 3D-printed engines.</description>
     <media:content url="https://cioc.online/assets/images/2026-11-30-astrobase-reusable-rockets-india_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Beyond Smartwatches: Tech is Getting Closer to the Human Body</title>
-    <link>https://cioc.online/en/posts/2026-11-29-future-of-wearable-tech/</link>
-    <guid>https://cioc.online/en/posts/2026-11-29-future-of-wearable-tech/</guid>
-    <description>Wearable tech is evolving from rings and watches to smart contact lenses and bio-bandages. Discover the future of human-integrated technology.</description>
-    <media:content url="https://cioc.online/assets/images/2026-11-29-future-of-wearable-tech_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

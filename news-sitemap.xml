@@ -442,6 +442,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-11-30-amazon-launches-ai-productivity-suite/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T13:47:50+00:00</news:publication_date>
+      <news:title>Amazon Challenges Microsoft and Google with AI Quick Suite</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-11-30-amazon-launches-ai-productivity-suite/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T13:47:50+00:00</news:publication_date>
+      <news:title>Amazon atacă Microsoft și Google cu suita AI Quick</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-11-30-apple-announces-five-new-red-products/</loc>
     <news:news>
       <news:publication>
