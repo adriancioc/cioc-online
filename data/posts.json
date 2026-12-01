@@ -38,6 +38,40 @@
     ]
   },
   {
+    "slug": "2026-12-01-eight-sleep-bricking-issue",
+    "slug_ro": "eight-sleep-brickeaza-dispozitive",
+    "url": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/",
+    "category": "GADGETURI",
+    "virality_score": 7,
+    "focus_keyword_ro": "Eight Sleep probleme software",
+    "focus_keyword_en": "Eight Sleep firmware issue",
+    "title_ro": "Eight Sleep a brickuit accidental mii de saltele inteligente",
+    "title_en": "Eight Sleep accidentally bricks smart mattress hubs with update",
+    "summary": "A faulty firmware update has bricked Eight Sleep Pod 3 and 4 units. The company is offering free replacements to affected customers.",
+    "summary_ro": "Un update software defect a scos din funcțiune unitățile de control Eight Sleep. Află ce trebuie să faci dacă deții un Pod 3 sau 4.",
+    "summary_en": "A faulty firmware update has bricked Eight Sleep Pod 3 and 4 units. The company is offering free replacements to affected customers.",
+    "body_ro": "<h2>Eroare critică la Eight Sleep: Dispozitivele devin nefuncționale</h2><p>Utilizatorii de saltele inteligente Eight Sleep trec printr-o perioadă dificilă. Un update de firmware recent a provocat o defecțiune majoră, transformând unitățile de control (Hubs) ale modelelor Pod 3 și Pod 4 în dispozitive nefuncționale, fenomen cunoscut în tech sub numele de 'bricking'.</p><h2>Ce s-a întâmplat exact?</h2><p>Spre deosebire de problemele anterioare care puteau fi rezolvate prin update-uri de la distanță, această eroare a blocat complet accesul la unitățile de control. Utilizatorii au raportat pe platforme precum Reddit și X că saltelele lor au devenit fie complet inerte, fie au început să se supraîncălzească, generând îngrijorări serioase privind siguranța.</p><p>Eight Sleep a confirmat oficial situația pentru TechCrunch, precizând că a identificat un subset de unități afectate. Compania a început deja să contacteze proactiv clienții, oferind reparații sau înlocuiri gratuite, indiferent de statusul garanției. Această măsură vizează inclusiv unitățile care funcționează încă, pentru a preveni o eventuală defecțiune viitoare.</p><h2>Dependența de cloud și riscurile hardware</h2><p>Acest incident aduce din nou în discuție fragilitatea produselor 'smart home' care depind critic de infrastructura cloud. În urmă cu un an, o pană AWS a afectat deja funcționarea acestor saltele, determinând compania să introducă un 'outage mode'. Totuși, evenimentul actual este mult mai grav, deoarece necesită intervenție fizică și înlocuirea hardware-ului.</p><p>Pentru utilizatorii din România, unde suportul pentru astfel de produse de nișă este adesea limitat, o astfel de problemă poate însemna săptămâni de așteptare pentru un înlocuitor. Deși Eight Sleep promite soluționarea situației, încrederea consumatorilor a fost zdruncinată. Este un memento dureros că, în era IoT, un update software poate anula utilitatea unei investiții de mii de euro peste noapte.</p>",
+    "body_en": "<h2>Eight Sleep faces backlash after firmware update bricks devices</h2><p>Smart sleep technology company Eight Sleep is dealing with a significant technical failure. A recent software update has caused a 'mass bricking' incident, rendering older Pod 3 and Pod 4 models completely unresponsive. The issue has left numerous users without the temperature-regulating features they rely on for their sleep.</p><h2>The scope of the failure</h2><p>Reports of malfunctioning Pods began surfacing in late October, with users documenting issues ranging from complete unresponsiveness to dangerous overheating. Unlike previous cloud outages, this firmware-related failure cannot be patched remotely. The control hubs are effectively dead, requiring physical replacement.</p><p>In a statement, Eight Sleep confirmed that they identified a subset of hubs affected by the firmware issue. The company is currently reaching out to all affected members to provide free repairs or replacements. Notably, this offer extends to devices that are currently out of warranty, a move aimed at mitigating the PR fallout from the incident.</p><h2>The fragility of smart home ecosystems</h2><p>This incident serves as a stark reminder of the risks associated with cloud-dependent hardware. When a company controls the software that dictates the basic functionality of a physical device, a single bad line of code can turn a premium product into a paperweight. While Eight Sleep is taking responsibility, the logistics of shipping replacements globally means many users will be without their smart beds for days or even weeks.</p><p>For a company that recently hit $1 billion in lifetime revenue and is pushing its new Pod 6, this is a significant hurdle. Customers are already discussing alternatives, frustrated by the fact that their expensive sleep systems can be disabled by an automated update. As the smart home market matures, manufacturers will face increasing pressure to ensure that their devices can operate locally, even when the cloud fails.</p>",
+    "highlights_ro": [
+      "Un update de firmware a blocat complet unitățile de control ale saltelelor Eight Sleep Pod 3 și 4.",
+      "Compania oferă înlocuiri gratuite, chiar și pentru dispozitivele ieșite din garanție.",
+      "Problema ridică semne de întrebare privind dependența de cloud pentru funcționarea hardware-ului."
+    ],
+    "highlights_en": [
+      "A bad firmware update has rendered Eight Sleep Pod 3 and 4 control units unusable.",
+      "The company is proactively offering free repairs or replacements, even out of warranty.",
+      "The incident highlights the risks of cloud-dependent hardware in the smart home sector."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-01T06:54:40+00:00",
+    "source_names": [
+      "TechCrunch"
+    ],
+    "images": [
+      "assets/images/2026-12-01-eight-sleep-bricking-issue_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-01-cyber-monday-bose-asus-deals-analysis",
     "slug_ro": "reduceri-cyber-monday-bose-asus-rog",
     "url": "https://www.theverge.com/gadgets/1047576/bose-quietcomfort-headphones-gen-2-cyber-monday-2026-deal-sale",
