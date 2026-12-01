@@ -26,6 +26,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-01-disney-plus-hulu-full-integration_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Jensen Huang Defends Nvidia China Strategy in Congress</title>
+    <link>https://cioc.online/en/posts/2026-12-01-jensen-huang-china-chip-strategy/</link>
+    <guid>https://cioc.online/en/posts/2026-12-01-jensen-huang-china-chip-strategy/</guid>
+    <description>Nvidia CEO Jensen Huang addresses China chip export strategy and national security allegations in a high-stakes congressional hearing.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-01-jensen-huang-china-chip-strategy_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>MacBook Pro 14 M6 vs MacBook Air M5: The Real Price Difference</title>
     <link>https://cioc.online/en/posts/2026-12-01-macbook-pro-14-m6-vs-macbook/</link>
     <guid>https://cioc.online/en/posts/2026-12-01-macbook-pro-14-m6-vs-macbook/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-11-30-cyber-monday-deals-reality-check/</guid>
     <description>We analyze the Cyber Monday landscape. Are the massive US discounts worth the hassle for international buyers? A pragmatic look at the current market.</description>
     <media:content url="https://cioc.online/assets/images/2026-11-30-cyber-monday-deals-reality-check_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>NVIDIA Powers Massive AI Infrastructure Buildout in Israel</title>
-    <link>https://cioc.online/en/posts/2026-11-30-nvidia-builds-ai-factories-israel/</link>
-    <guid>https://cioc.online/en/posts/2026-11-30-nvidia-builds-ai-factories-israel/</guid>
-    <description>NVIDIA is deploying over 200,000 GPUs in Israel by 2030, partnering with local firms to build massive AI factories for research and enterprise.</description>
-    <media:content url="https://cioc.online/assets/images/2026-11-30-nvidia-builds-ai-factories-israel_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

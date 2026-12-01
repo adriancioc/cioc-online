@@ -107,6 +107,40 @@
     ]
   },
   {
+    "slug": "2026-12-01-jensen-huang-china-chip-strategy",
+    "slug_ro": "jensen-huang-aparare-china-chips",
+    "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Jensen Huang Nvidia China",
+    "focus_keyword_en": "Jensen Huang Nvidia China strategy",
+    "title_ro": "Jensen Huang în fața Congresului: Strategia Nvidia pentru China",
+    "title_en": "Jensen Huang Defends Nvidia China Strategy in Congress",
+    "summary": "Nvidia CEO Jensen Huang addresses China chip export strategy and national security allegations in a high-stakes congressional hearing.",
+    "summary_ro": "Jensen Huang explică strategia Nvidia pentru piața din China și răspunde acuzațiilor privind securitatea națională în fața Congresului SUA.",
+    "summary_en": "Nvidia CEO Jensen Huang addresses China chip export strategy and national security allegations in a high-stakes congressional hearing.",
+    "body_ro": "<h2>O confruntare majoră în inima tehnologiei</h2><p>Jensen Huang, CEO-ul Nvidia, a fost chemat în fața Congresului SUA pentru a răspunde unor întrebări dificile. Subiectul principal: strategia companiei de a vinde cipuri către China și acuzațiile privind posibile breșe de securitate națională. Într-o declarație de cinci pagini, Huang a încercat să echilibreze interesele comerciale ale Nvidia cu cerințele stricte de securitate ale guvernului american.</p><h2>Argumentul lui Huang: De ce China are nevoie de cipuri americane</h2><p>Huang susține că o interdicție totală a exporturilor către China ar fi contraproductivă. Conform acestuia, restricțiile prea dure oferă companiilor locale, precum Huawei, un mediu protejat în care să își dezvolte propriile tehnologii și standarde. <strong>\"Restricționarea furnizorilor americani poate oferi companiilor precum Huawei o piață internă protejată pentru a construi tehnologii care concurează cu ale noastre\"</strong>, a declarat acesta în mărturia sa.</p><p>Strategia propusă de Nvidia se bazează pe menținerea unui avantaj tehnologic american, permițând vânzări limitate care să mențină dependența Chinei de ecosistemul SUA, în loc să forțeze Beijingul să devină complet autonom.</p><h2>Acuzații de spionaj și deturnare de tehnologie</h2><p>Audierea a atins și puncte mult mai sensibile. Huang a fost interogat cu privire la relația sa cu Alice Huang, un fost executiv Megaspeed suspectat de spionaj pentru Beijing. CEO-ul Nvidia a negat ferm că ar fi furnizat informații confidențiale sau că ar fi știut despre activitățile acesteia. De asemenea, el a respins acuzațiile conform cărora Nvidia ar fi permis deturnarea cipurilor AI restricționate către China prin intermediul unor terți din Asia de Sud-Est.</p><p>Nvidia a introdus recent noi protocoale de urmărire a cipurilor pentru a preveni astfel de incidente, încercând să demonstreze conformitatea deplină cu legile exportului. <strong>\"Am respectat toate legile aplicabile privind controlul exporturilor\"</strong>, a subliniat Huang.</p><h2>Ce înseamnă acest lucru pentru viitorul AI?</h2><p>Tensiunile dintre Nvidia și autoritățile americane reflectă o luptă mai amplă pentru supremația în domeniul inteligenței artificiale. În timp ce Nvidia dorește să rămână lider global, presiunile politice din Washington devin tot mai greu de gestionat. Pentru consumatorii și companiile din România și Europa, acest conflict ar putea duce la o volatilitate mai mare a prețurilor pentru hardware-ul AI și la o fragmentare a pieței globale de tehnologie.</p><p>Rămâne de văzut dacă Congresul va accepta argumentele lui Huang sau dacă vom vedea noi restricții care vor schimba radical harta tehnologică a lumii în 2027.</p>",
+    "body_en": "<h2>A High-Stakes Hearing for Nvidia</h2><p>Nvidia CEO Jensen Huang recently faced a rigorous congressional hearing to defend his company's strategy regarding chip sales to China. Amidst growing concerns over national security, Huang provided a five-page testimony aimed at justifying why he believes limited sales are essential for maintaining American dominance in the AI infrastructure race.</p><h2>The Strategic Argument for Continued Sales</h2><p>Huang's core argument is that total isolation of the Chinese market is a strategic error. He contends that by restricting U.S. suppliers, the U.S. government inadvertently gives companies like Huawei a protected home market. In this environment, Chinese firms can develop their own technologies and standards, eventually eroding the global influence of American tech companies.</p><p><strong>\"America is stronger when US companies compete—and win,\"</strong> Huang wrote. He advocates for a balanced approach where national security boundaries are set, but U.S. companies retain the ability to capture market share and maintain technological leadership.</p><h2>Addressing Espionage and Diversion Allegations</h2><p>The hearing also delved into personal and operational controversies. Huang was questioned regarding his relationship with Alice Huang, a former executive at Megaspeed who is suspected by U.S. officials of acting as a Chinese intelligence asset. Jensen Huang denied ever providing sensitive information to her or knowing of her alleged activities.</p><p>Furthermore, he addressed allegations that restricted Nvidia AI chips were being diverted to China via Southeast Asia. Huang maintained that Nvidia has fully complied with all export control laws and has implemented new tracking requirements to ensure their hardware does not reach unauthorized entities.</p><h2>The Future of Global AI Infrastructure</h2><p>The tension between Nvidia's business interests and Washington's security concerns highlights the precarious nature of the global AI supply chain. For European and global markets, this conflict suggests a future of potential hardware shortages and increased regulatory scrutiny.</p><p>As the U.S. continues to tighten its grip on advanced semiconductor exports, the industry is bracing for a shift in how AI hardware is distributed. Whether Huang's testimony will satisfy the House Foreign Affairs Committee remains to be seen, but the outcome will undoubtedly shape the trajectory of AI development for years to come.</p>",
+    "highlights_ro": [
+      "Jensen Huang susține că restricțiile excesive ajută Huawei să domine piața locală.",
+      "CEO-ul Nvidia neagă orice implicare în spionaj sau deturnarea ilegală a cipurilor AI.",
+      "Cioc.online analizează impactul acestor tensiuni asupra lanțului global de aprovizionare AI."
+    ],
+    "highlights_en": [
+      "Jensen Huang argues that strict export bans empower Huawei to build local alternatives.",
+      "CEO denies allegations of espionage and illegal chip diversion to China.",
+      "Cioc.online examines the geopolitical impact of these AI hardware tensions."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-01T15:10:22+00:00",
+    "source_names": [
+      "TechCrunch"
+    ],
+    "images": [
+      "assets/images/2026-12-01-jensen-huang-china-chip-strategy_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-01-macbook-pro-14-m6-vs-macbook",
     "slug_ro": "macbook-pro-14-m6-vs-macbook",
     "url": "https://cioc.online/evergreen/vs-macbook-pro-m6-vs-air-m5",
