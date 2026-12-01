@@ -1,5 +1,40 @@
 [
   {
+    "slug": "2026-12-01-3-iphone-privacy-settings-to-turn",
+    "slug_ro": "3-setari-confidentialitate-iphone-de-oprit",
+    "url": "https://cioc.online/evergreen/tip-iphone-privacy-settings",
+    "category": "SECURITATE",
+    "virality_score": 8,
+    "focus_keyword_ro": "setări confidențialitate iPhone",
+    "focus_keyword_en": "iphone privacy settings",
+    "title_ro": "3 setări de confidențialitate pe iPhone pe care trebuie să le oprești azi",
+    "title_en": "3 iPhone Privacy Settings You Should Turn Off Today",
+    "summary": "Protect your data with these 3 essential iPhone settings. Learn what to disable right now for better privacy and security.",
+    "summary_ro": "Protejează-ți datele cu aceste 3 setări esențiale pe iPhone. Află ce trebuie să dezactivezi chiar acum pentru mai multă intimitate și securitate.",
+    "summary_en": "Protect your data with these 3 essential iPhone settings. Learn what to disable right now for better privacy and security.",
+    "body_ro": "<h2>De ce contează setările tale de confidențialitate?</h2><p>iPhone-ul este cunoscut pentru securitatea sa, dar Apple activează implicit multe funcții care colectează date despre locația și obiceiurile tale de utilizare. De multe ori, aceste funcții nu aduc un beneficiu real utilizatorului obișnuit, dar pot consuma baterie și pot expune informații inutile către serverele companiei.</p><h2>1. Dezactivează Analiza iPhone</h2><p>Multe persoane acceptă toți termenii la configurarea inițială. Această setare trimite date despre cum folosești dispozitivul către Apple. Pentru a o opri, mergi la <strong>Configurări > Intimitate și securitate > Analiză și îmbunătățiri</strong> și debifează <strong>Partajare analiză iPhone</strong>. Vei economisi puțină baterie și vei opri trimiterea de log-uri constante.</p><h2>2. Limitează Urmărirea Publicitară</h2><p>Apple permite aplicațiilor să te urmărească pentru a-ți livra reclame personalizate. Poți bloca acest lucru din <strong>Configurări > Intimitate și securitate > Reclame Apple</strong>. Dezactivarea opțiunii <strong>Reclame personalizate</strong> nu va elimina reclamele, dar va opri profilarea comportamentului tău în ecosistemul Apple.</p><h2>3. Verifică Serviciile de Sistem pentru Locație</h2><p>Multe servicii de sistem folosesc GPS-ul inutil. Mergi la <strong>Configurări > Intimitate și securitate > Servicii de localizare > Servicii de sistem</strong>. Aici poți dezactiva opțiuni precum <strong>Sugestii bazate pe locație</strong> sau <strong>Analiză iPhone</strong>. Acestea sunt adesea inutile și consumă resurse prețioase în fundal.</p><h2>Concluzie</h2><p>Aceste mici ajustări nu îți vor transforma telefonul într-un dispozitiv de spionaj, dar îți oferă un control mai bun asupra datelor tale. Recomandăm verificarea periodică a meniului de intimitate, mai ales după fiecare actualizare majoră de iOS, deoarece Apple tinde să reseteze sau să adauge noi permisiuni implicite.</p>",
+    "body_en": "<h2>Why your privacy settings matter</h2><p>The iPhone is known for its security, but Apple enables many features by default that track your location and usage habits. Often, these features provide little benefit to the average user while draining battery and sending unnecessary data to Apple's servers.</p><h2>1. Disable iPhone Analytics</h2><p>Many people accept all terms during initial setup. This setting sends data about how you use your device to Apple. To turn it off, go to <strong>Settings > Privacy & Security > Analytics & Improvements</strong> and toggle off <strong>Share iPhone Analytics</strong>. You will save a bit of battery and stop constant log reporting.</p><h2>2. Limit Ad Tracking</h2><p>Apple allows apps to track you to deliver personalized ads. You can block this by going to <strong>Settings > Privacy & Security > Apple Advertising</strong>. Disabling <strong>Personalized Ads</strong> won't remove ads entirely, but it stops the profiling of your behavior within the Apple ecosystem.</p><h2>3. Check System Services for Location</h2><p>Many system services use your GPS unnecessarily. Go to <strong>Settings > Privacy & Security > Location Services > System Services</strong>. Here you can turn off options like <strong>Location-Based Suggestions</strong> or <strong>iPhone Analytics</strong>. These are often unnecessary and consume precious resources in the background.</p><h2>Conclusion</h2><p>These minor adjustments won't turn your phone into a spy device, but they give you better control over your data. We recommend periodically checking the privacy menu, especially after every major iOS update, as Apple tends to reset or add new default permissions.</p>",
+    "highlights_ro": [
+      "Am identificat 3 setări iPhone care colectează date inutile și consumă baterie.",
+      "Nu costă nimic, dar îmbunătățesc vizibil amprenta ta digitală.",
+      "Verdict: Ocupă-te de ele în 2 minute pentru o experiență iOS mai privată."
+    ],
+    "highlights_en": [
+      "We identified 3 iPhone settings that collect unnecessary data and drain battery.",
+      "These changes are free and significantly improve your digital footprint.",
+      "Verdict: Spend 2 minutes adjusting these for a more private iOS experience."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-01T12:50:42.532915+00:00",
+    "source_names": [
+      "cioc.online Editorial"
+    ],
+    "images": [
+      "assets/images/2026-12-01-3-iphone-privacy-settings-to-turn_1.jpg",
+      "assets/images/2026-12-01-3-iphone-privacy-settings-to-turn_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-01-iphone-18e-dynamic-island-leak",
     "slug_ro": "iphone-18e-dynamic-island-leak",
     "url": "https://www.macrumors.com/2026/12/01/iphone-18e-could-feature-dynamic-island/",

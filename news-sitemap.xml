@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-01-3-iphone-privacy-settings-to-turn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:50:42.532915+00:00</news:publication_date>
+      <news:title>3 iPhone Privacy Settings You Should Turn Off Today</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-01-3-iphone-privacy-settings-to-turn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:50:42.532915+00:00</news:publication_date>
+      <news:title>3 setări de confidențialitate pe iPhone pe care trebuie să le oprești azi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-01-iphone-18e-dynamic-island-leak/</loc>
     <news:news>
       <news:publication>
@@ -1451,28 +1473,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T13:00:00+00:00</news:publication_date>
       <news:title>Cazul AO3: Ce ne-a învățat outage-ul de 17 zile despre securitate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-29-best-cyber-monday-deals-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T12:21:28+00:00</news:publication_date>
-      <news:title>Best Cyber Monday 2026 Deals: What to Buy Now</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-29-best-cyber-monday-deals-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T12:21:28+00:00</news:publication_date>
-      <news:title>Cele mai bune oferte Cyber Monday 2026: Ce merită atenția ta</news:title>
     </news:news>
   </url>
 </urlset>
