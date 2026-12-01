@@ -96,6 +96,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-01-eight-sleep-bricking-issue_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Google Authenticator iPhone bug fixed: Update to 5.2.3 now</title>
+    <link>https://cioc.online/en/posts/2026-12-01-google-authenticator-iphone-fix-released/</link>
+    <guid>https://cioc.online/en/posts/2026-12-01-google-authenticator-iphone-fix-released/</guid>
+    <description>Google has released a fix for the Google Authenticator app on iOS after a bug locked users out of their 2FA accounts. Update your app immediately.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-01-google-authenticator-iphone-fix-released_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Google Authenticator iOS Crash: What You Need to Know</title>
     <link>https://cioc.online/en/posts/2026-12-01-google-authenticator-ios-crash/</link>
     <guid>https://cioc.online/en/posts/2026-12-01-google-authenticator-ios-crash/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-11-30-apple-podcasts-replay-launched/</guid>
     <description>Apple introduces Podcasts Replay, a new year-end feature for podcast listeners. Discover your top shows, listening habits, and global rankings.</description>
     <media:content url="https://cioc.online/assets/images/2026-11-30-apple-podcasts-replay-launched_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple Reveals The Most Popular Song on Apple Music in 2026</title>
-    <link>https://cioc.online/en/posts/2026-11-30-most-popular-apple-music-song-2026/</link>
-    <guid>https://cioc.online/en/posts/2026-11-30-most-popular-apple-music-song-2026/</guid>
-    <description>Apple has released its year-end charts for Apple Music. Discover which track dominated the global streaming charts throughout 2026.</description>
-    <media:content url="https://cioc.online/assets/images/2026-11-30-most-popular-apple-music-song-2026_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
