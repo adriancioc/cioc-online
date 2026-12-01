@@ -1,5 +1,41 @@
 [
   {
+    "slug": "2026-12-01-ios-27-3-public-beta-3",
+    "slug_ro": "ios-27-3-beta-3-noutati",
+    "url": "https://9to5mac.com/2026/12/01/apple-releases-ios-27-3-public-beta-3-heres-whats-new/",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "iOS 27.3 beta 3",
+    "focus_keyword_en": "iOS 27.3 public beta 3",
+    "title_ro": "iOS 27.3 Public Beta 3: Ce aduce nou pentru iPhone și Siri AI",
+    "title_en": "iOS 27.3 Public Beta 3: New Siri AI and iPhone Duo Features",
+    "summary": "Apple releases iOS 27.3 Public Beta 3. Discover the latest updates on Siri AI, iPhone Duo privacy, and health app improvements.",
+    "summary_ro": "Apple lansează iOS 27.3 Public Beta 3. Află noutățile despre Siri AI, funcțiile pentru iPhone Duo și îmbunătățirile din aplicația Sănătate.",
+    "summary_en": "Apple releases iOS 27.3 Public Beta 3. Discover the latest updates on Siri AI, iPhone Duo privacy, and health app improvements.",
+    "body_ro": "<h2>iOS 27.3 Public Beta 3 este aici</h2><p>Apple continuă dezvoltarea sistemului de operare mobil cu lansarea iOS 27.3 Public Beta 3. Această iterație se concentrează pe rafinarea experienței Siri AI și pe integrarea unor funcții specifice pentru noile modele iPhone Duo. Dacă ești un entuziast tech care vrea să testeze noutățile înainte de lansarea oficială din decembrie, iată ce trebuie să știi.</p><h2>Siri AI devine mai capabilă</h2><p>Cea mai importantă schimbare în acest build este extinderea capacităților Siri AI. Asistentul virtual poate acum să interacționeze mai profund cu datele din aplicația Sănătate, oferind răspunsuri contextuale mai precise. Mai mult, Siri AI este acum disponibilă și pe HomePod mini 2, cu condiția ca ambele dispozitive să ruleze versiunea beta corespunzătoare.</p><h2>Noutăți pentru iPhone Duo și Safari</h2><p>Utilizatorii de iPhone Duo primesc funcții noi de securitate, inclusiv deblocarea facială îmbunătățită prin camera frontală și opțiuni de blocare a ecranului atunci când dispozitivul este pliat. În paralel, Safari primește un layout cu tab-uri verticale și un mod întunecat adaptiv, funcții menite să îmbunătățească productivitatea pe ecranele mobile.</p><h2>Aplicația Sănătate și Fitness+</h2><p>Apple a redesenat complet aplicația Sănătate. Secțiunea Insights centralizează acum tendințele utilizatorului, în timp ce funcția Longevity oferă o estimare a vârstei biologice bazată pe datele colectate de Apple Watch. De asemenea, Apple Fitness+ introduce planuri personalizate de forță, adaptate pentru a maximiza eficiența antrenamentelor.</p><h2>Cum instalezi iOS 27.3 Public Beta 3</h2><p>Dacă vrei să testezi aceste funcții, procesul este simplu:</p><ul><li>Asigură-te că ai un backup complet al dispozitivului.</li><li>Accesează site-ul oficial Apple Beta Software Program și înscrie-te cu Apple ID-ul tău.</li><li>Mergi la Configurări > General > Actualizare software > Actualizări beta.</li><li>Selectează iOS 27 Public Beta și descarcă update-ul.</li></ul><p><strong>Verdictul nostru:</strong> Deși funcțiile AI sunt impresionante, recomandăm instalarea pe un dispozitiv secundar. Versiunile beta pot fi instabile, iar autonomia bateriei poate avea de suferit până la versiunea finală.</p>",
+    "body_en": "<h2>iOS 27.3 Public Beta 3 Arrives</h2><p>Apple has seeded the third public beta of iOS 27.3, bringing a fresh wave of refinements to the iPhone experience. This update focuses heavily on expanding Siri AI capabilities and introducing specific privacy and security features for the iPhone Duo lineup. As we approach the final release expected later in December, the feature set is becoming clearer.</p><h2>Siri AI and Cross-Device Integration</h2><p>The standout feature in this release is the deeper integration of Siri AI. The assistant can now parse health data more effectively, providing users with actionable insights. Additionally, Siri AI support has been extended to the HomePod mini 2, allowing for a more cohesive smart home experience when both the iPhone and the speaker are running the latest beta software.</p><h2>iPhone Duo and Safari Enhancements</h2><p>iPhone Duo users are seeing significant improvements in privacy, including new face unlock features and locking mechanisms for when the device is closed. Safari is also receiving a major UI overhaul, introducing vertical tabs and an adaptive dark mode that adjusts based on ambient light, making browsing more comfortable in various environments.</p><h2>Health and Fitness Updates</h2><p>The redesigned Health app is a major highlight, featuring new 'Insights' and 'Longevity' metrics that leverage data from the Apple Watch to provide a better understanding of overall wellness. Apple Fitness+ is also getting a boost with personalized strength training plans, catering to users looking for more structured workout routines.</p><h2>How to Install the Beta</h2><p>If you are eager to try these features, follow these steps:</p><ul><li>Perform a full backup of your device to iCloud or your computer.</li><li>Enroll in the Apple Beta Software Program using your Apple Account.</li><li>Navigate to Settings > General > Software Update > Beta Updates.</li><li>Select iOS 27 Public Beta and proceed with the installation.</li></ul><p><strong>Our Verdict:</strong> While the new AI features are compelling, we advise against installing this on your primary device. Beta software is inherently experimental, and you may encounter bugs or reduced battery performance until the official public launch.</p>",
+    "highlights_ro": [
+      "Apple a lansat iOS 27.3 Public Beta 3, aducând optimizări pentru Siri AI și securitate sporită.",
+      "Update-ul este disponibil gratuit pentru utilizatorii înscriși în programul Apple Beta.",
+      "Cioc.online recomandă prudență: versiunile beta pot conține erori și pot afecta autonomia bateriei."
+    ],
+    "highlights_en": [
+      "Apple released iOS 27.3 Public Beta 3 with focus on Siri AI and device security.",
+      "The update is available for free through the Apple Beta Software Program.",
+      "Cioc.online advises caution as beta software may impact battery life and stability."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-01T18:05:03+00:00",
+    "source_names": [
+      "9to5Mac",
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-01-ios-27-3-public-beta-3_1.jpg",
+      "assets/images/2026-12-01-ios-27-3-public-beta-3_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-01-whatsapp-security-warning-iphone-malware",
     "slug_ro": "whatsapp-avertisment-securitate-iphone",
     "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
