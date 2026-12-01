@@ -200,6 +200,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-01-samsung-galaxy-s25-ban-battery-issues/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:29:16+00:00</news:publication_date>
+      <news:title>Samsung Galaxy S25: US Ban Risk and Battery Woes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-01-samsung-galaxy-s25-ban-battery-issues/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:29:16+00:00</news:publication_date>
+      <news:title>Samsung Galaxy S25: Risc de interzicere și probleme cu bateria</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-01-iphone-18e-dynamic-island-leak/</loc>
     <news:news>
       <news:publication>
