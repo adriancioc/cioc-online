@@ -107,6 +107,42 @@
     ]
   },
   {
+    "slug": "2026-12-01-ios-27-3-group-subscriptions-features",
+    "slug_ro": "ios-27-3-noutati-abonamente-grup",
+    "url": "https://www.macrumors.com/2026/12/01/ios-27-3-subscriptions-for-groups/",
+    "category": "APLICAȚII",
+    "virality_score": 9,
+    "focus_keyword_ro": "iOS 27.3 noutăți",
+    "focus_keyword_en": "iOS 27.3 features",
+    "title_ro": "iOS 27.3: Abonamente de grup și Siri AI pe HomePod mini 2",
+    "title_en": "iOS 27.3: Group Subscriptions and Siri AI for HomePod mini 2",
+    "summary": "Apple releases iOS 27.3 beta 3. Discover new group subscription tools, Siri AI for HomePod mini 2, and Face Unlock support for iPhone Duo.",
+    "summary_ro": "Apple lansează iOS 27.3 beta 3. Află totul despre noile abonamente de grup, Siri AI pe HomePod mini 2 și suportul pentru Face Unlock pe iPhone Duo.",
+    "summary_en": "Apple releases iOS 27.3 beta 3. Discover new group subscription tools, Siri AI for HomePod mini 2, and Face Unlock support for iPhone Duo.",
+    "body_ro": "<h2>iOS 27.3: O actualizare majoră pentru ecosistemul Apple</h2><p>Apple a lansat recent versiunea beta 3 a iOS 27.3, aducând schimbări semnificative care vizează atât productivitatea, cât și capabilitățile hardware ale dispozitivelor sale. Cea mai discutată funcție este introducerea abonamentelor de grup, o schimbare ce promite să simplifice modul în care utilizatorii plătesc pentru servicii digitale.</p><h2>Abonamente de grup: Plătești pentru 100 de persoane</h2><p>Noua funcție, denumită oficial <strong>Group Purchases</strong>, permite unui singur utilizator să achiziționeze un abonament pentru până la 100 de persoane. Această opțiune este ideală pentru familii extinse, grupuri de prieteni sau echipe mici. Cumpărătorul gestionează numărul de locuri, iar dezvoltatorii pot oferi prețuri diferențiate în funcție de mărimea grupului. Este important de menționat că, deși funcția necesită iOS 27.3 pentru administrare, compatibilitatea de bază se extinde până la iOS 15.</p><h2>Siri AI pe HomePod mini 2 și Face Unlock</h2><p>O altă noutate majoră este integrarea <strong>Siri AI</strong> pe HomePod mini 2. Utilizatorii pot acum să poarte conversații naturale cu asistentul virtual, beneficiind de context personalizat. Totuși, posesorii de HomePod generația a doua rămân momentan pe dinafară, ceea ce sugerează că Apple păstrează această funcție pentru hardware-ul mai nou.</p><p>În plus, iOS 27.3 aduce oficial <strong>Face Unlock</strong> pentru iPhone Duo. Apple a clarificat prin documentația de securitate că datele faciale sunt criptate și stocate exclusiv local în Secure Enclave, asigurând un nivel ridicat de confidențialitate. Această funcție a fost una dintre cele mai solicitate de către utilizatori.</p><h2>Disponibilitate și impact</h2><p>Actualizarea este momentan în stadiul beta, iar utilizatorii care nu au cont de dezvoltator ar trebui să aștepte versiunea stabilă. Prețurile pentru abonamentele de grup vor varia în funcție de dezvoltatorul aplicației, dar ne așteptăm ca acestea să fie aliniate la piața europeană, cu conversii directe din USD în EUR și RON. Rămâne de văzut cum vor adopta dezvoltatorii locali această funcție, dar este un pas clar spre o utilizare mai eficientă a bugetelor digitale.</p>",
+    "body_en": "<h2>iOS 27.3: A Major Update for the Apple Ecosystem</h2><p>Apple has officially released the third beta of iOS 27.3, introducing significant changes that impact both productivity and hardware capabilities. The most notable addition is the introduction of group subscriptions, a feature set to reshape how users manage digital services.</p><h2>Group Subscriptions: Managing Access for 100 Users</h2><p>The new feature, officially called <strong>Group Purchases</strong>, allows a single user to buy a subscription covering up to 100 people. This is a massive shift for families, small teams, and social groups. The buyer manages the number of seats, and developers can offer tiered pricing for larger groups. While the management tools require iOS 27.3, the core functionality is backward compatible down to iOS 15.</p><h2>Siri AI on HomePod mini 2 and Face Unlock</h2><p>Another major update is the arrival of <strong>Siri AI</strong> on the HomePod mini 2. Users can now engage in back-and-forth conversations with the assistant, leveraging personal context and world knowledge. Interestingly, second-generation HomePod owners are currently excluded, suggesting that Apple is reserving this for newer hardware.</p><p>Furthermore, iOS 27.3 officially brings <strong>Face Unlock</strong> to the iPhone Duo. Apple has provided extensive documentation confirming that facial data is encrypted and stored strictly within the Secure Enclave, ensuring that no biometric data leaves the device. This feature has been a long-standing request from the user community.</p><h2>Availability and Future Outlook</h2><p>The update is currently in the beta stage. Pricing for group subscriptions will be determined by individual app developers, with global availability expected to follow the standard App Store pricing tiers. This update marks a significant step forward in Apple's strategy to integrate AI more deeply into its ecosystem while providing more flexible payment options for its massive user base.</p>",
+    "highlights_ro": [
+      "Apple introduce abonamente de grup pentru până la 100 de persoane în iOS 27.3.",
+      "Siri AI ajunge pe HomePod mini 2 și Face Unlock este activat pentru iPhone Duo.",
+      "Funcțiile sunt disponibile în beta 3, cu o lansare publică așteptată în curând."
+    ],
+    "highlights_en": [
+      "Apple introduces group subscriptions for up to 100 users in iOS 27.3.",
+      "Siri AI arrives on HomePod mini 2 alongside Face Unlock for iPhone Duo.",
+      "Beta 3 is currently available for developers with a public release coming soon."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-01T15:22:51+00:00",
+    "source_names": [
+      "MacRumors",
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-01-ios-27-3-group-subscriptions-features_1.jpg",
+      "assets/images/2026-12-01-ios-27-3-group-subscriptions-features_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-01-jensen-huang-china-chip-strategy",
     "slug_ro": "jensen-huang-aparare-china-chips",
     "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
