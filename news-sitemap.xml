@@ -574,6 +574,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-11-30-apple-releases-beta-3-ipados-27/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T21:33:47+00:00</news:publication_date>
+      <news:title>Apple releases beta 3 for iPadOS 27.3 and watchOS 27.3</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-11-30-apple-releases-beta-3-ipados-27/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T21:33:47+00:00</news:publication_date>
+      <news:title>Apple lansează beta 3 pentru iPadOS 27.3 și watchOS 27.3</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-11-30-apple-brings-back-red-products/</loc>
     <news:news>
       <news:publication>
@@ -1429,72 +1451,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T18:10:38+00:00</news:publication_date>
       <news:title>iPod Nano rulează acum iOS: Proiectul de modding care uimește</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-29-quieton-4-review-noise-cancelling/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T18:00:00+00:00</news:publication_date>
-      <news:title>QuietOn 4 Review: Expensive Silence or Just Hype?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-29-quieton-4-review-noise-cancelling/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T18:00:00+00:00</news:publication_date>
-      <news:title>QuietOn 4: Merită aceste dopuri de urechi cu ANC prețul cerut?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-29-best-cyber-monday-tv-deals-verge/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T17:46:36+00:00</news:publication_date>
-      <news:title>The best Cyber Monday TV deals featured by The Verge</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-29-best-cyber-monday-tv-deals-verge/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T17:46:36+00:00</news:publication_date>
-      <news:title>Cele mai bune reduceri la televizoare OLED și LED de Cyber Monday</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-29-cadillac-vistiq-review-electric-suv/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T17:35:00+00:00</news:publication_date>
-      <news:title>Cadillac Vistiq Review: Luxury Electric SUV with Caveats</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-29-cadillac-vistiq-review-electric-suv/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T17:35:00+00:00</news:publication_date>
-      <news:title>Cadillac Vistiq: Un SUV electric de lux care surprinde</news:title>
     </news:news>
   </url>
 </urlset>
