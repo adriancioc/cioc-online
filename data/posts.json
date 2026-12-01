@@ -1,5 +1,41 @@
 [
   {
+    "slug": "2026-12-01-whatsapp-security-warning-iphone-malware",
+    "slug_ro": "whatsapp-avertisment-securitate-iphone",
+    "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+    "category": "SECURITATE",
+    "virality_score": 10,
+    "focus_keyword_ro": "securitate WhatsApp iPhone",
+    "focus_keyword_en": "WhatsApp iPhone security vulnerability",
+    "title_ro": "WhatsApp forțează update-ul pe iPhone: risc de malware prin browser",
+    "title_en": "WhatsApp Urges iPhone Users to Update iOS Due to Malware Risk",
+    "summary": "WhatsApp warns iPhone users of a critical iOS vulnerability allowing malware infection via malicious websites. Update your device immediately.",
+    "summary_ro": "WhatsApp avertizează utilizatorii de iPhone: o vulnerabilitate iOS permite infectarea cu malware prin site-uri malițioase. Actualizează acum.",
+    "summary_en": "WhatsApp warns iPhone users of a critical iOS vulnerability allowing malware infection via malicious websites. Update your device immediately.",
+    "body_ro": "<h2>Amenințare critică pentru utilizatorii de iPhone</h2><p>Meta a emis un avertisment urgent pentru toți utilizatorii de WhatsApp care folosesc dispozitive Apple. O vulnerabilitate descoperită recent în versiunile mai vechi de iOS permite atacatorilor să infecteze iPhone-urile cu malware prin simpla accesare a unui site web malițios. Această metodă de atac, cunoscută sub numele de <em>drive-by download</em>, nu necesită interacțiunea utilizatorului cu fișiere descărcate, ceea ce o face extrem de periculoasă.</p><h2>Cum te afectează această vulnerabilitate</h2><p>Odată ce un iPhone rulează o versiune de iOS neactualizată, atacatorii pot exploata lacunele de securitate din browserul Safari sau din motorul de randare web pentru a prelua controlul asupra dispozitivului. Aceasta înseamnă că datele tale personale, fotografiile, mesajele și chiar accesul la aplicații critice precum WhatsApp pot fi compromise. Meta subliniază că, deși WhatsApp în sine nu este vectorul de atac, aplicația devine o țintă principală pentru extragerea de informații odată ce dispozitivul este infectat.</p><h2>Ce trebuie să faci imediat</h2><p>Singura soluție eficientă pentru a te proteja este actualizarea sistemului de operare. Apple a lansat deja patch-uri de securitate care blochează acest tip de exploatare. Nu amâna acest proces: mergi la <strong>Configurări > General > Actualizare software</strong> și instalează cea mai recentă versiune disponibilă pentru dispozitivul tău. Chiar dacă nu folosești WhatsApp, vulnerabilitatea afectează integritatea întregului sistem iOS.</p><h2>De ce este importantă securitatea proactivă</h2><p>Acest incident reamintește tuturor utilizatorilor că securitatea cibernetică nu este opțională. În ecosistemul Apple, unde utilizatorii tind să ignore notificările de update, atacatorii găsesc o poartă deschisă. Pe cioc.online, am analizat lista completă a modelelor de iPhone care primesc în continuare suport oficial și cum să configurezi update-urile automate pentru a nu mai fi nevoit să verifici manual disponibilitatea patch-urilor de securitate. Protejează-ți datele înainte ca cineva să profite de neatenția ta.</p>",
+    "body_en": "<h2>Critical Security Warning for iPhone Users</h2><p>Meta has issued an urgent warning for WhatsApp users on Apple devices. A newly discovered vulnerability in older versions of iOS allows attackers to infect iPhones with malware simply by having the user visit a malicious website. This type of <em>drive-by download</em> attack is particularly dangerous because it does not require the user to download any files or click on suspicious links; merely landing on a compromised page is enough to trigger the exploit.</p><h2>Understanding the Risk</h2><p>When an iPhone runs an outdated version of iOS, attackers can exploit security gaps in the Safari browser or the underlying web rendering engine to gain unauthorized access to the device. This compromises your personal data, photos, messages, and sensitive app information, including WhatsApp. Meta has clarified that while WhatsApp is not the source of the vulnerability, it is a primary target for data exfiltration once the device's security is breached.</p><h2>Immediate Action Required</h2><p>The only effective way to protect your device is to update your operating system immediately. Apple has already released security patches that address this specific exploit. Do not postpone this update: navigate to <strong>Settings > General > Software Update</strong> and install the latest version available for your device. Even if you do not use WhatsApp, this vulnerability compromises the integrity of the entire iOS system, making all your apps potentially unsafe.</p><h2>The Importance of Proactive Security</h2><p>This incident serves as a stark reminder that cybersecurity is not optional. In the Apple ecosystem, where users often ignore update notifications, attackers find an open door. At cioc.online, we have compiled a comprehensive list of iPhone models that still receive official support and a guide on how to configure automatic updates so you never have to manually check for security patches again. Secure your data before someone takes advantage of your negligence.</p>",
+    "highlights_ro": [
+      "O vulnerabilitate critică în versiunile vechi de iOS permite infectarea iPhone-ului prin simpla vizitare a unui site web malițios.",
+      "Meta recomandă actualizarea imediată a sistemului de operare la ultima versiune disponibilă pentru a bloca atacurile.",
+      "Cioc.online recomandă verificarea setărilor de securitate și activarea update-urilor automate pentru a evita compromiterea datelor."
+    ],
+    "highlights_en": [
+      "A critical vulnerability in older iOS versions allows malware infection simply by visiting a malicious website.",
+      "Meta strongly advises all iPhone users to update their iOS to the latest version to patch the security hole.",
+      "Cioc.online advises users to enable automatic updates to ensure continuous protection against such exploits."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-01T16:50:26+00:00",
+    "source_names": [
+      "The Hacker News"
+    ],
+    "images": [
+      "assets/images/2026-12-01-whatsapp-security-warning-iphone-malware_1.jpg",
+      "assets/images/2026-12-01-whatsapp-security-warning-iphone-malware_2.jpg",
+      "assets/images/2026-12-01-whatsapp-security-warning-iphone-malware_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-01-macbook-pro-14-m6-vs-macbook",
     "slug_ro": "macbook-pro-14-m6-vs-macbook",
     "url": "https://cioc.online/evergreen/vs-macbook-pro-m6-vs-air-m5",
