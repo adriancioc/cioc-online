@@ -336,6 +336,42 @@
     ]
   },
   {
+    "slug": "2026-11-30-nvidia-congress-china-scandal",
+    "slug_ro": "nvidia-scandal-china-congres",
+    "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "Nvidia scandal China",
+    "focus_keyword_en": "Nvidia congressional hearing",
+    "title_ro": "Nvidia sub lupă: Jensen Huang în fața Congresului SUA",
+    "title_en": "Nvidia CEO Jensen Huang Faces Congressional Grilling",
+    "summary": "Nvidia CEO Jensen Huang faces US Congress over China chip diversion allegations and political influence. Read the full analysis.",
+    "summary_ro": "Jensen Huang, CEO Nvidia, este audiat în Congresul SUA pentru legături cu China și intervenții politice. Află detaliile scandalului.",
+    "summary_en": "Nvidia CEO Jensen Huang faces US Congress over China chip diversion allegations and political influence. Read the full analysis.",
+    "body_ro": "<h2>Jensen Huang în fața Congresului</h2><p>Într-un moment critic pentru industria tehnologică globală, Jensen Huang, CEO-ul Nvidia, se pregătește să răspundă întrebărilor dure ale Congresului american. Compania se află în centrul unui scandal de proporții, fiind acuzată că a prioritizat profiturile în detrimentul securității naționale a Statelor Unite.</p><p>Principala acuzație vizează utilizarea cipurilor Nvidia Blackwell în centre de date din China, în ciuda restricțiilor stricte de export. Mai mult, legăturile personale ale lui Huang și implicarea administrației Trump în reinstalarea sa la conducerea companiei au alimentat suspiciuni de corupție la cel mai înalt nivel.</p><h2>Acuzații de spionaj și corupție</h2><p>Documentele și rapoartele recente indică faptul că tehnologia avansată de AI a fost redirecționată către entități chineze. Congresmenii americani, atât din tabăra democrată, cât și din cea republicană, cer transparență totală. Se solicită publicarea transcrierilor apelurilor dintre Donald Trump și consiliul de administrație Nvidia, care ar fi facilitat revenirea lui Huang la cârma companiei.</p><p>Hakeem Jeffries, viitorul președinte al Camerei Reprezentanților, a criticat dur modul în care Howard Lutnick și Departamentul Comerțului au gestionat exporturile, sugerând că interesele financiare personale au prevalat asupra siguranței tehnologice.</p><h2>Măsuri de urgență și monitorizare</h2><p>Pentru a calma spiritele și a evita sancțiuni drastice, Nvidia a anunțat angajarea unui ofițer de conformitate cu autoritate deplină și implementarea unei noi tehnologii de monitorizare numită Fleet Intelligence. Aceasta ar trebui să permită autorităților americane să verifice în timp real locația și identitatea hardware-ului livrat la nivel global.</p><p>Rămâne de văzut dacă aceste măsuri vor fi suficiente pentru a potoli furia legislativă. Cert este că Nvidia se află într-un punct de cotitură, unde viitorul său depinde nu doar de inovația în AI, ci și de capacitatea de a naviga într-un peisaj geopolitic extrem de tensionat între Washington și Beijing.</p>",
+    "body_en": "<h2>Nvidia's Congressional Reckoning</h2><p>Nvidia CEO Jensen Huang is set to face a series of grueling congressional hearings, as the company grapples with allegations that it prioritized profits over US national security. The controversy centers on the illegal diversion of advanced Blackwell AI chips to Chinese data centers, a violation of export controls that has sparked outrage in Washington.</p><p>The situation is further complicated by the political involvement of the Trump administration. Lawmakers are demanding full transparency regarding calls made to Nvidia's board to expedite Huang's reinstatement as CEO, with many suspecting that personal financial gain influenced these high-level decisions.</p><h2>The China Connection</h2><p>The core of the investigation involves the discovery of Nvidia's most powerful hardware in Chinese facilities linked to former Megaspeed founder Alice Huang. Legislators are questioning how these chips bypassed export restrictions and whether Nvidia's internal compliance protocols were intentionally weakened to facilitate these sales.</p><p>Hakeem Jeffries, incoming House Speaker, has been particularly vocal, accusing officials within the Commerce Department of corruptly advancing Nvidia's bottom line. The bipartisan push for new, ironclad export control legislation suggests that Nvidia's days of operating with minimal oversight are coming to an end.</p><h2>Compliance and Future Oversight</h2><p>In a damage-control effort, Nvidia has confirmed plans to appoint a high-level compliance officer and implement a new tracking system known as 'Fleet Intelligence.' This technology is designed to allow the US Bureau of Industry and Security to audit the location and identity of hardware globally.</p><p>While these moves are intended to appease critics, experts remain skeptical. The congressional inquiries represent a significant threat to Nvidia's business model, as the company must now prove it can operate within the strict boundaries of national security policy without compromising its global market position.</p>",
+    "highlights_ro": [
+      "Jensen Huang este audiat de Congresul SUA privind scurgerile de cipuri Blackwell către China.",
+      "Există suspiciuni de corupție și presiuni politice din partea administrației Trump pentru reinstalarea CEO-ului.",
+      "Nvidia promite măsuri stricte de monitorizare hardware pentru a evita sancțiunile comerciale viitoare."
+    ],
+    "highlights_en": [
+      "Jensen Huang faces multiple House and Senate committees regarding illegal chip exports to China.",
+      "Lawmakers are investigating potential corruption and Trump administration pressure on Nvidia's board.",
+      "Nvidia is deploying 'Fleet Intelligence' tracking to appease regulators and secure compliance."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-11-30T18:28:09+00:00",
+    "source_names": [
+      "Ars Technica"
+    ],
+    "images": [
+      "assets/images/2026-11-30-nvidia-congress-china-scandal_1.jpg",
+      "assets/images/2026-11-30-nvidia-congress-china-scandal_2.jpg",
+      "assets/images/2026-11-30-nvidia-congress-china-scandal_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-11-30-anthropic-delays-ai-model-training",
     "slug_ro": "anthropic-amana-antrenarea-modelelor-ai",
     "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
