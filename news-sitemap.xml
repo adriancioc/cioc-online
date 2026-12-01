@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-01-macbook-pro-14-m6-vs-macbook/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:30:03.150504+00:00</news:publication_date>
+      <news:title>MacBook Pro 14 M6 vs MacBook Air M5: The Real Price Difference</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-01-macbook-pro-14-m6-vs-macbook/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:30:03.150504+00:00</news:publication_date>
+      <news:title>MacBook Pro 14 M6 vs MacBook Air M5: Diferența reală de preț în România</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-01-chatgpt-plus-vs-gemini-advanced-comparison/</loc>
     <news:news>
       <news:publication>
@@ -1495,50 +1517,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T14:38:20+00:00</news:publication_date>
       <news:title>AirPods Max 2 la preț minim de Cyber Monday: Detalii și preț RO</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-29-portable-coffee-grinder-cyber-monday-review/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T14:15:00+00:00</news:publication_date>
-      <news:title>Is the OutIn Fino Portable Grinder Worth the Cyber Monday Hype?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-29-portable-coffee-grinder-cyber-monday-review/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T14:15:00+00:00</news:publication_date>
-      <news:title>Merită să cumperi o râșniță portabilă de cafea de Black Friday?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-29-gta-vi-snapmatic-social-media-satire/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T14:00:00+00:00</news:publication_date>
-      <news:title>GTA VI: Why Snapmatic Is More Than Just a Fake Instagram</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-29-gta-vi-snapmatic-social-media-satire/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29T14:00:00+00:00</news:publication_date>
-      <news:title>GTA VI: De ce Snapmatic este mai mult decât un simplu Instagram</news:title>
     </news:news>
   </url>
 </urlset>
