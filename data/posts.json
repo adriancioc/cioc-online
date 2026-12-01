@@ -1,5 +1,41 @@
 [
   {
+    "slug": "2026-12-01-top-3-tech-stories-of-the",
+    "slug_ro": "top-3-stiri-tech-saptamanii-starlink",
+    "url": "https://cioc.online/evergreen/weekly-recap-2026-w49",
+    "category": "TECH",
+    "virality_score": 9,
+    "focus_keyword_ro": "stiri tech saptamanii",
+    "focus_keyword_en": "top tech stories of the week",
+    "title_ro": "Top 3 știri tech ale săptămânii: Starlink, M6 și iPad mini",
+    "title_en": "Top 3 Tech Stories of the Week: Starlink, M6 and iPad mini",
+    "summary": "Discover the 3 most important tech news items of the week: Starlink military use, the new M6 MacBook Pro, and the massive iPad mini update.",
+    "summary_ro": "Descoperă cele mai importante 3 noutăți tech din această săptămână: implicarea Starlink, noul MacBook Pro M6 și noul iPad mini.",
+    "summary_en": "Discover the 3 most important tech news items of the week: Starlink military use, the new M6 MacBook Pro, and the massive iPad mini update.",
+    "body_ro": "<h2>O săptămână plină de inovații și controverse în tehnologie</h2><p>Industria tehnologică nu ia nicio pauză, iar ultimele șapte zile au adus în prim-plan evenimente majore care influențează atât piața globală, cât și utilizatorii din România și Uniunea Europeană. De la utilizarea tehnologiei Starlink în contexte militare sensibile până la cele mai așteptate lansări hardware marca Apple, săptămâna aceasta redefinește standardele industriei.</p><br><h2>1. Controversele Starlink în operațiuni militare</h2><p>Rapoarte recente au scos la iveală detalii alarmante privind utilizarea rețelei de sateliți Starlink în operațiuni militare legate de Statele Unite și Iran. Această situație ridică semne de întrebare majore cu privire la dualitatea tehnologiilor civile și militare, dar și la controlul pe care furnizorii privați îl dețin asupra infrastructurii critice de comunicații la nivel global. Pentru utilizatorii din România și UE, acest subiect subliniază importanța securității cibernetice și a independenței digitale.</p><br><h2>2. Apple lansează noul MacBook Pro cu cip M6</h2><p>Gigantul din Cupertino a surprins din nou piața lansând noul MacBook Pro de 14 inch echipat cu puternicul cip M6. Promițând performanțe nemaivăzute în eficiență energetică și capacități avansate de inteligență artificială direct pe dispozitiv, noul laptop devine rapid instrumentul ideal pentru profesioniști. În România, prețurile orientative pornesc de la aproximativ 1.999 EUR, adică în jur de 10.000 RON, în funcție de configurația aleasă și de taxele locale.</p><br><h2>3. Cel mai mare update din istorie pentru iPad mini</h2><p>Pe lângă laptopuri, Apple a oferit tabletei sale compacte, iPad mini, cel mai substanțial update de la lansare încoace. Cu un ecran îmbunătățit, procesor mai rapid și compatibilitate extinsă cu accesorii de productivitate, iPad mini redevine preferatul celor care își doresc portabilitate extremă fără a face compromisuri de putere. Prețul de pornire în Europa este de aproximativ 599 EUR, echivalentul a circa 3.000 RON.</p><br><h2>Concluzia cioc.online</h2><p>Această săptămână demonstrează clar că tehnologia continuă să modeleze geopolitica, dar și viețile noastre cotidiene prin gadgeturi din ce în ce mai puternice. Rămâi pe cioc.online pentru a afla primul toate noutățile din tech, inteligență artificială și securitate digitală.</p>",
+    "body_en": "<h2>A week full of tech innovations and controversies</h2><p>The tech industry never sleeps, and the past seven days have brought major events to the forefront, impacting both the global market and users worldwide. From the use of Starlink technology in sensitive military contexts to Apple's most anticipated hardware releases, this week redefines industry standards.</p><br><h2>1. Starlink military operations controversy</h2><p>Recent reports have revealed alarming details regarding the use of the Starlink satellite network in military operations linked to the US and Iran. This situation raises major questions about the duality of civilian and military technologies and the control private providers hold over critical global communications infrastructure.</p><br><h2>2. Apple introduces the new MacBook Pro with M6 chip</h2><p>The Cupertino giant surprised the market again by launching the new 14-inch MacBook Pro powered by the formidable M6 chip. Promising unprecedented energy efficiency and on-device AI capabilities, the new laptop becomes the ultimate tool for professionals. Pricing starts at approximately $1,999 / €1,999.</p><br><h2>3. The biggest update ever for iPad mini</h2><p>Alongside laptops, Apple gave its compact tablet, the iPad mini, its most substantial update ever. Featuring an upgraded display, faster processor, and extended productivity accessory support, the iPad mini reclaims its spot as the go-to device for extreme portability.</p><br><h2>The cioc.online Verdict</h2><p>This week clearly shows that technology continues to shape geopolitics and our daily lives through increasingly powerful gadgets. Stay tuned to cioc.online for all the latest tech, AI, and cybersecurity news.</p>",
+    "highlights_ro": [
+      "Săptămâna aceasta a adus controverse majore privind Starlink în operațiuni militare și lansări hardware masive de la Apple.",
+      "Prețurile pentru noul MacBook Pro M6 pornesc de la aprox. 1.999 EUR (10.000 RON), în timp ce noul iPad mini vine cu un preț de la 599 EUR (3.000 RON).",
+      "cioc.online consideră că Apple domină din nou scena gadgeturilor, în timp ce securitatea satelitară rămâne o problemă critică globală."
+    ],
+    "highlights_en": [
+      "This week brought major controversies regarding Starlink in military ops alongside massive hardware launches from Apple.",
+      "Pricing for the new M6 MacBook Pro starts around $1,999 / €1,999, while the new iPad mini starts at $499 / €599.",
+      "cioc.online believes Apple is dominating hardware once again, while satellite security remains a critical global issue."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-01T13:10:29.024845+00:00",
+    "source_names": [
+      "cioc.online Editorial"
+    ],
+    "images": [
+      "assets/images/2026-12-01-top-3-tech-stories-of-the_1.jpg",
+      "assets/images/2026-12-01-top-3-tech-stories-of-the_2.jpg",
+      "assets/images/2026-12-01-top-3-tech-stories-of-the_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-01-ipad-mini-oled-vs-ipad-air",
     "slug_ro": "ipad-mini-oled-vs-ipad-air",
     "url": "https://cioc.online/evergreen/vs-ipad-mini-vs-ipad-air",
