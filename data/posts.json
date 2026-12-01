@@ -1,5 +1,40 @@
 [
   {
+    "slug": "2026-11-30-macos-golden-gate-27-3-beta",
+    "slug_ro": "macos-golden-gate-27-3-beta",
+    "url": "https://www.macrumors.com/2026/11/30/apple-releases-macos-27-3-beta-3/",
+    "category": "APLICAȚII",
+    "virality_score": 7,
+    "focus_keyword_ro": "macOS Golden Gate 27.3",
+    "focus_keyword_en": "macOS Golden Gate 27.3",
+    "title_ro": "Apple lansează macOS Golden Gate 27.3 Beta 3: Ce este nou",
+    "title_en": "Apple Releases macOS Golden Gate 27.3 Beta 3",
+    "summary": "Apple has seeded macOS Golden Gate 27.3 Beta 3. Discover new Siri AI capabilities, Safari vertical tabs, and enhanced security features.",
+    "summary_ro": "Apple a lansat macOS Golden Gate 27.3 Beta 3. Află noutățile despre Siri AI, tab-urile verticale în Safari și noile măsuri de securitate.",
+    "summary_en": "Apple has seeded macOS Golden Gate 27.3 Beta 3. Discover new Siri AI capabilities, Safari vertical tabs, and enhanced security features.",
+    "body_ro": "<h2>Noutăți în macOS Golden Gate 27.3 Beta 3</h2><p>Apple continuă rafinarea sistemului său de operare pentru desktop prin lansarea macOS Golden Gate 27.3 Beta 3. Această actualizare vine la două săptămâni după versiunea anterioară și pune accent pe productivitate și controlul utilizatorului asupra datelor.</p><h2>Siri AI și Safari primesc funcții noi</h2><p>Printre cele mai notabile schimbări se numără o versiune mai capabilă a asistentului Siri AI, care acum poate executa mai multe acțiuni direct în aplicațiile native Apple. De asemenea, Safari primește tab-uri verticale și un mod Dark Mode adaptiv, oferind o experiență de navigare mai fluidă și mai modernă.</p><p>Pentru utilizatorii de MacBook Pro cu ecrane PROLED, Apple a introdus suport nativ pentru Live Activities, o funcție care anterior era limitată la dispozitivele mobile. Această integrare permite monitorizarea informațiilor în timp real direct din bara de meniu sau de pe desktop.</p><h2>Securitate și controlul datelor</h2><p>Securitatea rămâne o prioritate în această versiune. macOS 27.3 aduce o remediere critică pentru instrumentele de linie de comandă, prevenind acceptarea certificatelor web compromise. Mai mult, Apple a introdus alerte îmbunătățite pentru aplicațiile care solicită acces complet la sistem, oferind utilizatorilor posibilitatea de a limita accesul la foldere specifice.</p><p>Aceste măsuri sunt esențiale, mai ales în contextul utilizării agenților AI care necesită permisiuni extinse pentru a funcționa corect. Utilizatorii pot acum gestiona mult mai strict ce date sunt partajate cu terții.</p><h2>Cum poți instala actualizarea</h2><p>În acest moment, macOS Golden Gate 27.3 Beta 3 este disponibil exclusiv pentru dezvoltatorii înregistrați. Pentru a descărca actualizarea, accesează <strong>System Settings</strong>, navighează la <strong>General</strong> și selectează <strong>Software Update</strong>. Asigură-te că ai bifat opțiunea pentru a primi versiunile beta.</p><p>Deși funcțiile par atractive, recomandăm prudență în instalarea versiunilor beta pe computerele folosite pentru muncă zilnică, deoarece pot apărea instabilități neprevăzute.</p>",
+    "body_en": "<h2>What is new in macOS Golden Gate 27.3 Beta 3</h2><p>Apple has officially released the third beta of macOS Golden Gate 27.3, continuing its iterative update cycle. This release focuses on refining the user experience and tightening security protocols across the macOS ecosystem.</p><h2>Enhanced Siri AI and Safari Features</h2><p>The update introduces a more capable version of Siri AI, allowing for deeper integration and more complex actions within Apple's native applications. Safari users will also benefit from new productivity tools, including vertical tabs and an adaptive dark mode that adjusts based on environmental lighting.</p><p>Furthermore, native Live Activities are now supported on the new PROLED MacBook Pro models, as well as on Macs without a Dynamic Island. This brings a consistent experience across Apple's hardware lineup, making real-time data tracking more accessible.</p><h2>Security and Privacy Improvements</h2><p>Security is a major highlight of this build. Apple has implemented a fix to prevent command-line tools from accepting compromised web certificates, a crucial step in protecting developers and power users. Additionally, the OS now provides more granular control over app permissions.</p><p>Users will receive clearer warnings when an application requests full system access, especially for apps utilizing AI agents. This shift empowers users to restrict access to specific folders and data, ensuring better privacy in an era of increasingly autonomous software.</p><h2>How to Get the Update</h2><p>The macOS Golden Gate 27.3 Beta 3 is currently available for registered developers. Users can download the update by navigating to <strong>System Settings</strong> > <strong>General</strong> > <strong>Software Update</strong>. Developers should ensure they are opted into the beta program within the settings menu.</p><p>As with all beta software, it is recommended to back up your data before installation. While these features offer significant improvements, beta builds may contain bugs that could affect daily workflow stability.</p>",
+    "highlights_ro": [
+      "Apple a lansat a treia versiune beta pentru macOS Golden Gate 27.3.",
+      "Update-ul aduce îmbunătățiri pentru Siri AI, Safari și securitate.",
+      "Disponibil acum pentru dezvoltatori prin System Settings."
+    ],
+    "highlights_en": [
+      "Apple released the third beta of macOS Golden Gate 27.3.",
+      "Key updates include Siri AI improvements and Safari UI changes.",
+      "Available now for registered developers via System Settings."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-11-30T21:51:12+00:00",
+    "source_names": [
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-11-30-macos-golden-gate-27-3-beta_1.jpg",
+      "assets/images/2026-11-30-macos-golden-gate-27-3-beta_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-11-30-ios-27-3-beta-3-features",
     "slug_ro": "ios-27-3-beta-3-noutati",
     "url": "https://www.macrumors.com/2026/11/30/apple-releases-ios-27-3-beta-3/",

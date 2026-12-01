@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Apple Releases macOS Golden Gate 27.3 Beta 3</title>
+    <link>https://cioc.online/en/posts/2026-11-30-macos-golden-gate-27-3-beta/</link>
+    <guid>https://cioc.online/en/posts/2026-11-30-macos-golden-gate-27-3-beta/</guid>
+    <description>Apple has seeded macOS Golden Gate 27.3 Beta 3. Discover new Siri AI capabilities, Safari vertical tabs, and enhanced security features.</description>
+    <media:content url="https://cioc.online/assets/images/2026-11-30-macos-golden-gate-27-3-beta_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple Releases iOS 27.3 Beta 3: Siri AI and Safari Updates</title>
     <link>https://cioc.online/en/posts/2026-11-30-ios-27-3-beta-3-features/</link>
     <guid>https://cioc.online/en/posts/2026-11-30-ios-27-3-beta-3-features/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-11-29-qobuz-cyber-monday-deals-review/</guid>
     <description>Qobuz offers Cyber Monday discounts on streaming gift cards and hi-res downloads. A deep dive into the audiophile streaming service.</description>
     <media:content url="https://cioc.online/assets/images/2026-11-29-qobuz-cyber-monday-deals-review_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>SpaceX Denies Starlink Was Used by Iranian Military</title>
-    <link>https://cioc.online/en/posts/2026-11-29-spacex-denies-starlink-iran-military-use/</link>
-    <guid>https://cioc.online/en/posts/2026-11-29-spacex-denies-starlink-iran-military-use/</guid>
-    <description>SpaceX refutes claims that Starlink was used by the Iranian military in operations against the U.S. Get the full story on the security controversy.</description>
-    <media:content url="https://cioc.online/assets/images/2026-11-29-spacex-denies-starlink-iran-military-use_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
