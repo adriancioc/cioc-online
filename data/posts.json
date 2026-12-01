@@ -1,5 +1,40 @@
 [
   {
+    "slug": "2026-12-01-hidden-android-battery-settings",
+    "slug_ro": "setari-android-economisire-baterie",
+    "url": "https://cioc.online/evergreen/tip-android-battery-hidden",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "setări Android economisire baterie",
+    "focus_keyword_en": "hidden android battery settings",
+    "title_ro": "3 Setări Android ascunse care îți salvează bateria azi",
+    "title_en": "3 Hidden Android Settings to Save Battery Life Today",
+    "summary": "Learn how to optimize your Android battery consumption without missing important notifications. A practical guide for any smartphone.",
+    "summary_ro": "Învață cum să optimizezi consumul bateriei pe Android fără să pierzi notificările importante. Ghid practic pentru orice telefon.",
+    "summary_en": "Learn how to optimize your Android battery consumption without missing important notifications. A practical guide for any smartphone.",
+    "body_ro": "<h2>De ce bateria telefonului tău Android se descarcă prea repede?</h2><p>Mulți utilizatori de Android se plâng că bateria telefonului lor nu reușește să treacă de pragul unei zile întregi de utilizare. De cele mai multe ori, problema nu este hardware-ul, ci modul în care sistemul de operare gestionează aplicațiile în fundal. Nu este nevoie să instalezi aplicații de tip 'task killer' care fac mai mult rău decât bine. Iată cum poți optimiza consumul direct din setările sistemului.</p><h2>1. Restricționarea activității în fundal pentru aplicațiile inutile</h2><p>Multe aplicații pe care le folosim rar continuă să ruleze procese în fundal, consumând energie și date. Mergi la <strong>Setări > Aplicații > Vezi toate aplicațiile</strong>. Alege o aplicație pe care nu o folosești zilnic, apasă pe <strong>Baterie</strong> și selectează <strong>Restricționat</strong>. Această setare previne aplicația să consume energie când nu este deschisă, fără a afecta notificările esențiale dacă aplicația este bine optimizată.</p><h2>2. Dezactivarea scanării Wi-Fi și Bluetooth</h2><p>Telefonul tău scanează constant rețele Wi-Fi și dispozitive Bluetooth din jur, chiar și atunci când Wi-Fi-ul sau Bluetooth-ul sunt oprite. Aceasta este o funcție de locație ascunsă. Mergi la <strong>Setări > Locație > Servicii de localizare > Căutare Wi-Fi și Căutare Bluetooth</strong>. Dezactivează ambele opțiuni. Vei observa o îmbunătățire imediată a autonomiei, mai ales în locurile cu multe rețele Wi-Fi publice.</p><h2>3. Optimizarea ratei de refresh a ecranului</h2><p>Ecranele moderne cu rată de refresh de 120Hz sunt superbe, dar consumă multă energie. Dacă nu ești un gamer înrăit, poți seta ecranul pe 60Hz sau poți activa modul 'Adaptive' dacă telefonul tău permite. Mergi la <strong>Setări > Afișaj > Fluiditatea mișcării</strong> și alege <strong>Standard (60Hz)</strong>. Această schimbare simplă poate adăuga ore bune de utilizare în zilele lungi.</p><h2>Verdictul Cioc Online</h2><p>Aceste setări nu sunt magice, dar sunt fundamentale. Prin aplicarea lor, poți economisi între 50 și 100 RON pe an, evitând degradarea prematură a bateriei care te-ar obliga să schimbi telefonul sau bateria (costând în medie 200-400 RON). Testează aceste setări timp de 48 de ore și vei vedea diferența.</p>",
+    "body_en": "<h2>Why is your Android battery draining so fast?</h2><p>Many Android users struggle to get through a full day of use. Most of the time, the issue isn't the hardware, but how the operating system manages background processes. You don't need 'task killer' apps that often do more harm than good. Here is how you can optimize battery usage directly from the system settings.</p><h2>1. Restricting background activity for unused apps</h2><p>Many apps we rarely use keep running processes in the background, consuming power and data. Go to <strong>Settings > Apps > See all apps</strong>. Choose an app you don't use daily, tap on <strong>Battery</strong>, and select <strong>Restricted</strong>. This setting prevents the app from consuming energy when it's not open, without affecting essential notifications if the app is well-optimized.</p><h2>2. Disabling Wi-Fi and Bluetooth scanning</h2><p>Your phone is constantly scanning for Wi-Fi networks and Bluetooth devices, even when Wi-Fi or Bluetooth are toggled off. This is a hidden location feature. Go to <strong>Settings > Location > Location Services > Wi-Fi scanning and Bluetooth scanning</strong>. Toggle both off. You will notice an immediate improvement in battery life, especially in areas with many public Wi-Fi networks.</p><h2>3. Optimizing screen refresh rate</h2><p>Modern 120Hz screens are beautiful, but they consume significant power. If you aren't a heavy gamer, you can set your screen to 60Hz or use the 'Adaptive' mode if your phone supports it. Go to <strong>Settings > Display > Motion smoothness</strong> and select <strong>Standard (60Hz)</strong>. This simple change can add hours of usage during long days.</p><h2>The Cioc Online Verdict</h2><p>These settings are not magic, but they are fundamental. By applying them, you can avoid premature battery degradation that would force you to replace your phone or battery (costing on average $50-$100). Test these settings for 48 hours and you will see the difference in your daily usage.</p>",
+    "highlights_ro": [
+      "Am identificat 3 setări critice în Android care consumă bateria inutil în fundal.",
+      "Nu necesită aplicații terțe și funcționează pe orice versiune Android 13/14/15.",
+      "Verdict: Aceste mici ajustări pot prelungi autonomia cu până la 15-20% zilnic."
+    ],
+    "highlights_en": [
+      "We identified 3 critical Android settings that drain battery in the background.",
+      "No third-party apps required; works on any Android 13/14/15 device.",
+      "Verdict: These small tweaks can extend your daily battery life by 15-20%."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-01T13:31:37.942473+00:00",
+    "source_names": [
+      "cioc.online Editorial"
+    ],
+    "images": [
+      "assets/images/2026-12-01-hidden-android-battery-settings_1.jpg",
+      "assets/images/2026-12-01-hidden-android-battery-settings_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-01-top-3-tech-stories-of-the",
     "slug_ro": "top-3-stiri-tech-saptamanii-starlink",
     "url": "https://cioc.online/evergreen/weekly-recap-2026-w49",
