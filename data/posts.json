@@ -461,6 +461,41 @@
     ]
   },
   {
+    "slug": "2026-12-01-windows-11-ram-optimization",
+    "slug_ro": "windows-11-consum-ram-redus",
+    "url": "https://zonait.ro/microsoft-windows-11-ram/",
+    "category": "TECH",
+    "virality_score": 8,
+    "focus_keyword_ro": "optimizare Windows 11 RAM",
+    "focus_keyword_en": "Windows 11 RAM optimization",
+    "title_ro": "Windows 11 devine mai rapid: Microsoft reduce consumul de RAM",
+    "title_en": "Windows 11 Performance Boost: Microsoft Slashes RAM Usage",
+    "summary": "Microsoft is optimizing Windows 11 by removing background bloatware. Get up to 800MB of RAM back for gaming and heavy multitasking.",
+    "summary_ro": "Microsoft optimizeaza Windows 11 eliminand aplicatii inutile din fundal. Afla cum castigi pana la 800 MB RAM pentru jocuri si aplicatii.",
+    "summary_en": "Microsoft is optimizing Windows 11 by removing background bloatware. Get up to 800MB of RAM back for gaming and heavy multitasking.",
+    "body_ro": "<h2>Windows 11 scapa de balastul care iti consuma memoria RAM</h2><p>Daca ai simtit vreodata ca PC-ul tau cu Windows 11 se misca greoi fara un motiv aparent, Microsoft are in sfarsit o solutie concreta. Dupa luni de zile in care compania s-a concentrat pe algoritmi de compresie, acum trecem la o abordare mult mai pragmatica: eliminarea aplicatiilor preinstalate care ruleaza inutil in fundal.</p><h2>Ce aplicatii au fost vizate de Microsoft?</h2><p>Problema majora a Windows 11 a fost intotdeauna numarul mare de servicii care pornesc odata cu sistemul de operare. Microsoft a recunoscut in sfarsit ca pachete precum Microsoft 365, Purview, OneDrive si Defender ocupau resurse pretioase chiar si atunci cand nu erau folosite. Prin eliminarea acestor procese redundante, compania a reusit sa elibereze aproximativ 800 MB de memorie RAM.</p><h2>Impactul real asupra performantei</h2><p>Pentru utilizatorii care detin sisteme cu 8 GB sau 16 GB de RAM, aceasta schimbare este vizibila. Microsoft raporteaza o imbunatatire de pana la 10% a performantei pentru suita Office, dar beneficiile se extind mult dincolo de productivitate. Jucatorii vor observa probabil o stabilitate mai mare a framerate-ului in titlurile AAA, deoarece memoria RAM eliberata este acum disponibila pentru procesele care conteaza cu adevarat.</p><h2>De ce conteaza aceasta schimbare pentru Romania?</h2><p>Intr-o piata unde pretul memoriei RAM a crescut constant, optimizarea software devine cea mai ieftina metoda de upgrade. In loc sa fii nevoit sa cumperi module noi pentru a rula aplicatii moderne, Microsoft iti ofera acum o gura de aer proaspat pentru hardware-ul existent. Aceasta actualizare este deja in curs de implementare si va ajunge treptat pe toate dispozitivele cu Windows 11, indiferent de configuratia hardware.</p>",
+    "body_en": "<h2>Windows 11 is finally shedding its memory-hogging habits</h2><p>If your Windows 11 PC has felt sluggish lately, Microsoft is finally addressing the root cause. After focusing on complex compression algorithms, the company has shifted to a more direct approach: removing pre-installed applications that run in the background without any user interaction.</p><h2>Which apps are being trimmed down?</h2><p>The main culprits identified by Microsoft include the Microsoft 365 suite, Purview, OneDrive, and Defender. These services were constantly running in the background, consuming RAM even when users were not interacting with them. By cutting these processes, Microsoft has successfully reclaimed over 800 MB of system memory.</p><h2>Real-world performance gains</h2><p>For users with 8 GB or 16 GB of RAM, this is a significant improvement. Microsoft claims a 10% performance boost for Office applications compared to early 2026. However, the benefits extend to gaming as well. With more RAM available, gamers should experience fewer frame drops and better stability in demanding AAA titles.</p><h2>Why this matters for global users</h2><p>With rising memory costs, software optimization is the most cost-effective way to extend the lifespan of existing hardware. Instead of forcing users to upgrade their RAM modules, Microsoft is finally prioritizing efficiency. This update is rolling out globally to all Windows 11 users, ensuring that even entry-level configurations feel snappier and more responsive than before.</p>",
+    "highlights_ro": [
+      "Microsoft elimina procesele inutile din fundal (Office, Defender, OneDrive) pentru a elibera RAM.",
+      "Performanta creste cu 10% pe sistemele cu 8GB RAM, fara costuri suplimentare pentru utilizatori.",
+      "O schimbare binevenita care reduce sacadarile in jocuri si aplicatii solicitante."
+    ],
+    "highlights_en": [
+      "Microsoft removes unnecessary background services to free up system memory.",
+      "Performance improves by up to 10% on 8GB RAM systems.",
+      "A major win for gamers and users with limited hardware resources."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-01T08:00:00+00:00",
+    "source_names": [
+      "Zona IT"
+    ],
+    "images": [
+      "assets/images/2026-12-01-windows-11-ram-optimization_1.jpg",
+      "assets/images/2026-12-01-windows-11-ram-optimization_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-01-samsung-flaktgroup-microsoft-award",
     "slug_ro": "samsung-flaktgroup-premiu-microsoft",
     "url": "https://news.samsung.com/global/flaktgroup-wins-trailblazer-award-at-2026-microsoft-supplier-prestige-awards",
