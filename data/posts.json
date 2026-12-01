@@ -1,5 +1,43 @@
 [
   {
+    "slug": "2026-11-30-ios-27-3-beta-3-features",
+    "slug_ro": "ios-27-3-beta-3-noutati",
+    "url": "https://www.macrumors.com/2026/11/30/apple-releases-ios-27-3-beta-3/",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "iOS 27.3 beta 3",
+    "focus_keyword_en": "iOS 27.3 beta 3 features",
+    "title_ro": "Apple lansează iOS 27.3 Beta 3: Siri AI și funcții noi",
+    "title_en": "Apple Releases iOS 27.3 Beta 3: Siri AI and Safari Updates",
+    "summary": "Apple has seeded the third beta of iOS 27.3. Discover the new Siri AI features for HomePod mini 2, Safari vertical tabs, and watchOS updates.",
+    "summary_ro": "Află ce aduce nou iOS 27.3 Beta 3, de la integrarea Siri AI pe HomePod mini 2 până la noile opțiuni Safari și funcții pentru Apple Watch.",
+    "summary_en": "Apple has seeded the third beta of iOS 27.3. Discover the new Siri AI features for HomePod mini 2, Safari vertical tabs, and watchOS updates.",
+    "body_ro": "<h2>iOS 27.3 Beta 3 aduce schimbări majore</h2><p>Apple a lansat a treia iterație beta pentru iOS 27.3 și iPadOS 27.3, marcând un pas important înainte pentru ecosistemul software al companiei. Acest update vine la două săptămâni după versiunea anterioară și aduce îmbunătățiri semnificative pentru Siri AI și experiența de navigare în Safari.</p><p>Una dintre cele mai așteptate funcții este integrarea Siri AI pe HomePod mini 2. Deși dispozitivul are limitări hardware, acesta va procesa cererile complexe prin intermediul unui iPhone sau iPad compatibil, oferind răspunsuri mai naturale și un control mai inteligent al casei.</p><h2>Safari și productivitate</h2><p>Utilizatorii de iPhone și iPad vor beneficia de un nou layout pentru tab-urile Safari, care pot fi acum mutate pe partea stângă a ecranului pentru o organizare mai eficientă. În plus, modul Adaptive Dark Mode va ajusta automat luminozitatea paginilor web, oferind o experiență de lectură mai confortabilă pe timp de noapte.</p><p>Siri AI devine, de asemenea, mult mai capabilă, având acces la date din aplicații precum Calendar, Mail, Maps și Photos. Această integrare profundă permite Siri să execute sarcini complexe, transformând modul în care interacționăm cu dispozitivele noastre zilnic.</p><h2>Noutăți pentru Apple Watch și alte dispozitive</h2><p>Utilizatorii de Apple Watch Series 12 și Ultra 4 primesc funcții noi de „Audio Intelligence”. Live Rewind permite transcrierea ultimelor 15 secunde dintr-o conversație prin simpla apăsare a Digital Crown, în timp ce Siri Recap generează rezumate ale discuțiilor din timpul zilei.</p><p>Aceste actualizări, alături de îmbunătățirile pentru tvOS și visionOS, sunt programate pentru lansarea oficială în luna decembrie. Deși versiunile beta sunt destinate dezvoltatorilor, ele oferă o privire clară asupra direcției în care se îndreaptă Apple: un ecosistem mai conectat și mai inteligent, bazat pe procesare AI locală și cloud.</p>",
+    "body_en": "<h2>iOS 27.3 Beta 3: What You Need to Know</h2><p>Apple has officially seeded the third beta of iOS 27.3 and iPadOS 27.3, bringing a suite of new features to developers. This update focuses heavily on expanding the capabilities of Siri AI and refining the user interface across Apple's primary platforms.</p><p>A standout addition is the support for Siri AI on the HomePod mini 2. Previously promised at launch, this feature allows the smart speaker to leverage the processing power of a paired iPhone or iPad to handle complex requests, natural conversations, and improved smart home automation.</p><h2>Safari Enhancements and AI Integration</h2><p>Safari is receiving a major UI update with a new vertical tab layout, allowing users to dock tabs on the left side of the display. Additionally, the new Adaptive Dark Mode for Safari ensures that bright websites are automatically darkened when the system-wide Dark Mode is active, reducing eye strain.</p><p>Siri AI's reach has also expanded. It now integrates with a wider range of apps, including Calendar, Files, Journal, Mail, Maps, Messages, Music, Notes, Photos, and Weather. This allows for more contextual awareness and task execution across the entire Apple ecosystem.</p><h2>WatchOS and Beyond</h2><p>The Apple Watch Series 12 and Ultra 4 are also getting significant updates. The new 'Live Rewind' feature lets users transcribe the last 15 seconds of audio by double-pressing the Digital Crown, while 'Siri Recap' provides daily summaries of conversations. These features demonstrate Apple's commitment to integrating audio intelligence into wearable technology.</p><p>With the public release expected in December, these betas provide a clear look at Apple's strategy for the end of the year. The focus remains on tighter integration between hardware and AI-driven software, ensuring a seamless experience for users across all devices.</p>",
+    "highlights_ro": [
+      "Apple a lansat a treia versiune beta pentru iOS 27.3, iPadOS și watchOS 27.3.",
+      "HomePod mini 2 primește suport pentru Siri AI, iar Safari introduce tab-uri verticale.",
+      "Lansarea oficială pentru publicul larg este programată pentru luna decembrie."
+    ],
+    "highlights_en": [
+      "Apple released the third beta of iOS 27.3 and iPadOS 27.3 to developers.",
+      "HomePod mini 2 now supports Siri AI, and Safari gets a new vertical tab layout.",
+      "The public release is expected to arrive in December."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-11-30T21:36:48+00:00",
+    "source_names": [
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-11-30-ios-27-3-beta-3-features_1.jpg",
+      "assets/images/2026-11-30-ios-27-3-beta-3-features_2.jpg",
+      "assets/images/2026-11-30-ios-27-3-beta-3-features_3.jpg",
+      "assets/images/2026-11-30-ios-27-3-beta-3-features_4.jpg",
+      "assets/images/2026-11-30-ios-27-3-beta-3-features_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-11-30-anthropic-delays-ai-model-training",
     "slug_ro": "anthropic-amana-antrenarea-modelelor-ai",
     "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",

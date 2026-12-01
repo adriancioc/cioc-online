@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-11-30-ios-27-3-beta-3-features/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T21:36:48+00:00</news:publication_date>
+      <news:title>Apple Releases iOS 27.3 Beta 3: Siri AI and Safari Updates</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-11-30-ios-27-3-beta-3-features/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30T21:36:48+00:00</news:publication_date>
+      <news:title>Apple lansează iOS 27.3 Beta 3: Siri AI și funcții noi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-11-30-anthropic-delays-ai-model-training/</loc>
     <news:news>
       <news:publication>
@@ -1077,72 +1099,6 @@
       </news:publication>
       <news:publication_date>2026-11-29T12:21:28+00:00</news:publication_date>
       <news:title>Cele mai bune oferte Cyber Monday 2026: Ce merită atenția ta</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-28-apple-iphone-duo-repair-policy-change/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T23:50:03+00:00</news:publication_date>
-      <news:title>Apple Shifts iPhone Duo Repair Policy: What You Need to Know</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-28-apple-iphone-duo-repair-policy-change/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T23:50:03+00:00</news:publication_date>
-      <news:title>Apple schimbă politica de service pentru iPhone Duo: Ce trebuie să știi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-28-starlink-used-in-iranian-military-operations/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T22:28:01+00:00</news:publication_date>
-      <news:title>Starlink Reportedly Used in Iranian Military Operations Against US</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-28-starlink-used-in-iranian-military-operations/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T22:28:01+00:00</news:publication_date>
-      <news:title>Starlink, implicat în operațiuni militare ale Iranului împotriva SUA</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-28-govee-smart-lights-black-friday-deal/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T21:15:00+00:00</news:publication_date>
-      <news:title>Govee Smart Outdoor Lights: Black Friday Deal Analysis</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-28-govee-smart-lights-black-friday-deal/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28T21:15:00+00:00</news:publication_date>
-      <news:title>Reduceri Govee: Merită luminile smart de exterior?</news:title>
     </news:news>
   </url>
 </urlset>
