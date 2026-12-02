@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Google upgrades Android security and scam protection features</title>
+    <link>https://cioc.online/en/posts/2026-12-02-google-android-security-update-scam/</link>
+    <guid>https://cioc.online/en/posts/2026-12-02-google-android-security-update-scam/</guid>
+    <description>Google is rolling out new Android 17 security features, including advanced scam detection and AI-powered call filtering to protect users from fraud.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-02-google-android-security-update-scam_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>How to block WhatsApp and SMS scams with 3 simple settings</title>
     <link>https://cioc.online/en/posts/2026-12-02-how-to-block-whatsapp-and-sms/</link>
     <guid>https://cioc.online/en/posts/2026-12-02-how-to-block-whatsapp-and-sms/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-01-samsung-flaktgroup-microsoft-award/</guid>
     <description>Samsung-owned FläktGroup receives the Trailblazer Award at the 2026 Microsoft Supplier Prestige Awards for HVAC innovation.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-01-samsung-flaktgroup-microsoft-award_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Eight Sleep accidentally bricks smart mattress hubs with update</title>
-    <link>https://cioc.online/en/posts/2026-12-01-eight-sleep-bricking-issue/</link>
-    <guid>https://cioc.online/en/posts/2026-12-01-eight-sleep-bricking-issue/</guid>
-    <description>A faulty firmware update has bricked Eight Sleep Pod 3 and 4 units. The company is offering free replacements to affected customers.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-01-eight-sleep-bricking-issue_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
