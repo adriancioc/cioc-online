@@ -37,6 +37,40 @@
     ]
   },
   {
+    "slug": "2026-12-01-itch-io-announces-indie-festival-after",
+    "slug_ro": "itch-io-lanseaza-festival-indie-dupa",
+    "url": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
+    "category": "TECH",
+    "virality_score": 7,
+    "focus_keyword_ro": "festival indie itch io",
+    "focus_keyword_en": "itch io indie game festival",
+    "title_ro": "Itch.io lansează un festival indie după anularea Steam Next Fest",
+    "title_en": "Itch.io announces indie game festival after Steam cancellation",
+    "summary": "Indie platform Itch.io steps in to support developers by announcing a dedicated game festival following Valve's surprise Steam Next Fest cancellation.",
+    "summary_ro": "Platforma Itch.io vine în ajutorul dezvoltatorilor indie și anunță un festival propriu de jocuri după ce Valve a anulat Steam Next Fest.",
+    "summary_en": "Indie platform Itch.io steps in to support developers by announcing a dedicated game festival following Valve's surprise Steam Next Fest cancellation.",
+    "body_ro": "<h2>O alternativă nesperată pentru creatorii indie</h2><p>Industria jocurilor video independente a primit o veste neașteptată săptămâna aceasta, după ce Valve a decis să anuleze ediția din februarie 2027 a popularului eveniment Steam Next Fest. Motivul invocat de gigantul de la Valve a fost creșterea substanțială a numărului de lansări și necesitatea de a reorganiza platforma pentru a face față volumului uriaș de titluri.</p><p>Din fericire pentru micii dezvoltatori, platforma Itch.io a decis să intervină rapid. Aceasta va găzdui un festival dedicat jocurilor nelansate, oferind o scenă virtuală importantă pentru studiourile mici care depindeau de vizibilitatea oferită de Steam.</p><h2>Detalii despre înscrieri și reguli stricte împotriva spamului</h2><p>Înscrierile pentru noul festival de pe Itch.io sunt deja deschise și se vor încheia pe 15 februarie 2027. Platforma acceptă premiere, proiecte aflate în stadiu de schiță, dar și actualizări majore pentru titluri deja existente. Totuși, organizatorii au impus reguli stricte pentru a menține calitatea ridicată a evenimentului.</p><p>Pentru a evita invazia de conținut de slabă calitate sau generat automat, Itch.io a interzis paginile spam și trimiterile masive în masă. În plus, orice pagină înscrisă trebuie să includă în mod obligatoriu o mențiune legată de utilizarea inteligenței artificiale, o măsură necesară în contextul creșterii masive a volumului de conținut generat de AI din ultimele luni.</p><h2>Impactul asupra comunității de gaming din România</h2><p>Chiar dacă Itch.io nu poate concura la nivel de trafic cu gigantul Steam, inițiativa reprezintă o gură de oxigen pentru dezvoltatorii indie din Europa și România, care au nevoie disperată de expunere pentru a ieși în evidență pe o piață extrem de competitivă.</p><p>Pe lângă demersul celor de la Itch.io, alți creatori de conținut și newslettere independente pregătesc inițiative similare pentru a acoperi golul lăsat de absența Steam Next Fest, demonstrând încă o dată solidaritatea din comunitatea de gaming independent.</p>",
+    "body_en": "<h2>A lifeline for indie game developers</h2><p>The indie gaming community received some surprising news this week after Valve announced the cancellation of the February 2027 Steam Next Fest event. Valve cited a substantial increase in new games and the urgent need to rework aspects of the platform to handle the massive volume of releases.</p><p>Fortunately for smaller developers who rely heavily on the event for marketing and visibility, indie platform Itch.io has stepped up. Itch.io will host a dedicated festival for unreleased games in late February, giving creators a much-needed alternative venue.</p><h2>Submission guidelines and anti-spam measures</h2><p>Submissions for the Itch.io festival are currently open and will run through February 15th, 2027. The platform is looking for first-time releases, draft projects, and major updates to previously launched games. However, organizers have implemented strict rules to ensure quality.</p><p>To combat low-effort content and automated spam, Itch.io has explicitly banned bulk submissions and low-quality pages. Furthermore, any submitted page must include a clear AI disclosure statement, reflecting growing platform concerns regarding automated game generation and asset flooding.</p><h2>Bridging the discoverability gap</h2><p>While Itch.io remains significantly smaller than Steam, the dominant PC storefront, this new event provides a valuable promotional stage. Independent creators across Europe and globally now have an alternative way to put their titles in front of eager players.</p><p>Additional independent showcases and newsletters are also organizing parallel events to help bridge the discoverability gap left by the absence of February's Next Fest, underscoring the resilient spirit of the indie development ecosystem.</p>",
+    "highlights_ro": [
+      "Itch.io anunță un festival pentru jocuri independente nelansate, programat pentru sfârșitul lunii februarie 2027.",
+      "Anunțul vine imediat după ce Valve a anulat ediția din februarie 2027 a evenimentului Steam Next Fest din cauza supraaglomerării.",
+      "O oportunitate excelentă pentru dezvoltatorii independenți din România și Europa să își promoveze titlurile noi."
+    ],
+    "highlights_en": [
+      "Itch.io is launching a festival for unreleased indie games in late February 2027.",
+      "The move comes just one day after Valve cancelled its February 2027 Steam Next Fest due to an overwhelming surge in game submissions.",
+      "A vital opportunity for indie developers to showcase their upcoming titles and bridge the discoverability gap."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-01T22:30:58+00:00",
+    "source_names": [
+      "The Verge"
+    ],
+    "images": [
+      "assets/images/2026-12-01-itch-io-announces-indie-festival-after_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-01-android-17-qpr3-beta-5-features",
     "slug_ro": "android-17-qpr3-beta-5-noutati",
     "url": "https://www.androidauthority.com/android-17-qpr3-beta-5-3741956/",
