@@ -34,6 +34,48 @@
     ]
   },
   {
+    "slug": "2026-12-02-samsung-one-ui-9-5-beta",
+    "slug_ro": "samsung-one-ui-9-5-beta",
+    "url": "https://gadget.ro/samsung-a-livrat-one-ui-9-5-beta-2-pentru-smartphone-urile-din-seria-galaxy-s26-care-sunt-noutatile/",
+    "category": "TELEFOANE",
+    "virality_score": 8,
+    "focus_keyword_ro": "One UI 9.5 Beta 2",
+    "focus_keyword_en": "One UI 9.5 Beta 2",
+    "title_ro": "Samsung lansează One UI 9.5 Beta 2 pentru seria Galaxy S26: ce aduce nou",
+    "title_en": "Samsung Rolls Out One UI 9.5 Beta 2 for Galaxy S26 Series",
+    "summary": "Discover what is new in Samsung's One UI 9.5 Beta 2 for the Galaxy S26 series, including bug fixes, security patches, and accelerometer integration details.",
+    "summary_ro": "Află noutățile din One UI 9.5 Beta 2 pentru Samsung Galaxy S26, de la remedieri de erori și patch-ul de securitate până la noua controversă legată de…",
+    "summary_en": "Discover what is new in Samsung's One UI 9.5 Beta 2 for the Galaxy S26 series, including bug fixes, security patches, and accelerometer integration details.",
+    "body_ro": "<h2>Ce aduce nou One UI 9.5 Beta 2 pentru seria Galaxy S26</h2><p>Samsung continuă testarea noii interfețe bazate pe sistemul de operare Android 17 prin lansarea pachetului <strong>One UI 9.5 Beta 2</strong>. Această actualizare are o dimensiune de aproximativ 1.5 GB și vizează în principal optimizarea performanței și corectarea unor erori raportate de utilizatori pe dispozitivele înrolate în programul de testare din state precum Germania, Marea Britanie sau Polonia.</p><p>Chiar dacă nu aduce funcții majore revoluționare vizibile imediat, noul software rezolvă probleme enervante legate de navigarea prin Android Auto, stabilitatea conexiunilor Bluetooth și afișarea corectă a elementelor vizuale în modul întunecat pentru interfața Now Brief. De asemenea, patch-ul de securitate este actualizat la nivelul lunii decembrie 2026.</p><h2>Controversa legată de senzori și accelerometru</h2><p>Pe lângă bugfix-urile clasice, un aspect interesant și destul de comentat în comunitatea tech ține de modul în care Samsung utilizează datele hardware ale telefoanelor. Generația Galaxy S26 dispune de senzori avansați capabili să înregistreze fiecare cădere a dispozitivului pe o suprafață dură. În One UI 9.5, aceste date colectate de accelerometru sunt corelate cu aplicația Warranty Care.</p><p>Practic, dacă telefonul suferă un impact puternic, sistemul poate genera notificări automate prin care recomandă achiziționarea unei asigurări suplimentare Samsung Care Plus. Utilizatorii trebuie însă să fie atenți: tehnicienii centrului de service pot verifica oricând istoricul căderilor stocat în memoria internă, ceea ce poate influența validarea anumitor reparații efectuate în garanție.</p><h2>Disponibilitate și impactul în România</h2><p>Programul beta este disponibil oficial doar în anumite regiuni globale, însă lansarea versiunii stabile pentru utilizatorii din România și restul Uniunii Europene se apropie cu pași repezi. Prețurile pentru seria Galaxy S26 pornesc în Europa de la aproximativ 950 de euro (circa 4.750 lei) pentru modelul de bază și pot depăși 1.450 de euro (7.250 lei) pentru versiunea Ultra.</p><p>Dacă deții un model compatibil înscris în programul de testare, poți verifica manual disponibilitatea pachetului accesând meniul de Setări și secțiunea dedicată actualizărilor software. Rămâne de văzut cum va implementa gigantul sud-coreean aceste politici de notificare automată în versiunea finală destinată publicului larg.</p>",
+    "body_en": "<h2>What is New in One UI 9.5 Beta 2</h2><p>Samsung is pushing forward with its Android 17 development by rolling out <strong>One UI 9.5 Beta 2</strong> for users enrolled in the testing program across select markets including Germany, the UK, and Poland. Weighing in at roughly 1.5 GB, this new software package focuses heavily on squashing bugs and improving overall system stability for the flagship Galaxy S26 lineup.</p><p>While major visual overhauls are saved for the stable rollout, this beta fixes critical annoyances such as map prompt glitches in Android Auto, Bluetooth pairing dropouts, and display bugs within Dark Mode. The update also integrates the December 2026 Android security patch.</p><h2>The Accelerometer and Warranty Care Controversy</h2><p>Beyond standard bug fixes, tech enthusiasts have spotted an intriguing addition inside the firmware code. Samsung’s recent flagship devices utilize dedicated sensors to log drop events, recording surface hardness and impact severity. With One UI 9.5, these accelerometer telemetry logs interact with the Warranty Care app.</p><p>If a device registers a hard drop, the system may trigger promotional notifications suggesting supplemental insurance plans like Samsung Care Plus. Furthermore, service technicians can access this drop log when a phone is sent in for repairs, providing concrete hardware usage history.</p><h2>Availability and European Pricing</h2><p>While the beta program remains restricted to specific regions, the stable One UI 9.5 release will soon reach users globally, including across the European Union. European pricing for the Galaxy S26 series starts around 950 EUR, scaling up past 1,450 EUR for the top-tier Ultra model.</p><p>Enrolled beta testers can manually pull the update through the device settings menu. As Samsung refines its software ecosystem, users will want to keep a close eye on how telemetry data and automated service notifications behave in the final public build.</p>",
+    "highlights_ro": [
+      "Samsung a lansat pachetul One UI 9.5 Beta 2 de circa 1.5 GB pentru seria Galaxy S26, bazat pe Android 17.",
+      "Actualizarea costă zero lei și este disponibilă în țări precum Germania sau Polonia, urmând să ajungă și în ediția stabilă pentru Europa.",
+      "Pe lângă cele 10 remedieri software, interfața integrează acum notificări de marketing bazate pe datele accelerometrului."
+    ],
+    "highlights_en": [
+      "Samsung released the 1.5GB One UI 9.5 Beta 2 update for the Galaxy S26 series, built on Android 17.",
+      "The update brings 10 bug fixes covering Android Auto, Bluetooth connectivity, and December 2026 security patches.",
+      "New software routines connect drop-detection accelerometer telemetry directly with warranty and insurance prompts."
+    ],
+    "story_type": "rumor_leak",
+    "published_at": "2026-12-02T15:22:44+00:00",
+    "source_names": [
+      "Gadget.ro",
+      "9to5Google",
+      "GSMArena",
+      "Android Authority",
+      "Zona IT"
+    ],
+    "images": [
+      "assets/images/2026-12-02-samsung-one-ui-9-5-beta_1.jpg",
+      "assets/images/2026-12-02-samsung-one-ui-9-5-beta_2.jpg",
+      "assets/images/2026-12-02-samsung-one-ui-9-5-beta_3.jpg",
+      "assets/images/2026-12-02-samsung-one-ui-9-5-beta_4.jpg",
+      "assets/images/2026-12-02-samsung-one-ui-9-5-beta_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-02-ios-27-3-customization-adaptive-dark",
     "slug_ro": "ios-27-3-personalizare-si-adaptive",
     "url": "https://9to5mac.com/2026/12/02/ios-27-3-adds-four-new-ways-to-customize-your-iphone/",
@@ -175,47 +217,6 @@
     "images": [
       "assets/images/2026-12-02-amazon-macbook-pro-air-discounts_1.jpg",
       "assets/images/2026-12-02-amazon-macbook-pro-air-discounts_2.jpg"
-    ]
-  },
-  {
-    "slug": "2026-12-02-samsung-one-ui-9-5-beta",
-    "slug_ro": "samsung-one-ui-9-5-beta",
-    "url": "https://www.gsmarena.com/samsung_galaxy_s26_series_one_ui_9_5_beta_2_update-news-75731.php",
-    "category": "TELEFOANE",
-    "virality_score": 9,
-    "focus_keyword_ro": "One UI 9.5 Beta 2",
-    "focus_keyword_en": "One UI 9.5 Beta 2",
-    "title_ro": "Samsung lansează One UI 9.5 Beta 2 pentru seria Galaxy S26",
-    "title_en": "Samsung Rolls Out One UI 9.5 Beta 2 for Galaxy S26 Series",
-    "summary": "Discover what is new in the Samsung One UI 9.5 Beta 2 update for the Galaxy S26 series, including security patches, bug fixes, and system improvements.",
-    "summary_ro": "Află ce aduce nou One UI 9.5 Beta 2 pentru Samsung Galaxy S26, S26+ și S26 Ultra: patch de securitate, bug fix-uri și funcții native inspirate de iOS.",
-    "summary_en": "Discover what is new in the Samsung One UI 9.5 Beta 2 update for the Galaxy S26 series, including security patches, bug fixes, and system improvements.",
-    "body_ro": "<h2>Actualizare importantă pentru utilizatorii Galaxy S26</h2><p>Samsung continuă programul de testare pentru noua interfață și lansează oficial <strong>One UI 9.5 Beta 2</strong> pentru seria de telefoane flagship <strong>Galaxy S26</strong>, <strong>Galaxy S26+</strong> și <strong>Galaxy S26 Ultra</strong>. Această a doua versiune beta vine la scurt timp după debutul programului și se concentrează pe rezolvarea problemelor semnalate de utilizatori.</p><p>Actualizarea are o dimensiune de aproximativ 1.5 GB și include cel mai recent patch de securitate Android valabil pentru luna decembrie 2026. Rollout-ul a început deja în țări precum Germania, Marea Britanie, India, Coreea de Sud și Statele Unite, urmând să ajungă treptat și la alți testeri înscriși oficial.</p><h2>Ce noutăți și remedieri aduce One UI 9.5 Beta 2?</h2><p>Pe lângă stabilitatea generală a sistemului, changelog-ul oficial menționează o serie de corecturi extrem de așteptate. Printre acestea se numără rezolvarea suprapunerii neplăcute dintre tastatura PIN și senzorul de amprentă din modulul Good Lock NavStar, precum și îmbunătățiri pentru recunoașterea facială.</p><ul><li>Corectarea erorilor de interfață în meniul de aplicații recente (recent apps view).</li><li>Optimizarea conectivității Bluetooth pentru diverse accesorii periferice.</li><li>Remedierea prompturilor de navigare în cadrul aplicației Android Auto.</li><li>Îmbunătățirea timpului de răspuns al tastaturii în aplicația My Files.</li></ul><h2>Funcțiile avansate și tranziția către versiunea finală</h2><p>Prima versiune beta a adus deja noutăți majore, precum blocarea nativă a aplicațiilor (App Lock) fără a mai necesita folderul securizat, elemente vizuale inspirate din ecosistemul Apple precum efectul 3D pe ecranul de blocare, dar și controale revizuite pentru cameră și bara de căutare rapidă în aplicațiile native.</p><p>Totuși, entuziasmul este temperat de discuțiile aprinse din comunitate legate de integrarea datelor de la accelerometru cu opțiunile de garanție și asigurare, Samsung monitorizând atent integritatea fizică a dispozitivelor înregistrate.</p><br><strong>Verdictul cioc.online:</strong> Dacă ești deja înrolat în programul beta pe un Galaxy S26 achiziționat oficial în Europa, update-ul se instalează rapid din meniul de setări. Pentru utilizatorii care preferă stabilitatea absolută, recomandarea rămâne totuși așteptarea versiunii publice finale programată pentru începutul anului viitor.",
-    "body_en": "<h2>Major Beta Refresh for Galaxy S26 Flagships</h2><p>Samsung is pushing forward with its software roadmap by releasing <strong>One UI 9.5 Beta 2</strong> for the <strong>Galaxy S26</strong>, <strong>Galaxy S26+</strong>, and <strong>Galaxy S26 Ultra</strong>. This second beta build follows last month's initial rollout and aims to address early bugs reported by testers.</p><p>Weighing in at roughly 1.5GB, the new firmware comes bundled with the December 2026 Android security patch. The rollout is currently active in designated beta regions such as Germany, India, Poland, South Korea, the UK, and the US.</p><h2>Key Fixes and Improvements in Beta 2</h2><p>While early builds focused heavily on new features, Beta 2 is all about refinement. Samsung has resolved several annoying UI glitches, including an issue where the Good Lock NavStar module caused the PIN keypad and fingerprint scanner to overlap on the lock screen.</p><ul><li>Fixed recent apps view shifting screen content upward unexpectedly.</li><li>Improved Bluetooth connection stability with various third-party accessories.</li><li>Corrected navigation map prompt errors inside Android Auto.</li><li>Eliminated keyboard latency issues when creating shared storage folders in My Files.</li></ul><h2>What Else to Expect from One UI 9.5</h2><p>The initial beta introduced major additions, such as native App Lock capabilities without needing Secure Folder, aesthetic live 3D lock screen effects, and streamlined UI reachability with floating search bars across native Samsung apps.</p><br><strong>cioc.online Verdict:</strong> If you are already participating in the beta program, you can check for the update directly via your phone's software update settings. General users are still advised to wait for the stable public release expected in the coming months.",
-    "highlights_ro": [
-      "Samsung a lansat oficial update-ul One UI 9.5 Beta 2 pentru seria de telefoane Galaxy S26, aducând numeroase remedieri și îmbunătățiri de sistem.",
-      "Actualizarea de aproximativ 1.5GB este disponibilă în Europa (inclusiv Germania și Marea Britanie) pentru utilizatorii înscriși în programul beta.",
-      "Noua versiune aduce stabilitate sporită, patch-ul de securitate pe decembrie și pregătește terenul pentru lansarea publică stabilă."
-    ],
-    "highlights_en": [
-      "Samsung has officially released the One UI 9.5 Beta 2 update for the flagship Galaxy S26 lineup, introducing critical bug fixes and system stability.",
-      "The update weighs around 1.5GB and is currently rolling out across select global markets including the UK, Germany, and the US.",
-      "It brings the latest December security patch along with fixes for fingerprint UI overlap, Bluetooth connectivity, and Android Auto prompts."
-    ],
-    "story_type": "general_tech",
-    "published_at": "2026-12-02T14:03:02+00:00",
-    "source_names": [
-      "GSMArena",
-      "9to5Google",
-      "Android Authority",
-      "Zona IT"
-    ],
-    "images": [
-      "assets/images/2026-12-02-samsung-one-ui-9-5-beta_1.jpg",
-      "assets/images/2026-12-02-samsung-one-ui-9-5-beta_2.jpg",
-      "assets/images/2026-12-02-samsung-one-ui-9-5-beta_3.jpg",
-      "assets/images/2026-12-02-samsung-one-ui-9-5-beta_4.jpg",
-      "assets/images/2026-12-02-samsung-one-ui-9-5-beta_5.jpg"
     ]
   },
   {
