@@ -24,6 +24,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-02-samsung-one-ui-9-5-beta/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T14:03:02+00:00</news:publication_date>
+      <news:title>Samsung Rolls Out One UI 9.5 Beta 2 for Galaxy S26 Series</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-02-samsung-one-ui-9-5-beta/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T14:03:02+00:00</news:publication_date>
+      <news:title>Samsung lansează One UI 9.5 Beta 2 pentru seria Galaxy S26</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-02-ipad-air-oled-upgrade/</loc>
     <news:news>
       <news:publication>
@@ -1231,50 +1253,6 @@
       </news:publication>
       <news:publication_date>2026-11-30T15:29:05+00:00</news:publication_date>
       <news:title>Apple Music Replay 2026 și noul panou All Time au fost lansate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-30-google-ai-training-opt-out/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T15:00:00+00:00</news:publication_date>
-      <news:title>Google Adds AI Training Opt-Out for Search History</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-30-google-ai-training-opt-out/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T15:00:00+00:00</news:publication_date>
-      <news:title>Google îți permite să oprești antrenarea AI cu istoricul tău</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-11-30-openai-sues-apple-hardware/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T14:40:03+00:00</news:publication_date>
-      <news:title>OpenAI Sues Apple: Hardware Ambitions Under Attack</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-11-30-openai-sues-apple-hardware/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30T14:40:03+00:00</news:publication_date>
-      <news:title>OpenAI dă în judecată Apple: acuzații de sabotaj hardware</news:title>
     </news:news>
   </url>
 </urlset>
