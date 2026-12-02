@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Apple Releases HomeView Software Update 27.2.2</title>
+    <link>https://cioc.online/en/posts/2026-12-02-apple-homeview-27-2-2-software/</link>
+    <guid>https://cioc.online/en/posts/2026-12-02-apple-homeview-27-2-2-software/</guid>
+    <description>Apple has released the 27.2.2 software update for HomeView. Find out what&#x27;s included in this maintenance release and how to install it.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-02-apple-homeview-27-2-2-software_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Samsung Expands Official Media Presence in Nordic Countries</title>
     <link>https://cioc.online/en/posts/2026-12-02-samsung-launches-newsrooms-denmark-finland/</link>
     <guid>https://cioc.online/en/posts/2026-12-02-samsung-launches-newsrooms-denmark-finland/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-01-jensen-huang-china-chip-strategy/</guid>
     <description>Nvidia CEO Jensen Huang addresses China chip export strategy and national security allegations in a high-stakes congressional hearing.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-01-jensen-huang-china-chip-strategy_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>iOS 27: New Photos features and critical 2FA bugs</title>
-    <link>https://cioc.online/en/posts/2026-12-01-ios-27-photos-features-authenticator-bug/</link>
-    <guid>https://cioc.online/en/posts/2026-12-01-ios-27-photos-features-authenticator-bug/</guid>
-    <description>iOS 27 adds star ratings to Apple Photos, but a Google Authenticator update is locking users out of their 2FA accounts. Here is what you need to know.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-01-ios-27-photos-features-authenticator-bug_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
