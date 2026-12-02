@@ -37,6 +37,46 @@
     ]
   },
   {
+    "slug": "2026-12-01-android-17-qpr3-beta-5-features",
+    "slug_ro": "android-17-qpr3-beta-5-noutati",
+    "url": "https://www.androidauthority.com/android-17-qpr3-beta-5-3741956/",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "Android 17 QPR3 Beta 5",
+    "focus_keyword_en": "Android 17 QPR3 Beta 5",
+    "title_ro": "Android 17 QPR3 Beta 5: Ce aduce nou actualizarea Google",
+    "title_en": "Android 17 QPR3 Beta 5: Key Features and Updates",
+    "summary": "Google rolls out Android 17 QPR3 Beta 5. Discover new Auracast features, color customization, and security improvements for Pixel devices.",
+    "summary_ro": "Google lansează Android 17 QPR3 Beta 5. Află noutățile despre Auracast, personalizarea culorilor și îmbunătățirile de securitate pentru Pixel.",
+    "summary_en": "Google rolls out Android 17 QPR3 Beta 5. Discover new Auracast features, color customization, and security improvements for Pixel devices.",
+    "body_ro": "<h2>Android 17 QPR3 Beta 5: O actualizare axată pe stabilitate</h2><p>Google continuă testarea intensă a sistemului de operare, lansând Android 17 QPR3 Beta 5. Această versiune nu este doar o simplă corecție de erori, ci aduce funcționalități care îmbunătățesc interacțiunea zilnică cu dispozitivele Pixel. Utilizatorii pot acum să instaleze build-ul DP11.261109.008 prin programul Android Beta.</p><h2>Noutăți în personalizare și audio</h2><p>Una dintre cele mai așteptate funcții este controlul granular asupra culorilor ecranului. Utilizatorii pot ajusta nuanțele și intensitatea culorilor, alegând între profiluri precum natural, soft, bright sau bold. Mai mult, suportul pentru Auracast a fost extins, permițând broadcast-ul vocii prin microfonul telefonului sau al căștilor compatibile, facilitând accesul rapid la fluxuri audio în locuri publice.</p><h2>Securitate și notificări inteligente</h2><p>Securitatea rămâne o prioritate pentru Google. Noua versiune include protecție avansată pentru porturile USB și opțiunea de a dezactiva reconectarea automată la rețele Wi-Fi nesecurizate. De asemenea, posesorii de Pixel 11 Pro beneficiază de o funcție nouă de „Priority notifications” pentru sistemul HiLight, care iluminează marginea telefonului atunci când primești alerte urgente.</p><h2>Disponibilitate și verdict</h2><p>Update-ul este disponibil pentru o gamă largă de dispozitive, de la Pixel 6a până la seria Pixel 11. Deși este o versiune beta, stabilitatea este vizibil mai bună față de iterațiile anterioare. Dacă ești utilizator de Pixel, recomandăm backup-ul datelor înainte de instalare. Această versiune pregătește terenul pentru lansarea stabilă din decembrie, consolidând ecosistemul Android cu un accent clar pe controlul utilizatorului.</p>",
+    "body_en": "<h2>Android 17 QPR3 Beta 5: Refining the Pixel Experience</h2><p>Google has officially released Android 17 QPR3 Beta 5, marking a significant step toward the final December release. This build focuses on refining the user experience through critical bug fixes and the introduction of new, highly requested features. The update is currently available for all eligible Pixel hardware, ranging from the Pixel 6a to the latest Pixel 11 series.</p><h2>Enhanced Customization and Audio Connectivity</h2><p>The latest beta introduces deeper control over screen color profiles. Users can now fine-tune color hues and intensities, choosing between natural, soft, bright, and bold presets. Additionally, Auracast support has been expanded, allowing users to broadcast their voice via a connected microphone. This feature is particularly useful for noisy environments, enabling nearby listeners to tune in via compatible headphones or Android devices.</p><h2>Security and Notification Upgrades</h2><p>Security enhancements are at the forefront of this release. Advanced Protection now includes specific tools for USB security and the ability to disable auto-reconnect for unsecured public Wi-Fi networks. For Pixel 11 Pro users, the HiLight hardware feature has received a new 'Priority notifications' mode, which provides visual cues for time-sensitive alerts, ensuring you never miss important information.</p><h2>Installation and Final Thoughts</h2><p>To get started, users can enroll their devices in the Android Beta for Pixel program. As with any beta software, we strongly advise backing up all important data before proceeding. Android 17 QPR3 Beta 5 demonstrates Google's commitment to a more personalized and secure mobile experience. By integrating real-time intelligence for live captions and translation, Google is setting a new standard for accessibility and utility in the Android ecosystem.</p>",
+    "highlights_ro": [
+      "Google a lansat Android 17 QPR3 Beta 5, aducând bug fixes și funcții noi de personalizare.",
+      "Update-ul este disponibil pentru seria Pixel 6a până la Pixel 11, incluzând îmbunătățiri pentru Auracast.",
+      "O actualizare esențială pentru stabilitatea sistemului și securitatea pe rețele Wi-Fi publice."
+    ],
+    "highlights_en": [
+      "Google released Android 17 QPR3 Beta 5 with significant bug fixes and new features.",
+      "Updates include granular color controls, Auracast audio broadcasting, and enhanced security.",
+      "Available for Pixel 6a through Pixel 11 series via the Android Beta Program."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-01T21:53:29+00:00",
+    "source_names": [
+      "Android Authority",
+      "Google The Keyword",
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-01-android-17-qpr3-beta-5-features_1.jpg",
+      "assets/images/2026-12-01-android-17-qpr3-beta-5-features_2.jpg",
+      "assets/images/2026-12-01-android-17-qpr3-beta-5-features_3.jpg",
+      "assets/images/2026-12-01-android-17-qpr3-beta-5-features_4.jpg",
+      "assets/images/2026-12-01-android-17-qpr3-beta-5-features_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-01-google-releases-glasses-app",
     "slug_ro": "google-lanseaza-aplicatia-glasses",
     "url": "https://9to5google.com/2026/12/01/glasses-app-from-google/",
