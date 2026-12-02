@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-01-google-releases-glasses-app",
+    "slug_ro": "google-lanseaza-aplicatia-glasses",
+    "url": "https://9to5google.com/2026/12/01/glasses-app-from-google/",
+    "category": "GADGETURI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Google Glasses app",
+    "focus_keyword_en": "Google Glasses app",
+    "title_ro": "Google lansează aplicația Glasses: Pregătiri pentru Android XR",
+    "title_en": "Google releases Glasses app ahead of Android XR launch",
+    "summary": "Google has released the 'Glasses' companion app on Play Store and App Store, gearing up for the December 10 Android XR launch.",
+    "summary_ro": "Google a lansat aplicația Glasses pentru Android și iOS, pregătind terenul pentru lansarea dispozitivelor Android XR din 10 decembrie.",
+    "summary_en": "Google has released the 'Glasses' companion app on Play Store and App Store, gearing up for the December 10 Android XR launch.",
+    "body_ro": "<h2>O nouă eră pentru Google: Aplicația Glasses este aici</h2><p>Cu doar câteva zile înainte de lansarea oficială a platformei Android XR pe 10 decembrie, Google a surprins piața tech prin publicarea aplicației „Glasses app from Google” în Google Play Store și Apple App Store. Această mișcare confirmă intențiile gigantului de a integra ochelarii inteligenți în ecosistemul său mobil, oferind utilizatorilor un punct central de control.</p><h2>Ce oferă aplicația Glasses?</h2><p>Aplicația, care apare pe ecranul telefonului sub numele simplu de „Glasses”, folosește iconița cu o pereche de rame în culorile gradient specifice Google. Funcționalitatea sa este surprinzător de familiară pentru cei care utilizează deja un ceas Pixel Watch. Interfața pune accent pe starea conexiunii Bluetooth și nivelul bateriei, oferind acces rapid la setări esențiale.</p><ul><li><strong>Gemini și Integrare AI:</strong> Acces direct la asistentul AI pentru comenzi hands-free.</li><li><strong>Gestionarea Aplicațiilor:</strong> Posibilitatea de a instala și configura aplicații precum Google Maps, Translate, Meet și YouTube Music direct pe ochelari.</li><li><strong>Actualizări de Sistem:</strong> Secțiune dedicată pentru update-uri firmware și configurarea conexiunii Wi-Fi.</li></ul><h2>Disponibilitate și limitări</h2><p>Deși aplicația poate fi descărcată, utilizarea sa este momentan strict limitată. Google a specificat că aceasta funcționează doar pe „dispozitive selectate care rulează Android 17 sau o versiune ulterioară”. Mai mult, lansarea inițială vizează exclusiv piețele din SUA și Coreea de Sud. Pentru utilizatorii din România și restul Europei, rămâne de văzut când va fi extins suportul și dacă reglementările DMA vor influența disponibilitatea funcțiilor XR.</p><h2>Verdictul Cioc Online</h2><p>Google încearcă să replice succesul ecosistemului Pixel Watch, dar miza este mult mai mare aici. Android XR reprezintă un pariu riscant într-o piață dominată de Meta. Dacă aplicația va fi suficient de stabilă și dacă Google va reuși să aducă aceste dispozitive în Europa la un preț competitiv, am putea vedea o schimbare reală în modul în care interacționăm cu realitatea augmentată. Rămâneți pe cioc.online pentru a vedea cum vor evolua prețurile și disponibilitatea acestor dispozitive în România.</p>",
+    "body_en": "<h2>Google prepares for the XR era</h2><p>Ahead of the highly anticipated Android XR launch on December 10, Google has quietly released its “Glasses app from Google” companion client on both the Google Play Store and the Apple App Store. This move signals that the company is ready to bring its vision of augmented reality to the mass market, providing a dedicated hub for future wearable hardware.</p><h2>A familiar interface</h2><p>The app, simply labeled “Glasses” on your home screen, features a clean design with a gradient frame icon. For those already using the Pixel Watch, the interface will feel instantly familiar. It prioritizes essential metrics like Bluetooth connection status and battery life, ensuring that users can manage their wearables with minimal friction.</p><ul><li><strong>Gemini Integration:</strong> Deep integration with Google’s AI for hands-free assistance.</li><li><strong>App Management:</strong> Users can install and manage apps like Maps, Translate, Meet, and YouTube Music directly from the phone.</li><li><strong>System Control:</strong> A dedicated system page for firmware updates and Wi-Fi management.</li></ul><h2>Availability and regional constraints</h2><p>While the app is live, it is currently gated. It requires devices running Android 17 or later, and for now, it is limited to the US and South Korea. This regional restriction suggests that Google is taking a phased approach to its XR rollout. European users will likely have to wait for further announcements, especially considering the complex regulatory environment surrounding new tech platforms in the EU.</p><h2>The Cioc Online perspective</h2><p>Google is clearly trying to build a cohesive ecosystem around its XR glasses, much like they did with the Pixel Watch. However, the success of this platform will depend on hardware availability and the quality of the AR experience. Will these glasses be a game-changer or just another niche product? We are closely monitoring the situation. Stay tuned to cioc.online for updates on international availability and pricing as the Android XR ecosystem expands.</p>",
+    "highlights_ro": [
+      "Google a publicat aplicația 'Glasses' în magazinele de aplicații pentru gestionarea viitoarelor ochelari XR.",
+      "Disponibilă momentan doar în SUA și Coreea de Sud pentru dispozitive cu Android 17+.",
+      "Interfața seamănă izbitor cu aplicația Pixel Watch, oferind control complet asupra setărilor și aplicațiilor."
+    ],
+    "highlights_en": [
+      "Google released the 'Glasses' app to manage upcoming XR smart glasses.",
+      "Currently limited to Android 17+ devices in the US and South Korea.",
+      "The interface mirrors the Pixel Watch app, focusing on connectivity and settings."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-01T20:21:12+00:00",
+    "source_names": [
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-01-google-releases-glasses-app_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-01-siri-ai-on-homepod-mini-2",
     "slug_ro": "siri-ai-pe-homepod-mini-2",
     "url": "https://9to5mac.com/2026/12/01/ipados-27-3-watchos-27-3-and-more-available-in-public-beta-3/",
