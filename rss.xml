@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Samsung Expands Official Media Presence in Nordic Countries</title>
+    <link>https://cioc.online/en/posts/2026-12-02-samsung-launches-newsrooms-denmark-finland/</link>
+    <guid>https://cioc.online/en/posts/2026-12-02-samsung-launches-newsrooms-denmark-finland/</guid>
+    <description>Samsung Electronics has officially launched Samsung Newsrooms in Denmark and Finland to strengthen corporate communication across the Nordics.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-02-samsung-launches-newsrooms-denmark-finland_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>iOS 27.3 brings Adaptive Dark Mode and major iPhone upgrades</title>
     <link>https://cioc.online/en/posts/2026-12-02-ios-27-3-customization-adaptive-dark/</link>
     <guid>https://cioc.online/en/posts/2026-12-02-ios-27-3-customization-adaptive-dark/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-01-chatgpt-plus-vs-gemini-advanced-comparison/</guid>
     <description>We compare ChatGPT Plus and Gemini Advanced to help you decide which AI subscription is worth your money.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-01-chatgpt-plus-vs-gemini-advanced-comparison_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>3 Hidden Android Settings to Save Battery Life Today</title>
-    <link>https://cioc.online/en/posts/2026-12-01-hidden-android-battery-settings/</link>
-    <guid>https://cioc.online/en/posts/2026-12-01-hidden-android-battery-settings/</guid>
-    <description>Learn how to optimize your Android battery consumption without missing important notifications. A practical guide for any smartphone.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-01-hidden-android-battery-settings_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
