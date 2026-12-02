@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>How to block WhatsApp and SMS scams with 3 simple settings</title>
+    <link>https://cioc.online/en/posts/2026-12-02-how-to-block-whatsapp-and-sms/</link>
+    <guid>https://cioc.online/en/posts/2026-12-02-how-to-block-whatsapp-and-sms/</guid>
+    <description>Learn how to protect your smartphone from SMS and WhatsApp scams using 3 simple and effective security settings.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-02-how-to-block-whatsapp-and-sms_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>iPhone 18 and 18e: Apple Targets 9GB RAM for AI</title>
     <link>https://cioc.online/en/posts/2026-12-01-iphone-18-18e-ram-specs/</link>
     <guid>https://cioc.online/en/posts/2026-12-01-iphone-18-18e-ram-specs/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-01-eight-sleep-bricking-issue/</guid>
     <description>A faulty firmware update has bricked Eight Sleep Pod 3 and 4 units. The company is offering free replacements to affected customers.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-01-eight-sleep-bricking-issue_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google Authenticator iPhone bug fixed: Update to 5.2.3 now</title>
-    <link>https://cioc.online/en/posts/2026-12-01-google-authenticator-iphone-fix-released/</link>
-    <guid>https://cioc.online/en/posts/2026-12-01-google-authenticator-iphone-fix-released/</guid>
-    <description>Google has released a fix for the Google Authenticator app on iOS after a bug locked users out of their 2FA accounts. Update your app immediately.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-01-google-authenticator-iphone-fix-released_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

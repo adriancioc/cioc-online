@@ -1,5 +1,40 @@
 [
   {
+    "slug": "2026-12-02-how-to-block-whatsapp-and-sms",
+    "slug_ro": "cum-blochezi-escrocheriile-pe-whatsapp-si",
+    "url": "https://cioc.online/evergreen/tip-whatsapp-scam-protection",
+    "category": "SECURITATE",
+    "virality_score": 8,
+    "focus_keyword_ro": "securitate whatsapp sms romania",
+    "focus_keyword_en": "whatsapp sms security guide",
+    "title_ro": "Cum blochezi escrocheriile pe WhatsApp și SMS în România",
+    "title_en": "How to block WhatsApp and SMS scams with 3 simple settings",
+    "summary": "Learn how to protect your smartphone from SMS and WhatsApp scams using 3 simple and effective security settings.",
+    "summary_ro": "Află cum să îți protejezi telefonul de escrocherii prin SMS și WhatsApp cu 3 setări simple și eficiente, adaptate pentru utilizatorii din România.",
+    "summary_en": "Learn how to protect your smartphone from SMS and WhatsApp scams using 3 simple and effective security settings.",
+    "body_ro": "<h2>Valul de escrocherii cibernetice în România</h2><p>În ultima perioadă, utilizatorii de telefoane mobile din România se confruntă cu un număr tot mai mare de tentative de fraudă. Fie că vorbim despre mesaje SMS venite aparent de la companii de curierat, fie despre apeluri și mesaje pe WhatsApp de la numere internaționale necunoscute, escrocii devin din ce în ce mai convinși. Din fericire, nu trebuie să fii expert în tehnologie pentru a te proteja eficient. Tot ce îți trebuie sunt câteva minute și aplicarea a trei setări esențiale.</p><br><h2>Setarea 1: Blocarea automată a apelurilor de la numere necunoscute pe WhatsApp</h2><p>Una dintre cele mai comune metode prin care atacatorii încearcă să obțină acces la datele tale este prin apeluri sau mesaje rapide pe WhatsApp venite din afara țării. Din fericire, aplicația oferă o funcție nativă prin care poți bloca automat aceste apeluri deranjante. Mergi în setările aplicației WhatsApp, selectează rubrica Confidențialitate, apoi apasă pe Apeluri. Acolo vei găsi opțiunea de a dezactiva apelurile de la persoane necunoscute. Telefonul tău va continua să înregistreze aceste apeluri în listă, dar nu îți va mai suna soneria, salvându-te de o potențială capcană.</p><br><h2>Setarea 2: Filtrarea SMS-urilor spam și a linkurilor malițioase</h2><p>Mesajele text rămân terenul preferat pentru atacurile de tip phishing în România. Mesajele care anunță colete blocate la poștă sau premii fictive conțin aproape întotdeauna linkuri periculoase. Pentru a opri acest flux, atât pe Android cât și pe iOS, activează protecția avansată împotriva mesajelor spam. În setările de mesagerie, asigură-te că funcția de recunoaștere automată a expeditorilor necunoscuți și blocarea linkurilor suspecte sunt activate. Niciodată nu accesa un link primit prin SMS de la o instituție bancară sau de curierat fără să verifici direct în aplicația oficială.</p><br><h2>Setarea 3: Activarea autentificării în doi pași pe conturile cheie</h2><p>Ultima linie de apărare, dar și cea mai importantă, este autentificarea în doi pași (2FA). Aceasta adaugă un strat suplimentar de securitate dincolo de simpla parolă sau codul primit prin SMS. Atât pe WhatsApp, cât și pe contul tău de Google sau Apple ID, setează un PIN personal pe care doar tu îl știi. În cazul în care cineva reușește să îți obțină numărul de telefon sau chiar cartela SIM printr-o clonare frauduloasă (SIM swapping), tot nu va putea accesa contul fără acel PIN secret. Este o măsură simplă care oferă o liniște deplină în fața noilor metode folosite de hackeri în mediul online românesc.</p><br><p><strong>Concluzia cioc.online:</strong> Securitatea digitală nu este un lux, ci o necesitate. Alocă 5 minute astăzi pentru a verifica aceste setări și vei naviga mult mai sigur pe internet.</p>",
+    "body_en": "<h2>The rising tide of mobile scams</h2><p>Mobile phone users are facing an increasing number of fraud attempts via text messages and messaging apps. Whether it is fake delivery notifications or suspicious international calls on WhatsApp, scammers are becoming more persuasive. Fortunately, you do not need to be a tech expert to protect yourself. All it takes is a few minutes and three essential settings.</p><br><h2>Setting 1: Automatically silence unknown callers on WhatsApp</h2><p>One of the most common methods attackers use is calling or messaging via WhatsApp from unknown international numbers. Fortunately, the app offers a native feature to silence these calls automatically. Go to WhatsApp settings, select Privacy, and tap on Calls. Enable the option to silence unknown callers. Your phone will still log the calls, but it will not ring, saving you from potential traps.</p><br><h2>Setting 2: Filtering spam SMS and malicious links</h2><p>Text messages remain a primary playground for phishing attacks. Messages announcing blocked packages or fake prizes almost always contain dangerous links. To stop this influx on both Android and iOS, enable advanced spam protection in your messaging settings. Ensure automatic unknown sender recognition and link blocking features are turned on. Never click a link from an unverified SMS.</p><br><h2>Setting 3: Enabling two-step verification on key accounts</h2><p>The final and most crucial line of defense is two-step verification (2FA). This adds an extra layer of security beyond a simple password or SMS code. On WhatsApp, Google, and Apple ID, set up a personal PIN known only to you. If someone manages to compromise your phone number, they still won't access your account without that secret PIN.</p><br><p><strong>cioc.online verdict:</strong> Digital security is a necessity. Take 5 minutes today to verify these settings and browse safely.</p>",
+    "highlights_ro": [
+      "Valul de escrocherii prin SMS și mesaje pe WhatsApp a crescut semnificativ în România, vizând datele bancare și conturile personale.",
+      "Setările de securitate avansate sunt gratuite și disponibile pe orice telefon Android sau iOS.",
+      "Aplicarea a doar trei pași simpli reduce riscul de fraudă cu peste 90%."
+    ],
+    "highlights_en": [
+      "A new wave of SMS and WhatsApp scams is targeting mobile users globally.",
+      "Advanced security settings are free and available on any Android or iOS device.",
+      "Applying three simple steps drastically reduces the risk of online fraud."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-02T07:30:02.930488+00:00",
+    "source_names": [
+      "cioc.online Editorial"
+    ],
+    "images": [
+      "assets/images/2026-12-02-how-to-block-whatsapp-and-sms_1.jpg",
+      "assets/images/2026-12-02-how-to-block-whatsapp-and-sms_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-01-iphone-18-18e-ram-specs",
     "slug_ro": "iphone-18-si-18e-specificatii-ram",
     "url": "https://www.gsmarena.com/iphone_18_and_iphone_18e_ram_details_surface_in_new_leak-news-75722.php",
