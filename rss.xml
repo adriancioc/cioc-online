@@ -12,6 +12,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-01-iphone-18-18e-ram-specs_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Claude is now on Apple Watch: AI on your wrist</title>
+    <link>https://cioc.online/en/posts/2026-12-01-claude-on-apple-watch/</link>
+    <guid>https://cioc.online/en/posts/2026-12-01-claude-on-apple-watch/</guid>
+    <description>Anthropic launches the official Claude app for Apple Watch. Learn how to interact with your AI assistant directly from your wrist.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-01-claude-on-apple-watch_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Itch.io announces indie game festival after Steam cancellation</title>
     <link>https://cioc.online/en/posts/2026-12-01-itch-io-announces-indie-festival-after/</link>
     <guid>https://cioc.online/en/posts/2026-12-01-itch-io-announces-indie-festival-after/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-01-cyber-monday-nintendo-switch-2-deals/</guid>
     <description>Explore the best Cyber Monday deals on Nintendo Switch 2 consoles, game discounts, 8BitDo controllers, and fast microSD Express storage.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-01-cyber-monday-nintendo-switch-2-deals_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Warning: Google Authenticator 5.2.2 Crashes on iOS 27</title>
-    <link>https://cioc.online/en/posts/2026-12-01-google-authenticator-ios-crash-warning/</link>
-    <guid>https://cioc.online/en/posts/2026-12-01-google-authenticator-ios-crash-warning/</guid>
-    <description>Google Authenticator version 5.2.2 is crashing on iOS 27. Avoid updating to prevent losing access to your 2FA codes.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-01-google-authenticator-ios-crash-warning_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

@@ -37,6 +37,44 @@
     ]
   },
   {
+    "slug": "2026-12-01-claude-on-apple-watch",
+    "slug_ro": "claude-pe-apple-watch",
+    "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+    "category": "AI",
+    "virality_score": 9,
+    "focus_keyword_ro": "Claude pe Apple Watch",
+    "focus_keyword_en": "Claude on Apple Watch",
+    "title_ro": "Claude ajunge oficial pe Apple Watch: AI-ul tău la încheietură",
+    "title_en": "Claude is now on Apple Watch: AI on your wrist",
+    "summary": "Anthropic launches the official Claude app for Apple Watch. Learn how to interact with your AI assistant directly from your wrist.",
+    "summary_ro": "Anthropic lansează aplicația Claude pentru Apple Watch. Află cum poți comunica vocal cu chatbot-ul tău direct de pe ceasul inteligent.",
+    "summary_en": "Anthropic launches the official Claude app for Apple Watch. Learn how to interact with your AI assistant directly from your wrist.",
+    "body_ro": "<h2>Claude devine asistentul tău de pe Apple Watch</h2><p>Anthropic a făcut un pas important în integrarea inteligenței artificiale pe dispozitivele purtabile prin lansarea aplicației oficiale Claude pentru Apple Watch. Această mișcare vine ca răspuns la cererea masivă a utilizatorilor care doreau o modalitate nativă de a accesa chatbot-ul fără a scoate telefonul din buzunar.</p><p>Aplicația nu este doar un simplu client de chat, ci o unealtă complexă care permite comunicarea vocală directă. Utilizatorii pot pune întrebări, pot cere informații sau pot dicta sarcini, iar ceasul va răspunde vocal, oferind o experiență de utilizare fluidă și rapidă.</p><h2>Funcționalități și integrare</h2><p>Un aspect esențial al noii aplicații este gradul de control oferit. Utilizatorii pot ajusta viteza vocii, limba și chiar modelul AI care procesează cererile. Mai mult, ecranul ceasului oferă feedback vizual în timp real, indicând dacă Claude ascultă, procesează sau răspunde.</p><p>Integrarea cu ecosistemul Apple este profundă. Claude poate accesa acum mementourile, locația și calendarul utilizatorului, cu condiția ca permisiunile să fie acordate în setările ceasului. Acest lucru transformă Apple Watch-ul dintr-un simplu tracker de fitness într-un asistent personal proactiv.</p><h2>Disponibilitate și cerințe</h2><p>Pentru a beneficia de această funcție, ai nevoie de un Apple Watch care rulează watchOS 26 și un iPhone cu cea mai recentă versiune a aplicației Claude instalată. Funcționalitatea este disponibilă pentru toate planurile, inclusiv pentru utilizatorii gratuiti, ceea ce reprezintă un avantaj competitiv major față de alte soluții de pe piață.</p><p>În timp ce companii precum Meta și OpenAI explorează diverse dispozitive AI, Anthropic a ales să se concentreze pe platformele pe care utilizatorii le poartă deja la mână. Această abordare pragmatică ar putea schimba modul în care interacționăm cu tehnologia în viața de zi cu zi.</p><h2>Verdictul cioc.online</h2><p>Lansarea Claude pe Apple Watch este un pas necesar și binevenit. Deși integrarea cu alte aplicații terțe era posibilă anterior prin soluții improvizate, experiența nativă oferită acum de Anthropic este net superioară. Rămâne de văzut cum va evolua competiția, dar pentru moment, Claude devine un companion indispensabil pentru posesorii de Apple Watch.</p>",
+    "body_en": "<h2>Claude arrives on Apple Watch</h2><p>Anthropic has officially brought its AI assistant, Claude, to the Apple Watch. This launch marks a significant milestone for wearable AI, providing users with a native way to communicate with one of the most capable chatbots on the market without needing to reach for their iPhones.</p><p>The new app is designed for speed and convenience, allowing users to initiate voice commands and receive spoken responses directly from their wrist. Whether you need a quick fact check or a reminder update, Claude is now just a tap away.</p><h2>Customization and Features</h2><p>Anthropic has ensured that the watch experience is highly customizable. Users can tweak settings such as speech speed, voice profiles, and the specific AI model used for processing. The watch interface provides clear visual cues, showing the status of the AI—whether it is listening, thinking, or speaking.</p><p>Furthermore, the app integrates with system-level data. By accessing location, calendar, and reminders, Claude can act as a truly proactive assistant. Privacy remains a priority, as users retain full control over these permissions through the watch settings.</p><h2>Requirements and Availability</h2><p>To use the new Claude app, you will need an Apple Watch running watchOS 26 and a paired iPhone with the latest version of the Claude app. The feature is available across all tiers, including the free plan, making it accessible to a wide range of users.</p><p>As the wearable AI race heats up, with companies like Meta and OpenAI exploring new form factors, Anthropic’s decision to focus on existing hardware platforms is a smart strategic move. It brings immediate value to millions of users without requiring them to purchase new, dedicated AI hardware.</p><h2>The cioc.online take</h2><p>The arrival of Claude on Apple Watch is a game-changer for productivity enthusiasts. While third-party workarounds existed, the native experience is far more stable and responsive. It is a clear signal that the future of AI is not just in the cloud, but right on our wrists.</p>",
+    "highlights_ro": [
+      "Anthropic a lansat aplicația oficială Claude pentru Apple Watch, permițând interacțiunea vocală directă.",
+      "Disponibilă gratuit pentru toți utilizatorii cu watchOS 26 și iPhone actualizat; fără costuri suplimentare.",
+      "O integrare utilă care transformă ceasul într-un asistent AI capabil să acceseze calendarul și mementourile."
+    ],
+    "highlights_en": [
+      "Anthropic has launched a dedicated Claude app for Apple Watch, enabling direct voice interaction.",
+      "Available for free for all users with watchOS 26 and a paired iPhone; no extra subscription needed.",
+      "Deep integration with reminders, calendar, and location makes it a powerful wearable assistant."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-01T23:25:16+00:00",
+    "source_names": [
+      "TechCrunch"
+    ],
+    "images": [
+      "assets/images/2026-12-01-claude-on-apple-watch_1.jpg",
+      "assets/images/2026-12-01-claude-on-apple-watch_2.jpg",
+      "assets/images/2026-12-01-claude-on-apple-watch_3.jpg",
+      "assets/images/2026-12-01-claude-on-apple-watch_4.jpg",
+      "assets/images/2026-12-01-claude-on-apple-watch_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-01-itch-io-announces-indie-festival-after",
     "slug_ro": "itch-io-lanseaza-festival-indie-dupa",
     "url": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
