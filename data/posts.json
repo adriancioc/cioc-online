@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-01-siri-ai-on-homepod-mini-2",
+    "slug_ro": "siri-ai-pe-homepod-mini-2",
+    "url": "https://9to5mac.com/2026/12/01/ipados-27-3-watchos-27-3-and-more-available-in-public-beta-3/",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "Siri AI HomePod mini 2",
+    "focus_keyword_en": "Siri AI HomePod mini 2",
+    "title_ro": "Siri AI vine pe HomePod mini 2: Ce aduce noul update Apple",
+    "title_en": "Siri AI arrives on HomePod mini 2 with latest public beta",
+    "summary": "Apple releases public beta 3 for iPadOS and watchOS. Siri AI is now available on HomePod mini 2 for beta testers.",
+    "summary_ro": "Apple lansează public beta 3 pentru iPadOS și watchOS. Află cum poți activa Siri AI pe HomePod mini 2 chiar acum.",
+    "summary_en": "Apple releases public beta 3 for iPadOS and watchOS. Siri AI is now available on HomePod mini 2 for beta testers.",
+    "body_ro": "<h2>Siri AI ajunge oficial pe HomePod mini 2</h2><p>Apple a dat startul celei de-a treia iterații de public beta pentru sistemele sale de operare, marcând un pas important pentru utilizatorii de HomePod mini 2. Versiunile 27.3 aduc, pe lângă obișnuitele optimizări de performanță, o funcționalitate mult așteptată: integrarea Siri AI.</p><p>Până acum, Siri AI era limitată la dispozitivele de top, însă Apple extinde capabilitățile inteligente către boxa sa compactă. Această mișcare transformă radical modul în care interacționăm cu dispozitivul în casă, oferind răspunsuri mai contextuale și o procesare mai naturală a limbajului.</p><h2>Cum activezi noua funcție</h2><p>Pentru a beneficia de Siri AI pe HomePod mini 2, trebuie să te asiguri că ai instalat versiunea public beta 3 atât pe iPhone-ul tău (iOS 27.3), cât și pe boxa inteligentă (HomePod 27.3). Procesul este simplu: accesează secțiunea Software Update din configurările dispozitivelor tale după ce te-ai înscris în programul gratuit de testare Apple.</p><p>Este important de menționat că, fiind o versiune beta, pot apărea mici instabilități. Totuși, pentru entuziaștii care doresc să testeze puterea inteligenței artificiale înainte de lansarea oficială programată pentru jumătatea lunii decembrie, acest update este esențial.</p><h2>Ce mai aduce pachetul 27.3</h2><p>Pe lângă noutățile pentru HomePod, pachetul 27.3 include îmbunătățiri pentru iPadOS și watchOS. Acestea se concentrează în principal pe corectarea erorilor raportate în versiunile anterioare și pe fluidizarea interfeței. Apple a confirmat deja că versiunile RC (Release Candidate) vor fi disponibile săptămâna viitoare, pregătind terenul pentru versiunea finală publică.</p><p>Dacă ești utilizator de HomePod mini 2, integrarea Siri AI reprezintă cel mai mare salt tehnologic de la lansarea produsului. Rămâne de văzut cât de eficientă va fi procesarea locală a comenzilor complexe în limba română, pe măsură ce Apple continuă să extindă suportul lingvistic pentru noile sale modele de limbaj.</p>",
+    "body_en": "<h2>Siri AI support hits HomePod mini 2</h2><p>Apple has released the third public beta wave for its 27.3 software updates, bringing a significant feature to the HomePod mini 2. Users can now access Siri AI capabilities, provided they are running the latest beta software on both their iPhone and their HomePod device.</p><p>This update marks a major shift in how the HomePod mini 2 functions. By leveraging the new Siri AI models, the compact speaker can handle more complex requests and provide more accurate, context-aware responses. This brings the entry-level speaker closer to the capabilities of the larger HomePod models.</p><h2>Installation requirements</h2><p>To enable the new AI features, users must install public beta 3 of both iOS 27.3 and HomePod 27.3. The update can be found within the Software Update menu on your devices. As always, users should ensure they are enrolled in the Apple public beta program, which is free to join.</p><p>While the focus is on Siri AI, the 27.3 beta wave also includes a series of bug fixes and performance improvements for iPadOS and watchOS. These refinements aim to stabilize the system ahead of the official public release, which is expected to arrive in mid-December.</p><h2>Looking ahead to the final release</h2><p>Apple is expected to seed the Release Candidate (RC) versions of the 27.3 updates next week. This will be the final testing phase before the software is pushed to all users globally. For now, the public beta provides a glimpse into the future of Apple's AI integration across its smart home ecosystem.</p><p>The addition of Siri AI to the HomePod mini 2 is a strategic move to keep the device competitive in a market increasingly dominated by AI-powered assistants. Whether these improvements will satisfy power users remains to be seen, but it is certainly a step in the right direction for Apple's smart home strategy.</p>",
+    "highlights_ro": [
+      "Apple a lansat public beta 3 pentru iPadOS, watchOS și HomePod 27.3.",
+      "Cea mai importantă noutate este activarea Siri AI pe HomePod mini 2.",
+      "Update-ul este disponibil gratuit pentru utilizatorii înscriși în programul beta."
+    ],
+    "highlights_en": [
+      "Apple released public beta 3 for iPadOS, watchOS, and HomePod 27.3.",
+      "The update brings Siri AI support to the HomePod mini 2.",
+      "Public beta 3 is available now for all enrolled users."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-01T18:05:12+00:00",
+    "source_names": [
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-01-siri-ai-on-homepod-mini-2_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-01-ios-27-3-public-beta-3",
     "slug_ro": "ios-27-3-beta-3-noutati",
     "url": "https://9to5mac.com/2026/12/01/apple-releases-ios-27-3-public-beta-3-heres-whats-new/",

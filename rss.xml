@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Siri AI arrives on HomePod mini 2 with latest public beta</title>
+    <link>https://cioc.online/en/posts/2026-12-01-siri-ai-on-homepod-mini-2/</link>
+    <guid>https://cioc.online/en/posts/2026-12-01-siri-ai-on-homepod-mini-2/</guid>
+    <description>Apple releases public beta 3 for iPadOS and watchOS. Siri AI is now available on HomePod mini 2 for beta testers.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-01-siri-ai-on-homepod-mini-2_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>iOS 27.3 Public Beta 3: New Siri AI and iPhone Duo Features</title>
     <link>https://cioc.online/en/posts/2026-12-01-ios-27-3-public-beta-3/</link>
     <guid>https://cioc.online/en/posts/2026-12-01-ios-27-3-public-beta-3/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-11-30-apple-releases-beta-3-ipados-27/</guid>
     <description>Apple has released the third beta of iPadOS 27.3 and watchOS 27.3. Here is what you need to know about the latest developer updates.</description>
     <media:content url="https://cioc.online/assets/images/2026-11-30-apple-releases-beta-3-ipados-27_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple brings back (PRODUCT)RED after three-year hiatus</title>
-    <link>https://cioc.online/en/posts/2026-11-30-apple-brings-back-red-products/</link>
-    <guid>https://cioc.online/en/posts/2026-11-30-apple-brings-back-red-products/</guid>
-    <description>Apple launches new (PRODUCT)RED editions for Apple Watch Series 12, AirPods, and AirTag to support The Global Fund for World AIDS Day.</description>
-    <media:content url="https://cioc.online/assets/images/2026-11-30-apple-brings-back-red-products_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
