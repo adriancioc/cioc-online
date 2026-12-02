@@ -328,6 +328,42 @@
     ]
   },
   {
+    "slug": "2026-12-01-critical-18-year-old-uefi-flaw",
+    "slug_ro": "vulnerabilitate-critica-uefi-18-ani",
+    "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "vulnerabilitate UEFI",
+    "focus_keyword_en": "UEFI vulnerability",
+    "title_ro": "Vulnerabilitate critică UEFI de 18 ani: Ce trebuie să știi",
+    "title_en": "Critical 18-Year-Old UEFI Flaw Discovered by Google and Anthropic",
+    "summary": "Google and Anthropic AI researchers have uncovered an 18-year-old UEFI vulnerability. Learn how it affects system security and what you need to do.",
+    "summary_ro": "Google și Anthropic au descoperit o breșă de securitate de 18 ani în UEFI. Află cum te afectează și ce măsuri de protecție poți lua acum.",
+    "summary_en": "Google and Anthropic AI researchers have uncovered an 18-year-old UEFI vulnerability. Learn how it affects system security and what you need to do.",
+    "body_ro": "<h2>O breșă de securitate care a supraviețuit aproape două decenii</h2><p>Securitatea digitală tocmai a primit o lovitură neașteptată. Google și Anthropic, giganții din spatele celor mai avansate modele AI, au colaborat pentru a identifica o vulnerabilitate critică în codul EDK II, utilizat pe scară largă în firmware-ul UEFI. Ceea ce este cu adevărat șocant este vechimea acestei probleme: codul vulnerabil a fost introdus în urmă cu 18 ani.</p><h2>Ce înseamnă CVE-2026-97631 pentru utilizatorul obișnuit?</h2><p>Această vulnerabilitate, catalogată sub numele CVE-2026-97631, permite unui atacator aflat în aceeași rețea să preia controlul asupra unui computer chiar înainte ca sistemul de operare (Windows, Linux sau macOS) să pornească. Practic, atacatorul poate injecta cod malițios în procesul de boot, ocolind complet măsurile de securitate precum Secure Boot.</p><p>Deși atacul necesită acces la rețea în momentul pornirii mașinii, riscul este considerabil pentru mediile enterprise și pentru utilizatorii care folosesc funcții de boot prin rețea (PXE). Odată ce codul malițios este executat, acesta poate persista în sistem, fiind extrem de greu de detectat prin metodele tradiționale de antivirus.</p><h2>Cum te poți proteja în acest moment?</h2><p>Vestea bună este că descoperirea a fost raportată și procesul de remediere a început deja. Totuși, deoarece este vorba despre firmware-ul plăcii de bază, soluția nu vine printr-un simplu update de Windows. Utilizatorii trebuie să verifice pagina oficială de suport a producătorului plăcii de bază sau a laptopului pentru a descărca cea mai recentă versiune de BIOS/UEFI.</p><p>Recomandăm cu tărie dezactivarea funcțiilor de network boot din BIOS dacă nu sunt utilizate în mod curent. Această măsură simplă poate elimina vectorul de atac principal până când producătorii livrează patch-urile necesare pentru toate modelele afectate.</p><h2>Concluzia cioc.online</h2><p>Această situație demonstrează fragilitatea ecosistemului software modern. Faptul că o eroare de programare a rămas nedescoperită timp de 18 ani ar trebui să ne facă să fim mult mai atenți la actualizările de firmware, nu doar la cele de sistem de operare. Rămâneți vigilenți și verificați periodic site-urile oficiale ale producătorilor pentru update-uri critice.</p>",
+    "body_en": "<h2>A Security Flaw That Lasted Nearly Two Decades</h2><p>Digital security has just suffered an unexpected blow. Google and Anthropic, the giants behind the most advanced AI models, have collaborated to identify a critical vulnerability in the EDK II code, widely used in UEFI firmware. What is truly shocking is the age of this issue: the vulnerable code was introduced 18 years ago.</p><h2>What Does CVE-2026-97631 Mean for You?</h2><p>This vulnerability, tracked as CVE-2026-97631, allows an attacker on the same network to take control of a computer before the operating system (Windows, Linux, or macOS) even loads. Essentially, the attacker can inject malicious code into the boot process, completely bypassing security measures like Secure Boot.</p><p>Although the attack requires network access at the exact moment the machine boots, the risk is significant for enterprise environments and users who utilize network boot (PXE) features. Once malicious code is executed, it can persist in the system, making it extremely difficult to detect via traditional antivirus software.</p><h2>How Can You Protect Yourself?</h2><p>The good news is that the discovery has been reported, and the remediation process has already begun. However, because this involves the motherboard firmware, the solution does not come through a simple Windows update. Users must check the official support page of their motherboard or laptop manufacturer to download the latest BIOS/UEFI version.</p><p>We strongly recommend disabling network boot features in the BIOS if they are not currently in use. This simple measure can eliminate the primary attack vector until manufacturers deliver the necessary patches for all affected models.</p><h2>The cioc.online Verdict</h2><p>This situation demonstrates the fragility of the modern software ecosystem. The fact that a programming error remained undiscovered for 18 years should make us much more attentive to firmware updates, not just operating system patches. Stay vigilant and periodically check official manufacturer websites for critical updates.</p>",
+    "highlights_ro": [
+      "O vulnerabilitate veche de 18 ani în codul de network-boot EDK II permite execuția de cod înainte de încărcarea sistemului de operare.",
+      "Nu există încă un impact financiar direct, dar riscul de securitate este major pentru infrastructurile critice și PC-uri.",
+      "Actualizarea firmware-ului este singura soluție; verifică site-ul producătorului plăcii de bază pentru patch-uri."
+    ],
+    "highlights_en": [
+      "A critical 18-year-old bug in EDK II network-boot code allows attackers to execute code before the OS loads.",
+      "The vulnerability (CVE-2026-97631) bypasses Secure Boot, posing a significant risk to enterprise and home systems.",
+      "Users must update their motherboard firmware to the latest version to mitigate this security risk."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-01T16:31:45+00:00",
+    "source_names": [
+      "The Hacker News"
+    ],
+    "images": [
+      "assets/images/2026-12-01-critical-18-year-old-uefi-flaw_1.jpg",
+      "assets/images/2026-12-01-critical-18-year-old-uefi-flaw_2.jpg",
+      "assets/images/2026-12-01-critical-18-year-old-uefi-flaw_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-01-openai-aws-partnership-expansion",
     "slug_ro": "openai-si-aws-parteneriat-extins",
     "url": "https://openai.com/index/openai-aws-reinvent-2026",

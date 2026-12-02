@@ -68,6 +68,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-01-whatsapp-security-warning-iphone-malware_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Critical 18-Year-Old UEFI Flaw Discovered by Google and Anthropic</title>
+    <link>https://cioc.online/en/posts/2026-12-01-critical-18-year-old-uefi-flaw/</link>
+    <guid>https://cioc.online/en/posts/2026-12-01-critical-18-year-old-uefi-flaw/</guid>
+    <description>Google and Anthropic AI researchers have uncovered an 18-year-old UEFI vulnerability. Learn how it affects system security and what you need to do.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-01-critical-18-year-old-uefi-flaw_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>OpenAI and AWS Expand Partnership with GPT-6 Cyber Models</title>
     <link>https://cioc.online/en/posts/2026-12-01-openai-aws-partnership-expansion/</link>
     <guid>https://cioc.online/en/posts/2026-12-01-openai-aws-partnership-expansion/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-01-cyber-monday-bose-asus-deals-analysis/</guid>
     <description>We analyze the Cyber Monday deals for Bose QuietComfort headphones and the Asus ROG Flow Z13 gaming tablet. Are these US-only deals worth it?</description>
     <media:content url="https://cioc.online/assets/images/2026-12-01-cyber-monday-bose-asus-deals-analysis_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Best Cyber Monday Deals for Nintendo Switch 2 and Accessories</title>
-    <link>https://cioc.online/en/posts/2026-12-01-cyber-monday-nintendo-switch-2-deals/</link>
-    <guid>https://cioc.online/en/posts/2026-12-01-cyber-monday-nintendo-switch-2-deals/</guid>
-    <description>Explore the best Cyber Monday deals on Nintendo Switch 2 consoles, game discounts, 8BitDo controllers, and fast microSD Express storage.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-01-cyber-monday-nintendo-switch-2-deals_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
