@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>iOS 27.3 brings Adaptive Dark Mode and major iPhone upgrades</title>
+    <link>https://cioc.online/en/posts/2026-12-02-ios-27-3-customization-adaptive-dark/</link>
+    <guid>https://cioc.online/en/posts/2026-12-02-ios-27-3-customization-adaptive-dark/</guid>
+    <description>Discover what is new in iOS 27.3, including Adaptive Dark Mode for Safari, expanded StandBy customization, and improved privacy controls.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-02-ios-27-3-customization-adaptive-dark_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>iPhone Pro vs Samsung Galaxy S Ultra: Where Each Wins in 2026</title>
     <link>https://cioc.online/en/posts/2026-12-02-iphone-pro-vs-samsung-galaxy-s/</link>
     <guid>https://cioc.online/en/posts/2026-12-02-iphone-pro-vs-samsung-galaxy-s/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-01-3-iphone-privacy-settings-to-turn/</guid>
     <description>Protect your data with these 3 essential iPhone settings. Learn what to disable right now for better privacy and security.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-01-3-iphone-privacy-settings-to-turn_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Samsung Galaxy S25: US Ban Risk and Battery Woes</title>
-    <link>https://cioc.online/en/posts/2026-12-01-samsung-galaxy-s25-ban-battery-issues/</link>
-    <guid>https://cioc.online/en/posts/2026-12-01-samsung-galaxy-s25-ban-battery-issues/</guid>
-    <description>Samsung Galaxy S25 series faces a potential US import ban due to patent disputes, while users report severe battery degradation after One UI 9.0 update.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-01-samsung-galaxy-s25-ban-battery-issues_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

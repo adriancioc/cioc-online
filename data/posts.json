@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-02-ios-27-3-customization-adaptive-dark",
+    "slug_ro": "ios-27-3-personalizare-si-adaptive",
+    "url": "https://9to5mac.com/2026/12/02/ios-27-3-adds-four-new-ways-to-customize-your-iphone/",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "iOS 27.3 personalizare",
+    "focus_keyword_en": "iOS 27.3 customization",
+    "title_ro": "iOS 27.3 aduce Adaptive Dark Mode și noutăți majore pentru iPhone",
+    "title_en": "iOS 27.3 brings Adaptive Dark Mode and major iPhone upgrades",
+    "summary": "Discover what is new in iOS 27.3, including Adaptive Dark Mode for Safari, expanded StandBy customization, and improved privacy controls.",
+    "summary_ro": "Află ce noutăți aduce iOS 27.3: Adaptive Dark Mode pentru site-uri web, opțiuni extinse pentru StandBy și funcții noi de confidențialitate.",
+    "summary_en": "Discover what is new in iOS 27.3, including Adaptive Dark Mode for Safari, expanded StandBy customization, and improved privacy controls.",
+    "body_ro": "<h2>Ce aduce nou update-ul iOS 27.3</h2><p>Apple pregătește lansarea iOS 27.3, un update software care aduce îmbunătățiri importante pentru utilizatorii de iPhone din România și din întreaga lume. Dincolo de corecturile de securitate obișnuite, această versiune se concentrează pe personalizare avansată și pe îmbunătățirea experienței zilnice de utilizare a Safari și a modului StandBy.</p><br><h2>Adaptive Dark Mode în Safari</h2><p>Una dintre cele mai mari probleme atunci când utilizezi telefonul într-o cameră întunecată este momentul în care accesezi un site web care nu are mod întunecat nativ, iar ecranul devine brusc alb și orbitor. iOS 27.3 rezolvă această problemă prin introducerea funcției Adaptive Dark Mode, care poate fi activată din setările browserului Safari. Algoritmul forțează afișarea unei versiuni întunecate pentru majoritatea paginilor web care altfel ar rămâne enervant de luminoase.</p><br><h2>Modul StandBy și Global Privacy Control</h2><p>Modul StandBy primește opțiuni extinse de personalizare, devenind disponibil pe mai multe modele de iPhone cu opțiuni avansate pentru ceasuri analogice sau digitale, dar și albume foto partajate. De asemenea, noua secțiune Global Privacy Control din setări le permite utilizatorilor să trimită automat cereri de blocare a datelor personale către site-uri, aliniindu-se treptat cu standardele stricte de confidențialitate din Uniunea Europeană.</p><br><h2>Disponibilitate și concluzie</h2><p>Actualizarea va fi disponibilă gratuit prin OTA în aplicația Setări pentru toți deținătorii de terminale compatibile. Chiar dacă unele funcții de confidențialitate depind și de adoptarea legislației internaționale, noul set de unelte oferă un control mult mai fin asupra propriului dispozitiv și face navigarea pe internet considerabil mai confortabilă.</p>",
+    "body_en": "<h2>What is new in iOS 27.3</h2><p>Apple is preparing the release of iOS 27.3, introducing a wave of practical features and deep customization options for iPhone users. Beyond standard security patches, this mid-cycle update focuses heavily on refining everyday usability, Safari enhancements, and the StandBy experience.</p><br><h2>Adaptive Dark Mode in Safari</h2><p>Browsing the web at night often results in blinding white flashes when hitting websites that lack native dark mode support. iOS 27.3 introduces Adaptive Dark Mode inside Safari settings. When enabled, unsupported websites automatically render with a dark color scheme, significantly reducing eye strain during night-time usage.</p><br><h2>StandBy Upgrades and Privacy Controls</h2><p>StandBy mode receives major flexibility improvements, bringing versatile clock faces, shared album integrations, and quick-swapping capabilities to a wider range of devices. Furthermore, the newly integrated Global Privacy Control setting allows users to automatically request websites not to sell or share browsing data.</p><br><h2>Availability and Verdict</h2><p>The update will soon land as an over-the-air software update for all compatible devices. With meaningful quality-of-life additions, iOS 27.3 proves to be a worthwhile upgrade focused squarely on user comfort and browser privacy.</p>",
+    "highlights_ro": [
+      "Apple lansează iOS 27.3 cu funcții extinse de personalizare și mod întunecat automat pentru paginile web.",
+      "Update-ul este gratuit pentru toate dispozitivele compatibile din România și UE, fără costuri suplimentare.",
+      "O actualizare utilă care rezolvă două dintre cele mai agasante probleme din Safari: orbirea nocturnă și bannerele de cookie-uri."
+    ],
+    "highlights_en": [
+      "Apple is rolling out iOS 27.3 with powerful new customization tools and automated dark mode for web browsing.",
+      "The software update is completely free for all supported iPhone users globally.",
+      "A practical release tackling long-standing browser annoyances like blinding white web pages and tracking popups."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-02T15:05:40+00:00",
+    "source_names": [
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-02-ios-27-3-customization-adaptive-dark_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-02-iphone-pro-vs-samsung-galaxy-s",
     "slug_ro": "iphone-pro-vs-samsung-galaxy-s",
     "url": "https://cioc.online/evergreen/vs-iphone-vs-galaxy-flagship",
