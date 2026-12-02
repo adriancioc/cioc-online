@@ -124,6 +124,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-01-macbook-pro-14-m6-vs-macbook_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Cinemaraton Play: New Streaming Service for Romanian Cinema</title>
+    <link>https://cioc.online/en/posts/2026-12-01-cinemaraton-play-romanian-film-streaming/</link>
+    <guid>https://cioc.online/en/posts/2026-12-01-cinemaraton-play-romanian-film-streaming/</guid>
+    <description>Cinemaraton Play has officially launched. Discover the new streaming platform dedicated exclusively to Romanian movies, pricing, and launch offers.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-01-cinemaraton-play-romanian-film-streaming_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>ChatGPT Plus vs Gemini Advanced: Which is better?</title>
     <link>https://cioc.online/en/posts/2026-12-01-chatgpt-plus-vs-gemini-advanced-comparison/</link>
     <guid>https://cioc.online/en/posts/2026-12-01-chatgpt-plus-vs-gemini-advanced-comparison/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-01-google-authenticator-iphone-fix-released/</guid>
     <description>Google has released a fix for the Google Authenticator app on iOS after a bug locked users out of their 2FA accounts. Update your app immediately.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-01-google-authenticator-iphone-fix-released_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google Authenticator iOS Crash: What You Need to Know</title>
-    <link>https://cioc.online/en/posts/2026-12-01-google-authenticator-ios-crash/</link>
-    <guid>https://cioc.online/en/posts/2026-12-01-google-authenticator-ios-crash/</guid>
-    <description>Google Authenticator version 5.2.2 is crashing on iOS 27. Do not delete the app to avoid losing your 2FA codes. Here is the latest on the situation.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-01-google-authenticator-ios-crash_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
