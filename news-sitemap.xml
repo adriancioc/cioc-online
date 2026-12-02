@@ -222,6 +222,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-02-android-17-beta-pixel-samsung-updates/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T06:58:53+00:00</news:publication_date>
+      <news:title>Android 17 Beta brings major updates to Pixel and Samsung devices</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-02-android-17-beta-pixel-samsung-updates/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T06:58:53+00:00</news:publication_date>
+      <news:title>Android 17 aduce noutăți majore pentru Pixel și One UI 9.5</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-01-iphone-18-18e-ram-specs/</loc>
     <news:news>
       <news:publication>

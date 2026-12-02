@@ -361,6 +361,46 @@
     ]
   },
   {
+    "slug": "2026-12-02-android-17-beta-pixel-samsung-updates",
+    "slug_ro": "android-17-beta-noutati-pixel-samsung",
+    "url": "https://www.androidauthority.com/pixel-11-pro-hilight-priority-notifications-3742025/",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "Android 17 beta noutati",
+    "focus_keyword_en": "Android 17 beta updates",
+    "title_ro": "Android 17 aduce noutăți majore pentru Pixel și One UI 9.5",
+    "title_en": "Android 17 Beta brings major updates to Pixel and Samsung devices",
+    "summary": "Discover the latest Android 17 QPR3 Beta 5 features for Pixel 11 Pro and what Samsung is preparing with One UI 9.5 for Galaxy phones.",
+    "summary_ro": "Află ce noutăți aduce Android 17 QPR3 Beta 5 pentru Pixel 11 Pro și ce pregătește Samsung în One UI 9.5 pentru telefoanele Galaxy.",
+    "summary_en": "Discover the latest Android 17 QPR3 Beta 5 features for Pixel 11 Pro and what Samsung is preparing with One UI 9.5 for Galaxy phones.",
+    "body_ro": "<h2>Android 17 QPR3 Beta 5 aduce notificări prioritare pe Pixel 11 Pro</h2><p>Google continuă dezvoltarea sistemului de operare prin intermediul canalului beta, iar cea mai recentă versiune aduce îmbunătățiri notabile pentru utilizatorii de dispozitive Pixel. Pe modelul Pixel 11 Pro, LED-ul HiLight poate acum să lumineze pentru așa-numitele notificări prioritare, oferind o alertă vizuală rapidă pentru mesajele sensibile la timp. Setările dedicate permit gestionarea acestor alerte care folosesc inteligența artificială on-device, asigurând confidențialitatea datelor fără ca acestea să fie trimise pe serverele companiei.</p><br><h2>Noutăți în Pixel Launcher: Un nou mod de a muta iconițele</h2><p>Pe lângă funcțiile avansate pentru hardware, lansatorul de aplicații de pe Pixel primește actualizări binevenite la meniul contextual prin apăsare lungă. Opțiunea de mutare a iconițelor a fost simplificată, permițând utilizatorilor să repoziționeze aplicațiile pe grila ecranului fără a fi nevoie să le mențină apăsate în mod continuu pe tot ecranul. De asemenea, reorganizarea meniului include acum acțiuni rapide pentru App Lock și bule de aplicații, optimizând interacțiunea zilnică.</p><br><h2>Samsung avansează cu One UI 9.5 și One UI 9</h2><p>În tabăra Samsung, testele pentru One UI 9.5 sunt întoițe de funcționalități cerute de mult timp de comunitate. Printre cele mai importante noutăți se numără introducerea nativă a funcției App Lock, eliminând necesitatea unor aplicații terțe sau a folderului securizat pentru blocarea simplă a accesului la anumite programe. Interfața aduce modificări de design, cum ar fi bare de căutare plutitoare în aplicații precum Dialer sau Files, îmbunătățind accesibilitatea pe ecranele mari.</p><br><h2>Actualizări și pentru tablete și alte branduri</h2><p>Utilizatorii de tablete din seria Galaxy Tab S9 FE primesc la rândul lor actualizarea stabilă la One UI 9 în Europa, extinzând experiența software modernă pe un număr mai mare de dispozitive. Între timp, producătorul de telefoane modulare Fairphone a confirmat că modelul Fairphone 5 va trece direct la Android 17 în prima jumătate a anului 2027, menținându-și promisiunea de actualizări extinse până la Android 19. Aceste mișcări arată un angajament tot mai puternic al producătorilor pentru suportul pe termen lung al dispozitivelor mobile.</p>",
+    "body_en": "<h2>Android 17 QPR3 Beta 5 introduces Priority notifications for Pixel 11 Pro</h2><p>Google continues its software refinement through the beta channel, bringing notable improvements for Pixel device users. On the Pixel 11 Pro model, the HiLight LED can now illuminate for so-called Priority notifications, providing a quick visual alert for time-sensitive messages. Dedicated settings allow managing these alerts, which leverage on-device AI to ensure data privacy without sending information to company servers.</p><br><h2>Pixel Launcher updates: A new way to move app icons</h2><p>Beyond hardware-focused features, the Pixel app launcher receives welcome updates to its long-press context menu. The app-moving option has been streamlined, allowing users to reposition icons across the grid without having to continuously drag them across the entire screen. Furthermore, menu reorganization now includes quick actions for App Lock and app bubbles, optimizing daily interaction.</p><br><h2>Samsung progresses with One UI 9.5 and One UI 9</h2><p>In Samsung's ecosystem, tests for One UI 9.5 bring long-awaited features requested by the community. Among the most important additions is the native introduction of App Lock, eliminating the need for third-party apps or the Secure Folder just to lock access to specific programs. The interface also brings design changes, such as floating search bars in apps like Dialer or Files, improving accessibility on large screens.</p><br><h2>Updates for tablets and other brands</h2><p>Users of the Galaxy Tab S9 FE tablet series are receiving the stable One UI 9 update in Europe, expanding the modern software experience to a broader range of devices. Meanwhile, modular smartphone manufacturer Fairphone confirmed that the Fairphone 5 will skip directly to Android 17 in the first half of 2027, maintaining its promise of extended software support up to Android 19. These moves demonstrate a stronger commitment from manufacturers to long-term mobile support.</p>",
+    "highlights_ro": [
+      "Google a lansat Android 17 QPR3 Beta 5, adăugând notificări prioritare cu suport HiLight pentru Pixel 11 Pro și funcții noi în Pixel Launcher.",
+      "Samsung testează One UI 9.5 beta cu App Lock nativ și efecte 3D pe ecranul de blocare, în timp ce Fairphone 5 sare direct la Android 17.",
+      "Actualizările software majore își fac simțită prezența pe piața europeană, aducând îmbunătățiri de interfață și securitate pentru utilizatori."
+    ],
+    "highlights_en": [
+      "Google released Android 17 QPR3 Beta 5, adding Priority notifications with HiLight support for the Pixel 11 Pro and new Pixel Launcher features.",
+      "Samsung is testing One UI 9.5 beta with native App Lock and lock screen 3D effects, while Fairphone 5 will skip to Android 17.",
+      "Major software updates roll out across Europe, delivering interface refinements and enhanced security features for mobile users."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-02T06:58:53+00:00",
+    "source_names": [
+      "Android Authority",
+      "9to5Google",
+      "GSMArena"
+    ],
+    "images": [
+      "assets/images/2026-12-02-android-17-beta-pixel-samsung-updates_1.jpg",
+      "assets/images/2026-12-02-android-17-beta-pixel-samsung-updates_2.jpg",
+      "assets/images/2026-12-02-android-17-beta-pixel-samsung-updates_3.jpg",
+      "assets/images/2026-12-02-android-17-beta-pixel-samsung-updates_4.jpg",
+      "assets/images/2026-12-02-android-17-beta-pixel-samsung-updates_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-01-iphone-18-18e-ram-specs",
     "slug_ro": "iphone-18-si-18e-specificatii-ram",
     "url": "https://www.gsmarena.com/iphone_18_and_iphone_18e_ram_details_surface_in_new_leak-news-75722.php",
