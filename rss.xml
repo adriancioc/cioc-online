@@ -40,6 +40,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-02-samsung-one-ui-9-5-beta_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Gemini on Android Auto adds Gmail integration for emails</title>
+    <link>https://cioc.online/en/posts/2026-12-02-gemini-android-auto-gmail-integration/</link>
+    <guid>https://cioc.online/en/posts/2026-12-02-gemini-android-auto-gmail-integration/</guid>
+    <description>Google brings Gemini to Android Auto with direct Gmail integration for email summaries and hands-free scheduling. Read more.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-02-gemini-android-auto-gmail-integration_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple Prepares OLED Upgrade for Future iPad Air Models</title>
     <link>https://cioc.online/en/posts/2026-12-02-ipad-air-oled-upgrade/</link>
     <guid>https://cioc.online/en/posts/2026-12-02-ipad-air-oled-upgrade/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-01-hidden-android-battery-settings/</guid>
     <description>Learn how to optimize your Android battery consumption without missing important notifications. A practical guide for any smartphone.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-01-hidden-android-battery-settings_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Top 3 Tech Stories of the Week: Starlink, M6 and iPad mini</title>
-    <link>https://cioc.online/en/posts/2026-12-01-top-3-tech-stories-of-the/</link>
-    <guid>https://cioc.online/en/posts/2026-12-01-top-3-tech-stories-of-the/</guid>
-    <description>Discover the 3 most important tech news items of the week: Starlink military use, the new M6 MacBook Pro, and the massive iPad mini update.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-01-top-3-tech-stories-of-the_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

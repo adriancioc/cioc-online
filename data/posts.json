@@ -185,6 +185,40 @@
     ]
   },
   {
+    "slug": "2026-12-02-gemini-android-auto-gmail-integration",
+    "slug_ro": "gemini-android-auto-integrare-gmail",
+    "url": "https://9to5google.com/2026/12/02/gemini-android-auto-gmail-email-integration/",
+    "category": "AI",
+    "virality_score": 9,
+    "focus_keyword_ro": "Gemini Android Auto Gmail",
+    "focus_keyword_en": "Gemini Android Auto Gmail",
+    "title_ro": "Gemini pe Android Auto primeste integrare Gmail pentru e-mailuri",
+    "title_en": "Gemini on Android Auto adds Gmail integration for emails",
+    "summary": "Google brings Gemini to Android Auto with direct Gmail integration for email summaries and hands-free scheduling. Read more.",
+    "summary_ro": "Google aduce Gemini pe Android Auto cu integrare Gmail pentru rezumate de e-mailuri si programari vocale hands-free. Vezi detalii.",
+    "summary_en": "Google brings Gemini to Android Auto with direct Gmail integration for email summaries and hands-free scheduling. Read more.",
+    "body_ro": "<h2>Actualizare majora pentru Gemini pe Android Auto</h2><p>Google a anuntat oficial o noua functie pentru asistentul Gemini pe Android Auto, oferind utilizatorilor posibilitatea de a gestiona mesajele din inbox direct din masina. Aceasta miscare vine ca parte a pachetului de actualizari din decembrie si isi propune sa transforme timpul petrecut in trafic intr-o experienta mai productiva, dar in siguranta.</p><br><h2>Integrare avansata cu Gmail hands-free</h2><p>Soferii pot folosi acum comenzi vocale pentru ca Gemini sa le citeasca mesajele primite, sa le rezume pe cele lungi sau sa marcheze cu stea e-mailurile importante pentru a le analiza ulterior. Mai mult, daca primesti un e-mail care contine modificari ale unei programari, asistentul poate actualiza calendarul tau in mod automat, fara sa fie nevoie sa atingi ecranul telefonului sau al masinii.</p><br><h2>Disponibilitate si impact in Romania</h2><p>Functia este implementata treptat la nivel global, fiind disponibila si pentru utilizatorii din Romania care folosesc ecosistemul Android Auto in limba engleza sau in limbile suportate de Gemini. Chiar daca tehnologia promite eficienta, legislatia rutiera ramane stricta in privinta atentiei la volan, iar sistemul vocal este gandit tocmai pentru a reduce distragerile periculoase.</p><br><h2>Verdictul cioc.online</h2><p>Integrarea Gmail in Android Auto este un pas inainte pentru utilitatea inteligentei artificiale in masina, insa utilizatorii trebuie sa ramana vigilenti. Rămâi pe cioc.online pentru a afla toate noutatile din ecosistemul Google si sfaturi practice pentru dispozitivele tale.</p>",
+    "body_en": "<h2>Major update for Gemini on Android Auto</h2><p>Google has officially announced a new feature for Gemini on Android Auto, giving users the ability to manage their inbox directly from the car. This rollout is part of the December feature drop and aims to turn driving time into a more productive experience while keeping safety in mind.</p><br><h2>Advanced hands-free Gmail integration</h2><p>Drivers can now use voice commands to ask Gemini to check their inbox, summarize long emails, or star important messages to review later. Furthermore, if you receive an email with schedule updates, the assistant can automatically modify your calendar events hands-free without requiring you to touch any screen.</p><br><h2>Availability and global impact</h2><p>The feature is rolling out globally, becoming accessible to users running compatible Android Auto setups. While the technology promises high convenience, drivers must always prioritize road safety and keep their attention focused on driving conditions.</p><br><h2>The cioc.online verdict</h2><p>Gmail integration in Android Auto is a solid step forward for automotive artificial intelligence, making daily commuting more efficient. Stay tuned to cioc.online for more tech updates and deep dives into the latest software releases.</p>",
+    "highlights_ro": [
+      "Google a lansat o actualizare majora pentru Gemini pe Android Auto, integrand direct Gmail pentru soferi.",
+      "Disponibil gratuit in cadrul actualizarii din decembrie pentru utilizatorii Android din Europa si Romania.",
+      "cioc.online recomanda prudenta in trafic, chiar si atunci cand gestionezi e-mailurile vocal."
+    ],
+    "highlights_en": [
+      "Google launched a major update for Gemini on Android Auto, integrating Gmail directly for drivers.",
+      "Available as part of the December feature drop for Android users globally.",
+      "cioc.online advises caution on the road even when managing emails with voice."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-02T12:30:00+00:00",
+    "source_names": [
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-02-gemini-android-auto-gmail-integration_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-02-ipad-air-oled-upgrade",
     "slug_ro": "ipad-air-trece-la-oled",
     "url": "https://www.macrumors.com/2026/12/02/apple-oled-ipad-air-supply-race-heats-up/",

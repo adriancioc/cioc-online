@@ -112,6 +112,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-02-gemini-android-auto-gmail-integration/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:30:00+00:00</news:publication_date>
+      <news:title>Gemini on Android Auto adds Gmail integration for emails</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-02-gemini-android-auto-gmail-integration/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T12:30:00+00:00</news:publication_date>
+      <news:title>Gemini pe Android Auto primeste integrare Gmail pentru e-mailuri</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-02-ipad-air-oled-upgrade/</loc>
     <news:news>
       <news:publication>
