@@ -156,6 +156,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-01-ios-27-photos-features-authenticator-bug/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:53:29+00:00</news:publication_date>
+      <news:title>iOS 27: New Photos features and critical 2FA bugs</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-01-ios-27-photos-features-authenticator-bug/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T14:53:29+00:00</news:publication_date>
+      <news:title>iOS 27: Funcții noi în Photos și probleme critice cu 2FA</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-01-macbook-pro-14-m6-vs-macbook/</loc>
     <news:news>
       <news:publication>

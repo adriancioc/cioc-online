@@ -247,6 +247,43 @@
     ]
   },
   {
+    "slug": "2026-12-01-ios-27-photos-features-authenticator-bug",
+    "slug_ro": "ios-27-noutati-si-probleme-critice",
+    "url": "https://9to5mac.com/2026/12/01/ios-27-gave-apple-photos-a-new-feature-photographers-have-long-wanted/",
+    "category": "APLICAȚII",
+    "virality_score": 9,
+    "focus_keyword_ro": "iOS 27 probleme Google Authenticator",
+    "focus_keyword_en": "iOS 27 Google Authenticator crash",
+    "title_ro": "iOS 27: Funcții noi în Photos și probleme critice cu 2FA",
+    "title_en": "iOS 27: New Photos features and critical 2FA bugs",
+    "summary": "iOS 27 adds star ratings to Apple Photos, but a Google Authenticator update is locking users out of their 2FA accounts. Here is what you need to know.",
+    "summary_ro": "iOS 27 aduce rating-uri prin stele în Apple Photos, dar o actualizare Google Authenticator blochează accesul la conturile 2FA. Află ce trebuie să faci.",
+    "summary_en": "iOS 27 adds star ratings to Apple Photos, but a Google Authenticator update is locking users out of their 2FA accounts. Here is what you need to know.",
+    "body_ro": "<h2>iOS 27: O actualizare cu două fețe</h2><p>Apple a lansat iOS 27, o versiune care aduce îmbunătățiri semnificative pentru pasionații de fotografie, dar care a declanșat și o criză neașteptată pentru utilizatorii care se bazează pe securitatea 2FA. În timp ce funcțiile noi din aplicația Photos sunt binevenite, problemele de compatibilitate cu aplicații esențiale precum Google Authenticator ridică semne de întrebare serioase privind stabilitatea sistemului.</p><h2>Rating-uri prin stele în Apple Photos</h2><p>După ani de așteptare, Apple a reintrodus rating-urile prin stele în aplicația Photos. Această funcție, extrem de populară în vechiul iPhoto, permite fotografilor să își organizeze biblioteca mult mai eficient. Deși opțiunea este dezactivată implicit, activarea ei transformă modul în care navigați prin colecția personală.</p><ul><li><strong>Cum activezi funcția:</strong> Navigați în setările aplicației Photos pentru a activa rating-urile.</li><li><strong>Utilizare:</strong> Odată activată, veți vedea o pictogramă în formă de stea în colțul din dreapta sus al fiecărei fotografii.</li><li><strong>Filtrare:</strong> Puteți filtra întreaga bibliotecă în funcție de rating-ul acordat, facilitând găsirea rapidă a celor mai bune cadre.</li></ul><h2>Google Authenticator și blocajul de pe iOS 27</h2><p>Din păcate, entuziasmul pentru noile funcții iOS 27 a fost umbrit de o problemă critică. Versiunea 5.2.2 a aplicației Google Authenticator cauzează crash-uri imediate la deschidere pe dispozitivele cu iOS 27. Utilizatorii se trezesc blocați în afara conturilor bancare, de muncă sau guvernamentale care necesită autentificare în doi pași.</p><p><strong>Ce trebuie să știi dacă ești afectat:</strong></p><ul><li><strong>Nu ștergeți aplicația:</strong> Dacă aveți coduri 2FA stocate local care nu sunt sincronizate în cloud, ștergerea aplicației va duce la pierderea definitivă a accesului.</li><li><strong>Cauza probabilă:</strong> Analizele tehnice sugerează o incompatibilitate cu cerințele UIScene din iOS 27, însă Google nu a oferit încă o soluție oficială.</li><li><strong>Așteptați un update:</strong> Până la lansarea unei versiuni corectate de către Google, singura opțiune sigură este să folosiți metode de recuperare alternative dacă acestea au fost configurate anterior.</li></ul><p>Această situație subliniază fragilitatea securității digitale atunci când depindem exclusiv de o singură aplicație de autentificare. Recomandăm tuturor utilizatorilor să verifice dacă au backup-uri pentru codurile 2FA și să utilizeze metode de autentificare redundante ori de câte ori este posibil.</p>",
+    "body_en": "<h2>iOS 27: A mixed bag of updates</h2><p>The release of iOS 27 brings a mix of long-awaited features for creative users and a significant headache for those relying on third-party security tools. While the improvements to the Apple Photos app are a welcome return to form, the ongoing issues with Google Authenticator serve as a stark reminder of how fragile digital workflows can be.</p><h2>Star ratings return to Apple Photos</h2><p>Photographers have long campaigned for the return of star ratings to Apple's native photo management software. With iOS 27, Apple has finally listened. The feature, which was a staple of the legacy iPhoto app, is now available as an opt-in tool for organizing your library.</p><ul><li><strong>How to enable:</strong> You can toggle star ratings in the Photos app settings.</li><li><strong>Functionality:</strong> Once enabled, a star icon appears in the top-right corner of your images, allowing for quick grading.</li><li><strong>Library Management:</strong> Users can now filter their entire library by star count, making curation much simpler.</li></ul><h2>The Google Authenticator crisis</h2><p>While the Photos update is a success, the latest update to Google Authenticator (version 5.2.2) has rendered the app unusable for many on iOS 27. The app crashes immediately upon launch, leaving users unable to access their 2FA codes for critical services.</p><p><strong>Critical advice for affected users:</strong></p><ul><li><strong>Avoid deletion:</strong> If you store 2FA codes locally without cloud syncing, deleting the app will result in permanent loss of access.</li><li><strong>The technical issue:</strong> Reports suggest a compatibility conflict with iOS 27's UIScene lifecycle, though Google has yet to provide a definitive fix.</li><li><strong>Redundancy is key:</strong> This incident highlights the danger of relying on a single point of failure for account security. Always ensure you have recovery codes or alternative 2FA methods saved in a secure, offline location.</li></ul><p>As of now, hundreds of users have reported being locked out of business and personal accounts. We advise waiting for an official patch from Google rather than attempting to reinstall the app, which may wipe your local data. Stay tuned to our updates as we monitor the situation.</p>",
+    "highlights_ro": [
+      "Apple a introdus rating-uri prin stele în Photos, o funcție cerută de fotografi.",
+      "Update-ul Google Authenticator v5.2.2 cauzează crash-uri imediate pe iOS 27.",
+      "Nu ștergeți aplicația dacă aveți coduri 2FA locale nesincronizate; așteptați un fix de la Google."
+    ],
+    "highlights_en": [
+      "Apple has added star ratings to Photos, a long-requested feature for photographers.",
+      "Google Authenticator v5.2.2 is crashing on launch for iOS 27 users.",
+      "Do not delete the app if you have unsynced 2FA codes; wait for a Google patch."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-01T14:53:29+00:00",
+    "source_names": [
+      "9to5Mac",
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-01-ios-27-photos-features-authenticator-bug_1.jpg",
+      "assets/images/2026-12-01-ios-27-photos-features-authenticator-bug_2.jpg",
+      "assets/images/2026-12-01-ios-27-photos-features-authenticator-bug_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-01-macbook-pro-14-m6-vs-macbook",
     "slug_ro": "macbook-pro-14-m6-vs-macbook",
     "url": "https://cioc.online/evergreen/vs-macbook-pro-m6-vs-air-m5",

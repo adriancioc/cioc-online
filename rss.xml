@@ -54,6 +54,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-01-jensen-huang-china-chip-strategy_1.jpg" medium="image" />
   </item>
   <item>
+    <title>iOS 27: New Photos features and critical 2FA bugs</title>
+    <link>https://cioc.online/en/posts/2026-12-01-ios-27-photos-features-authenticator-bug/</link>
+    <guid>https://cioc.online/en/posts/2026-12-01-ios-27-photos-features-authenticator-bug/</guid>
+    <description>iOS 27 adds star ratings to Apple Photos, but a Google Authenticator update is locking users out of their 2FA accounts. Here is what you need to know.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-01-ios-27-photos-features-authenticator-bug_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>MacBook Pro 14 M6 vs MacBook Air M5: The Real Price Difference</title>
     <link>https://cioc.online/en/posts/2026-12-01-macbook-pro-14-m6-vs-macbook/</link>
     <guid>https://cioc.online/en/posts/2026-12-01-macbook-pro-14-m6-vs-macbook/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-11-30-ios-27-3-beta-3-features/</guid>
     <description>Apple releases iOS 27.3 beta 3. Discover Siri AI on HomePod mini 2, iPhone Duo Face Unlock, and new Group Purchases for App Store subscriptions.</description>
     <media:content url="https://cioc.online/assets/images/2026-11-30-ios-27-3-beta-3-features_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple releases beta 3 for iPadOS 27.3 and watchOS 27.3</title>
-    <link>https://cioc.online/en/posts/2026-11-30-apple-releases-beta-3-ipados-27/</link>
-    <guid>https://cioc.online/en/posts/2026-11-30-apple-releases-beta-3-ipados-27/</guid>
-    <description>Apple has released the third beta of iPadOS 27.3 and watchOS 27.3. Here is what you need to know about the latest developer updates.</description>
-    <media:content url="https://cioc.online/assets/images/2026-11-30-apple-releases-beta-3-ipados-27_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
