@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Apple Prepares OLED Upgrade for Future iPad Air Models</title>
+    <link>https://cioc.online/en/posts/2026-12-02-ipad-air-oled-upgrade/</link>
+    <guid>https://cioc.online/en/posts/2026-12-02-ipad-air-oled-upgrade/</guid>
+    <description>Apple is moving the iPad Air to OLED displays. Discover the latest supply chain reports, supplier competition, and what to expect in 2027.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-02-ipad-air-oled-upgrade_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Google upgrades Android security and scam protection features</title>
     <link>https://cioc.online/en/posts/2026-12-02-google-android-security-update-scam/</link>
     <guid>https://cioc.online/en/posts/2026-12-02-google-android-security-update-scam/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-01-windows-11-ram-optimization/</guid>
     <description>Microsoft is optimizing Windows 11 by removing background bloatware. Get up to 800MB of RAM back for gaming and heavy multitasking.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-01-windows-11-ram-optimization_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Samsung&#x27;s FläktGroup Wins Microsoft Trailblazer Award</title>
-    <link>https://cioc.online/en/posts/2026-12-01-samsung-flaktgroup-microsoft-award/</link>
-    <guid>https://cioc.online/en/posts/2026-12-01-samsung-flaktgroup-microsoft-award/</guid>
-    <description>Samsung-owned FläktGroup receives the Trailblazer Award at the 2026 Microsoft Supplier Prestige Awards for HVAC innovation.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-01-samsung-flaktgroup-microsoft-award_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

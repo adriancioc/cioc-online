@@ -1,5 +1,41 @@
 [
   {
+    "slug": "2026-12-02-ipad-air-oled-upgrade",
+    "slug_ro": "ipad-air-trece-la-oled",
+    "url": "https://www.macrumors.com/2026/12/02/apple-oled-ipad-air-supply-race-heats-up/",
+    "category": "GADGETURI",
+    "virality_score": 7,
+    "focus_keyword_ro": "iPad Air OLED",
+    "focus_keyword_en": "iPad Air OLED",
+    "title_ro": "iPad Air trece la ecrane OLED: Apple pregătește marea schimbare",
+    "title_en": "Apple Prepares OLED Upgrade for Future iPad Air Models",
+    "summary": "Apple is moving the iPad Air to OLED displays. Discover the latest supply chain reports, supplier competition, and what to expect in 2027.",
+    "summary_ro": "Apple pregătește tranziția iPad Air la ecrane OLED. Află ce aduce nou, cine sunt furnizorii și când ar putea ajunge tableta în România.",
+    "summary_en": "Apple is moving the iPad Air to OLED displays. Discover the latest supply chain reports, supplier competition, and what to expect in 2027.",
+    "body_ro": "<h2>iPad Air primește tratamentul OLED</h2><p>Apple se pregătește să facă un pas major pentru gama sa de tablete mid-range. Conform celor mai recente rapoarte din lanțul de aprovizionare, viitoarele modele iPad Air vor renunța la ecranele LCD în favoarea tehnologiei OLED. Această schimbare aduce tableta mai aproape de experiența vizuală oferită de iPad Pro, dar la un preț mai accesibil.</p><p>Producătorul chinez BOE a început deja o producție de risc pentru panourile OLED destinate iPad Air, încercând să obțină contracte importante de la Apple. În prezent, Samsung Display rămâne principalul furnizor agreat, însă competiția pentru acest contract este acerbă, având în vedere volumul mare de vânzări pe care îl generează gama Air.</p><h2>Ce aduce nou tehnologia OLED pe iPad Air?</h2><p>Trecerea la OLED nu este doar o schimbare de marketing. Utilizatorii vor beneficia de un control precis al fiecărui pixel, ceea ce se traduce prin culori mult mai vii, un contrast infinit și un negru profund, imposibil de obținut pe panourile LCD actuale. Spre deosebire de iPad Pro, care utilizează un design complex de tip \"tandem stack\", iPad Air va folosi probabil un panou OLED hibrid, mai simplu și mai ieftin de produs, menținând o rată de refresh de 60Hz.</p><p>Pe lângă ecran, se zvonește că viitorul iPad Air va fi echipat cu noul cip M5, oferind un salt de performanță considerabil față de actualul model cu M4. Această combinație de ecran superior și putere de procesare ar putea face din iPad Air cea mai echilibrată tabletă din portofoliul Apple pentru majoritatea utilizatorilor.</p><h2>Disponibilitate și așteptări în România</h2><p>Deși lansarea oficială este prognozată pentru prima jumătate a anului 2027, entuziasmul din piață este deja ridicat. În România, ne așteptăm ca prețurile să reflecte poziționarea premium a noii tehnologii. Având în vedere costurile de producție, prețul de pornire ar putea depăși pragul de 3.500 - 3.800 RON pentru modelul de bază.</p><p>Rămâne de văzut dacă Apple va profita de această schimbare pentru a introduce și un design complet nou, având în vedere că aspectul exterior al iPad Air a rămas neschimbat din 2020. Până atunci, utilizatorii care caută cea mai bună experiență vizuală pe un buget mai restrâns decât cel al unui iPad Pro ar trebui să urmărească cu atenție evoluția acestui proiect.</p>",
+    "body_en": "<h2>The Shift to OLED for iPad Air</h2><p>Apple is set to bring its most popular tablet, the iPad Air, into the OLED era. According to recent industry reports, the company is preparing a significant display upgrade that will phase out the aging LCD technology currently used in the Air lineup. This move aligns with Apple's broader strategy to standardize high-quality display tech across its product ecosystem.</p><p>The supply chain is currently in a race to secure Apple's orders. While Samsung Display is considered the primary approved supplier, Chinese panel maker BOE has reportedly started \"risk production\" of OLED panels at its B12 facility. BOE is aggressively seeking to win a portion of the orders, aiming to meet production timelines for a 2027 launch, even before receiving final quality sign-off from Apple.</p><h2>Technical Improvements and Hardware</h2><p>The transition to OLED will offer iPad Air users significant benefits, including superior color reproduction, better contrast ratios, and true blacks. Unlike the high-end tandem OLED panels found in the iPad Pro, the iPad Air is expected to utilize a more cost-effective hybrid OLED panel. This approach allows Apple to maintain a competitive price point while still delivering a vastly improved visual experience.</p><p>Under the hood, the next iPad Air is rumored to feature the M5 chip, representing a notable upgrade over the current M4-based models. This hardware refresh, combined with the new display, could make the iPad Air the go-to choice for power users who do not require the extreme features of the Pro series.</p><h2>Market Outlook and Availability</h2><p>With the launch expected in the first half of 2027, the industry is watching closely to see if Apple will also introduce a chassis redesign. The current iPad Air design has been in use since 2020, and a new display technology would provide the perfect opportunity for a fresh aesthetic. Pricing is expected to remain in the premium mid-range segment, likely starting around $699 USD in the US market, with European pricing adjusted accordingly.</p><p>As the supply chain stabilizes, we will get a clearer picture of the final specifications. For now, the move to OLED confirms that Apple is committed to phasing out LCDs across its entire tablet lineup, signaling a new standard for mobile display quality.</p>",
+    "highlights_ro": [
+      "Apple pregătește trecerea gamei iPad Air la ecrane OLED, renunțând la tehnologia LCD.",
+      "Lansarea este așteptată în prima jumătate a anului 2027, cu prețuri estimate de la 750 EUR.",
+      "Ecranul OLED va oferi un contrast superior și negru profund, similar cu modelele Pro."
+    ],
+    "highlights_en": [
+      "Apple is transitioning the iPad Air lineup to OLED display technology.",
+      "Launch is expected in the first half of 2027, likely featuring the M5 chip.",
+      "BOE is competing with Samsung to supply the new OLED panels."
+    ],
+    "story_type": "rumor_leak",
+    "published_at": "2026-12-02T11:17:43+00:00",
+    "source_names": [
+      "MacRumors",
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-02-ipad-air-oled-upgrade_1.jpg",
+      "assets/images/2026-12-02-ipad-air-oled-upgrade_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-02-google-android-security-update-scam",
     "slug_ro": "google-upgrade-securitate-android-scam",
     "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
