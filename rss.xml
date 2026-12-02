@@ -75,6 +75,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-01-google-releases-glasses-app-xr_1.jpg" medium="image" />
   </item>
   <item>
+    <title>macOS 27.3 Public Beta 3: New Features and Tips</title>
+    <link>https://cioc.online/en/posts/2026-12-01-macos-27-3-beta-3-features/</link>
+    <guid>https://cioc.online/en/posts/2026-12-01-macos-27-3-beta-3-features/</guid>
+    <description>Apple releases macOS 27.3 public beta 3. Explore the new Siri AI capabilities, Safari updates, and how to manage the menu bar transparency indicator.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-01-macos-27-3-beta-3-features_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Siri AI arrives on HomePod mini 2 with latest public beta</title>
     <link>https://cioc.online/en/posts/2026-12-01-siri-ai-on-homepod-mini-2/</link>
     <guid>https://cioc.online/en/posts/2026-12-01-siri-ai-on-homepod-mini-2/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-01-samsung-galaxy-s27-color-leak/</guid>
     <description>New trade data reveals the color palette for the upcoming Samsung Galaxy S27 and S27+. Here is what to expect from Samsung&#x27;s new flagship lineup.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-01-samsung-galaxy-s27-color-leak_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Windows 11 Performance Boost: Microsoft Slashes RAM Usage</title>
-    <link>https://cioc.online/en/posts/2026-12-01-windows-11-ram-optimization/</link>
-    <guid>https://cioc.online/en/posts/2026-12-01-windows-11-ram-optimization/</guid>
-    <description>Microsoft is optimizing Windows 11 by removing background bloatware. Get up to 800MB of RAM back for gaming and heavy multitasking.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-01-windows-11-ram-optimization_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

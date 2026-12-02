@@ -367,6 +367,41 @@
     ]
   },
   {
+    "slug": "2026-12-01-macos-27-3-beta-3-features",
+    "slug_ro": "macos-27-3-beta-3-noutati",
+    "url": "https://9to5mac.com/2026/12/01/macos-27-3-beta-3-public-beta-now-available-heres-what-to-expect/",
+    "category": "TECH",
+    "virality_score": 8,
+    "focus_keyword_ro": "macOS 27.3 beta",
+    "focus_keyword_en": "macOS 27.3 beta 3",
+    "title_ro": "macOS 27.3 Public Beta 3: Ce aduce nou și cum scapi de indicatori",
+    "title_en": "macOS 27.3 Public Beta 3: New Features and Tips",
+    "summary": "Apple releases macOS 27.3 public beta 3. Explore the new Siri AI capabilities, Safari updates, and how to manage the menu bar transparency indicator.",
+    "summary_ro": "Apple lansează macOS 27.3 beta 3. Află noutățile despre Siri AI, Safari și cum poți ascunde indicatorul de transparență din bara de meniu.",
+    "summary_en": "Apple releases macOS 27.3 public beta 3. Explore the new Siri AI capabilities, Safari updates, and how to manage the menu bar transparency indicator.",
+    "body_ro": "<h2>Actualizarea macOS 27.3 beta 3: Ce trebuie să știi</h2><p>Apple a lansat cea de-a treia versiune public beta pentru macOS 27.3, continuând pregătirile pentru lansarea oficială programată pentru finalul acestei luni. Deși această iterație este mai puțin densă în funcții revoluționare față de primele versiuni, ea rafinează experiența utilizatorului și aduce ajustări importante pentru securitate și inteligența artificială.</p><h2>Siri AI primește noi capabilități</h2><p>Unul dintre punctele centrale ale acestui update este extinderea suportului pentru Siri AI. Asistentul Apple devine acum disponibil în patru limbi suplimentare: chineză tradițională, norvegiană, turcă și vietnameză. Mai mult, integrarea Siri AI în aplicațiile native precum Messages, Music, Calendar și Photos a fost optimizată, permițând utilizatorilor să execute acțiuni complexe și să gestioneze fișiere prin comenzi vocale naturale.</p><p>De asemenea, Apple oferă dezvoltatorilor noi unelte pentru a crea integrări avansate folosind instrucțiuni bazate pe Markdown, facilitând astfel coordonarea acțiunilor multi-pas între diferite aplicații.</p><h2>Safari și interfața sistemului</h2><p>Safari primește în macOS 27.3 funcții cerute de mult timp, precum <strong>Vertical Tabs</strong> și <strong>Adaptive Dark Mode</strong>, care se adaptează automat mediului ambiental. În plus, bara de meniu beneficiază acum de suport nativ pentru <strong>Live Activities</strong>, oferind informații în timp real fără a deschide aplicațiile aferente. Quick Look a primit și el suport nativ pentru randarea fișierelor Markdown, iar utilizatorii se pot bucura de noul screensaver Pro Light.</p><h2>Gestionarea indicatorilor de transparență</h2><p>O modificare notabilă în beta 3 este modul în care sistemul gestionează indicatorul de transparență pentru aplicațiile care utilizează System & App Protection Override. Dacă acest indicator albastru sau alb din bara de meniu devine deranjant, utilizatorii avansați pot folosi comenzi în Terminal pentru a-l ascunde. Este important de menționat că, deși Apple a restricționat unele metode anterioare, comunitatea a identificat deja noi soluții pentru a menține bara de meniu curată fără a compromite permisiunile aplicațiilor.</p><p>Recomandăm prudență în utilizarea comenzilor Terminal, deoarece acestea pot fi modificate de Apple în versiunile finale. Pentru utilizatorii care doresc să testeze aceste funcții, programul public beta este disponibil gratuit pe site-ul oficial Apple.</p>",
+    "body_en": "<h2>Inside the macOS 27.3 Beta 3 Update</h2><p>Apple has rolled out the third public beta of macOS 27.3, marking the final stretch before the official release later this month. While this build is less feature-heavy than previous versions, it focuses on stability, security refinements, and expanding the reach of Apple's AI-driven features.</p><h2>Siri AI Expansion</h2><p>The latest beta brings Siri AI to four additional languages: Traditional Chinese, Norwegian, Turkish, and Vietnamese. Beyond language support, Siri AI's capabilities within native apps like Messages, Music, and Photos have been deepened. Users can now perform more complex, multi-app actions, and developers have been given new tools to integrate Siri AI using Markdown-based instructions.</p><h2>Safari and System Enhancements</h2><p>Safari users will notice the introduction of <strong>Vertical Tabs</strong> and <strong>Adaptive Dark Mode</strong>, which aim to improve navigation and visual comfort. The menu bar now supports native <strong>Live Activities</strong>, allowing for real-time updates at a glance. Additionally, Quick Look now features native Markdown rendering, and a new Pro Light screensaver has been added to the system's aesthetic options.</p><h2>Managing the Transparency Indicator</h2><p>A significant point of discussion in this beta is the menu bar indicator for apps using System & App Protection Override. Apple introduced this as a transparency measure, but it can often feel intrusive. While Apple has patched some previous workarounds, users have found new Terminal commands to hide this icon. It is a reminder that while these tweaks work in the current beta, Apple may change or remove these flags in the final release.</p><p>For those interested in trying out these features, the public beta program remains open and free for all users. As always, ensure you have a full backup of your system before installing beta software on your primary machine.</p>",
+    "highlights_ro": [
+      "Apple a lansat macOS 27.3 public beta 3, aducând îmbunătățiri pentru Siri AI și Safari.",
+      "Update-ul include suport pentru limbi noi, Vertical Tabs și un nou screensaver Pro Light.",
+      "Utilizatorii pot acum ascunde indicatorul de transparență din meniu prin comenzi Terminal."
+    ],
+    "highlights_en": [
+      "Apple released macOS 27.3 public beta 3 with refinements to Siri AI and Safari.",
+      "New features include expanded language support, Vertical Tabs, and Pro Light screensaver.",
+      "Users can now hide the transparency indicator in the menu bar via Terminal commands."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-01T18:07:31+00:00",
+    "source_names": [
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-01-macos-27-3-beta-3-features_1.jpg",
+      "assets/images/2026-12-01-macos-27-3-beta-3-features_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-01-siri-ai-on-homepod-mini-2",
     "slug_ro": "siri-ai-pe-homepod-mini-2",
     "url": "https://9to5mac.com/2026/12/01/ipados-27-3-watchos-27-3-and-more-available-in-public-beta-3/",
