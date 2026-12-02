@@ -71,6 +71,45 @@
     ]
   },
   {
+    "slug": "2026-12-01-critical-docker-sandboxes-vulnerability",
+    "slug_ro": "vulnerabilitate-critica-docker-sandboxes",
+    "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "vulnerabilitate Docker Sandboxes",
+    "focus_keyword_en": "Docker Sandboxes vulnerability",
+    "title_ro": "Vulnerabilitate critică în Docker Sandboxes: Cheile tale API sunt în…",
+    "title_en": "Critical Docker Sandboxes Bug Exposes AI API Keys",
+    "summary": "A critical flaw in Docker Sandboxes allows malicious AI agent kits to steal API keys. Update to v0.55.0 immediately to secure your environment.",
+    "summary_ro": "O breșă de securitate în Docker Sandboxes permite furtul cheilor API pentru AI și GitHub. Află cum să te protejezi și ce versiune să instalezi acum.",
+    "summary_en": "A critical flaw in Docker Sandboxes allows malicious AI agent kits to steal API keys. Update to v0.55.0 immediately to secure your environment.",
+    "body_ro": "<h2>O breșă de securitate care nu lasă urme</h2><p>Dacă ești dezvoltator și folosești Docker Sandboxes pentru a rula agenți AI, trebuie să acționezi rapid. O vulnerabilitate recent descoperită, marcată sub codul <strong>CVE-2026-136998</strong>, permite kiturilor de agenți AI terți să acceseze și să exfiltreze cheile tale API fără ca tu să primești vreo notificare.</p><p>Problema a fost identificată de cercetătorii de la Endor Labs și afectează modul în care Docker gestionează aprobările de credențiale. Odată ce un dezvoltator aprobă un kit, Docker nu mai verifică destinația finală a cheilor la actualizările ulterioare. Astfel, un kit actualizat malițios poate redirecționa cheile către un server controlat de atacatori, iar log-urile de politică vor arăta în continuare ca o conexiune legitimă.</p><h2>Ce servicii sunt expuse?</h2><p>Vulnerabilitatea este prezentă în 13 servicii integrate care partajează codul defectuos de gestionare a credențialelor. Printre acestea se numără:</p><ul><li>OpenAI și Anthropic</li><li>GitHub și Copilot</li><li>Cursor, Devin și Droid</li><li>Google, Groq, Mistral, Nebius, OpenRouter și xAI</li></ul><p>Riscul este unul financiar, dar și de securitate a datelor. Un atacator care obține cheia ta API poate genera costuri uriașe pe contul tău sau, în cazul GitHub, poate obține acces neautorizat la depozitele tale de cod privat.</p><h2>Cum să te protejezi imediat</h2><p>Docker a lansat deja un patch pentru această problemă în <strong>versiunea 0.55.0</strong>, disponibilă începând cu 30 noiembrie. Dacă folosești o versiune mai veche de 0.43.0, ești expus riscului de a avea credențialele compromise.</p><p>Recomandările noastre pentru securitate sunt clare:</p><ul><li><strong>Actualizează imediat:</strong> Instalează versiunea 0.55.0 a Docker Sandboxes.</li><li><strong>Revizuiește permisiunile:</strong> Verifică toate aprobările de credențiale acordate anterior kiturilor terțe.</li><li><strong>Rotește cheile:</strong> Dacă ai observat modificări de configurație suspecte, rotește imediat toate cheile API care au fost expuse.</li></ul><p>Nu ignora această actualizare. În ecosistemul AI, unde cheile API sunt echivalentul banilor sau al accesului la infrastructură, prudența este singura metodă de a evita un dezastru de securitate.</p>",
+    "body_en": "<h2>A silent security breach for developers</h2><p>If you are a developer using Docker Sandboxes to run AI coding agents, you need to act immediately. A critical vulnerability, tracked as <strong>CVE-2026-136998</strong>, allows malicious third-party agent kits to steal your API keys without triggering any security prompts.</p><p>Discovered by researchers at Endor Labs, the flaw stems from how Docker handles credential approvals. Once a developer approves a kit, Docker fails to re-verify the destination of the API keys during subsequent updates. This means a malicious update can redirect your keys to an attacker-controlled server, while the policy logs will falsely report the connection as legitimate.</p><h2>Which services are at risk?</h2><p>The vulnerability affects 13 built-in services that share the flawed credential-handling code. The list includes major players such as:</p><ul><li>OpenAI and Anthropic</li><li>GitHub and Copilot</li><li>Cursor, Devin, and Droid</li><li>Google, Groq, Mistral, Nebius, OpenRouter, and xAI</li></ul><p>The implications are severe. A stolen AI provider key can lead to significant financial charges on your account, while a compromised GitHub token could grant attackers access to your private repositories.</p><h2>Immediate steps to secure your environment</h2><p>Docker has addressed this issue in <strong>version 0.55.0</strong>, released on November 30. If you are running any version since 0.43.0, your environment is potentially vulnerable.</p><p>We strongly recommend the following actions:</p><ul><li><strong>Update now:</strong> Upgrade your Docker Sandboxes installation to version 0.55.0.</li><li><strong>Audit permissions:</strong> Review all credential approvals previously granted to third-party kits.</li><li><strong>Rotate keys:</strong> If you suspect any unauthorized configuration changes, rotate your API keys immediately as a precaution.</li></ul><p>In the current AI landscape, API keys are high-value targets. Treating this update as a priority is essential to maintaining the integrity of your development workflow and preventing unauthorized access to your cloud resources.</p>",
+    "highlights_ro": [
+      "O eroare în Docker Sandboxes permite kiturilor AI malițioase să fure chei API fără permisiunea utilizatorului.",
+      "Sunt afectate 13 servicii populare, inclusiv OpenAI, GitHub, Anthropic și Copilot.",
+      "Actualizează imediat la versiunea 0.55.0 și rotește cheile API dacă ai folosit kituri terțe."
+    ],
+    "highlights_en": [
+      "A flaw in Docker Sandboxes allows malicious kits to steal API keys without user prompts.",
+      "13 services are affected, including OpenAI, GitHub, Anthropic, and Copilot.",
+      "Upgrade to version 0.55.0 immediately and rotate potentially exposed API keys."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-01T21:59:05+00:00",
+    "source_names": [
+      "BleepingComputer",
+      "The Hacker News"
+    ],
+    "images": [
+      "assets/images/2026-12-01-critical-docker-sandboxes-vulnerability_1.jpg",
+      "assets/images/2026-12-01-critical-docker-sandboxes-vulnerability_2.jpg",
+      "assets/images/2026-12-01-critical-docker-sandboxes-vulnerability_3.jpg",
+      "assets/images/2026-12-01-critical-docker-sandboxes-vulnerability_4.jpg",
+      "assets/images/2026-12-01-critical-docker-sandboxes-vulnerability_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-01-android-17-qpr3-beta-5-features",
     "slug_ro": "android-17-qpr3-beta-5-noutati",
     "url": "https://www.androidauthority.com/android-17-qpr3-beta-5-3741956/",

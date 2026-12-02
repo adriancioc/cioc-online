@@ -19,6 +19,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-01-itch-io-announces-indie-festival-after_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Critical Docker Sandboxes Bug Exposes AI API Keys</title>
+    <link>https://cioc.online/en/posts/2026-12-01-critical-docker-sandboxes-vulnerability/</link>
+    <guid>https://cioc.online/en/posts/2026-12-01-critical-docker-sandboxes-vulnerability/</guid>
+    <description>A critical flaw in Docker Sandboxes allows malicious AI agent kits to steal API keys. Update to v0.55.0 immediately to secure your environment.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-01-critical-docker-sandboxes-vulnerability_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Android 17 QPR3 Beta 5: Key Features and Updates</title>
     <link>https://cioc.online/en/posts/2026-12-01-android-17-qpr3-beta-5-features/</link>
     <guid>https://cioc.online/en/posts/2026-12-01-android-17-qpr3-beta-5-features/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-01-google-authenticator-ios-crash-warning/</guid>
     <description>Google Authenticator version 5.2.2 is crashing on iOS 27. Avoid updating to prevent losing access to your 2FA codes.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-01-google-authenticator-ios-crash-warning_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Best Cyber Monday Tech Deals: Global Perspective</title>
-    <link>https://cioc.online/en/posts/2026-12-01-best-cyber-monday-tech-deals-analysis/</link>
-    <guid>https://cioc.online/en/posts/2026-12-01-best-cyber-monday-tech-deals-analysis/</guid>
-    <description>We analyze the best tech deals from The Verge&#x27;s Cyber Monday guide. Are these holiday discounts worth it for international buyers?</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-01-best-cyber-monday-tech-deals-analysis_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
