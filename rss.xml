@@ -40,6 +40,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-01-android-17-qpr3-beta-5-features_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Isar Aerospace Unveils Plans for Super Heavy Rocket</title>
+    <link>https://cioc.online/en/posts/2026-12-01-isar-aerospace-super-heavy-rocket/</link>
+    <guid>https://cioc.online/en/posts/2026-12-01-isar-aerospace-super-heavy-rocket/</guid>
+    <description>Isar Aerospace announces the Spectrum Super Heavy, a 101-meter rocket designed to carry 50 tons to orbit, aiming for a 2031 debut.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-01-isar-aerospace-super-heavy-rocket_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Google releases Glasses app ahead of Android XR launch</title>
     <link>https://cioc.online/en/posts/2026-12-01-google-releases-glasses-app/</link>
     <guid>https://cioc.online/en/posts/2026-12-01-google-releases-glasses-app/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-01-google-authenticator-ios-crash/</guid>
     <description>Google Authenticator version 5.2.2 is crashing on iOS 27. Do not delete the app to avoid losing your 2FA codes. Here is the latest on the situation.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-01-google-authenticator-ios-crash_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Cyber Monday Deals: Bose and Asus ROG Flow Z13 Analysis</title>
-    <link>https://cioc.online/en/posts/2026-12-01-cyber-monday-bose-asus-deals-analysis/</link>
-    <guid>https://cioc.online/en/posts/2026-12-01-cyber-monday-bose-asus-deals-analysis/</guid>
-    <description>We analyze the Cyber Monday deals for Bose QuietComfort headphones and the Asus ROG Flow Z13 gaming tablet. Are these US-only deals worth it?</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-01-cyber-monday-bose-asus-deals-analysis_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

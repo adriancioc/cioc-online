@@ -188,6 +188,43 @@
     ]
   },
   {
+    "slug": "2026-12-01-isar-aerospace-super-heavy-rocket",
+    "slug_ro": "isar-aerospace-racheta-super-grea",
+    "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+    "category": "TECH",
+    "virality_score": 7,
+    "focus_keyword_ro": "Isar Aerospace Spectrum Super Heavy",
+    "focus_keyword_en": "Isar Aerospace Spectrum Super Heavy",
+    "title_ro": "Isar Aerospace vrea să domine spațiul cu o rachetă super-grea",
+    "title_en": "Isar Aerospace Unveils Plans for Super Heavy Rocket",
+    "summary": "Isar Aerospace announces the Spectrum Super Heavy, a 101-meter rocket designed to carry 50 tons to orbit, aiming for a 2031 debut.",
+    "summary_ro": "Isar Aerospace anunță Spectrum Super Heavy, o rachetă capabilă să transporte 50 de tone pe orbită, rivalizând cu marii jucători globali.",
+    "summary_en": "Isar Aerospace announces the Spectrum Super Heavy, a 101-meter rocket designed to carry 50 tons to orbit, aiming for a 2031 debut.",
+    "body_ro": "<h2>O nouă eră pentru lansările spațiale europene</h2><p>Isar Aerospace, startup-ul din München care a marcat istoria prin primul zbor comercial orbital european, ridică miza. Compania a anunțat oficial dezvoltarea <strong>Spectrum Super Heavy</strong>, o rachetă de mari dimensiuni menită să transporte până la 50 de tone de încărcătură pe orbita joasă a Pământului. Această mișcare plasează compania germană direct în competiția pentru transportul spațial de mare tonaj.</p><h2>Specificații tehnice și ambiții</h2><p>Noua rachetă va avea o înălțime de 101 metri și un diametru de 7 metri, fiind proiectată pentru a fi reutilizabilă. Spre deosebire de racheta Spectrum actuală, care folosește compozite de carbon, noul model va utiliza o structură din oțel și motoare cu combustie în flux complet, optimizate pentru metan și oxigen lichid. Această arhitectură este similară cu abordările moderne de succes, punând accent pe durabilitate și costuri reduse per lansare.</p><h2>Provocările viitorului</h2><p>Deși planurile sunt ambițioase, Isar Aerospace se confruntă cu provocări financiare și logistice considerabile. Dezvoltarea unei rachete de acest calibru necesită capital suplimentar, peste miliardul de dolari deja atras. Totuși, sprijinul instituțiilor europene, precum Agenția Spațială Europeană (ESA), ar putea fi crucial pentru a asigura autonomia strategică a Europei în spațiu. Primul zbor de test este programat pentru sfârșitul anului 2031.</p><h2>Verdictul Cioc Online</h2><p>Isar Aerospace demonstrează că Europa poate inova în sectorul spațial privat. Spectrum Super Heavy nu este doar un exercițiu de inginerie, ci o necesitate pentru infrastructura viitoare a omenirii. Succesul acestui proiect depinde însă de capacitatea startup-ului de a depăși birocrația și de a menține ritmul investițiilor într-o piață dominată de giganți precum SpaceX.</p>",
+    "body_en": "<h2>A New Chapter for European Space Launch</h2><p>Isar Aerospace, the Munich-based startup that achieved Europe’s first fully commercial orbital launch, is setting its sights on the heavy-lift market. The company has officially announced the development of the <strong>Spectrum Super Heavy</strong>, a massive vehicle designed to loft 50 metric tons of payload mass to low-Earth orbit. This announcement signals a major shift in the European aerospace landscape.</p><h2>Engineering for the Future</h2><p>Standing 101 meters tall with a 7-meter diameter, the Spectrum Super Heavy is a significant step up from the company's existing 1-metric-ton-class rocket. Isar is shifting from carbon-composite structures to steel and employing a full-flow staged combustion engine architecture. This design choice is specifically aimed at combining high performance with the durability required for frequent reusability, a critical factor in modern space logistics.</p><h2>The Road Ahead</h2><p>Developing a super-heavy lifter is arguably the boldest project ever undertaken by a European space company. While Isar has already raised approximately $1 billion, the development of this new vehicle will likely require substantial additional funding. The company is targeting a first test flight by the end of 2031, a timeline that is ambitious yet grounded compared to other industry players.</p><h2>Cioc Online Perspective</h2><p>Isar Aerospace is proving that the European private space sector is maturing rapidly. The Spectrum Super Heavy project is a clear statement of intent to provide sovereign launch capabilities for Europe. Whether they can navigate the continent's regulatory and financial constraints to compete with global leaders like SpaceX remains the ultimate test for the company's leadership.</p>",
+    "highlights_ro": [
+      "Isar Aerospace a anunțat dezvoltarea Spectrum Super Heavy, o rachetă masivă de 101 metri.",
+      "Proiectul vizează o capacitate de 50 de tone pe orbită, cu primul zbor test estimat pentru 2031.",
+      "O ambiție europeană majoră care necesită investiții masive pentru a concura cu SpaceX."
+    ],
+    "highlights_en": [
+      "Isar Aerospace unveiled the Spectrum Super Heavy, a 101-meter launch vehicle.",
+      "The rocket aims for a 50-metric-ton payload capacity with a 2031 test flight goal.",
+      "A bold move for European space autonomy, requiring significant future funding."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-01T21:21:33+00:00",
+    "source_names": [
+      "Ars Technica"
+    ],
+    "images": [
+      "assets/images/2026-12-01-isar-aerospace-super-heavy-rocket_1.jpg",
+      "assets/images/2026-12-01-isar-aerospace-super-heavy-rocket_2.jpg",
+      "assets/images/2026-12-01-isar-aerospace-super-heavy-rocket_3.jpg",
+      "assets/images/2026-12-01-isar-aerospace-super-heavy-rocket_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-01-google-releases-glasses-app",
     "slug_ro": "google-lanseaza-aplicatia-glasses",
     "url": "https://9to5google.com/2026/12/01/glasses-app-from-google/",

@@ -112,6 +112,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-01-isar-aerospace-super-heavy-rocket/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T21:21:33+00:00</news:publication_date>
+      <news:title>Isar Aerospace Unveils Plans for Super Heavy Rocket</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-01-isar-aerospace-super-heavy-rocket/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T21:21:33+00:00</news:publication_date>
+      <news:title>Isar Aerospace vrea să domine spațiul cu o rachetă super-grea</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-01-google-releases-glasses-app/</loc>
     <news:news>
       <news:publication>
