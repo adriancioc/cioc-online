@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>iOS 27.2 Adds Invisible SynthID Watermarks to AI Photos</title>
+    <link>https://cioc.online/en/posts/2026-12-03-ios-27-2-synthid-watermark-explained/</link>
+    <guid>https://cioc.online/en/posts/2026-12-03-ios-27-2-synthid-watermark-explained/</guid>
+    <description>Apple&#x27;s iOS 27.2 update brings invisible SynthID watermarking to AI-edited images. Here is what you need to know about this new authenticity feature.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-03-ios-27-2-synthid-watermark-explained_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>The Morning Show Season 5: Apple Announces Release Date</title>
     <link>https://cioc.online/en/posts/2026-12-03-the-morning-show-season-5-release/</link>
     <guid>https://cioc.online/en/posts/2026-12-03-the-morning-show-season-5-release/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-02-latest-ipad-deals-slash-prices/</guid>
     <description>Amazon slashes prices on iPad Pro, iPad Air, and iPad Mini, rolling back Apple&#x27;s recent price hikes.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-02-latest-ipad-deals-slash-prices_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Samsung Rolls Out One UI 9.5 Beta 2 for Galaxy S26 Series</title>
-    <link>https://cioc.online/en/posts/2026-12-02-samsung-one-ui-9-5-beta/</link>
-    <guid>https://cioc.online/en/posts/2026-12-02-samsung-one-ui-9-5-beta/</guid>
-    <description>Discover what is new in Samsung&#x27;s One UI 9.5 Beta 2 for the Galaxy S26 series, including bug fixes, security patches, and accelerometer integration details.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-02-samsung-one-ui-9-5-beta_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
