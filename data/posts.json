@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-02-ios-27-2-age-verification-selfie",
+    "slug_ro": "verificare-varsta-selfie-ios-27-2",
+    "url": "https://9to5mac.com/2026/12/02/ios-27-2-introduces-new-age-verification-feature-using-selfie/",
+    "category": "SECURITATE",
+    "virality_score": 8,
+    "focus_keyword_ro": "verificare vârstă iOS 27.2",
+    "focus_keyword_en": "iOS 27.2 age verification",
+    "title_ro": "iOS 27.2: Verificarea vârstei prin selfie este acum disponibilă",
+    "title_en": "iOS 27.2 Introduces Age Verification via Selfie",
+    "summary": "Apple's iOS 27.2 update adds a new selfie-based age verification feature. Learn how it uses AI to protect your privacy while confirming your age.",
+    "summary_ro": "Apple introduce în iOS 27.2 o nouă metodă de verificare a vârstei folosind un selfie. Află cum funcționează și cum îți este protejată intimitatea.",
+    "summary_en": "Apple's iOS 27.2 update adds a new selfie-based age verification feature. Learn how it uses AI to protect your privacy while confirming your age.",
+    "body_ro": "<h2>O nouă metodă de verificare în iOS 27.2</h2><p>Apple a lansat iOS 27.2, aducând o schimbare notabilă în modul în care utilizatorii își pot confirma vârsta pentru diverse servicii. Într-o lume în care reglementările digitale devin tot mai stricte, gigantul din Cupertino a implementat o opțiune bazată pe inteligență artificială: verificarea prin selfie.</p><h2>Cum funcționează verificarea prin selfie</h2><p>Până acum, confirmarea vârstei pe un iPhone implica adesea scanarea unui act de identitate sau utilizarea unui card bancar. iOS 27.2 simplifică acest proces pentru anumite regiuni, permițând utilizatorilor să facă un selfie pentru a demonstra că sunt adulți. Un model de estimare a vârstei analizează trăsăturile faciale pentru a valida cerința.</p><h2>Intimitatea utilizatorului: O prioritate declarată</h2><p>Apple subliniază că securitatea datelor este esențială în acest proces. Modelele de estimare a vârstei rulează atât local, pe dispozitiv, cât și prin intermediul Private Cloud Compute. Compania susține că selfie-ul nu este accesibil nimănui, nici măcar echipei Apple, și că imaginea este ștearsă imediat după ce procesul de verificare a fost finalizat. Această abordare încearcă să echilibreze necesitatea legală de verificare cu dreptul la viață privată.</p><h2>Disponibilitate și context global</h2><p>Deși funcția este activă, ea nu este disponibilă global în toate țările. Apple a menționat că cerințele de verificare a vârstei pot apărea în scenarii precum crearea unui cont Apple, actualizarea software-ului sau descărcarea anumitor aplicații. În prezent, aceste reglementări sunt mai pronunțate în țări precum Australia, Brazilia, Singapore, Coreea de Sud, Marea Britanie și anumite state din SUA. Rămâne de văzut cum se vor adapta reglementările europene la acest tip de tehnologie în viitorul apropiat.</p>",
+    "body_en": "<h2>Age Verification Evolved in iOS 27.2</h2><p>Apple has officially rolled out iOS 27.2, bringing a significant update to how age verification is handled on iPhone. As global regulations tighten around digital services, Apple is providing a new, AI-driven method for users to prove they are adults: a selfie-based verification system.</p><h2>The Technology Behind the Selfie</h2><p>Previously, confirming age on an Apple device often required scanning government-issued IDs or providing credit card details. iOS 27.2 introduces a more streamlined option. When prompted to confirm age for actions like creating an Apple Account or downloading specific apps, users may now see an option to take a selfie. An age-estimation model then evaluates the image to confirm the user's age status.</p><h2>Privacy-First Implementation</h2><p>Apple is heavily emphasizing privacy in this update. According to the company, the age-estimation models operate both on-device and via Private Cloud Compute. Crucially, Apple states that the selfie itself is not accessible to anyone, not even Apple staff. Once the age verification process is complete, the image is deleted immediately and is not retained in any form, addressing common concerns regarding facial data storage.</p><h2>Global Reach and Regional Availability</h2><p>This feature is not available everywhere. It is currently being deployed in regions where local laws mandate stricter age verification, including Australia, Brazil, Singapore, South Korea, the UK, and parts of the United States. While this provides a convenient alternative to physical document scanning, it highlights the growing intersection of AI and regulatory compliance in the tech industry. As these standards evolve, it is likely we will see more sophisticated, privacy-focused verification tools integrated directly into mobile operating systems.</p>",
+    "highlights_ro": [
+      "Apple a introdus verificarea vârstei prin selfie în iOS 27.2 pentru anumite regiuni.",
+      "Funcția folosește modele de estimare a vârstei on-device și Private Cloud Compute.",
+      "Poza este ștearsă imediat după verificare, fără a fi stocată sau accesibilă Apple."
+    ],
+    "highlights_en": [
+      "iOS 27.2 adds a selfie-based age verification option for specific regions.",
+      "The system uses on-device and Private Cloud Compute age estimation models.",
+      "Selfies are deleted immediately after verification and are not retained by Apple."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-02T21:03:38+00:00",
+    "source_names": [
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-02-ios-27-2-age-verification-selfie_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-02-apple-homeview-27-2-2-software",
     "slug_ro": "update-software-apple-homeview-27-2",
     "url": "https://www.macrumors.com/2026/12/02/homeview-software-27-2-2/",

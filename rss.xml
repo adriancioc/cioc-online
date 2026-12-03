@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>iOS 27.2 Introduces Age Verification via Selfie</title>
+    <link>https://cioc.online/en/posts/2026-12-02-ios-27-2-age-verification-selfie/</link>
+    <guid>https://cioc.online/en/posts/2026-12-02-ios-27-2-age-verification-selfie/</guid>
+    <description>Apple&#x27;s iOS 27.2 update adds a new selfie-based age verification feature. Learn how it uses AI to protect your privacy while confirming your age.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-02-ios-27-2-age-verification-selfie_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple Releases HomeView Software Update 27.2.2</title>
     <link>https://cioc.online/en/posts/2026-12-02-apple-homeview-27-2-2-software/</link>
     <guid>https://cioc.online/en/posts/2026-12-02-apple-homeview-27-2-2-software/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-01-ios-27-3-group-subscriptions-features/</guid>
     <description>Apple releases iOS 27.3 beta 3. Discover new group subscription tools, Siri AI for HomePod mini 2, and Face Unlock support for iPhone Duo.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-01-ios-27-3-group-subscriptions-features_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Jensen Huang Defends Nvidia China Strategy in Congress</title>
-    <link>https://cioc.online/en/posts/2026-12-01-jensen-huang-china-chip-strategy/</link>
-    <guid>https://cioc.online/en/posts/2026-12-01-jensen-huang-china-chip-strategy/</guid>
-    <description>Nvidia CEO Jensen Huang addresses China chip export strategy and national security allegations in a high-stakes congressional hearing.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-01-jensen-huang-china-chip-strategy_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
