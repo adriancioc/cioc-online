@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-03-google-announces-gemini-4-live",
+    "slug_ro": "google-lanseaza-gemini-4-live",
+    "url": "https://9to5google.com/2026/12/02/gemini-4-live/",
+    "category": "AI",
+    "virality_score": 9,
+    "focus_keyword_ro": "Google Gemini 4 Live",
+    "focus_keyword_en": "Gemini 4 Live",
+    "title_ro": "Google lansează Gemini 4 Live: Latență redusă și AI în timp real",
+    "title_en": "Google Unveils Gemini 4 Live: Faster AI and XR Integration",
+    "summary": "Google announces Gemini 4 Live with 0.39s latency, real-time visual responses, and Android XR integration. Here is what you need to know.",
+    "summary_ro": "Google a anunțat Gemini 4 Live, un model AI cu latență de 0.39 secunde, funcții vizuale și integrare pe Android XR. Află ce aduce nou.",
+    "summary_en": "Google announces Gemini 4 Live with 0.39s latency, real-time visual responses, and Android XR integration. Here is what you need to know.",
+    "body_ro": "<h2>O nouă eră pentru interacțiunea vocală cu Google</h2><p>Google continuă să accelereze ritmul inovațiilor în inteligența artificială prin lansarea oficială a Gemini 4 Live. Acest nou model nu este doar o actualizare incrementală, ci o schimbare de paradigmă pentru modul în care utilizatorii interacționează cu asistenții vocali, reducând latența la un nivel aproape imperceptibil de 0.39 secunde.</p><h2>Performanță și latență redusă</h2><p>Dacă versiunile anterioare, precum 3.8 Live, necesitau peste o secundă pentru a procesa și a răspunde, Gemini 4 Live taie acest timp de trei ori. Această îmbunătățire este crucială pentru conversațiile naturale, unde pauzele lungi pot rupe fluxul ideilor. În plus, Google a introdus niveluri ajustabile de „gândire” (thinking levels), care permit modelului să abordeze sarcini complexe cu o fiabilitate sporită.</p><h2>Funcții noi pentru ecosistemul Android și XR</h2><p>Gemini 4 Live nu se limitează doar la aplicația mobilă. Google integrează acest model în noile ochelari Android XR, oferind asistență vocală și vizuală în timp real. O funcție remarcabilă este „proactive video”, prin care AI-ul analizează fluxul video live și intervine automat atunci când detectează schimbări în scenă, oferind context util utilizatorului.</p><ul><li><strong>Traducere avansată:</strong> Gemini 4 Live Translate reduce timpul de pornire la jumătate pentru peste 70 de limbi.</li><li><strong>Răspunsuri vizuale:</strong> În modul Search Live, utilizatorii vor primi informații vizuale generate instantaneu alături de răspunsul audio.</li><li><strong>Disponibilitate:</strong> Funcțiile încep să fie distribuite global în săptămânile următoare, beneficiind atât utilizatorii individuali, cât și abonații Google Workspace.</li></ul><h2>Impactul asupra utilizatorilor din România</h2><p>Pentru utilizatorii din România, aceste îmbunătățiri înseamnă o experiență mult mai fluidă în utilizarea Google Translate și a asistenței AI pe dispozitivele mobile. Deși disponibilitatea inițială a vocilor cu accente locale este limitată la piețe precum India sau Brazilia, nucleul tehnologic Gemini 4 Live va îmbunătăți performanța generală a ecosistemului Google pe care îl folosim zilnic. Rămâne de văzut cum va fi adaptată integrarea XR în contextul european, având în vedere reglementările stricte privind confidențialitatea datelor vizuale.</p>",
+    "body_en": "<h2>Google's Next Leap in Real-Time AI</h2><p>Google has officially announced Gemini 4 Live, a significant upgrade designed to deliver faster and more natural real-time interactions. Following the recent Neon launch, this model aims to redefine the user experience by drastically cutting down response times and introducing advanced multimodal capabilities.</p><h2>Cutting Latency by Over 3x</h2><p>The most impressive metric for Gemini 4 Live is its latency reduction. By bringing initial audio response time down to just 0.39 seconds—compared to over a second in previous versions—Google is making AI conversations feel significantly more human. Furthermore, the introduction of adjustable 'thinking levels' allows the model to handle multi-step reasoning tasks more reliably.</p><h2>Expanding to Android XR and Beyond</h2><p>Gemini 4 Live is set to power the upcoming Android XR audio glasses, providing on-demand camera-and-voice assistance. This integration allows the AI to 'see' the world around the user and provide helpful context in real-time. Additionally, the 'proactive video' feature enables the model to monitor live feeds and speak up when a scene changes, offering a truly hands-free experience.</p><ul><li><strong>Real-time Visuals:</strong> Search Live now provides glanceable visual responses generated alongside audio.</li><li><strong>Enhanced Translation:</strong> Gemini 4 Live Translate supports over 70 languages with significantly improved accuracy and speed.</li><li><strong>Global Rollout:</strong> Features are rolling out globally over the coming weeks to Gemini app users and Google Workspace subscribers.</li></ul><h2>The Future of Multimodal AI</h2><p>With these updates, Google is positioning Gemini as the backbone of its entire ecosystem, from smartphones to wearables. The ability to process visual and audio data simultaneously with such low latency opens up new possibilities for productivity and accessibility. As the rollout continues, the focus will shift to how these features integrate with local services and third-party developer tools, cementing Gemini's role as a primary assistant for users worldwide.</p>",
+    "highlights_ro": [
+      "Google a lansat Gemini 4 Live, un model AI optimizat pentru interacțiuni vocale ultra-rapide.",
+      "Latența scade la 0.39 secunde, cu funcții noi pentru Android XR și traduceri în timp real.",
+      "Disponibil global în săptămânile următoare, cu accent pe eficiență și raționament complex."
+    ],
+    "highlights_en": [
+      "Google launched Gemini 4 Live, focusing on ultra-low latency and natural voice interactions.",
+      "Latency is reduced to 0.39 seconds, with new proactive video and XR capabilities.",
+      "Global rollout begins in the coming weeks, enhancing both mobile and wearable AI."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-03T10:19:39.460981+00:00",
+    "source_names": [
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-03-google-announces-gemini-4-live_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-03-samsung-the-first-look-2027-preview",
     "slug_ro": "samsung-the-first-look-2027",
     "url": "https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look",

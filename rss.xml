@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Google Unveils Gemini 4 Live: Faster AI and XR Integration</title>
+    <link>https://cioc.online/en/posts/2026-12-03-google-announces-gemini-4-live/</link>
+    <guid>https://cioc.online/en/posts/2026-12-03-google-announces-gemini-4-live/</guid>
+    <description>Google announces Gemini 4 Live with 0.39s latency, real-time visual responses, and Android XR integration. Here is what you need to know.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-03-google-announces-gemini-4-live_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Samsung Announces The First Look 2027: A New Vision for Tech</title>
     <link>https://cioc.online/en/posts/2026-12-03-samsung-the-first-look-2027-preview/</link>
     <guid>https://cioc.online/en/posts/2026-12-03-samsung-the-first-look-2027-preview/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-01-claude-on-apple-watch/</guid>
     <description>Anthropic launches the official Claude app for Apple Watch. Learn how to interact with your AI assistant directly from your wrist.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-01-claude-on-apple-watch_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Itch.io announces indie game festival after Steam cancellation</title>
-    <link>https://cioc.online/en/posts/2026-12-01-itch-io-announces-indie-festival-after/</link>
-    <guid>https://cioc.online/en/posts/2026-12-01-itch-io-announces-indie-festival-after/</guid>
-    <description>Indie platform Itch.io steps in to support developers by announcing a dedicated game festival following Valve&#x27;s surprise Steam Next Fest cancellation.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-01-itch-io-announces-indie-festival-after_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
