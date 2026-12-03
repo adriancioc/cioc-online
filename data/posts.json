@@ -105,6 +105,40 @@
     ]
   },
   {
+    "slug": "2026-12-03-what-is-post-quantum-cryptography",
+    "slug_ro": "ce-este-criptografia-post-cuantica",
+    "url": "https://gadget.ro/ce-este-criptografia-post-cuantica-ceruta-de-catre-openai-anthropic-google-si-cloudflare/",
+    "category": "SECURITATE",
+    "virality_score": 8,
+    "focus_keyword_ro": "criptografie post-cuantica",
+    "focus_keyword_en": "post-quantum cryptography",
+    "title_ro": "Ce este criptografia post-cuantica și de ce este urgentă?",
+    "title_en": "What is Post-Quantum Cryptography and Why It Matters",
+    "summary": "Tech giants like Google and OpenAI are pushing for post-quantum cryptography. Here is why your data needs protection against future quantum threats.",
+    "summary_ro": "Află de ce giganții tech precum Google și OpenAI cer trecerea urgentă la criptografia post-cuantică pentru a proteja datele viitorului.",
+    "summary_en": "Tech giants like Google and OpenAI are pushing for post-quantum cryptography. Here is why your data needs protection against future quantum threats.",
+    "body_ro": "<h2>De ce este criptografia post-cuantică o prioritate globală?</h2><p>Într-o mișcare coordonată, giganți precum OpenAI, Anthropic, Google și Cloudflare au tras un semnal de alarmă privind securitatea datelor noastre. Nu este vorba despre o amenințare imediată asupra contului tău de social media, ci despre o cursă contra cronometru pentru a proteja infrastructura critică a lumii digitale.</p><h2>Amenințarea calculatoarelor cuantice</h2><p>Criptografia actuală, care ne protejează tranzacțiile bancare și comunicațiile, se bazează pe probleme matematice complexe pe care computerele convenționale nu le pot rezolva rapid. Însă, calculatoarele cuantice, deși încă în stadii incipiente, promit să spargă aceste bariere. Algoritmi precum cel al lui Shor ar putea, în viitor, să descompună cheile de criptare RSA în câteva secunde.</p><h2>Ce este criptografia post-cuantică (PQC)?</h2><p>Criptografia post-cuantică nu necesită hardware specializat, precum fibra optică cuantică. Aceasta utilizează noi algoritmi matematici, adesea bazați pe structuri de tip latici (lattices), care sunt concepuți să rămână impenetrabili chiar și pentru un calculator cuantic puternic. Vestea bună este că browserele moderne, precum Chrome, Firefox și Safari, au început deja implementarea acestor standarde încă din 2024.</p><h2>Termenul limită: 2030</h2><p>Uniunea Europeană, inclusiv România, a stabilit anul 2030 ca reper pentru adoptarea pe scară largă a acestor standarde. Deși pare un orizont îndepărtat, migrarea sistemelor guvernamentale, financiare și energetice este un proces complex. Strategia este simplă: trebuie să ne asigurăm că datele colectate astăzi nu vor putea fi decriptate peste 10 sau 20 de ani, când tehnologia cuantică va deveni o realitate cotidiană.</p><p><strong>Concluzia cioc.online:</strong> Nu trebuie să intri în panică, dar trebuie să fii conștient că securitatea digitală trece printr-o schimbare de paradigmă. PQC este scutul nostru împotriva unei amenințări care, deși invizibilă acum, ar putea rescrie regulile intimității digitale.</p>",
+    "body_en": "<h2>The Urgent Shift to Post-Quantum Cryptography</h2><p>A global warning from OpenAI, Anthropic, Google, and Cloudflare has highlighted a critical shift in cybersecurity. As quantum computing technology matures, the mathematical foundations of our current digital security are facing an existential threat.</p><h2>Why Current Encryption is at Risk</h2><p>Modern encryption relies on the difficulty of solving specific mathematical problems, such as factoring large prime numbers. While traditional computers struggle with these, quantum computers—using qubits—could potentially solve them in a fraction of the time. This poses a 'harvest now, decrypt later' risk, where encrypted data stolen today could be cracked once powerful quantum machines become available.</p><h2>The Solution: PQC</h2><p>Post-Quantum Cryptography (PQC) is designed to run on existing hardware. Unlike Quantum Key Distribution (QKD), which requires specialized fiber-optic infrastructure, PQC relies on complex mathematical problems—such as lattice-based cryptography—that are resistant to quantum algorithms. Major browsers have already begun integrating these protections.</p><h2>The 2030 Deadline</h2><p>Governments across the EU and beyond are targeting 2030 for the full implementation of PQC standards. This is not just about protecting personal emails; it is about securing power grids, financial systems, and national security secrets. The transition is a massive undertaking, but it is necessary to ensure that the secrets of today remain safe in the quantum era.</p><p><strong>The cioc.online verdict:</strong> The transition to PQC is the most important silent upgrade in the history of the internet. It is a necessary evolution to keep the digital world functional in the face of unprecedented computational power.</p>",
+    "highlights_ro": [
+      "Companiile tech avertizează că sistemele actuale de criptare vor deveni vulnerabile odată cu avansul calculatoarelor cuantice.",
+      "Tranziția către standarde PQC (Post-Quantum Cryptography) este planificată la nivel UE și național până în 2030.",
+      "Criptografia post-cuantică funcționează pe hardware-ul actual, folosind algoritmi matematici complecși rezistenți la atacuri."
+    ],
+    "highlights_en": [
+      "Tech leaders warn that current encryption standards will be vulnerable to future quantum computers.",
+      "Post-Quantum Cryptography (PQC) uses new mathematical algorithms to secure existing hardware infrastructure.",
+      "Global standards aim for widespread adoption by 2030 to prevent future decryption of sensitive data."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-03T10:04:29+00:00",
+    "source_names": [
+      "Gadget.ro"
+    ],
+    "images": [
+      "assets/images/2026-12-03-what-is-post-quantum-cryptography_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-03-critical-web-vulnerabilities-alert",
     "slug_ro": "vulnerabilitati-critice-web-securitate",
     "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
