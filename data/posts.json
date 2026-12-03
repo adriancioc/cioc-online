@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-03-backbone-launches-free-pc-remote-play",
+    "slug_ro": "backbone-lanseaza-aplicatie-gratuita-pc-remote",
+    "url": "https://www.androidauthority.com/backbone-pc-remote-play-app-launch-3742773/",
+    "category": "GADGETURI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Backbone PC Remote Play",
+    "focus_keyword_en": "Backbone PC Remote Play app",
+    "title_ro": "Backbone lansează o aplicație gratuită de PC Remote Play pentru Android…",
+    "title_en": "Backbone launches free PC Remote Play app for Android and TVs",
+    "summary": "Discover Backbone's new free PC Remote Play app allowing you to stream computer games to mobile devices and smart TVs without needing their controller.",
+    "summary_ro": "Află totul despre noua aplicație Backbone PC Remote Play, disponibilă gratuit pe Android, iOS și TV-uri, chiar și fără un controler fizic.",
+    "summary_en": "Discover Backbone's new free PC Remote Play app allowing you to stream computer games to mobile devices and smart TVs without needing their controller.",
+    "body_ro": "<h2>O nouă modalitate de a te juca de pe PC pe mobil și TV</h2><p>Compania Backbone, celebră pentru controlerele sale de gaming pentru smartphone-uri, își extinde orizonturile cu o lansare neașteptată. Este vorba despre o aplicație dedicată de <strong>PC Remote Play</strong>, creată pentru a aduce jocurile tale de pe calculator direct pe ecranul televizorului sau pe dispozitivul mobil.</p><p>Spre deosebire de alte servicii similare care impun hardware recent, soluția propusă de Backbone se remarcă prin flexibilitate. Nu ai nevoie neapărat de un controler marca Backbone pentru a o folosi, aplicația fiind compatibilă cu majoritatea controlerelor Bluetooth, cu fir sau chiar cu ecranul tactil al telefonului.</p><h2>Compatibilitate extinsă pentru dispozitive vechi și noi</h2><p>Unul dintre marile avantaje ale platformei este suportul pentru dispozitive mai vechi. Dacă servicii precum GeForce Now cer echipamente moderne, aplicația Backbone funcționează pe Roku OS 16.0 (inclusiv dispozitive din 2014) sau pe tvOS 17.4 (pe Apple TV HD din 2015). Pe partea de mobile, cerințele minime sunt Android 11 sau iOS 17.</p><p>Procesul de configurare este simplu: instalezi aplicația client pe PC-ul cu Windows și pe dispozitivul de redare, apoi le împerechezi printr-un cod QR sau PIN. Platforma detectează automat librăriile majore de jocuri, precum Steam, Epic Games Store, GOG, Ubisoft Connect sau aplicația Xbox.</p><h2>Limitări hardware și disponibilitate în România</h2><p>Deși aplicația este complet gratuită și funcționează excelent pentru utilizatorii care vor să facă streaming în casă, există o limitare tehnică importantă. Aplicația pentru Windows necesită obligatoriu o placă video dedicată de la <strong>NVIDIA sau AMD</strong>, utilizatorii cu grafică integrată Intel fiind momentan excluşi.</p><p>Pentru gamerii din România și din Uniunea Europeană, lansarea reprezintă o alternativă excelentă și ieftină la serviciile de cloud gaming cu abonament lunar. Rămâne de văzut cum se va comporta streamingul în rețelele locale și când vor sosi promisiunile extinderi pe platforme suplimentare precum Samsung Tizen sau LG webOS.</p>",
+    "body_en": "<h2>A new way to stream PC games to mobile and TV</h2><p>Backbone, best known for its popular mobile gaming controllers, is expanding its ecosystem with a brand new release. The company has officially launched a <strong>PC Remote Play app</strong> designed to stream your computer games directly to mobile devices and smart TVs.</p><p>Unlike many cloud gaming solutions or proprietary streaming tools, this new application stands out because it works even if you don't own a Backbone controller. It supports standard Bluetooth and wired gamepads, and can even turn your phone's touchscreen into a virtual controller.</p><h2>Broad device compatibility and easy setup</h2><p>One of the most impressive aspects of the release is its backward compatibility. While services like NVIDIA GeForce Now often require modern hardware, Backbone's app supports older devices—including Roku units dating back to 2014 and older Apple TV hardware running tvOS 17.4 or later.</p><p>Setting up the service is straightforward. You install the app on your Windows PC and your destination device, then pair them via a QR code or PIN. The software automatically detects major game stores including Steam, Epic Games, GOG, and the Xbox app.</p><h2>Hardware limitations and final thoughts</h2><p>While the application is entirely free, there is one notable hardware requirement on the host side: the Windows app requires an <strong>NVIDIA or AMD GPU</strong>, meaning users relying solely on integrated Intel graphics are currently left out.</p><p>For players looking to stream their existing game libraries around the house without paying for a monthly cloud subscription, Backbone's new remote play app is a welcome and flexible addition to the gaming landscape.</p>",
+    "highlights_ro": [
+      "Backbone a lansat o aplicație gratuită de PC Remote Play care permite streamingul jocurilor pe telefoane și televizoare.",
+      "Aplicația este gratuită și disponibilă internațional, inclusiv în România, pe dispozitive compatibile fără costuri suplimentare.",
+      "O soluție excelentă pentru gaming la distanță, deși necesită un GPU dedicat NVIDIA sau AMD pe PC."
+    ],
+    "highlights_en": [
+      "Backbone released a free PC Remote Play app to stream computer games to phones and televisions.",
+      "The app is free to download globally on supported platforms with no mandatory subscription required.",
+      "A great tool for local game streaming, though it requires an NVIDIA or AMD GPU on the host PC."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-03T19:56:55+00:00",
+    "source_names": [
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-03-backbone-launches-free-pc-remote-play_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-03-googlebook-december-update-features",
     "slug_ro": "update-decembrie-googlebook-functii-noi",
     "url": "https://9to5google.com/2026/12/03/googlebook-december-update/",

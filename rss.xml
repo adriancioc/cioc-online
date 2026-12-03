@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Backbone launches free PC Remote Play app for Android and TVs</title>
+    <link>https://cioc.online/en/posts/2026-12-03-backbone-launches-free-pc-remote-play/</link>
+    <guid>https://cioc.online/en/posts/2026-12-03-backbone-launches-free-pc-remote-play/</guid>
+    <description>Discover Backbone&#x27;s new free PC Remote Play app allowing you to stream computer games to mobile devices and smart TVs without needing their controller.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-03-backbone-launches-free-pc-remote-play_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Googlebook December Update: 48 New Features and Fixes</title>
     <link>https://cioc.online/en/posts/2026-12-03-googlebook-december-update-features/</link>
     <guid>https://cioc.online/en/posts/2026-12-03-googlebook-december-update-features/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-02-google-announces-gemini-4-live/</guid>
     <description>Google introduces Gemini 4 Live featuring 0.39s initial audio latency, real-time visual responses, and deep integration across Android and XR devices.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-02-google-announces-gemini-4-live_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Samsung Expands Official Media Presence in Nordic Countries</title>
-    <link>https://cioc.online/en/posts/2026-12-02-samsung-launches-newsrooms-denmark-finland/</link>
-    <guid>https://cioc.online/en/posts/2026-12-02-samsung-launches-newsrooms-denmark-finland/</guid>
-    <description>Samsung Electronics has officially launched Samsung Newsrooms in Denmark and Finland to strengthen corporate communication across the Nordics.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-02-samsung-launches-newsrooms-denmark-finland_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
