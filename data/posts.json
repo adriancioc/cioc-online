@@ -1,42 +1,43 @@
 [
   {
-    "slug": "2026-12-02-android-17-december-update-pixel",
-    "slug_ro": "android-17-update-pixel-hilight",
+    "slug": "2026-12-02-android-17-december-update-features",
+    "slug_ro": "android-17-update-pixel-11-functii",
     "url": "https://www.gsmarena.com/pixel_11_pros_hilight_gets_support_for_priority_notifications_in_android_17_beta-news-75738.php",
     "category": "TECH",
-    "virality_score": 8,
-    "focus_keyword_ro": "Android 17 actualizare Pixel",
-    "focus_keyword_en": "Android 17 December update",
-    "title_ro": "Android 17: Noutăți pentru Pixel 11 Pro și securitate sporită",
-    "title_en": "Android 17 December Update: Pixel 11 Pro HiLight and Security",
-    "summary": "Google rolls out the Android 17 December update. Discover new HiLight features for Pixel 11 Pro and enhanced security settings for all Pixel devices.",
-    "summary_ro": "Google lansează actualizarea Android 17 de decembrie. Află ce aduce nou pentru HiLight pe Pixel 11 Pro și noile funcții de securitate pentru toate telefoanele.",
-    "summary_en": "Google rolls out the Android 17 December update. Discover new HiLight features for Pixel 11 Pro and enhanced security settings for all Pixel devices.",
-    "body_ro": "<h2>Actualizarea Android 17 de decembrie: Ce aduce nou</h2><p>Google a început distribuția actualizării de decembrie pentru sistemul de operare Android 17, aducând o serie de îmbunătățiri semnificative pentru utilizatorii de telefoane Pixel. Această versiune nu este doar un simplu patch de securitate, ci introduce funcționalități noi care schimbă modul în care interacționăm cu dispozitivele noastre.</p><h2>HiLight primește notificări prioritare</h2><p>Cea mai vizibilă schimbare este dedicată posesorilor de <strong>Pixel 11 Pro</strong>. Funcția HiLight, acel inel LED discret de pe spatele telefonului, devine mult mai utilă. În versiunea beta Android 17 QPR3, Google a introdus suportul pentru <strong>notificări prioritare</strong>. Aceasta înseamnă că telefonul te va alerta vizual prin HiLight pentru alerte time-sensitive, fără a fi nevoie să ridici dispozitivul de pe masă.</p><h2>Securitate și personalizare avansată</h2><p>Pe lângă funcțiile hardware, Android 17 aduce un control mai fin asupra interfeței. Utilizatorii pot acum ajusta intensitatea culorilor și nuanțele ecranului printr-un nou slider dedicat. Mai mult, securitatea a fost întărită: poți acum să blochezi accesul la setările rapide precum Wi-Fi, Bluetooth sau modul Avion direct din ecranul de blocare, prevenind accesul neautorizat în cazul în care telefonul este furat.</p><h2>Auracast și accesibilitate</h2><p>O altă noutate importantă este extinderea funcției <strong>Auracast</strong>. Acum poți transmite vocea ta sau sunetul din telefon către alte dispozitive compatibile din apropiere, facilitând ascultarea în grup sau în medii zgomotoase. De asemenea, gestionarea aparatelor auditive a fost integrată direct în setările rapide, oferind un control mult mai accesibil pentru utilizatorii cu deficiențe de auz.</p><h2>Disponibilitate</h2><p>Actualizarea este disponibilă începând de astăzi pentru o gamă largă de dispozitive, incluzând seria Pixel 6a, 7, 8, 9, 10 și, desigur, noua serie Pixel 11. Recomandăm verificarea setărilor de sistem pentru a descărca pachetul, deoarece acesta include și patch-urile de securitate esențiale pentru luna decembrie.</p>",
-    "body_en": "<h2>The Android 17 December Update is Here</h2><p>Google has officially started rolling out the December update for Android 17, bringing a suite of new features and security enhancements to the Pixel lineup. This release marks a significant step forward in both hardware integration and user customization, particularly for the latest flagship models.</p><h2>Pixel 11 Pro HiLight Enhancements</h2><p>For owners of the <strong>Pixel 11 Pro</strong>, the HiLight feature—the rear LED notification light—is getting a major boost. With the latest Android 17 QPR3 beta, Google has introduced support for <strong>Priority notifications</strong>. This allows the LED to glow for time-sensitive alerts, ensuring you stay informed without needing to glance at your screen or pick up the phone.</p><h2>Improved Security and Customization</h2><p>Android 17 continues to focus on user control. The December update introduces granular color customization, allowing users to adjust hues and intensity levels with a new slider. On the security front, Google has added the ability to require device unlock before toggling Quick Settings tiles like Wi-Fi, Bluetooth, or Airplane mode. This is a critical feature for protecting your device if it falls into the wrong hands.</p><h2>Auracast and Audio Features</h2><p>The update also expands <strong>Auracast</strong> capabilities. Users can now broadcast audio to nearby listeners or connect to public streams via QR codes and NFC. Furthermore, hearing aid management has been moved to the lock screen and Gemini integration, making it significantly easier for users to manage their audio settings on the fly.</p><h2>Device Compatibility</h2><p>This update is rolling out to a wide range of devices, including the Pixel 6a, 7, 8, 9, 10, and 11 series. As always, we recommend checking your system settings to ensure your device is running the latest security patch. These updates are vital for maintaining the integrity and performance of your smartphone in an increasingly connected world.</p>",
+    "virality_score": 9,
+    "focus_keyword_ro": "Android 17 actualizare",
+    "focus_keyword_en": "Android 17 update",
+    "title_ro": "Android 17: Noutăți majore pentru Pixel 11 și securitate sporită",
+    "title_en": "Android 17 December Update: New Pixel 11 Features and Security",
+    "summary": "Android 17 December update brings HiLight priority notifications for Pixel 11, critical security patches, and new Auracast capabilities.",
+    "summary_ro": "Android 17 aduce funcții noi pentru Pixel 11, securitate avansată și control pentru dispozitivele auditive. Află ce s-a schimbat în actualizarea de decembrie.",
+    "summary_en": "Android 17 December update brings HiLight priority notifications for Pixel 11, critical security patches, and new Auracast capabilities.",
+    "body_ro": "<h2>Actualizarea Android 17: Ce aduce nou pentru utilizatorii Pixel</h2><p>Google a început luna decembrie cu o actualizare masivă pentru ecosistemul Android 17, vizând o gamă largă de dispozitive, de la seria Pixel 7 până la cea mai recentă gamă Pixel 11. Această versiune nu este doar o simplă corecție de securitate, ci introduce funcționalități care schimbă modul în care interacționăm cu telefonul.</p><h2>HiLight și notificările prioritare</h2><p>Una dintre cele mai interesante noutăți vizează posesorii de Pixel 11 Pro, 11 Pro XL și 11 Pro Fold. Funcția <strong>HiLight</strong>, acel LED discret de pe spatele telefonului, devine mult mai utilă. Dacă până acum era limitată la apeluri de la contacte favorite și interacțiuni cu Gemini, noua versiune beta Android 17 QPR3 adaugă suport pentru <strong>notificări prioritare</strong>. Aceste alerte sensibile la timp vor fi semnalizate printr-un joc de lumini și culori specific, permițându-ți să rămâi conectat fără să fii distras de notificări irelevante.</p><h2>Securitate și control avansat</h2><p>Securitatea rămâne o prioritate, Google rezolvând nu mai puțin de 85 de vulnerabilități, inclusiv breșe critice care ar fi putut permite execuția de cod la distanță fără interacțiunea utilizatorului. O schimbare binevenită este opțiunea de a bloca accesul la setările rapide (Wi-Fi, Bluetooth, Date mobile) direct din ecranul de blocare, prevenind astfel manipularea telefonului în caz de furt.</p><h2>Funcții noi: Auracast și accesibilitate</h2><p>Android 17 introduce și funcționalitatea <strong>Auracast</strong>, care permite transmiterea vocii prin microfonul telefonului către mai multe dispozitive compatibile simultan. Această funcție transformă practic telefonul într-un sistem de adresare publică ad-hoc. De asemenea, utilizatorii cu aparate auditive beneficiază acum de un control mai facil, direct de pe ecranul de blocare sau prin comenzi vocale Gemini.</p><p>Aceste actualizări sunt disponibile treptat. Recomandăm verificarea secțiunii de setări pentru a vedea dacă patch-ul de securitate din 1 decembrie 2026 este instalat pe dispozitivul tău.</p>",
+    "body_en": "<h2>Android 17 December Update: Key Changes</h2><p>Google has rolled out the December 2026 security patch for Android 17, covering a vast array of devices from the Pixel 7 series up to the Pixel 11 lineup. This update is significant, addressing critical security flaws and introducing user-facing features that enhance daily productivity and accessibility.</p><h2>HiLight Gets Smarter</h2><p>The Pixel 11 Pro series, including the XL and Fold models, sees a major upgrade to the <strong>HiLight</strong> rear LED notification system. Previously limited to favorite contacts and Gemini, the latest Android 17 QPR3 beta adds support for <strong>Priority notifications</strong>. Users can now toggle this feature to receive subtle light and color cues for time-sensitive alerts, ensuring they never miss urgent information while keeping their screen off.</p><h2>Security and Quick Settings</h2><p>Security is at the heart of this release, with 85 vulnerabilities patched, including critical flaws that could allow remote code execution. Furthermore, Google has introduced a new security layer for the Quick Settings panel. Users can now require device unlock to change connectivity tiles like Wi-Fi, Bluetooth, or Airplane mode, adding a crucial layer of protection in case of device theft.</p><h2>Auracast and Accessibility</h2><p>Android 17 is also pushing the boundaries of connectivity with <strong>Auracast</strong>. This feature allows users to broadcast their voice via the phone's microphone to multiple compatible devices simultaneously. Additionally, accessibility has been improved with direct hearing aid control from the lock screen and enhanced hands-free Gemini integration for hearing aid management.</p><p>These updates are rolling out now. Ensure your device is running the December 1, 2026, security patch level to stay protected and enjoy the latest features.</p>",
     "highlights_ro": [
-      "Android 17 aduce notificări prioritare pentru HiLight pe seria Pixel 11 Pro.",
-      "Update-ul include securitate avansată, control coloristic și broadcast audio Auracast.",
-      "Disponibil acum pentru majoritatea modelelor Pixel, de la seria 6a până la 11 Pro."
+      "Google lansează actualizarea de decembrie pentru Android 17 cu 85 de patch-uri de securitate.",
+      "Pixel 11 Pro primește notificări prioritare prin LED-ul HiLight, iar securitatea Quick Settings este întărită.",
+      "Funcții noi precum Auracast și controlul aparatelor auditive sunt acum integrate nativ."
     ],
     "highlights_en": [
-      "Android 17 adds Priority notifications to the Pixel 11 Pro HiLight feature.",
-      "New update brings Auracast audio, granular color controls, and lock screen security.",
-      "Available now for all supported Pixel devices from the 6a series to the 11 Pro."
+      "Google releases December Android 17 update with 85 security fixes.",
+      "Pixel 11 Pro HiLight now supports priority notifications for time-sensitive alerts.",
+      "New features include Auracast broadcasting and improved hearing aid controls."
     ],
     "story_type": "general_tech",
     "published_at": "2026-12-02T23:31:02+00:00",
     "source_names": [
       "GSMArena",
-      "Google The Keyword",
-      "9to5Google"
+      "9to5Google",
+      "The Hacker News",
+      "Zona IT"
     ],
     "images": [
-      "assets/images/2026-12-02-android-17-december-update-pixel_1.jpg",
-      "assets/images/2026-12-02-android-17-december-update-pixel_2.jpg",
-      "assets/images/2026-12-02-android-17-december-update-pixel_3.jpg",
-      "assets/images/2026-12-02-android-17-december-update-pixel_4.jpg",
-      "assets/images/2026-12-02-android-17-december-update-pixel_5.jpg"
+      "assets/images/2026-12-02-android-17-december-update-features_1.jpg",
+      "assets/images/2026-12-02-android-17-december-update-features_2.jpg",
+      "assets/images/2026-12-02-android-17-december-update-features_3.jpg",
+      "assets/images/2026-12-02-android-17-december-update-features_4.jpg",
+      "assets/images/2026-12-02-android-17-december-update-features_5.jpg"
     ]
   },
   {

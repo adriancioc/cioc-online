@@ -2,25 +2,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://cioc.online/en/posts/2026-12-02-android-17-december-update-pixel/</loc>
+    <loc>https://cioc.online/en/posts/2026-12-02-android-17-december-update-features/</loc>
     <news:news>
       <news:publication>
         <news:name>DC — Daniel Cioc</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-02T23:31:02+00:00</news:publication_date>
-      <news:title>Android 17 December Update: Pixel 11 Pro HiLight and Security</news:title>
+      <news:title>Android 17 December Update: New Pixel 11 Features and Security</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://cioc.online/posts/2026-12-02-android-17-december-update-pixel/</loc>
+    <loc>https://cioc.online/posts/2026-12-02-android-17-december-update-features/</loc>
     <news:news>
       <news:publication>
         <news:name>DC — Daniel Cioc</news:name>
         <news:language>ro</news:language>
       </news:publication>
       <news:publication_date>2026-12-02T23:31:02+00:00</news:publication_date>
-      <news:title>Android 17: Noutăți pentru Pixel 11 Pro și securitate sporită</news:title>
+      <news:title>Android 17: Noutăți majore pentru Pixel 11 și securitate sporită</news:title>
     </news:news>
   </url>
   <url>
