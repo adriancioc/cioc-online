@@ -34,6 +34,41 @@
     ]
   },
   {
+    "slug": "2026-12-03-master-chatgpt-gemini-productivity",
+    "slug_ro": "trucuri-chatgpt-gemini-productivitate",
+    "url": "https://cioc.online/evergreen/tip-chatgpt-prompts-productivity",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "trucuri ChatGPT Gemini",
+    "focus_keyword_en": "ChatGPT Gemini productivity tips",
+    "title_ro": "3 Trucuri esențiale în ChatGPT și Gemini pentru productivitate maximă",
+    "title_en": "3 Essential Tips for ChatGPT and Gemini Productivity",
+    "summary": "Learn how to use ChatGPT and Gemini like a pro. 3 settings and tricks that will change the way you work and boost your daily efficiency.",
+    "summary_ro": "Învață cum să folosești ChatGPT și Gemini ca un profesionist. 3 setări și trucuri care îți vor schimba modul în care lucrezi în limba română.",
+    "summary_en": "Learn how to use ChatGPT and Gemini like a pro. 3 settings and tricks that will change the way you work and boost your daily efficiency.",
+    "body_ro": "<h2>Stăpânește AI-ul pentru sarcini zilnice</h2><p>Majoritatea utilizatorilor folosesc ChatGPT sau Gemini ca pe un simplu motor de căutare. Însă, adevărata putere a acestor unelte stă în setările avansate și în modul în care structurezi cerințele. Dacă vrei să câștigi ore întregi în fiecare săptămână, iată cum să optimizezi fluxul de lucru.</p><h2>1. Folosește \"Custom Instructions\" pentru context local</h2><p>În ChatGPT, accesează meniul <strong>Customize ChatGPT</strong>. Aici poți seta detalii despre tine, cum ar fi \"Lucrez în România, scriu în limba română formală și am nevoie de răspunsuri concise\". Acest lucru elimină nevoia de a repeta contextul în fiecare chat nou. Economisești timp și primești rezultate mult mai relevante pentru piața locală.</p><h2>2. Gemini: Integrarea cu Google Workspace</h2><p>Dacă folosești Gemini, activează extensiile din meniul <strong>Extensions</strong>. Conectând Google Drive, Docs și Gmail, poți cere AI-ului să \"rezumeze e-mailurile primite de la furnizori săptămâna aceasta\" sau să \"găsească data ședinței din documentul X\". Este cea mai rapidă metodă de a naviga prin mii de fișiere fără să deschizi fiecare tab în parte.</p><h2>3. Tehnica \"Chain of Thought\" (Lanțul de gândire)</h2><p>Nu cere niciodată un rezultat final direct. Folosește promptul: <strong>\"Gândește pas cu pas înainte de a oferi soluția\"</strong>. Această setare mentală forțează modelul AI să verifice logica înainte de a genera textul, reducând drastic halucinațiile și erorile de logică, mai ales când lucrezi cu date financiare sau tehnice complexe.</p><h2>Concluzie</h2><p>Productivitatea cu AI nu ține de cât de mult scrii, ci de cât de bine direcționezi asistentul. Aceste trei setări sunt doar începutul. Dacă vrei să treci la nivelul următor, începe prin a testa aceste configurări chiar astăzi în fluxul tău de lucru.</p>",
+    "body_en": "<h2>Mastering AI for Daily Tasks</h2><p>Most users treat ChatGPT or Gemini as simple search engines. However, the true power of these tools lies in advanced settings and how you structure your prompts. If you want to save hours every week, here is how to optimize your workflow.</p><h2>1. Use Custom Instructions for Context</h2><p>In ChatGPT, go to <strong>Customize ChatGPT</strong>. You can set specific details about yourself, such as \"I work in a professional environment, I need concise answers, and I prefer a direct tone.\" This eliminates the need to repeat context in every new chat. You save time and get results that are tailored to your specific needs.</p><h2>2. Gemini: Google Workspace Integration</h2><p>If you use Gemini, enable extensions in the <strong>Extensions</strong> menu. By connecting Google Drive, Docs, and Gmail, you can ask the AI to \"summarize emails received from suppliers this week\" or \"find the meeting date in document X.\" It is the fastest way to navigate through thousands of files without opening every single tab.</p><h2>3. The \"Chain of Thought\" Technique</h2><p>Never ask for a final result immediately. Use the prompt: <strong>\"Think step-by-step before providing the solution.\"</strong> This mental setting forces the AI model to verify logic before generating text, drastically reducing hallucinations and logical errors, especially when dealing with complex financial or technical data.</p><h2>Conclusion</h2><p>Productivity with AI is not about how much you type, but how well you direct the assistant. These three settings are just the beginning. If you want to take your workflow to the next level, start by testing these configurations today.</p>",
+    "highlights_ro": [
+      "Optimizăm interacțiunea cu AI pentru sarcini zilnice complexe.",
+      "Gratuit (sau abonament de ~20 EUR/99 RON pe lună).",
+      "Verdict: AI-ul devine un asistent real doar dacă știi cum să-i vorbești."
+    ],
+    "highlights_en": [
+      "Optimizing AI interaction for complex daily tasks.",
+      "Free or ~$20/month subscription.",
+      "Verdict: AI becomes a real assistant only if you know how to talk to it."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-03T07:30:03.730535+00:00",
+    "source_names": [
+      "cioc.online Editorial"
+    ],
+    "images": [
+      "assets/images/2026-12-03-master-chatgpt-gemini-productivity_1.jpg",
+      "assets/images/2026-12-03-master-chatgpt-gemini-productivity_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-03-best-emag-deals-december-2026",
     "slug_ro": "cele-mai-bune-oferte-emag-decembrie",
     "url": "https://gadget.ro/top-10-oferte-emag-din-3-12-26-aeroterma-ceramica-cu-control-de-pe-smartphone-boxa-de-petrecere-lg-cu-bluetooth-si-karaoke-samsung-galaxy-s26-fe-cu-pret-de-pana-in-3000-lei-etc/",
