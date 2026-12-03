@@ -24,6 +24,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-03-apple-announces-2026-iphone-app-of/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T14:48:57+00:00</news:publication_date>
+      <news:title>Apple Announces 2026 iPhone App of the Year</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-03-apple-announces-2026-iphone-app-of/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T14:48:57+00:00</news:publication_date>
+      <news:title>Apple a anunțat aplicația anului 2026 pentru iPhone</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-03-apple-music-vs-spotify-2026-comparison/</loc>
     <news:news>
       <news:publication>
@@ -1121,50 +1143,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T18:05:03+00:00</news:publication_date>
       <news:title>iOS 27.3 Beta 3: Siri AI devine mai inteligent și funcții noi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-01-whatsapp-security-warning-iphone-malware/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T16:50:26+00:00</news:publication_date>
-      <news:title>WhatsApp Urges iPhone Users to Update iOS Due to Malware Risk</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-01-whatsapp-security-warning-iphone-malware/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T16:50:26+00:00</news:publication_date>
-      <news:title>WhatsApp forțează update-ul pe iPhone: risc de malware prin browser</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-01-critical-18-year-old-uefi-flaw/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T16:31:45+00:00</news:publication_date>
-      <news:title>Critical 18-Year-Old UEFI Flaw Discovered by Google and Anthropic</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-01-critical-18-year-old-uefi-flaw/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T16:31:45+00:00</news:publication_date>
-      <news:title>Vulnerabilitate critică UEFI de 18 ani: Ce trebuie să știi</news:title>
     </news:news>
   </url>
 </urlset>
