@@ -68,6 +68,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-03-critical-web-vulnerabilities-alert/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T09:33:45+00:00</news:publication_date>
+      <news:title>Critical Security Alert: VBulletin, WP Rocket, and RubyGems</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-03-critical-web-vulnerabilities-alert/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T09:33:45+00:00</news:publication_date>
+      <news:title>Alertă de securitate: VBulletin, WP Rocket și RubyGems sub atac</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-03-samsung-art-store-vienna-museum/</loc>
     <news:news>
       <news:publication>

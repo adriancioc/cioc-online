@@ -26,6 +26,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-03-windows-11-autodesk-sync-bug_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Critical Security Alert: VBulletin, WP Rocket, and RubyGems</title>
+    <link>https://cioc.online/en/posts/2026-12-03-critical-web-vulnerabilities-alert/</link>
+    <guid>https://cioc.online/en/posts/2026-12-03-critical-web-vulnerabilities-alert/</guid>
+    <description>Critical RCE vulnerabilities found in VBulletin, WP Rocket, and RubyGems. Update your systems immediately to prevent server compromise.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-03-critical-web-vulnerabilities-alert_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Samsung brings Vienna museum masterpieces to Art TVs</title>
     <link>https://cioc.online/en/posts/2026-12-03-samsung-art-store-vienna-museum/</link>
     <guid>https://cioc.online/en/posts/2026-12-03-samsung-art-store-vienna-museum/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-02-gemini-android-auto-gmail-integration/</guid>
     <description>Google brings Gemini to Android Auto with direct Gmail integration for email summaries and hands-free scheduling. Read more.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-02-gemini-android-auto-gmail-integration_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple Prepares OLED Upgrade for Future iPad Air Models</title>
-    <link>https://cioc.online/en/posts/2026-12-02-ipad-air-oled-upgrade/</link>
-    <guid>https://cioc.online/en/posts/2026-12-02-ipad-air-oled-upgrade/</guid>
-    <description>Apple is moving the iPad Air to OLED displays. Discover the latest supply chain reports, supplier competition, and what to expect in 2027.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-02-ipad-air-oled-upgrade_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
