@@ -68,6 +68,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-03-pixel-11-gains-mte-support-grapheneos/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T07:20:37+00:00</news:publication_date>
+      <news:title>Pixel 11 gains the security feature that held back GrapheneOS</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-03-pixel-11-gains-mte-support-grapheneos/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T07:20:37+00:00</news:publication_date>
+      <news:title>Pixel 11 primește funcția de securitate care bloca GrapheneOS</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-03-boe-starts-oled-ipad-air-production/</loc>
     <news:news>
       <news:publication>

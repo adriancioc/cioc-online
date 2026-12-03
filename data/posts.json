@@ -104,6 +104,40 @@
     ]
   },
   {
+    "slug": "2026-12-03-pixel-11-gains-mte-support-grapheneos",
+    "slug_ro": "pixel-11-primeste-suport-mte-pentru",
+    "url": "https://www.androidauthority.com/grapheneos-pixel-11-december-update-3742435/",
+    "category": "SECURITATE",
+    "virality_score": 7,
+    "focus_keyword_ro": "Google Pixel 11 GrapheneOS",
+    "focus_keyword_en": "Google Pixel 11 GrapheneOS",
+    "title_ro": "Pixel 11 primește funcția de securitate care bloca GrapheneOS",
+    "title_en": "Pixel 11 gains the security feature that held back GrapheneOS",
+    "summary": "Google Pixel 11 receives hardware memory tagging support in the December update, paving the way for full GrapheneOS compatibility.",
+    "summary_ro": "Google Pixel 11 a primit suportul pentru Memory Tagging Extension prin update-ul din decembrie, deschizând calea pentru GrapheneOS.",
+    "summary_en": "Google Pixel 11 receives hardware memory tagging support in the December update, paving the way for full GrapheneOS compatibility.",
+    "body_ro": "<h2>O problemă critică rezolvată pentru Pixel 11</h2><p>Lansarea seriei Google Pixel 11 a venit la pachet cu un semn de întrebare major pentru comunitatea pasionată de securitate digitală. Telefoanele au sosit fără suport nativ pentru o funcție esențială cerută de GrapheneOS, lăsând viitorul acestui sistem de operare orientat spre confidențialitate în incertitudine. Din fericire, update-ul de securitate din decembrie a remediat această omisiune.</p><br><p>Conținând actualizări de firmware esențiale, pachetul software livrat de Google a introdus suportul pentru Memory Tagging Extension, cunoscut pe scurt drept MTE. Fără această tehnologie hardware de etichetare a memoriei, dezvoltatorii GrapheneOS refuzaseră să ofere suport pentru noua generație de telefoane Google.</p><h2>Ce este MTE și de ce este vital</h2><p>Memory Tagging Extension este o tehnologie hardware extrem de importantă pentru detectarea coruperilor de memorie. Atacatorii cibernetici folosesc adesea astfel de vulnerabilități pentru a compromite dispozitivele utilizatorilor. În timp ce Google folosește MTE doar pentru o porțiune restrânsă din Android atunci când este activat Modul de Protecție Avansată, GrapheneOS extinde această barieră de securitate la nivelul întregului kernel și al proceselor esențiale.</p><br><p>Pe lângă integrarea MTE, dezvoltatorii au finalizat și trecerea seriei Pixel 11 la o versiune mai nouă de kernel Linux, un pas necesar pentru a menține codul curat și eficient pe termen lung, evitând bifurcațiile inutile de cod sursă.</p><h2>Provocări și perspective pentru utilizatori</h2><p>Deși actualizarea aduce vestea mult așteptată, procesul nu a fost lipsit de tensiuni. Dezvoltatorii GrapheneOS au acuzat din nou compania Google pentru întârzieri în publicarea codului sursă pentru kernel, ceea ce a obligat echipa să apeleze la inginerie inversă pentru anumite patch-uri de drivere. Cu toate acestea, obstacolele majore au fost depășite.</p><br><p>Momentan nu există o dată exactă de lansare a primului build stabil GrapheneOS pentru Pixel 11, însă eliminarea acestui blocaj hardware reprezintă cel mai important pas înainte. Utilizatorii care mizează pe confidențialitate extremă au acum motive reale de optimism.</p>",
+    "body_en": "<h2>A critical security hurdle cleared for Pixel 11</h2><p>The fate of GrapheneOS on the Google Pixel 11 series has been hanging in the balance since launch, primarily due to the initial omission of a key hardware security feature. Privacy-focused developers made it clear they would not support the new hardware without it. Fortunately, the December 2026 Pixel update delivered the exact fix needed.</p><br><p>Through the latest firmware drop, the Pixel 11 lineup has gained hardware support for memory tagging. This crucial addition brings the devices in line with what advanced security researchers and alternative operating system maintainers demand from modern flagship hardware.</p><h2>Understanding Memory Tagging Extension</h2><p>Memory Tagging Extension, or MTE, is designed to detect memory corruption bugs that malicious actors frequently exploit to compromise mobile devices. While Google traditionally limits MTE usage to specific protected modes, projects like GrapheneOS leverage the technology across the entire kernel and core operating system processes by default.</p><br><p>Alongside MTE integration, developers have successfully transitioned the Pixel 11 series to an updated Linux kernel version, ensuring streamlined maintenance and eliminating the need to manage fragmented code branches.</p><h2>Looking ahead for privacy enthusiasts</h2><p>Despite friction regarding open-source kernel code availability, progress on Pixel 11 support is moving fast. With Google addressing the fundamental security limitations that threatened to leave the hardware without GrapheneOS, the wait for a stable release looks extremely promising.</p>",
+    "highlights_ro": [
+      "Update-ul de securitate din decembrie aduce suportul hardware MTE pe seria Pixel 11.",
+      "Disponibil prin actualizarea Google la prețul telefoanelor din serie, de la aprox. 4.000 lei (800 EUR).",
+      "O victorie majoră pentru confidențialitate și utilizatorii de ROM-uri custom pe Android."
+    ],
+    "highlights_en": [
+      "The December 2026 security update brings hardware MTE support to the Pixel 11 series.",
+      "Available via standard Google firmware updates for current Pixel 11 owners.",
+      "A major win for privacy advocates and custom ROM users."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-03T07:20:37+00:00",
+    "source_names": [
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-03-pixel-11-gains-mte-support-grapheneos_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-03-boe-starts-oled-ipad-air-production",
     "slug_ro": "boe-incepe-productia-oled-pentru-ipad",
     "url": "https://www.gsmarena.com/boe_starts_making_oled_ipad_air_panels_before_apples_final_approval-news-75745.php",

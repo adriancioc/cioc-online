@@ -26,6 +26,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-03-master-chatgpt-gemini-productivity_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Pixel 11 gains the security feature that held back GrapheneOS</title>
+    <link>https://cioc.online/en/posts/2026-12-03-pixel-11-gains-mte-support-grapheneos/</link>
+    <guid>https://cioc.online/en/posts/2026-12-03-pixel-11-gains-mte-support-grapheneos/</guid>
+    <description>Google Pixel 11 receives hardware memory tagging support in the December update, paving the way for full GrapheneOS compatibility.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-03-pixel-11-gains-mte-support-grapheneos_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>BOE starts OLED iPad Air panel production without Apple approval</title>
     <link>https://cioc.online/en/posts/2026-12-03-boe-starts-oled-ipad-air-production/</link>
     <guid>https://cioc.online/en/posts/2026-12-03-boe-starts-oled-ipad-air-production/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-02-how-to-block-whatsapp-and-sms/</guid>
     <description>Learn how to protect your smartphone from SMS and WhatsApp scams using 3 simple and effective security settings.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-02-how-to-block-whatsapp-and-sms_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Android 17 Beta brings major updates to Pixel and Samsung devices</title>
-    <link>https://cioc.online/en/posts/2026-12-02-android-17-beta-pixel-samsung-updates/</link>
-    <guid>https://cioc.online/en/posts/2026-12-02-android-17-beta-pixel-samsung-updates/</guid>
-    <description>Discover the latest Android 17 QPR3 Beta 5 features for Pixel 11 Pro and what Samsung is preparing with One UI 9.5 for Galaxy phones.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-02-android-17-beta-pixel-samsung-updates_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
