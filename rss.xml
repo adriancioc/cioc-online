@@ -26,6 +26,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-02-android-17-december-update-features_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Proton Mail adds local encrypted email search to iOS</title>
+    <link>https://cioc.online/en/posts/2026-12-02-proton-mail-local-search-ios/</link>
+    <guid>https://cioc.online/en/posts/2026-12-02-proton-mail-local-search-ios/</guid>
+    <description>Proton Mail now supports searching the body of encrypted emails on iOS using local device indexing. Learn how it keeps your data private.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-02-proton-mail-local-search-ios_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>iOS 27.2 Introduces Selfie Age Verification: How It Works</title>
     <link>https://cioc.online/en/posts/2026-12-02-ios-27-2-selfie-age-verification/</link>
     <guid>https://cioc.online/en/posts/2026-12-02-ios-27-2-selfie-age-verification/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-01-isar-aerospace-super-heavy-rocket/</guid>
     <description>Isar Aerospace announces the Spectrum Super Heavy, a 101-meter rocket designed to carry 50 tons to orbit, aiming for a 2031 debut.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-01-isar-aerospace-super-heavy-rocket_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google releases Glasses app ahead of Android XR launch</title>
-    <link>https://cioc.online/en/posts/2026-12-01-google-releases-glasses-app-xr/</link>
-    <guid>https://cioc.online/en/posts/2026-12-01-google-releases-glasses-app-xr/</guid>
-    <description>Google has released the &#x27;Glasses&#x27; companion app on Android and iOS. Get ready for the upcoming Android XR hardware launch.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-01-google-releases-glasses-app-xr_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

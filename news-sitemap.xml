@@ -68,6 +68,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-02-proton-mail-local-search-ios/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T23:24:14+00:00</news:publication_date>
+      <news:title>Proton Mail adds local encrypted email search to iOS</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-02-proton-mail-local-search-ios/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T23:24:14+00:00</news:publication_date>
+      <news:title>Proton Mail aduce căutarea locală în emailuri pe iOS</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-02-ios-27-2-selfie-age-verification/</loc>
     <news:news>
       <news:publication>

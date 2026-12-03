@@ -113,6 +113,40 @@
     ]
   },
   {
+    "slug": "2026-12-02-proton-mail-local-search-ios",
+    "slug_ro": "proton-mail-cautare-locala-ios",
+    "url": "https://9to5mac.com/2026/12/02/proton-mail-expands-encrypted-email-content-search-to-ios/",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "Proton Mail cautare criptata iOS",
+    "focus_keyword_en": "Proton Mail encrypted search iOS",
+    "title_ro": "Proton Mail aduce căutarea locală în emailuri pe iOS",
+    "title_en": "Proton Mail adds local encrypted email search to iOS",
+    "summary": "Proton Mail now supports searching the body of encrypted emails on iOS using local device indexing. Learn how it keeps your data private.",
+    "summary_ro": "Proton Mail lansează căutarea în conținutul emailurilor criptate direct pe iPhone. Află cum funcționează indexarea locală securizată.",
+    "summary_en": "Proton Mail now supports searching the body of encrypted emails on iOS using local device indexing. Learn how it keeps your data private.",
+    "body_ro": "<h2>Căutare securizată direct pe iPhone</h2><p>Proton Mail a anunțat o actualizare semnificativă pentru aplicația sa de iOS, care rezolvă una dintre cele mai mari limitări ale serviciilor de email criptat: imposibilitatea de a căuta în interiorul mesajelor. Până acum, căutarea era limitată la expeditor sau subiect, deoarece serverele Proton nu au acces la conținutul decriptat al mesajelor tale.</p><p>Noua funcție schimbă complet regulile jocului prin implementarea unei soluții de indexare locală. În loc să proceseze datele în cloud, aplicația Proton Mail de pe iPhone-ul tău va descărca și decripta emailurile istorice direct pe dispozitiv, creând un index securizat care rămâne exclusiv în posesia ta.</p><h2>Cum funcționează indexarea locală</h2><p>Procesul este conceput pentru a fi extrem de eficient și privat. Odată activată funcția, dispozitivul tău va parcurge emailurile, va extrage cuvintele cheie și va stoca un index criptat local. Proton subliniază că acest proces nu afectează performanța generală a telefonului, ocupând aproximativ 50MB pentru zeci de mii de mesaje.</p><ul><li><strong>Confidențialitate totală:</strong> Indexul este creat și stocat doar pe dispozitivul tău.</li><li><strong>Performanță optimizată:</strong> Căutarea este instantanee, deoarece nu depinde de conexiunea la server.</li><li><strong>Control deplin:</strong> Poți șterge indexul local oricând dorești din setările aplicației.</li></ul><h2>Disponibilitate și viitor</h2><p>Această actualizare va fi disponibilă pentru toți utilizatorii de dispozitive mobile până la sfârșitul lunii decembrie. Pe lângă căutarea în conținut, Proton Mail adaugă și scurtături pentru emailurile accesate recent, facilitând navigarea rapidă prin inbox. Deși funcția debutează pe iOS, compania a confirmat că îmbunătățiri similare pentru căutarea în conținutul emailurilor vor ajunge și în versiunea web a serviciului în viitorul apropiat.</p><p>Pentru utilizatorii din România care pun preț pe securitate și confidențialitate, aceasta este o veste excelentă. Proton Mail demonstrează că este posibil să oferi funcționalități moderne, specifice serviciilor de email comerciale, fără a sacrifica principiile de bază ale criptării end-to-end. Dacă folosești Proton Mail pentru comunicări sensibile, asigură-te că actualizezi aplicația din App Store în perioada următoare pentru a beneficia de această funcție.</p>",
+    "body_en": "<h2>Secure email search on your iPhone</h2><p>Proton Mail has officially rolled out a major update for its iOS app, enabling users to search the contents of their encrypted emails. Historically, searching within Proton Mail was limited to metadata like sender and subject lines, as the company's servers cannot read the encrypted content of your messages. This update solves that issue through a clever engineering approach: local indexing.</p><p>Instead of relying on cloud-based indexing, which would require decrypting data on their servers, Proton has moved the entire indexing process to your device. When you enable content search, your iPhone downloads and decrypts your historical emails locally, stripping them down to keywords to build a secure, encrypted index that never leaves your phone.</p><h2>Privacy-first engineering</h2><p>The solution is designed to be both efficient and secure. According to Proton, the initial indexing process takes only a few minutes for most users, and new emails are indexed automatically as they arrive. The storage footprint is remarkably small, requiring only about 50MB for tens of thousands of emails.</p><ul><li><strong>On-device privacy:</strong> Your search index is created and stored exclusively on your iPhone.</li><li><strong>Instant results:</strong> Searching is fast because it happens locally, independent of server latency.</li><li><strong>User control:</strong> You can wipe the local index at any time directly from the app settings.</li></ul><h2>Rollout and future updates</h2><p>The feature will be available to all mobile users by the end of December. In addition to content search, Proton is introducing shortcuts for previously searched and accessed emails to speed up your workflow. While this update focuses on the iOS experience, Proton has confirmed that improvements to the email content search experience on the web will follow shortly after.</p><p>This update is a significant step forward for Proton Mail, bridging the gap between privacy-focused services and the convenience of mainstream email providers. By keeping the search index local, Proton maintains its commitment to zero-access encryption while providing the utility that power users expect. Make sure to check the App Store for the latest update to start searching your encrypted inbox today.</p>",
+    "highlights_ro": [
+      "Proton Mail permite acum căutarea cuvintelor din corpul emailurilor criptate pe iOS.",
+      "Indexarea se face local, pe dispozitiv, fără a expune datele pe serverele Proton.",
+      "Funcția ocupă doar 50MB pentru mii de emailuri și ajunge la toți utilizatorii în decembrie."
+    ],
+    "highlights_en": [
+      "Proton Mail now allows searching email bodies on iOS.",
+      "Indexing happens locally on your device to maintain end-to-end encryption.",
+      "The feature takes up ~50MB and rolls out to all users by the end of December."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-02T23:24:14+00:00",
+    "source_names": [
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-02-proton-mail-local-search-ios_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-02-ios-27-2-selfie-age-verification",
     "slug_ro": "verificare-varsta-selfie-ios-27-2",
     "url": "https://9to5mac.com/2026/12/02/ios-27-2-introduces-new-age-verification-feature-using-selfie/",
