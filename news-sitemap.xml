@@ -46,25 +46,25 @@
     </news:news>
   </url>
   <url>
-    <loc>https://cioc.online/en/posts/2026-12-02-apple-homeview-27-2-2-software/</loc>
+    <loc>https://cioc.online/en/posts/2026-12-02-apple-homeview-27-2-2-update/</loc>
     <news:news>
       <news:publication>
         <news:name>DC — Daniel Cioc</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-02T18:44:47+00:00</news:publication_date>
-      <news:title>Apple Releases HomeView Software Update 27.2.2</news:title>
+      <news:title>Apple Releases HomeView 27.2.2 Software Update</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://cioc.online/posts/2026-12-02-apple-homeview-27-2-2-software/</loc>
+    <loc>https://cioc.online/posts/2026-12-02-apple-homeview-27-2-2-update/</loc>
     <news:news>
       <news:publication>
         <news:name>DC — Daniel Cioc</news:name>
         <news:language>ro</news:language>
       </news:publication>
       <news:publication_date>2026-12-02T18:44:47+00:00</news:publication_date>
-      <news:title>Apple lansează update-ul software 27.2.2 pentru HomeView</news:title>
+      <news:title>Apple lansează update-ul HomeView 27.2.2: Ce trebuie să știi</news:title>
     </news:news>
   </url>
   <url>
@@ -1011,72 +1011,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T06:54:40+00:00</news:publication_date>
       <news:title>Eight Sleep a brickuit accidental mii de saltele inteligente</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-01-google-authenticator-iphone-fix-released/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T04:47:23+00:00</news:publication_date>
-      <news:title>Google Authenticator iPhone bug fixed: Update to 5.2.3 now</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-01-google-authenticator-iphone-fix-released/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T04:47:23+00:00</news:publication_date>
-      <news:title>Google Authenticator blochează utilizatorii de iPhone: Iată soluția</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-01-google-authenticator-ios-crash/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T04:12:05+00:00</news:publication_date>
-      <news:title>Google Authenticator iOS Crash: What You Need to Know</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-01-google-authenticator-ios-crash/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T04:12:05+00:00</news:publication_date>
-      <news:title>Google Authenticator nu mai funcționează pe iOS: Ce trebuie să faci</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-01-cyber-monday-bose-asus-deals-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T03:12:56+00:00</news:publication_date>
-      <news:title>Cyber Monday Deals: Bose and Asus ROG Flow Z13 Analysis</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-01-cyber-monday-bose-asus-deals-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T03:12:56+00:00</news:publication_date>
-      <news:title>Reduceri Cyber Monday: Bose și Asus ROG Flow Z13 la preț redus</news:title>
     </news:news>
   </url>
 </urlset>
