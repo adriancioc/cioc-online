@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-03-apple-music-vs-spotify-2026-comparison/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T14:13:24.022431+00:00</news:publication_date>
+      <news:title>Apple Music vs Spotify in 2026: Which One Should You Choose?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-03-apple-music-vs-spotify-2026-comparison/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T14:13:24.022431+00:00</news:publication_date>
+      <news:title>Apple Music vs Spotify în 2026: Ce alegi în România?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-03-apple-music-vs-spotify-romania-en/</loc>
     <news:news>
       <news:publication>
@@ -1231,72 +1253,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T14:30:03.150504+00:00</news:publication_date>
       <news:title>MacBook Pro 14 M6 vs MacBook Air M5: Diferența reală de preț în România</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-01-cinemaraton-play-romanian-film-streaming/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T13:48:01+00:00</news:publication_date>
-      <news:title>Cinemaraton Play: New Streaming Service for Romanian Cinema</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-01-cinemaraton-play-romanian-film-streaming/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T13:48:01+00:00</news:publication_date>
-      <news:title>Cinemaraton Play: Streaming dedicat exclusiv filmelor românești</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-01-chatgpt-plus-vs-gemini-advanced-comparison/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T13:35:51.268339+00:00</news:publication_date>
-      <news:title>ChatGPT Plus vs Gemini Advanced: Which is better?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-01-chatgpt-plus-vs-gemini-advanced-comparison/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T13:35:51.268339+00:00</news:publication_date>
-      <news:title>ChatGPT Plus vs Gemini Advanced: Care e mai bun în România?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-01-hidden-android-battery-settings/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T13:31:37.942473+00:00</news:publication_date>
-      <news:title>3 Hidden Android Settings to Save Battery Life Today</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-01-hidden-android-battery-settings/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T13:31:37.942473+00:00</news:publication_date>
-      <news:title>3 Setări Android ascunse care îți salvează bateria azi</news:title>
     </news:news>
   </url>
 </urlset>
