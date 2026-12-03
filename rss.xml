@@ -12,11 +12,11 @@
     <media:content url="https://cioc.online/assets/images/2026-12-02-android-17-december-update-features_1.jpg" medium="image" />
   </item>
   <item>
-    <title>iOS 27.2 Introduces Age Verification via Selfie</title>
-    <link>https://cioc.online/en/posts/2026-12-02-ios-27-2-age-verification-selfie/</link>
-    <guid>https://cioc.online/en/posts/2026-12-02-ios-27-2-age-verification-selfie/</guid>
-    <description>Apple&#x27;s iOS 27.2 update adds a new selfie-based age verification feature. Learn how it uses AI to protect your privacy while confirming your age.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-02-ios-27-2-age-verification-selfie_1.jpg" medium="image" />
+    <title>iOS 27.2 Introduces Selfie Age Verification: How It Works</title>
+    <link>https://cioc.online/en/posts/2026-12-02-ios-27-2-selfie-age-verification/</link>
+    <guid>https://cioc.online/en/posts/2026-12-02-ios-27-2-selfie-age-verification/</guid>
+    <description>Apple&#x27;s iOS 27.2 adds a new selfie-based age verification feature. Learn how Apple handles your privacy and data with this new on-device estimation tool.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-02-ios-27-2-selfie-age-verification_1.jpg" medium="image" />
   </item>
   <item>
     <title>Apple Releases HomeView 27.2.2 Software Update</title>
