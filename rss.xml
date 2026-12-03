@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Apple Music vs Spotify in Romania: Which to Choose?</title>
+    <link>https://cioc.online/en/posts/2026-12-03-apple-music-vs-spotify-romania-en/</link>
+    <guid>https://cioc.online/en/posts/2026-12-03-apple-music-vs-spotify-romania-en/</guid>
+    <description>Comparing Apple Music and Spotify in Romania: Lossless audio quality, pricing in RON and EUR, smart features, and the final verdict.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-03-apple-music-vs-spotify-romania-en_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Tech Giants Urge Urgent Upgrade to Post-Quantum Cryptography</title>
     <link>https://cioc.online/en/posts/2026-12-03-tech-giants-urge-post-quantum-encryption/</link>
     <guid>https://cioc.online/en/posts/2026-12-03-tech-giants-urge-post-quantum-encryption/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-02-amazon-macbook-pro-air-discounts/</guid>
     <description>Amazon US features major price drops on MacBook Pro and M5 MacBook Air models. Check out the latest holiday deals.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-02-amazon-macbook-pro-air-discounts_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>WhatsApp blocks logins on iPhones running older iOS versions</title>
-    <link>https://cioc.online/en/posts/2026-12-02-whatsapp-blocks-outdated-iphone-logins/</link>
-    <guid>https://cioc.online/en/posts/2026-12-02-whatsapp-blocks-outdated-iphone-logins/</guid>
-    <description>WhatsApp is forcing logouts on outdated iPhones to protect users from malware. Update your iOS immediately to regain access to your account.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-02-whatsapp-blocks-outdated-iphone-logins_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
