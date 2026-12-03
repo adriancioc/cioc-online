@@ -222,6 +222,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-02-iphone-20-pro-design-compromise/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T16:00:00+00:00</news:publication_date>
+      <news:title>iPhone 20 Pro: Apple&#x27;s Anniversary Design Compromises</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-02-iphone-20-pro-design-compromise/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T16:00:00+00:00</news:publication_date>
+      <news:title>iPhone 20 Pro: Apple face compromisuri pentru designul aniversar</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-02-latest-ipad-deals-slash-prices/</loc>
     <news:news>
       <news:publication>
@@ -1165,28 +1187,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T08:00:00+00:00</news:publication_date>
       <news:title>Samsung și FläktGroup primesc premiul Trailblazer de la Microsoft</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-01-eight-sleep-bricking-issue/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T06:54:40+00:00</news:publication_date>
-      <news:title>Eight Sleep accidentally bricks smart mattress hubs with update</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-01-eight-sleep-bricking-issue/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T06:54:40+00:00</news:publication_date>
-      <news:title>Eight Sleep a brickuit accidental mii de saltele inteligente</news:title>
     </news:news>
   </url>
 </urlset>
