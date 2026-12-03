@@ -244,6 +244,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-02-ios-27-apple-mail-smart-reply/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T19:19:03+00:00</news:publication_date>
+      <news:title>iOS 27 brings a major upgrade to Apple Mail Smart Reply</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-02-ios-27-apple-mail-smart-reply/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T19:19:03+00:00</news:publication_date>
+      <news:title>iOS 27 aduce un update major pentru Apple Mail și Smart Reply</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-02-google-launches-gemini-4-live/</loc>
     <news:news>
       <news:publication>
@@ -1187,50 +1209,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T12:50:42.532915+00:00</news:publication_date>
       <news:title>3 setări de confidențialitate pe iPhone pe care trebuie să le oprești azi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-01-samsung-galaxy-s25-ban-battery-issues/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T12:29:16+00:00</news:publication_date>
-      <news:title>Samsung Galaxy S25: US Ban Risk and Battery Woes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-01-samsung-galaxy-s25-ban-battery-issues/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T12:29:16+00:00</news:publication_date>
-      <news:title>Samsung Galaxy S25: Risc de interzicere și probleme cu bateria</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-01-iphone-18e-dynamic-island-leak/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T11:47:57+00:00</news:publication_date>
-      <news:title>iPhone 18e Leaks Point to Dynamic Island Adoption</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-01-iphone-18e-dynamic-island-leak/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T11:47:57+00:00</news:publication_date>
-      <news:title>iPhone 18e ar putea renunța la breton pentru Dynamic Island</news:title>
     </news:news>
   </url>
 </urlset>

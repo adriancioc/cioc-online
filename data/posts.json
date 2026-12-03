@@ -397,6 +397,40 @@
     ]
   },
   {
+    "slug": "2026-12-02-ios-27-apple-mail-smart-reply",
+    "slug_ro": "ios-27-apple-mail-smart-reply",
+    "url": "https://9to5mac.com/2026/12/02/ios-27-gives-apple-mail-a-convenient-upgrade-with-this-new-setting/",
+    "category": "TELEFOANE",
+    "virality_score": 8,
+    "focus_keyword_ro": "iOS 27 Apple Mail Smart Reply",
+    "focus_keyword_en": "iOS 27 Apple Mail Smart Reply",
+    "title_ro": "iOS 27 aduce un update major pentru Apple Mail și Smart Reply",
+    "title_en": "iOS 27 brings a major upgrade to Apple Mail Smart Reply",
+    "summary": "Discover how the new personalized Smart Reply in iOS 27 works for Apple Mail and why it is turned off by default on your iPhone.",
+    "summary_ro": "Află cum funcționează noul Smart Reply personalizat din iOS 27 pentru Apple Mail și de ce vine dezactivat din fabrică pe iPhone.",
+    "summary_en": "Discover how the new personalized Smart Reply in iOS 27 works for Apple Mail and why it is turned off by default on your iPhone.",
+    "body_ro": "<h2>O nouă eră pentru Mail pe iPhone cu iOS 27</h2><p>Actualizările majore de software aduc adesea funcții pe care utilizatorii le așteaptă de ani de zile. Odată cu lansarea iOS 27, Apple s-a concentrat pe rafinarea inteligenței artificiale, adresând una dintre cele mai mari plângeri primite de la lansarea inițială Apple Intelligence: răspunsurile automate generice și impersonale.</p><p>În primele versiuni, funcția Smart Reply părea adesea rigidă și nepotrivită pentru conversațiile uzuale. Noile opțiuni integrate în iOS 27 schimbă radical această abordare, transformând modul în care redactăm mesaje rapide direct de pe telefon.</p><h2>Cum funcționează Smart Reply personalizat</h2><p>Dacă în aplicația Messages sistemul a primit rapid atenție, utilizatorii de Mail au fost nevoiți să aștepte rafinarea algoritmilor. În iOS 27, opțiunea poartă denumirea de <strong>Personalized Smart Replies</strong> și folosește un model care învață din stilul propriu de scriere al utilizatorului.</p><p>Astfel, sugestiile generate automat nu mai sună ca un robot corporatist, ci reflectă tonul pe care îl folosești în mod obișnuit în corespondența ta profesională sau personală. Este un pas înainte considerabil pentru productivitate pe dispozitivele mobile.</p><h2>De ce funcția este oprită din fabrică</h2><p>Un detaliu interesant pe care mulți utilizatori îl descoperă abia după instalarea update-ului este că această setare vine dezactivată în mod implicit pentru aplicația Mail. Apple a optat pentru această abordare din motive de confidențialitate și control al datelor personale.</p><p>Pentru a beneficia de sugestiile adaptate stilului tău, trebuie să intri manual în meniul de setări al aplicației Mail și să activezi opțiunea dedicată. Odată pornită, sistemul va începe să adapteze sugestiile în funcție de istoricul tău de mesaje.</p><h2>Verdictul cioc.online</h2><p>iOS 27 transformă Apple Mail dintr-un simpluclient de e-mail într-o unealtă mult mai inteligentă. Chiar dacă necesită o activare manuală, noul Smart Reply personalizat aduce un plus real de eficiență pentru cei care își verifică constant căsuța poștală de pe iPhone.</p>",
+    "body_en": "<h2>A smarter Mail experience on iPhone with iOS 27</h2><p>Major software updates often introduce features users have long awaited. With the release of iOS 27, Apple has focused on refining its artificial intelligence capabilities, directly addressing complaints about early Apple Intelligence iterations that felt too robotic and generic.</p><p>While initial versions of Smart Reply offered little practical value due to standardized wording, the new updates integrated into iOS 27 dramatically improve how quick messages and emails are drafted on mobile devices.</p><h2>How personalized Smart Replies work</h2><p>While the Messages app received quick AI attention previously, Mail users had to wait for deeper algorithm refinements. In iOS 27, the new Personalized Smart Replies feature leverages on-device processing to analyze and match your unique writing style.</p><p>As a result, suggested replies sound significantly more natural and human, mirroring the tone you actually use in everyday professional and personal correspondence. It is a welcome productivity boost for heavy email users.</p><h2>Why the setting is disabled by default</h2><p>An important detail many users notice after updating their devices is that this feature is turned off by default inside the Mail app. Apple continues its strict privacy-first stance by requiring explicit user consent before analyzing messaging patterns.</p><p>To start using tailored reply suggestions, users must manually navigate into the Mail settings menu and enable the feature. Once toggled on, the system begins generating context-aware responses aligned with your personal communication style.</p><h2>The cioc.online verdict</h2><p>iOS 27 turns Apple Mail into a considerably smarter utility for daily communication. Although requiring a manual toggle in settings might slow down casual discovery, the personalized Smart Reply upgrade delivers genuine time-saving value for iPhone owners.</p>",
+    "highlights_ro": [
+      "Apple a introdus în iOS 27 funcția de Smart Reply personalizat pentru aplicația Mail.",
+      "Funcționalitatea este disponibilă gratuit pentru utilizatorii de iPhone din România care fac update la noul sistem de operare.",
+      "Smart Reply analizează stilul tău personal de scriere, însă setarea este oprită în mod implicit pentru Mail."
+    ],
+    "highlights_en": [
+      "Apple introduced a personalized Smart Reply upgrade for the Mail app in iOS 27.",
+      "The feature adapts to each user's unique writing style instead of sounding generic.",
+      "Interestingly, the feature is disabled by default for Mail and requires manual activation in settings."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-02T19:19:03+00:00",
+    "source_names": [
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-02-ios-27-apple-mail-smart-reply_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-02-google-launches-gemini-4-live",
     "slug_ro": "google-lanseaza-gemini-4-live",
     "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
