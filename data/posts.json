@@ -68,6 +68,44 @@
     ]
   },
   {
+    "slug": "2026-12-03-amazon-best-buy-gaming-deals",
+    "slug_ro": "promotii-jocuri-video-amazon-best-buy",
+    "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
+    "category": "GADGETURI",
+    "virality_score": 5,
+    "focus_keyword_ro": "reduceri jocuri video",
+    "focus_keyword_en": "video game deals",
+    "title_ro": "Promotii jocuri video: Amazon si Best Buy lanseaza oferte noi",
+    "title_en": "Amazon and Best Buy launch new video game B2G1 deals",
+    "summary": "Amazon and Best Buy are running 'buy two get one free' gaming sales. Here is what you need to know about these post-Cyber Monday offers.",
+    "summary_ro": "Amazon si Best Buy au lansat campanii de tip 'cumperi doua, primesti unul gratuit' la jocuri video. Afla daca merita efortul pentru gamerii din Romania.",
+    "summary_en": "Amazon and Best Buy are running 'buy two get one free' gaming sales. Here is what you need to know about these post-Cyber Monday offers.",
+    "body_ro": "<h2>O noua runda de reduceri pentru gameri</h2><p>Dupa agitatia de Black Friday si Cyber Monday, marii retaileri americani continua sa atraga atentia pasionatilor de jocuri video. Amazon si Best Buy au dat startul unor campanii promotionale de tipul 'cumperi doua, primesti unul gratuit', vizand titluri populare pentru consolele Sony PlayStation, Microsoft Xbox si Nintendo.</p><h2>Ce trebuie sa stii despre aceste oferte</h2><p>Best Buy propune o abordare simpla: adaugi trei jocuri eligibile in cos, iar cel mai ieftin devine gratuit. Amazon, pe de alta parte, are o selectie mai limitata si un mecanism de calcul al discountului ceva mai complex, care uneori intampina erori la finalizarea comenzii. Desi lista include titluri interesante precum <strong>Clair Obscur: Expedition 33</strong> sau <strong>Horizon Forbidden West</strong>, este important de mentionat ca noul GTA VI nu face parte din aceste promotii.</p><h2>Merita pentru utilizatorii din Romania?</h2><p>Din pacate, pentru gamerii din Romania, aceste oferte sunt aproape irelevante. Atat Amazon cat si Best Buy vizeaza piata din Statele Unite. Chiar daca ai gasi o metoda de a livra produsele in tara, costurile de transport international, taxele vamale si TVA-ul aplicat la import ar anula complet orice beneficiu financiar obtinut prin reducerea '3 la pret de 2'.</p><p>In plus, trebuie sa iei in calcul si compatibilitatea regionala a discurilor fizice, desi consolele moderne sunt in mare parte 'region-free', suportul pentru DLC-uri sau continut suplimentar poate fi blocat in functie de regiunea contului tau de PlayStation Network sau Xbox Live. Pentru pasionatii de gaming din Romania, este mult mai eficient sa urmareasca reducerile din magazinele locale sau ofertele digitale de pe platformele oficiale, care nu implica riscuri logistice sau taxe suplimentare.</p>",
+    "body_en": "<h2>New gaming promotions hit the US market</h2><p>Following the Black Friday and Cyber Monday rush, major US retailers are keeping the momentum alive with new video game promotions. Both Amazon and Best Buy have launched 'buy two get one free' sales, covering a wide range of titles for Sony, Microsoft, and Nintendo consoles.</p><h2>Understanding the promotional mechanics</h2><p>Best Buy offers a straightforward deal: add three eligible games to your cart, and the cheapest one is free at checkout. Amazon's approach is slightly more complex, with a smaller selection of eligible titles and a discount mechanism that splits the price of the free item across all three games. While popular titles like <strong>Clair Obscur: Expedition 33</strong> are included, do not expect to find <strong>GTA VI</strong> on any of these lists.</p><h2>Global perspective and limitations</h2><p>For international users, particularly those in Europe, these deals are largely inaccessible. These promotions are strictly tied to the US retail infrastructure. Attempting to leverage these deals from abroad would involve significant shipping fees, import duties, and VAT, which would effectively negate any savings gained from the 'buy two get one free' offer.</p><p>Furthermore, while modern consoles are generally region-free, digital content and DLCs are often tied to specific regional accounts. For gamers outside the US, the logistical hurdles and potential regional lockouts for digital add-ons make these deals a poor choice compared to local digital storefronts or regional retail sales. We recommend sticking to your local market to ensure warranty support and easier returns.</p>",
+    "highlights_ro": [
+      "Amazon si Best Buy au lansat promotii '3 la pret de 2' pentru jocuri de consola.",
+      "Ofertele sunt valabile exclusiv pentru piata din SUA, fara suport pentru livrare directa in Romania.",
+      "Cioc.online recomanda prudenta: costurile de transport si taxe vamale anuleaza orice economie."
+    ],
+    "highlights_en": [
+      "Amazon and Best Buy launched 'buy two get one free' deals for major console games.",
+      "The promotions are US-exclusive with no international shipping support for these specific deals.",
+      "Cioc.online verdict: Only relevant for US-based gamers due to import costs and regional restrictions."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-03T18:42:42+00:00",
+    "source_names": [
+      "The Verge"
+    ],
+    "images": [
+      "assets/images/2026-12-03-amazon-best-buy-gaming-deals_1.jpg",
+      "assets/images/2026-12-03-amazon-best-buy-gaming-deals_2.jpg",
+      "assets/images/2026-12-03-amazon-best-buy-gaming-deals_3.jpg",
+      "assets/images/2026-12-03-amazon-best-buy-gaming-deals_4.jpg",
+      "assets/images/2026-12-03-amazon-best-buy-gaming-deals_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-03-ios-27-2-synthid-watermark-explained",
     "slug_ro": "ios-27-2-watermark-invizibil-ai",
     "url": "https://9to5mac.com/2026/12/03/ios-27-2-adds-apple-photos-invisible-watermark-feature-heres-how-it-works/",
