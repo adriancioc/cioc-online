@@ -200,6 +200,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-03-openai-intuit-nightfalcon-security/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T14:00:00+00:00</news:publication_date>
+      <news:title>OpenAI and Intuit Launch NightFalcon AI Security Tool</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-03-openai-intuit-nightfalcon-security/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T14:00:00+00:00</news:publication_date>
+      <news:title>NightFalcon: OpenAI și Intuit automatizează securitatea AI</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-03-apple-app-store-awards-2026-winners/</loc>
     <news:news>
       <news:publication>

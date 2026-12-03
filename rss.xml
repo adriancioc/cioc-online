@@ -68,6 +68,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-03-apple-music-vs-spotify-2026-comparison_1.jpg" medium="image" />
   </item>
   <item>
+    <title>OpenAI and Intuit Launch NightFalcon AI Security Tool</title>
+    <link>https://cioc.online/en/posts/2026-12-03-openai-intuit-nightfalcon-security/</link>
+    <guid>https://cioc.online/en/posts/2026-12-03-openai-intuit-nightfalcon-security/</guid>
+    <description>OpenAI and Intuit introduce NightFalcon, an AI-powered system for detecting security vulnerabilities in complex business workflows. Open-source details.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-03-openai-intuit-nightfalcon-security_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple Reveals the 2026 App Store Awards Winners</title>
     <link>https://cioc.online/en/posts/2026-12-03-apple-app-store-awards-2026-winners/</link>
     <guid>https://cioc.online/en/posts/2026-12-03-apple-app-store-awards-2026-winners/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-02-google-launches-gemini-4-live/</guid>
     <description>Google introduces Gemini 4 Live, a faster voice AI model with proactive video analysis and improved translation capabilities.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-02-google-launches-gemini-4-live_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple Releases HomeView 27.2.2 Software Update</title>
-    <link>https://cioc.online/en/posts/2026-12-02-apple-homeview-27-2-2-update/</link>
-    <guid>https://cioc.online/en/posts/2026-12-02-apple-homeview-27-2-2-update/</guid>
-    <description>Apple has released the 27.2.2 software update for HomeView devices. Learn what&#x27;s included in this minor stability-focused release.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-02-apple-homeview-27-2-2-update_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
