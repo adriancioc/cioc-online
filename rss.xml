@@ -145,6 +145,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-02-android-17-beta-pixel-samsung-updates_1.jpg" medium="image" />
   </item>
   <item>
+    <title>GoDaddy Adopts OpenAI Daybreak for Enhanced Cybersecurity</title>
+    <link>https://cioc.online/en/posts/2026-12-02-godaddy-adopts-openai-daybreak-security/</link>
+    <guid>https://cioc.online/en/posts/2026-12-02-godaddy-adopts-openai-daybreak-security/</guid>
+    <description>GoDaddy integrates OpenAI Daybreak to automate penetration testing and code reviews, securing products at scale.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-02-godaddy-adopts-openai-daybreak-security_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>iPhone 18 and 18e: Apple Targets 9GB RAM for AI</title>
     <link>https://cioc.online/en/posts/2026-12-01-iphone-18-18e-ram-specs/</link>
     <guid>https://cioc.online/en/posts/2026-12-01-iphone-18-18e-ram-specs/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-01-siri-ai-on-homepod-mini-2/</guid>
     <description>Apple releases public beta 3 for iPadOS and watchOS. Siri AI is now available on HomePod mini 2 for beta testers.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-01-siri-ai-on-homepod-mini-2_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>iOS 27.3 Beta 3: Siri AI upgrades and new features</title>
-    <link>https://cioc.online/en/posts/2026-12-01-ios-27-3-beta-3-features/</link>
-    <guid>https://cioc.online/en/posts/2026-12-01-ios-27-3-beta-3-features/</guid>
-    <description>Apple releases iOS 27.3 public beta 3. Discover new Siri AI capabilities, iPhone Duo features, and Safari improvements in this latest update.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-01-ios-27-3-beta-3-features_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

@@ -728,6 +728,43 @@
     ]
   },
   {
+    "slug": "2026-12-02-godaddy-adopts-openai-daybreak-security",
+    "slug_ro": "godaddy-foloseste-openai-pentru-securitate",
+    "url": "https://openai.com/business/customer-stories/godaddy",
+    "category": "SECURITATE",
+    "virality_score": 6,
+    "focus_keyword_ro": "OpenAI Daybreak securitate",
+    "focus_keyword_en": "OpenAI Daybreak security",
+    "title_ro": "GoDaddy integrează OpenAI Daybreak pentru securitate cibernetică",
+    "title_en": "GoDaddy Adopts OpenAI Daybreak for Enhanced Cybersecurity",
+    "summary": "GoDaddy integrates OpenAI Daybreak to automate penetration testing and code reviews, securing products at scale.",
+    "summary_ro": "GoDaddy adoptă OpenAI Daybreak pentru a automatiza testele de penetrare și revizuirea codului, accelerând securitatea în dezvoltarea produselor.",
+    "summary_en": "GoDaddy integrates OpenAI Daybreak to automate penetration testing and code reviews, securing products at scale.",
+    "body_ro": "<h2>Revoluția securității prin AI la GoDaddy</h2><p>Într-o eră în care viteza de lansare a produselor software este critică, GoDaddy a găsit o soluție inovatoare pentru a nu sacrifica securitatea în favoarea eficienței. Compania a anunțat recent integrarea platformei OpenAI Daybreak în fluxurile sale de lucru pentru securitate cibernetică, transformând modul în care sunt gestionate vulnerabilitățile.</p><h2>Cum funcționează Daybreak Blue și Red</h2><p>GoDaddy utilizează două componente distincte ale tehnologiei OpenAI: <strong>Daybreak Blue</strong> și <strong>Daybreak Red</strong>. Prima, Daybreak Blue, este dedicată dezvoltatorilor, ajutându-i în revizuirea codului și triajul vulnerabilităților. Aceasta identifică potențialele breșe de securitate încă din faza de scriere a codului, oferind sugestii pentru remedierea rapidă.</p><p>Pe de altă parte, <strong>Daybreak Red</strong> este instrumentul utilizat de echipele de securitate pentru a simula atacuri din perspectiva unui hacker. Această abordare de tip „red teaming” permite companiei să înțeleagă cum ar putea fi exploatate slăbiciunile sistemelor înainte ca acestea să devină publice.</p><h2>Automatizarea testelor de penetrare</h2><p>Provocarea majoră pentru GoDaddy a fost volumul imens de cod produs zilnic, care depășea capacitatea de verificare manuală a echipelor umane. Prin automatizarea testelor de penetrare, compania poate acum să verifice fiecare produs nou sau îmbunătățire majoră în mod constant. Această integrare nu înlocuiește expertiza umană, ci o completează, permițând inginerilor să se concentreze pe deciziile complexe unde judecata critică este esențială.</p><h2>Securizarea sistemelor legacy</h2><p>Un aspect crucial al acestei implementări este extinderea capacităților AI către sistemele legacy. Aceste infrastructuri vechi, dar critice, sunt adesea cele mai vulnerabile. GoDaddy utilizează AI pentru a cartografia dependențele dintre rețele și sisteme, oferind o imagine clară asupra modului în care un atac s-ar putea propaga. Această vizibilitate este esențială pentru a proteja milioane de antreprenori care se bazează pe serviciile lor pentru a-și gestiona afacerile online.</p><p>În concluzie, colaborarea dintre GoDaddy și OpenAI demonstrează că AI-ul nu este doar un instrument de productivitate, ci o componentă vitală a securității moderne. Pentru companiile care operează la scară globală, automatizarea securității devine singura cale de a menține un echilibru între inovație și protecția datelor clienților.</p>",
+    "body_en": "<h2>Securing Digital Infrastructure with AI</h2><p>As software development cycles accelerate, maintaining robust security becomes increasingly challenging. GoDaddy, a global leader in web presence services, has turned to OpenAI's Daybreak platform to bridge the gap between rapid product delivery and rigorous security standards.</p><h2>The Role of Daybreak Blue and Red</h2><p>GoDaddy has implemented a dual-model approach using <strong>Daybreak Blue</strong> and <strong>Daybreak Red</strong>. Daybreak Blue acts as a developer assistant, streamlining code reviews and vulnerability triage. By identifying potential security flaws during the development phase, it empowers engineers to address risks proactively.</p><p>Complementing this, <strong>Daybreak Red</strong> provides security teams with an attacker's perspective. It automates penetration testing, allowing the company to simulate potential exploits and identify weaknesses in its infrastructure before they can be leveraged by malicious actors. This combination ensures a comprehensive view of the security landscape.</p><h2>Scaling Security Beyond Manual Efforts</h2><p>The sheer volume of code and product updates at GoDaddy makes manual security reviews insufficient. By integrating AI into the penetration-testing platform, the company can now automate security checks for every new enhancement. This does not replace human oversight; rather, it allows security teams to focus on complex decision-making processes where human judgment is irreplaceable.</p><h2>Addressing Legacy Systems and Dependencies</h2><p>A significant portion of GoDaddy's security strategy involves extending these AI capabilities to legacy systems. These older, critical components often accumulate vulnerabilities over time. AI-driven analysis helps map the complex dependencies between networks and products, revealing how a compromise in one area could affect others. This holistic understanding is vital for protecting the millions of entrepreneurs who rely on GoDaddy's infrastructure.</p><p>The partnership between GoDaddy and OpenAI highlights a shift in cybersecurity: moving from reactive patching to proactive, AI-assisted design. For large-scale enterprises, this integration is no longer a luxury but a necessity to sustain growth while ensuring the integrity of the digital ecosystem.</p>",
+    "highlights_ro": [
+      "GoDaddy folosește modelele Daybreak Blue și Red de la OpenAI pentru a automatiza triajul vulnerabilităților și testele de securitate.",
+      "Soluția permite echipei de inginerie să identifice riscurile în timp real, fără a încetini ritmul lansărilor de produse.",
+      "O abordare necesară pentru companiile mari care gestionează infrastructuri complexe și sisteme legacy."
+    ],
+    "highlights_en": [
+      "GoDaddy leverages OpenAI's Daybreak Blue and Red models to automate vulnerability triage and security testing.",
+      "The AI-assisted platform allows engineering teams to identify risks in real-time without slowing down product delivery.",
+      "The initiative covers both new product development and critical legacy system maintenance."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "source_names": [
+      "OpenAI News"
+    ],
+    "images": [
+      "assets/images/2026-12-02-godaddy-adopts-openai-daybreak-security_1.jpg",
+      "assets/images/2026-12-02-godaddy-adopts-openai-daybreak-security_2.jpg",
+      "assets/images/2026-12-02-godaddy-adopts-openai-daybreak-security_3.jpg",
+      "assets/images/2026-12-02-godaddy-adopts-openai-daybreak-security_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-01-iphone-18-18e-ram-specs",
     "slug_ro": "iphone-18-si-18e-specificatii-ram",
     "url": "https://www.gsmarena.com/iphone_18_and_iphone_18e_ram_details_surface_in_new_leak-news-75722.php",
