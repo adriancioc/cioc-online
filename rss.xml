@@ -12,13 +12,6 @@
     <media:content url="https://cioc.online/assets/images/2026-12-03-apple-accessibility-features-parents_1.jpg" medium="image" />
   </item>
   <item>
-    <title>Google Unveils Gemini 4 Live: Faster AI and XR Integration</title>
-    <link>https://cioc.online/en/posts/2026-12-03-google-announces-gemini-4-live/</link>
-    <guid>https://cioc.online/en/posts/2026-12-03-google-announces-gemini-4-live/</guid>
-    <description>Google announces Gemini 4 Live with 0.39s latency, real-time visual responses, and Android XR integration. Here is what you need to know.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-03-google-announces-gemini-4-live_1.jpg" medium="image" />
-  </item>
-  <item>
     <title>Samsung Announces The First Look 2027: The Future of DX</title>
     <link>https://cioc.online/en/posts/2026-12-03-samsung-the-first-look-2027/</link>
     <guid>https://cioc.online/en/posts/2026-12-03-samsung-the-first-look-2027/</guid>
@@ -101,6 +94,13 @@
     <guid>https://cioc.online/en/posts/2026-12-02-apple-homeview-27-2-2-update/</guid>
     <description>Apple has released the 27.2.2 software update for HomeView devices. Learn what&#x27;s included in this minor stability-focused release.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-02-apple-homeview-27-2-2-update_1.jpg" medium="image" />
+  </item>
+  <item>
+    <title>Google Announces Gemini 4 Live with Ultra-Low Latency and XR</title>
+    <link>https://cioc.online/en/posts/2026-12-02-google-announces-gemini-4-live/</link>
+    <guid>https://cioc.online/en/posts/2026-12-02-google-announces-gemini-4-live/</guid>
+    <description>Google introduces Gemini 4 Live featuring 0.39s initial audio latency, real-time visual responses, and deep integration across Android and XR devices.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-02-google-announces-gemini-4-live_1.jpg" medium="image" />
   </item>
   <item>
     <title>Samsung Expands Official Media Presence in Nordic Countries</title>
