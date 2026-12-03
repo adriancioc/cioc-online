@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-02-android-17-december-update-pixel/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T23:31:02+00:00</news:publication_date>
+      <news:title>Android 17 December Update: Pixel 11 Pro HiLight and Security</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-02-android-17-december-update-pixel/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T23:31:02+00:00</news:publication_date>
+      <news:title>Android 17: Noutăți pentru Pixel 11 Pro și securitate sporită</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-02-ios-27-2-age-verification-selfie/</loc>
     <news:news>
       <news:publication>
@@ -1055,94 +1077,6 @@
       </news:publication>
       <news:publication_date>2026-12-01T03:12:56+00:00</news:publication_date>
       <news:title>Reduceri Cyber Monday: Bose și Asus ROG Flow Z13 la preț redus</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-01-cyber-monday-nintendo-switch-2-deals/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T02:46:53+00:00</news:publication_date>
-      <news:title>Best Cyber Monday Deals for Nintendo Switch 2 and Accessories</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-01-cyber-monday-nintendo-switch-2-deals/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T02:46:53+00:00</news:publication_date>
-      <news:title>Cele mai bune reduceri de Cyber Monday pentru Nintendo Switch 2</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-01-google-authenticator-ios-crash-warning/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T02:06:50+00:00</news:publication_date>
-      <news:title>Warning: Google Authenticator 5.2.2 Crashes on iOS 27</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-01-google-authenticator-ios-crash-warning/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T02:06:50+00:00</news:publication_date>
-      <news:title>Nu actualiza Google Authenticator pe iOS 27: Aplicația crapă</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-01-best-cyber-monday-tech-deals-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T01:00:00+00:00</news:publication_date>
-      <news:title>Best Cyber Monday Tech Deals: Global Perspective</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-01-best-cyber-monday-tech-deals-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T01:00:00+00:00</news:publication_date>
-      <news:title>Cele mai bune reduceri Cyber Monday: Merită efortul în România?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-01-apple-watch-se-3-cyber-monday/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T00:44:30+00:00</news:publication_date>
-      <news:title>Apple Watch SE 3 Cyber Monday Deals: Is It Worth It?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-01-apple-watch-se-3-cyber-monday/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T00:44:30+00:00</news:publication_date>
-      <news:title>Apple Watch SE 3 la reducere de Cyber Monday: Merită achiziția?</news:title>
     </news:news>
   </url>
 </urlset>

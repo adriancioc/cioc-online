@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Android 17 December Update: Pixel 11 Pro HiLight and Security</title>
+    <link>https://cioc.online/en/posts/2026-12-02-android-17-december-update-pixel/</link>
+    <guid>https://cioc.online/en/posts/2026-12-02-android-17-december-update-pixel/</guid>
+    <description>Google rolls out the Android 17 December update. Discover new HiLight features for Pixel 11 Pro and enhanced security settings for all Pixel devices.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-02-android-17-december-update-pixel_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>iOS 27.2 Introduces Age Verification via Selfie</title>
     <link>https://cioc.online/en/posts/2026-12-02-ios-27-2-age-verification-selfie/</link>
     <guid>https://cioc.online/en/posts/2026-12-02-ios-27-2-age-verification-selfie/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-01-disney-plus-hulu-full-integration/</guid>
     <description>Disney Plus is rolling out full Hulu with Live TV features, including DVR and premium add-ons. Here is the breakdown of the new unified experience.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-01-disney-plus-hulu-full-integration_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>iOS 27.3: Group Subscriptions and Siri AI for HomePod mini 2</title>
-    <link>https://cioc.online/en/posts/2026-12-01-ios-27-3-group-subscriptions-features/</link>
-    <guid>https://cioc.online/en/posts/2026-12-01-ios-27-3-group-subscriptions-features/</guid>
-    <description>Apple releases iOS 27.3 beta 3. Discover new group subscription tools, Siri AI for HomePod mini 2, and Face Unlock support for iPhone Duo.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-01-ios-27-3-group-subscriptions-features_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
