@@ -90,6 +90,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-03-boe-starts-oled-ipad-air-production/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T01:01:02+00:00</news:publication_date>
+      <news:title>BOE Starts OLED iPad Air Production Without Apple Approval</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-03-boe-starts-oled-ipad-air-production/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T01:01:02+00:00</news:publication_date>
+      <news:title>BOE începe producția de panouri OLED pentru iPad Air</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-03-best-emag-deals-december-2026/</loc>
     <news:news>
       <news:publication>
