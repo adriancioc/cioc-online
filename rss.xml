@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Googlebook December Update: 48 New Features and Fixes</title>
+    <link>https://cioc.online/en/posts/2026-12-03-googlebook-december-update-features/</link>
+    <guid>https://cioc.online/en/posts/2026-12-03-googlebook-december-update-features/</guid>
+    <description>Google&#x27;s December update for Googlebook brings 48 fixes, including improved fingerprint unlock, SMB support, and enhanced desktop management.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-03-googlebook-december-update-features_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>iOS 27.2 Adds Invisible SynthID Watermarks to AI Photos</title>
     <link>https://cioc.online/en/posts/2026-12-03-ios-27-2-synthid-watermark-explained/</link>
     <guid>https://cioc.online/en/posts/2026-12-03-ios-27-2-synthid-watermark-explained/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-02-apple-iphone-18-production-strategy/</guid>
     <description>Latest rumors suggest Apple is streamlining iPhone 18 production by sharing components with the 18e series to optimize costs.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-02-apple-iphone-18-production-strategy_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>iPhone 20 Pro: Apple&#x27;s Anniversary Design Compromises</title>
-    <link>https://cioc.online/en/posts/2026-12-02-iphone-20-pro-design-compromise/</link>
-    <guid>https://cioc.online/en/posts/2026-12-02-iphone-20-pro-design-compromise/</guid>
-    <description>New reports suggest the 20th-anniversary iPhone may not be fully bezel-free due to manufacturing costs and production challenges.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-02-iphone-20-pro-design-compromise_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

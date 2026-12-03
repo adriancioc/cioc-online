@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-03-googlebook-december-update-features",
+    "slug_ro": "update-decembrie-googlebook-functii-noi",
+    "url": "https://9to5google.com/2026/12/03/googlebook-december-update/",
+    "category": "TECH",
+    "virality_score": 7,
+    "focus_keyword_ro": "update Googlebook decembrie",
+    "focus_keyword_en": "Googlebook December update",
+    "title_ro": "Update major pentru Googlebook: 48 de funcții noi și securitate",
+    "title_en": "Googlebook December Update: 48 New Features and Fixes",
+    "summary": "Google's December update for Googlebook brings 48 fixes, including improved fingerprint unlock, SMB support, and enhanced desktop management.",
+    "summary_ro": "Google a lansat update-ul de decembrie pentru Googlebook. Află ce funcții noi au apărut, de la îmbunătățirea senzorului de amprentă la suport SMB.",
+    "summary_en": "Google's December update for Googlebook brings 48 fixes, including improved fingerprint unlock, SMB support, and enhanced desktop management.",
+    "body_ro": "<h2>Googlebook primește o actualizare majoră</h2><p>Google a început distribuția update-ului de decembrie pentru gama Googlebook, marcând una dintre cele mai consistente actualizări software din ultima perioadă. Această versiune, marcată sub codul CL3B.260622.301.R2, aduce nu mai puțin de 48 de modificări, variind de la optimizări de securitate până la funcții noi de productivitate.</p><h2>Ce aduce nou update-ul de decembrie?</h2><p>Printre cele mai notabile schimbări se numără un nou sistem de gestionare a desktop-urilor virtuale, care permite acum o urmărire mai clară a acestora direct din taskbar. Pentru utilizatorii care folosesc Googlebook pentru gaming, Google a introdus suport extins pentru controllere în cadrul overlay-ului de mapare a comenzilor. De asemenea, calitatea audio prin Bluetooth a fost îmbunătățită semnificativ prin suportul pentru streaming AAC de înaltă fidelitate.</p><p>Aplicația Text a fost redesenată pentru a fi mai eficientă, incluzând o bară de unelte pentru acțiuni rapide și un sistem de salvare a poziției cursorului, esențial pentru cei care scriu cod. În același timp, aplicația Files permite acum fixarea folderelor în bara laterală și conectarea la partajări de rețea SMB, o funcție cerută de mult timp de utilizatorii power-user.</p><h2>Îmbunătățiri hardware și securitate</h2><p>Un aspect critic al acestui update este optimizarea firmware-ului pentru senzorii de amprentă. Google promite o precizie mai mare, o viteză de deblocare sporită și un proces de înregistrare a amprentei mult mai fluid. Utilizatorii de laptopuri Googlebook vor observa și o reducere a atingerilor accidentale pe touchpad, o problemă raportată anterior pe modelele HP.</p><p>Securitatea rămâne o prioritate, update-ul incluzând patch-ul de securitate aferent lunii decembrie 2026, protejând dispozitivele împotriva vulnerabilităților recente. Recomandăm tuturor utilizatorilor să verifice setările de sistem și să instaleze actualizarea imediat ce aceasta devine disponibilă în regiunea lor.</p>",
+    "body_en": "<h2>Major December Update for Googlebook</h2><p>Google has officially started rolling out the December update for its Googlebook lineup. This release, identified as build CL3B.260622.301.R2, is a significant milestone that introduces 48 distinct features and stability improvements, following the previous month's OTA release.</p><h2>Key Features and Productivity Enhancements</h2><p>The update introduces a collapsible desktop switcher on the taskbar, allowing for live tracking of overview desks. For gamers, there is now improved gamepad support within the Game Controls mapping overlay. Audio quality has also seen a boost, with the addition of high-quality AAC streaming support for Bluetooth devices.</p><p>The Text app has received a complete redesign, featuring a new toolbar for core actions and a status bar that saves cursor position—a welcome change for developers. Furthermore, the Files app now supports pinning folders to the sidebar and connecting to SMB network file shares, significantly increasing the utility of the device in professional environments.</p><h2>Hardware Optimizations and Security</h2><p>Perhaps the most impactful change for daily users is the firmware update for all fingerprint sensors. Google claims this will improve recognition accuracy, unlock speed, and the overall enrollment process. Additionally, the touchpad firmware has been tweaked to reduce accidental top-edge touches during typing, addressing feedback from users of various models.</p><p>The update also includes the December 2026 security patch, ensuring that all Googlebook devices remain protected against current threats. We strongly advise users to check their system settings and apply this update as soon as possible to benefit from these hardware and software refinements.</p>",
+    "highlights_ro": [
+      "Google a lansat update-ul de decembrie pentru Googlebook, aducând 48 de îmbunătățiri și funcții noi.",
+      "Update-ul este disponibil gratuit prin OTA, incluzând patch-ul de securitate pe decembrie 2026.",
+      "Cioc.online recomandă instalarea imediată pentru îmbunătățirea vitezei de deblocare prin amprentă."
+    ],
+    "highlights_en": [
+      "Google released the December update for Googlebook with 48 features and stability fixes.",
+      "The update includes a critical firmware patch for fingerprint sensors and new SMB support.",
+      "Cioc.online recommends immediate installation for improved security and hardware performance."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-03T19:04:46+00:00",
+    "source_names": [
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-03-googlebook-december-update-features_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-03-ios-27-2-synthid-watermark-explained",
     "slug_ro": "ios-27-2-watermark-invizibil-ai",
     "url": "https://9to5mac.com/2026/12/03/ios-27-2-adds-apple-photos-invisible-watermark-feature-heres-how-it-works/",
