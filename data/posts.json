@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-03-tech-giants-urge-post-quantum-encryption",
+    "slug_ro": "gigantii-tech-cripografie-post-cuantica-amenintare",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "cripografie post-cuantica",
+    "focus_keyword_en": "post-quantum cryptography",
+    "title_ro": "OpenAI, Apple și Google cer urgent trecerea la cripografia post-cuantică",
+    "title_en": "Tech Giants Urge Urgent Upgrade to Post-Quantum Cryptography",
+    "summary": "OpenAI, Apple, Google, and Anthropic unite to call for rapid adoption of post-quantum encryption standards amidst growing AI security risks.",
+    "summary_ro": "Giganții tech trag un semnal de alarmă privind securitatea datelor în era AI. Află ce înseamnă migrarea la standardele NIST post-cuantice în România.",
+    "summary_en": "OpenAI, Apple, Google, and Anthropic unite to call for rapid adoption of post-quantum encryption standards amidst growing AI security risks.",
+    "body_ro": "<h2>O coaliție istorică pentru securitatea digitală</h2><p>Într-o mișcare fără precedent, cei mai important jucători din industria tehnologică — inclusiv OpenAI, Anthropic, Apple, Google, Microsoft și Amazon — au emis o declarație comună prin care îndeamnă organizațiile să adopte rapid standarde avansate de criptografie. Avertismentul vine în contextul în care progresele rapide în inteligența artificială și modelele frontier încep să pună sub semnul întrebării securitatea sistemelor criptografice clasice.</p><br><h2>Avertismente de la NSA și CISA privind riscurile AI</h2><p>Autoritățile americane, conduse de NSA și CISA, au subliniat că capacitățile de rezolvare a problemelor matematice demonstrate de modelele avansate de inteligență artificială au implicații reale asupra securității digitale. Deși s-a speculat că modelele Anthropic ar fi testat deja breșe în criptografie, experții confirmă că este vorba mai degrabă despre identificarea unor puncte slabe decât despre spargerea completă a sistemelor actuale. Cu toate acestea, liderii din industrie avertizează că timpul pentru măsuri de precauție s-a scurs.</p><br><h2>Migrarea către criptografia post-cuantică (PQC)</h2><p>Soluția propusă de liderii tech și susținută de NIST (National Institute of Standards and Technology) este trecerea accelerată la standardele de criptografie post-cuantică (PQC). Aceste noi protocoale sunt concepute pentru a rezista atât atacurilor cibernetice tradiționale, cât și puterii de calcul masive aduse de viitoarele computere cuantice sau de algoritmi avansați de AI.</p><br><h2>Impactul pentru companii și utilizatori în România</h2><p>Chiar dacă amenințarea nu este imediată și universal răspândită, companiile și instituțiile din România și Uniunea Europeană trebuie să își actualizeze infrastructura digitală în conformitate cu noile reglementări de securitate și standarde europene. Într-o eră în care securitatea datelor devine fragilă, ignorarea acestor avertismente poate costa scump orice entitate conectată la internet.</p>",
+    "body_en": "<h2>A Historic Alliance for Digital Security</h2><p>In an unprecedented move, major tech giants including OpenAI, Anthropic, Apple, Google, Microsoft, and Amazon have joined forces to demand the rapid adoption of advanced encryption standards. The joint statement follows warnings from intelligence agencies regarding emerging threats posed by rapidly evolving artificial intelligence models to standard cryptographic systems.</p><br><h2>NSA and CISA Warnings on AI Security</h2><p>The US National Security Agency (NSA) and CISA highlighted that the mathematical problem-solving capabilities of frontier AI models pose real implications for digital infrastructure. While rumors previously circulated regarding encryption flaws, tech leaders emphasize that digital systems must be expeditiously upgraded to address current and future vulnerabilities before threats materialize.</p><br><h2>Migrating to Post-Quantum Cryptography</h2><p>The recommended antidote is the swift transition to the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards. These robust cryptographic frameworks are specifically designed to withstand attacks from both traditional vectors and future quantum computing power enhanced by generative AI.</p><br><h2>Global and European Impact</h2><p>As regulatory bodies in the US and the European Union push for tighter digital defenses, organizations must audit and upgrade their encryption layers immediately. Ignoring these warnings is no longer an option in an interconnected global digital economy.</p>",
+    "highlights_ro": [
+      "O coaliție urmată de OpenAI, Anthropic, Apple și Google avertizează asupra vulnerabilităților actuale ale criptografiei.",
+      "Autoritățile din SUA și UE recomandă accelerarea trecerii la algoritmii NIST Post-Quantum Cryptography (PQC).",
+      "cioc.online recomandă auditarea rapidă a sistemelor IT pentru a preveni viitoare atacuri cibernetice alimentate de AI."
+    ],
+    "highlights_en": [
+      "Major tech titans including OpenAI, Apple, and Google issued a joint warning regarding modern cryptographic security.",
+      "US government and agencies urge swift migration to NIST Post-Quantum Cryptography (PQC) standards.",
+      "cioc.online stresses the critical need for businesses to future-proof digital infrastructure against AI threats."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-03T10:28:30+00:00",
+    "source_names": [
+      "The Verge"
+    ],
+    "images": [
+      "assets/images/2026-12-03-tech-giants-urge-post-quantum-encryption_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-03-apple-accessibility-features-parents",
     "slug_ro": "apple-tehnologie-accesibilitate-parinti",
     "url": "https://www.macrumors.com/2026/12/02/apple-video-features-parents-disabilities/",

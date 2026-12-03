@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Tech Giants Urge Urgent Upgrade to Post-Quantum Cryptography</title>
+    <link>https://cioc.online/en/posts/2026-12-03-tech-giants-urge-post-quantum-encryption/</link>
+    <guid>https://cioc.online/en/posts/2026-12-03-tech-giants-urge-post-quantum-encryption/</guid>
+    <description>OpenAI, Apple, Google, and Anthropic unite to call for rapid adoption of post-quantum encryption standards amidst growing AI security risks.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-03-tech-giants-urge-post-quantum-encryption_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>How Apple Tech Empowers Parents with Disabilities</title>
     <link>https://cioc.online/en/posts/2026-12-03-apple-accessibility-features-parents/</link>
     <guid>https://cioc.online/en/posts/2026-12-03-apple-accessibility-features-parents/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-02-google-upgrades-android-security/</guid>
     <description>Google announces major Android security improvements including Advanced Protection expert features, AI scam detection, and locked device controls.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-02-google-upgrades-android-security_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>How to block WhatsApp and SMS scams with 3 simple settings</title>
-    <link>https://cioc.online/en/posts/2026-12-02-how-to-block-whatsapp-and-sms/</link>
-    <guid>https://cioc.online/en/posts/2026-12-02-how-to-block-whatsapp-and-sms/</guid>
-    <description>Learn how to protect your smartphone from SMS and WhatsApp scams using 3 simple and effective security settings.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-02-how-to-block-whatsapp-and-sms_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
