@@ -109,6 +109,41 @@
     ]
   },
   {
+    "slug": "2026-12-02-december-pixel-watch-update",
+    "slug_ro": "update-decembrie-pixel-si-watch",
+    "url": "https://www.androidauthority.com/december-2026-pixel-update-3742332/",
+    "category": "APLICAȚII",
+    "virality_score": 9,
+    "focus_keyword_ro": "update Pixel decembrie 2026",
+    "focus_keyword_en": "December 2026 Pixel update",
+    "title_ro": "Update decembrie pentru Google Pixel și Pixel Watch: Ce este nou",
+    "title_en": "December Pixel and Watch Update: New Features and Fixes",
+    "summary": "Google releases the December 2026 update for Pixel phones and Pixel Watch. Discover the new features and security patches.",
+    "summary_ro": "Google lansează update-ul de decembrie pentru telefoanele Pixel și ceasurile Pixel Watch. Află ce funcții noi și bug-uri au fost rezolvate.",
+    "summary_en": "Google releases the December 2026 update for Pixel phones and Pixel Watch. Discover the new features and security patches.",
+    "body_ro": "<h2>Update-ul de decembrie aduce funcții esențiale pe dispozitivele Pixel</h2><p>Google a început distribuția update-ului de software pentru luna decembrie 2026, vizând o gamă largă de dispozitive Pixel, de la modelul 6a până la cea mai recentă serie Pixel 11. Această actualizare nu este doar un simplu pachet de securitate, ci introduce funcționalități cerute de utilizatori pentru a îmbunătăți experiența de utilizare zilnică.</p><h2>Noutăți pentru telefoanele Pixel</h2><p>Printre cele mai importante schimbări se numără introducerea funcției de blocare a setărilor rapide (Quick Settings connectivity lock). Aceasta oferă un control mai granular asupra conexiunilor, prevenind modificările accidentale sau neautorizate. Google a inclus, de asemenea, o listă extinsă de bug-uri rezolvate, optimizând stabilitatea sistemului de operare Android 17 pe hardware-ul propriu. Utilizatorii pot verifica disponibilitatea actualizării în setările sistemului, sau pot descărca fișierele OTA direct de pe pagina oficială Google.</p><h2>Wear OS 7.1 pe Pixel Watch</h2><p>Utilizatorii de ceasuri inteligente Pixel Watch 3, 4 și 5 primesc acum Wear OS 7.1. Cea mai spectaculoasă funcție este deblocarea ceasului prin intermediul telefonului, folosind tehnologia Ultra Wideband (UWB). Aceasta elimină necesitatea introducerii manuale a PIN-ului atunci când ceasul este la încheietură și telefonul este în apropiere. Mai mult, seria Pixel Watch 4 și 5 primește funcția 'Create My Widget', care permite generarea de widget-uri personalizate cu informații din Gmail sau Google Calendar folosind capabilități generative.</p><h2>Disponibilitate și recomandări</h2><p>Update-ul este distribuit global, iar utilizatorii din România ar trebui să primească notificarea în cursul acestei săptămâni. Este recomandat să aveți bateria încărcată peste 50% și o conexiune Wi-Fi stabilă înainte de a iniția procesul. Deși Google a menționat că anumite funcții anunțate anterior nu sunt încă prezente, acest pachet reprezintă un pas important pentru ecosistemul Pixel, consolidând securitatea și integrarea între dispozitive.</p>",
+    "body_en": "<h2>Google's December Update Enhances Pixel and Watch Ecosystem</h2><p>Google has officially kicked off the rollout of the December 2026 software update, targeting a broad range of Pixel devices, from the Pixel 6a up to the latest Pixel 11 series. This update is a significant milestone, bringing both critical security patches and highly anticipated user-facing features to the Android 17 ecosystem.</p><h2>Key Improvements for Pixel Smartphones</h2><p>The standout addition for smartphones is the new Quick Settings connectivity lock. This feature provides users with tighter control over their connectivity toggles, preventing accidental changes. Beyond this, Google has addressed a long list of bugs, significantly improving the overall stability of the OS. Whether you are using a Pixel 10 or the latest hardware, these fixes are designed to streamline performance and resolve long-standing issues reported by the community.</p><h2>Wear OS 7.1 Arrives on Pixel Watch</h2><p>The Pixel Watch 3, 4, and 5 are receiving Wear OS 7.1, which introduces a more seamless interaction between wearables and phones. The new UWB-based unlocking feature allows your nearby phone to unlock your watch automatically, saving you from entering a PIN manually. Additionally, Pixel Watch 4 and 5 users can now utilize 'Create My Widget,' a generative tool that creates custom widgets for your watch face, pulling data directly from Gmail and Google Calendar.</p><h2>Rollout and Availability</h2><p>The update is currently moving through a global rollout. Users should see an OTA notification on their devices shortly. For those who prefer a manual approach, factory and OTA images are being made available on Google's official developer pages. We strongly advise backing up your data and ensuring your devices are sufficiently charged before proceeding with the installation to avoid any potential interruptions.</p>",
+    "highlights_ro": [
+      "Google a lansat update-ul de securitate și funcții noi pentru seria Pixel 6 și mai noi, plus Wear OS 7.1 pentru Pixel Watch 3, 4 și 5.",
+      "Update-ul aduce funcția Quick Settings lock și deblocarea ceasului prin telefon (UWB), fiind disponibil acum prin OTA.",
+      "Cioc.online recomandă instalarea imediată pentru a beneficia de patch-urile de securitate și noile widget-uri generative."
+    ],
+    "highlights_en": [
+      "Google rolls out December 2026 update for Pixel 6 series and newer, plus Wear OS 7.1 for Pixel Watch 3, 4, and 5.",
+      "Key features include Quick Settings lock and UWB-based watch unlocking, alongside various bug fixes.",
+      "Cioc.online recommends immediate installation for critical security patches and new generative widget features."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-02T20:03:35+00:00",
+    "source_names": [
+      "Android Authority",
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-02-december-pixel-watch-update_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-02-google-launches-gemini-4-live",
     "slug_ro": "google-lanseaza-gemini-4-live",
     "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
