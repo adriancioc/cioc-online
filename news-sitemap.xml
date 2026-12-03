@@ -24,6 +24,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-03-critical-linux-vulnerabilities-security/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T19:21:39+00:00</news:publication_date>
+      <news:title>Critical Linux Vulnerabilities: What You Need to Know</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-03-critical-linux-vulnerabilities-security/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T19:21:39+00:00</news:publication_date>
+      <news:title>Vulnerabilități critice în Linux: Ce trebuie să știi acum</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-03-googlebook-december-update-features/</loc>
     <news:news>
       <news:publication>

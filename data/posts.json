@@ -34,6 +34,45 @@
     ]
   },
   {
+    "slug": "2026-12-03-critical-linux-vulnerabilities-security",
+    "slug_ro": "vulnerabilitati-critice-linux-securitate",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "vulnerabilitati kernel Linux",
+    "focus_keyword_en": "critical Linux kernel vulnerabilities",
+    "title_ro": "Vulnerabilități critice în Linux: Ce trebuie să știi acum",
+    "title_en": "Critical Linux Vulnerabilities: What You Need to Know",
+    "summary": "A 21-year-old Linux kernel flaw and critical industrial software vulnerabilities are putting systems at risk. Here is how to protect your infrastructure.",
+    "summary_ro": "Descoperă cum o vulnerabilitate veche de 21 de ani și noi breșe de securitate pun în pericol sistemele Linux și infrastructura industrială.",
+    "summary_en": "A 21-year-old Linux kernel flaw and critical industrial software vulnerabilities are putting systems at risk. Here is how to protect your infrastructure.",
+    "body_ro": "<h2>O criză de securitate majoră pentru ecosistemul Linux</h2><p>Lumea securității cibernetice a fost zguduită de descoperirea unei vulnerabilități critice în kernelul Linux, o breșă care a rămas nedetectată timp de 21 de ani. Această problemă, monitorizată sub codul CVE-2026-139281, permite atacatorilor de la distanță să ocolească regulile firewall-ului folosind pachete IPv6 special create. Cu un scor de severitate CVSS de 9.1, impactul este considerat major pentru orice administrator de sistem.</p><h2>Cum funcționează atacul asupra firewall-ului</h2><p>Vulnerabilitatea afectează subsistemul Netfilter, responsabil cu filtrarea pachetelor și monitorizarea conexiunilor. Atacatorii pot cauza o eroare de calcul a offset-ului de octeți, ceea ce duce la coruperea datelor din antetul pachetelor. În practică, acest lucru înseamnă că traficul malițios poate fi mascat ca fiind legitim, permițând accesul la servicii restricționate care ar fi trebuit să fie protejate.</p><h2>Alte amenințări critice: CODESYS și TeamCity</h2><p>Pe lângă problema din kernelul Linux, au fost raportate breșe critice în software-ul industrial CODESYS, care permite preluarea controlului asupra controlerelor logice programabile (PLC) fără autentificare. De asemenea, serverele TeamCity de la JetBrains sunt vizate de o vulnerabilitate (CVE-2026-136858) care permite atacatorilor să preia controlul asupra agenților de build. Aceste incidente subliniază fragilitatea infrastructurii critice care depinde de software open-source sau de soluții enterprise.</p><h2>Ce trebuie să facă administratorii</h2><p>Patch-urile sunt deja disponibile pentru versiunile recente ale kernelului Linux, inclusiv 5.10.275, 6.1.193 și 6.12.119. Este imperativ ca echipele IT să verifice distribuțiile utilizate și să aplice actualizările de securitate imediat. Ignorarea acestor patch-uri expune serverele la atacuri de tip USB2Shell, unde un dispozitiv USB malițios poate obține acces root instantaneu, fără nicio interacțiune din partea utilizatorului.</p>",
+    "body_en": "<h2>A Major Security Crisis for the Linux Ecosystem</h2><p>The cybersecurity landscape has been shaken by the discovery of a critical vulnerability in the Linux kernel, a flaw that has remained hidden for nearly 21 years. Tracked as CVE-2026-139281, this issue allows remote attackers to bypass firewall rules using specially crafted IPv6 packets. With a CVSS severity score of 9.1, the impact is considered major for any system administrator managing network security.</p><h2>How the Firewall Bypass Works</h2><p>The vulnerability affects the Netfilter subsystem, which handles packet filtering and connection tracking. Attackers can trigger a byte offset calculation overflow, leading to corrupted packet header data. In practice, this means malicious traffic can be misclassified as legitimate, allowing it to reach restricted services that should have been blocked by the firewall.</p><h2>Additional Critical Threats: CODESYS and TeamCity</h2><p>Beyond the Linux kernel issue, critical flaws have been reported in CODESYS industrial software, allowing unauthorized control over programmable logic controllers (PLCs). Furthermore, JetBrains TeamCity servers are being targeted by a vulnerability (CVE-2026-136858) that allows attackers to hijack build agents without authentication. These incidents highlight the fragility of critical infrastructure relying on open-source and enterprise solutions.</p><h2>Action Plan for Administrators</h2><p>Patches are already available for recent Linux kernel versions, including 5.10.275, 6.1.193, and 6.12.119. It is imperative that IT teams verify their distributions and apply security updates immediately. Ignoring these patches exposes servers to threats like the USB2Shell flaw, where a malicious USB device can gain root access instantly without any user interaction.</p>",
+    "highlights_ro": [
+      "O vulnerabilitate veche de 21 de ani permite ocolirea firewall-ului prin pachete IPv6.",
+      "Sisteme industriale CODESYS și servere JetBrains TeamCity sunt sub atac.",
+      "Actualizează imediat kernelul Linux la versiunile patch-uite pentru a preveni accesul neautorizat."
+    ],
+    "highlights_en": [
+      "A 21-year-old Linux flaw allows firewall bypass via crafted IPv6 packets.",
+      "Industrial CODESYS and JetBrains TeamCity systems are facing critical takeover risks.",
+      "Immediate kernel patching is required to mitigate these high-severity threats."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-03T19:21:39+00:00",
+    "source_names": [
+      "BleepingComputer",
+      "The Hacker News"
+    ],
+    "images": [
+      "assets/images/2026-12-03-critical-linux-vulnerabilities-security_1.jpg",
+      "assets/images/2026-12-03-critical-linux-vulnerabilities-security_2.jpg",
+      "assets/images/2026-12-03-critical-linux-vulnerabilities-security_3.jpg",
+      "assets/images/2026-12-03-critical-linux-vulnerabilities-security_4.jpg",
+      "assets/images/2026-12-03-critical-linux-vulnerabilities-security_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-03-googlebook-december-update-features",
     "slug_ro": "update-decembrie-googlebook-functii-noi",
     "url": "https://9to5google.com/2026/12/03/googlebook-december-update/",

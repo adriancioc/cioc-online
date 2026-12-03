@@ -12,6 +12,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-03-backbone-launches-free-pc-remote-play_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Critical Linux Vulnerabilities: What You Need to Know</title>
+    <link>https://cioc.online/en/posts/2026-12-03-critical-linux-vulnerabilities-security/</link>
+    <guid>https://cioc.online/en/posts/2026-12-03-critical-linux-vulnerabilities-security/</guid>
+    <description>A 21-year-old Linux kernel flaw and critical industrial software vulnerabilities are putting systems at risk. Here is how to protect your infrastructure.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-03-critical-linux-vulnerabilities-security_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Googlebook December Update: 48 New Features and Fixes</title>
     <link>https://cioc.online/en/posts/2026-12-03-googlebook-december-update-features/</link>
     <guid>https://cioc.online/en/posts/2026-12-03-googlebook-december-update-features/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-02-ios-27-apple-mail-smart-reply/</guid>
     <description>Discover how the new personalized Smart Reply in iOS 27 works for Apple Mail and why it is turned off by default on your iPhone.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-02-ios-27-apple-mail-smart-reply_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google Launches Gemini 4: AI That Sees Your World in Real-Time</title>
-    <link>https://cioc.online/en/posts/2026-12-02-google-launches-gemini-4-live/</link>
-    <guid>https://cioc.online/en/posts/2026-12-02-google-launches-gemini-4-live/</guid>
-    <description>Google introduces Gemini 4 Live, a faster voice AI model with proactive video analysis and improved translation capabilities.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-02-google-launches-gemini-4-live_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
