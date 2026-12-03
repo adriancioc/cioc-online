@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>How Apple Tech Empowers Parents with Disabilities</title>
+    <link>https://cioc.online/en/posts/2026-12-03-apple-accessibility-features-parents/</link>
+    <guid>https://cioc.online/en/posts/2026-12-03-apple-accessibility-features-parents/</guid>
+    <description>Apple&#x27;s new &#x27;All Day Long&#x27; ad highlights how iPhone and Apple Watch accessibility features assist parents with disabilities in daily life.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-03-apple-accessibility-features-parents_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Google Unveils Gemini 4 Live: Faster AI and XR Integration</title>
     <link>https://cioc.online/en/posts/2026-12-03-google-announces-gemini-4-live/</link>
     <guid>https://cioc.online/en/posts/2026-12-03-google-announces-gemini-4-live/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-01-iphone-18-18e-ram-specs/</guid>
     <description>New leaks suggest the iPhone 18 and 18e will feature 9GB of RAM to power Apple Intelligence. Here is what we know about the 2027 lineup.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-01-iphone-18-18e-ram-specs_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Claude is now on Apple Watch: AI on your wrist</title>
-    <link>https://cioc.online/en/posts/2026-12-01-claude-on-apple-watch/</link>
-    <guid>https://cioc.online/en/posts/2026-12-01-claude-on-apple-watch/</guid>
-    <description>Anthropic launches the official Claude app for Apple Watch. Learn how to interact with your AI assistant directly from your wrist.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-01-claude-on-apple-watch_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
