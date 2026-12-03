@@ -69,6 +69,42 @@
     ]
   },
   {
+    "slug": "2026-12-03-windows-11-autodesk-sync-bug",
+    "slug_ro": "bug-windows-11-autodesk-cloud",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+    "category": "SECURITATE",
+    "virality_score": 7,
+    "focus_keyword_ro": "bug Windows 11 Autodesk",
+    "focus_keyword_en": "Windows 11 Autodesk bug",
+    "title_ro": "Bug critic în Windows 11 24H2: Fișierele Autodesk pot fi corupte",
+    "title_en": "Windows 11 November Updates Break Autodesk Cloud Sync",
+    "summary": "Microsoft confirms that November 2026 Windows 11 updates cause data corruption in Autodesk Desktop Connector. Here is what you need to know.",
+    "summary_ro": "Actualizările Windows 11 din noiembrie 2026 cauzează erori de sincronizare și corupere a datelor în Autodesk Desktop Connector. Află cum să te protejezi.",
+    "summary_en": "Microsoft confirms that November 2026 Windows 11 updates cause data corruption in Autodesk Desktop Connector. Here is what you need to know.",
+    "body_ro": "<h2>Probleme serioase pentru utilizatorii Autodesk pe Windows 11</h2><p>Dacă lucrezi în inginerie, arhitectură sau design și folosești suita Autodesk, este momentul să fii extrem de precaut. Microsoft a confirmat oficial că cele mai recente actualizări de securitate pentru Windows 11 (versiunea 24H2) cauzează erori critice de sincronizare în cadrul Autodesk Desktop Connector. Această problemă nu este doar o simplă eroare de afișare, ci poate duce la coruperea datelor din fișierele tale de proiect.</p><h2>Ce cauzează acest bug?</h2><p>Problema a fost identificată în urma instalării pachetelor KB5132061 sau a hotpatch-ului KB5132043. Autodesk Desktop Connector utilizează Windows Cloud Filter API pentru a crea un sistem de fișiere virtual, permițând utilizatorilor să acceseze date din Autodesk Construction Cloud, BIM 360 sau Fusion direct din File Explorer. Actualizările recente de Windows par să interfereze cu modul în care acest API gestionează fișierele actualizate, în special atunci când dimensiunea acestora crește după o modificare.</p><h2>Impactul asupra fișierelor tale</h2><p>Conform raportărilor, atunci când un fișier din cloud este actualizat la o versiune mai mare, Desktop Connector poate raporta succesul sincronizării, însă conținutul descărcat local poate fi corupt sau ilizibil. Utilizatorii au raportat erori de tipul „Data in File... is corrupt” în aplicații precum Revit, ceea ce blochează fluxul de lucru și poate duce la pierderi de timp considerabile.</p><h2>Cum să gestionezi situația</h2><p>Microsoft a confirmat că lucrează la o remediere oficială, însă până în acest moment nu a fost lansat un patch de urgență pentru toți utilizatorii. Dacă ești un utilizator enterprise, Microsoft recomandă contactarea departamentului de suport pentru a deschide un tichet în Engage Center, unde poți obține un workaround temporar. Până la primirea unei soluții oficiale, recomandăm evitarea actualizărilor pe stațiile de lucru critice sau testarea acestora într-un mediu izolat înainte de implementarea pe scară largă în cadrul echipei.</p>",
+    "body_en": "<h2>Critical Sync Issues for Autodesk Users on Windows 11</h2><p>Engineering and design professionals using Autodesk software should exercise caution following the latest Windows 11 updates. Microsoft has officially confirmed that the November 2026 security updates for Windows 11 (version 24H2) are causing significant synchronization errors within Autodesk Desktop Connector. This issue goes beyond simple connectivity problems, as it can lead to actual data corruption in cloud-hosted projects.</p><h2>The Root of the Problem</h2><p>The issue stems from the installation of KB5132061 or the hotpatch KB5132043. Autodesk Desktop Connector relies on the Windows Cloud Filter API to integrate cloud data from platforms like BIM 360, Fusion, and Autodesk Construction Cloud directly into Windows File Explorer. Recent Windows updates appear to interfere with how this API handles file replacements, specifically when an existing cloud file is updated to a larger version.</p><h2>Understanding the Data Risks</h2><p>According to Microsoft's service alerts, while Autodesk Desktop Connector may falsely indicate that a file has synchronized successfully, the locally downloaded file may contain unreadable or corrupted data. This leads to critical errors when attempting to open files in applications like Revit, often triggering \"Data in File... is corrupt\" warnings. This can halt production and jeopardize project integrity.</p><h2>Mitigation and Next Steps</h2><p>Microsoft is currently developing a permanent fix for this known issue. In the meantime, the company suggests that enterprise customers contact their business support team to open an Engage Center ticket, which may provide access to a temporary workaround. For individual users and smaller firms, it is highly recommended to pause further Windows updates on workstations used for critical CAD/BIM tasks until a verified patch is released. Always ensure you have local backups of your cloud-synced projects during this period.</p>",
+    "highlights_ro": [
+      "Actualizările KB5132061 și KB5132043 din noiembrie 2026 corup fișierele sincronizate prin Autodesk Desktop Connector.",
+      "Problema afectează utilizatorii Windows 11 24H2, cauzând erori de citire în aplicații precum Revit.",
+      "Microsoft lucrează la o soluție; clienții enterprise pot solicita un workaround prin suportul tehnic."
+    ],
+    "highlights_en": [
+      "November 2026 security updates KB5132061 and KB5132043 cause sync errors for Autodesk users.",
+      "The bug impacts Windows 11 24H2, leading to corrupted data in CAD and BIM files.",
+      "Microsoft is working on a fix; enterprise customers can request a temporary workaround."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-03T10:20:08+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-03-windows-11-autodesk-sync-bug_1.jpg",
+      "assets/images/2026-12-03-windows-11-autodesk-sync-bug_2.jpg",
+      "assets/images/2026-12-03-windows-11-autodesk-sync-bug_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-03-samsung-the-first-look-2027",
     "slug_ro": "samsung-the-first-look-2027",
     "url": "https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look",

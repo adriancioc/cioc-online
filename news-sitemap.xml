@@ -46,6 +46,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-03-windows-11-autodesk-sync-bug/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T10:20:08+00:00</news:publication_date>
+      <news:title>Windows 11 November Updates Break Autodesk Cloud Sync</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-03-windows-11-autodesk-sync-bug/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T10:20:08+00:00</news:publication_date>
+      <news:title>Bug critic în Windows 11 24H2: Fișierele Autodesk pot fi corupte</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-03-samsung-the-first-look-2027/</loc>
     <news:news>
       <news:publication>
