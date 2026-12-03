@@ -400,6 +400,43 @@
     ]
   },
   {
+    "slug": "2026-12-02-whatsapp-blocks-outdated-iphone-logins",
+    "slug_ro": "whatsapp-blocheaza-conturi-iphone-vechi",
+    "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "WhatsApp securitate iPhone",
+    "focus_keyword_en": "WhatsApp security update iPhone",
+    "title_ro": "WhatsApp blochează conturile pe iPhone-urile cu iOS învechit",
+    "title_en": "WhatsApp blocks logins on iPhones running older iOS versions",
+    "summary": "WhatsApp is forcing logouts on outdated iPhones to protect users from malware. Update your iOS immediately to regain access to your account.",
+    "summary_ro": "WhatsApp ia măsuri drastice: utilizatorii de iPhone cu iOS învechit sunt deconectați forțat pentru a preveni atacurile malware. Află ce trebuie să faci.",
+    "summary_en": "WhatsApp is forcing logouts on outdated iPhones to protect users from malware. Update your iOS immediately to regain access to your account.",
+    "body_ro": "<h2>WhatsApp impune actualizarea iOS pentru securitate</h2><p>WhatsApp a început o campanie agresivă de deconectare a utilizatorilor care rulează versiuni învechite de iOS pe iPhone-urile lor. Această decizie nu este una arbitrară, ci o măsură de protecție necesară în fața unor atacuri malware tot mai sofisticate care vizează vulnerabilitățile sistemului de operare Apple, nu aplicația în sine.</p><h2>De ce este necesară această măsură?</h2><p>Conform echipei de securitate WhatsApp, atacatorii utilizează breșe din versiunile mai vechi de iOS pentru a compromite dispozitivele prin simpla vizitare a unor site-uri web malițioase. Odată ce dispozitivul este infectat, toate datele din aplicații, inclusiv istoricul conversațiilor din WhatsApp, devin expuse. Această strategie de tip <strong>watering-hole attack</strong> a fost observată în ultimele luni, fiind utilizată atât de grupări de spionaj cibernetic, cât și de infractori cibernetici motivați financiar.</p><h2>Ce trebuie să faci imediat</h2><p>Dacă ai primit o notificare în aplicație sau ai fost deconectat brusc, singura soluție pentru a-ți recupera accesul este actualizarea sistemului de operare. Mergi la <strong>Configurări > General > Actualizare software</strong> și instalează cea mai recentă versiune disponibilă pentru dispozitivul tău. WhatsApp avertizează că, în următoarele săptămâni, toți utilizatorii care rulează versiuni vulnerabile vor fi deconectați, indiferent dacă au fost detectate semne de compromitere sau nu.</p><h2>Recomandări pentru siguranța ta</h2><ul><li><strong>Actualizează constant:</strong> Nu amâna update-urile de iOS, deoarece acestea conțin patch-uri critice de securitate.</li><li><strong>Verifică sursele:</strong> Evită să deschizi fișiere sau link-uri primite de la persoane necunoscute.</li><li><strong>Folosește doar aplicații oficiale:</strong> Nu instala versiuni modificate sau neoficiale de WhatsApp.</li></ul><p>Această măsură subliniază importanța igienei digitale. Chiar dacă un iPhone este considerat un dispozitiv sigur, acesta devine o poartă de intrare pentru atacatori dacă software-ul nu este la zi. Protejează-ți datele și ajută-i pe cei din familie să își actualizeze dispozitivele cât mai rapid.</p>",
+    "body_en": "<h2>WhatsApp enforces iOS updates for user security</h2><p>WhatsApp has initiated a mandatory logout process for users running outdated versions of iOS on their iPhones. This drastic measure is a direct response to rising malware attacks that exploit security flaws within older Apple operating systems, rather than vulnerabilities within the WhatsApp application itself.</p><h2>Why this security measure matters</h2><p>According to WhatsApp's security team, attackers are leveraging vulnerabilities in older iOS versions to compromise devices simply by tricking users into visiting malicious websites. Once the device is compromised, all apps, including WhatsApp, are at risk. These <strong>watering-hole attacks</strong> have been linked to various threat actors, ranging from state-sponsored cyber-espionage groups to financially motivated cybercriminals who have been actively targeting iOS 13 through 18.7 versions.</p><h2>Steps to regain access</h2><p>If you have been logged out of WhatsApp, the only way to regain access is to update your iPhone's operating system. Navigate to <strong>Settings > General > Software Update</strong> and install the latest available version. WhatsApp has confirmed that over the coming weeks, all users running vulnerable iOS versions will be required to update, regardless of whether suspicious activity has been detected on their specific account.</p><h2>Best practices for digital security</h2><ul><li><strong>Keep software updated:</strong> Apple's security patches are critical for blocking known exploits.</li><li><strong>Exercise caution:</strong> Never open files or click links from unknown senders.</li><li><strong>Use official apps:</strong> Avoid third-party or modified versions of WhatsApp that lack security protections.</li></ul><p>This situation serves as a stark reminder that even robust hardware like the iPhone is only as secure as the software running on it. By forcing these updates, WhatsApp is prioritizing the integrity of user data over the convenience of legacy software support. Ensure your device is patched to the latest version to maintain your privacy and security.</p>",
+    "highlights_ro": [
+      "WhatsApp deconectează forțat utilizatorii de pe iPhone-urile cu versiuni iOS vulnerabile.",
+      "Măsura vine ca răspuns la atacuri malware care exploatează breșe de securitate din sistemul de operare.",
+      "Actualizarea la cea mai recentă versiune iOS este singura cale de a recăpăta accesul la cont."
+    ],
+    "highlights_en": [
+      "WhatsApp is logging out users on vulnerable iOS versions to prevent malware exploitation.",
+      "The move follows reports of browser-based exploits targeting older iPhone operating systems.",
+      "Users must update their iOS to the latest version to continue using the service."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-02T13:05:42+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-02-whatsapp-blocks-outdated-iphone-logins_1.jpg",
+      "assets/images/2026-12-02-whatsapp-blocks-outdated-iphone-logins_2.jpg",
+      "assets/images/2026-12-02-whatsapp-blocks-outdated-iphone-logins_3.jpg",
+      "assets/images/2026-12-02-whatsapp-blocks-outdated-iphone-logins_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-02-gemini-android-auto-gmail-integration",
     "slug_ro": "gemini-android-auto-integrare-gmail",
     "url": "https://9to5google.com/2026/12/02/gemini-android-auto-gmail-email-integration/",
