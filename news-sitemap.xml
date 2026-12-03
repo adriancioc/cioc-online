@@ -68,6 +68,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-02-google-launches-gemini-4-live/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T19:01:43+00:00</news:publication_date>
+      <news:title>Google Launches Gemini 4: AI That Sees Your World in Real-Time</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-02-google-launches-gemini-4-live/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02T19:01:43+00:00</news:publication_date>
+      <news:title>Google lansează Gemini 4: AI-ul care îți vede lumea în timp real</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-02-apple-homeview-27-2-2-update/</loc>
     <news:news>
       <news:publication>

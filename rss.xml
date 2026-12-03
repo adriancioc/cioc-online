@@ -26,6 +26,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-02-ios-27-2-selfie-age-verification_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Google Launches Gemini 4: AI That Sees Your World in Real-Time</title>
+    <link>https://cioc.online/en/posts/2026-12-02-google-launches-gemini-4-live/</link>
+    <guid>https://cioc.online/en/posts/2026-12-02-google-launches-gemini-4-live/</guid>
+    <description>Google introduces Gemini 4 Live, a faster voice AI model with proactive video analysis and improved translation capabilities.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-02-google-launches-gemini-4-live_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple Releases HomeView 27.2.2 Software Update</title>
     <link>https://cioc.online/en/posts/2026-12-02-apple-homeview-27-2-2-update/</link>
     <guid>https://cioc.online/en/posts/2026-12-02-apple-homeview-27-2-2-update/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-01-whatsapp-security-warning-iphone-malware/</guid>
     <description>WhatsApp warns iPhone users of a critical iOS vulnerability allowing malware infection via malicious websites. Update your device immediately.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-01-whatsapp-security-warning-iphone-malware_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Critical 18-Year-Old UEFI Flaw Discovered by Google and Anthropic</title>
-    <link>https://cioc.online/en/posts/2026-12-01-critical-18-year-old-uefi-flaw/</link>
-    <guid>https://cioc.online/en/posts/2026-12-01-critical-18-year-old-uefi-flaw/</guid>
-    <description>Google and Anthropic AI researchers have uncovered an 18-year-old UEFI vulnerability. Learn how it affects system security and what you need to do.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-01-critical-18-year-old-uefi-flaw_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
