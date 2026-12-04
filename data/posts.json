@@ -1,5 +1,41 @@
 [
   {
+    "slug": "2026-12-04-sonos-iphone-home-screen-widgets-update",
+    "slug_ro": "sonos-widgeturi-iphone-ios-update",
+    "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+    "category": "APLICAȚII",
+    "virality_score": 7,
+    "focus_keyword_ro": "Sonos widgeturi iPhone",
+    "focus_keyword_en": "Sonos iPhone widgets",
+    "title_ro": "Sonos aduce în sfârșit widgeturi pe ecranul de start din iOS",
+    "title_en": "Sonos Finally Brings Home Screen Widgets to iPhone Users",
+    "summary": "Sonos updates its iOS app to add Home Screen widgets and Lock Screen shortcuts for iPhone. Discover the new features and layout sizes here.",
+    "summary_ro": "Sonos a lansat un update pentru aplicația de iPhone care aduce widgeturi pe Home Screen și Lock Screen. Vezi toate detaliile și cum le activezi.",
+    "summary_en": "Sonos updates its iOS app to add Home Screen widgets and Lock Screen shortcuts for iPhone. Discover the new features and layout sizes here.",
+    "body_ro": "<h2>Sonos aduce în sfârșit widgeturi pe ecranul de start din iOS</h2><p>Utilizatorii sistemelor audio Sonos care folosesc un iPhone au primit o actualizare mult așteptată. Aplicația oficială iOS a primit widgeturi dedicate pentru ecranul principal (Home Screen), permițând controlul rapid al muzicii fără a mai fi necesară deschiderea completă a aplicației de fiecare dată când vrei să schimbi piesa sau să pornești redarea.</p><h2>Cele trei noi tipuri de widgeturi și funcționalitățile lor</h2><p>Actualizarea introduce trei widgeturi distincte, disponibile fiecare în trei dimensiuni diferite (mică, medie și mare). Astfel, utilizatorii pot alege din nouă variante vizuale în galeria de widgeturi din iOS pentru a-și personaliza ecranul:</p><ul><li><strong>Recently Played (Redate recent):</strong> Permite pornirea rapidă a melodiilor sau podcasturilor ascultate recent printr-o singură atingere.</li><li><strong>Sonos Favorites (Favorite Sonos):</strong> Redă instant piesele și playlisturile salvate în capul listei de favorite.</li><li><strong>Presets (Preconfigurări):</strong> Activează rapid profilurile presetate configurate pentru camere specifice din casă.</li></ul><p>În mod implicit, redarea începe în ultima cameră utilizată în aplicație. Totuși, utilizatorii au opțiunea de a fixa o anumită cameră sau un grup specific de boxe în care doresc să ruleze muzica atunci când ating widgetul.</p><h2>Scurtătură pe Lock Screen și integrare Smart Stack</h2><p>Pe lângă widgeturile clasice pentru ecranul de start, noua versiune a aplicației Sonos oferă suport și pentru ecranul de blocare (Lock Screen). În iOS, utilizatorii pot înlocui scurtăturile implicite ale lanternei sau camerei foto cu o comandă rapidă care deschide direct aplicația Sonos cu o singură apăsare.</p><p>De asemenea, noile widgeturi sunt complet compatibile cu funcționalitatea Smart Stack din iOS, ceea ce înseamnă că pot fi suprapuse peste alte widgeturi existente pentru a economisi spațiu pe ecranul telefonului.</p><h2>Cât costă și cum poți activa noile funcții în România</h2><p>Actualizarea aplicației Sonos este complet gratuită și este deja disponibilă în App Store România. Pentru a beneficia de widgeturi, utilizatorii trebuie doar să actualizeze aplicația la cea mai recentă versiune. Deși echipamentele audio Sonos au prețuri premium — de la aproximativ 200-250 EUR (circa 1.000 - 1.250 RON) pentru o boxă compactă precum Sonos Roam sau Era 100, până la peste 900 EUR (4.500 RON) pentru soundbar-uri de top precum Sonos Arc —, îmbunătățirea software-ului este gratuită pentru toți posesorii de echipamente existente.</p><h2>Verdictul cioc.online</h2><p>După problemele mari de software pe care Sonos le-a întâmpinat în ultima perioadă în urma reproiectării aplicației principale, lansarea widgeturilor și suportul pentru Live Activities reprezintă un pas absolut necesar pentru recuperarea încrederii utilizatorilor. Integrarea nativă în iOS oferă viteza și comoditatea de care fanii brandului aveau mare nevoie zi de zi.</p>",
+    "body_en": "<h2>Sonos Finally Brings Home Screen Widgets to iPhone Users</h2><p>Sonos has released a highly anticipated update for its iOS application, introducing dedicated Home Screen widgets. iPhone users can now access playback controls, recent tracks, and presets directly from their main screens without needing to open the full Sonos application every time they want to control their home audio setup.</p><h2>Three New Widget Types for Flexible Control</h2><p>The update brings three distinct widget categories, each offered in small, medium, and large layout sizes. This expands to nine options in the iOS widget gallery, allowing users to tailor their iPhone home screens according to their listening habits:</p><ul><li><strong>Recently Played:</strong> Triggers playback of recently enjoyed tracks or podcasts with a single tap.</li><li><strong>Sonos Favorites:</strong> Starts playing content saved at the top of the user's Sonos Favorites list.</li><li><strong>Presets:</strong> Instantly activates specific room configurations and playback presets across grouped speakers.</li></ul><p>By default, the Quick Play widgets start playing in the most recently used room. However, users can customize settings to assign a specific room or a designated speaker group where music should start automatically upon tapping the widget.</p><h2>Lock Screen Shortcuts and Smart Stack Support</h2><p>In addition to standard Home Screen cards, the updated Sonos iOS app introduces Lock Screen support. iPhone owners running modern iOS versions can replace default control shortcuts—such as the flashlight or camera launcher—with a dedicated Sonos shortcut for instant app access right from the lock screen.</p><p>Furthermore, these widgets are fully compatible with iOS Smart Stacks. Users can stack the Sonos widget on top of existing widgets to save space while keeping playback controls readily available through smart rotations.</p><h2>Pricing and Availability Across Europe and International Markets</h2><p>The software update is completely free for all existing Sonos users worldwide and is rolling out immediately via the Apple App Store. While Sonos hardware operates in the premium consumer segment—ranging from entry-level portable speakers starting at around $199 / €200 to flagship soundbars exceeding $899 / €900—this feature update delivers long-overdue convenience to current device owners without any extra cost.</p><h2>The cioc.online Verdict</h2><p>Following months of criticism over app stability and UI redesign issues, Sonos is taking solid steps toward restoring user experience on iOS. Adding Home Screen widgets and Lock Screen integration brings back the frictionless convenience that multi-room audio enthusiasts expect from a premium sound ecosystem.</p>",
+    "highlights_ro": [
+      "Aplicația Sonos pentru iOS primește 3 widgeturi noi pe Home Screen pentru acces rapid la muzică.",
+      "Update-ul este gratuit în App Store RO; boxele Sonos pornesc de la 200 EUR (1.000 RON).",
+      "Un pas important și necesar pentru remedierea problemelor de utilizare ale aplicației Sonos."
+    ],
+    "highlights_en": [
+      "Sonos adds 3 customizable Home Screen widgets to its iOS app for instant music playback.",
+      "Free software update available worldwide; hardware ranges from $199 / €200 upwards.",
+      "A long-awaited update that restores daily convenience for Sonos ecosystem owners."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-04T16:00:12+00:00",
+    "source_names": [
+      "The Verge",
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-04-sonos-iphone-home-screen-widgets-update_1.jpg",
+      "assets/images/2026-12-04-sonos-iphone-home-screen-widgets-update_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-04-airpods-pro-vs-sony-xm5-review",
     "slug_ro": "airpods-pro-vs-sony-xm5-romania",
     "url": "https://cioc.online/evergreen/vs-airpods-pro-vs-sony-wf",
