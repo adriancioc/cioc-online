@@ -222,6 +222,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-04-pixel-11-pro-xl-vs-iphone/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T11:00:33+00:00</news:publication_date>
+      <news:title>Pixel 11 Pro XL vs iPhone 18 Pro Max: Camera Shootout</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-04-pixel-11-pro-xl-vs-iphone/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T11:00:33+00:00</news:publication_date>
+      <news:title>Pixel 11 Pro XL vs iPhone 18 Pro Max: Duelul camerelor foto</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-04-gemini-4-neon-google-search/</loc>
     <news:news>
       <news:publication>

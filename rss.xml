@@ -75,6 +75,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-04-googlebook-update-caps-lock-remap_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Pixel 11 Pro XL vs iPhone 18 Pro Max: Camera Shootout</title>
+    <link>https://cioc.online/en/posts/2026-12-04-pixel-11-pro-xl-vs-iphone/</link>
+    <guid>https://cioc.online/en/posts/2026-12-04-pixel-11-pro-xl-vs-iphone/</guid>
+    <description>We tested the Pixel 11 Pro XL and iPhone 18 Pro Max cameras. Which flagship takes the best photos? Read our full comparison.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-04-pixel-11-pro-xl-vs-iphone_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Gemini 4 Neon Now Available in Google Search AI Mode</title>
     <link>https://cioc.online/en/posts/2026-12-04-gemini-4-neon-google-search/</link>
     <guid>https://cioc.online/en/posts/2026-12-04-gemini-4-neon-google-search/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-03-gemini-api-mid-conversation-updates/</guid>
     <description>Google&#x27;s new Interactions API allows developers to update system instructions and tools mid-session without invalidating prompt cache.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-03-gemini-api-mid-conversation-updates_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>AI Attacks Hit 100+ Firms: Is Your MFA Still Secure?</title>
-    <link>https://cioc.online/en/posts/2026-12-03-ai-attacks-mfa-vulnerabilities/</link>
-    <guid>https://cioc.online/en/posts/2026-12-03-ai-attacks-mfa-vulnerabilities/</guid>
-    <description>Over 100 firms hit by AI-driven cyber attacks. Learn how hackers are bypassing MFA and what you need to do to secure your digital identity today.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-03-ai-attacks-mfa-vulnerabilities_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
