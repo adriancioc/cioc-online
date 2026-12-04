@@ -134,6 +134,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-03-ios-27-calendar-mail-tips/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T20:05:05+00:00</news:publication_date>
+      <news:title>iOS 27: Managing Calendar AI and Personalized Smart Replies</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-03-ios-27-calendar-mail-tips/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T20:05:05+00:00</news:publication_date>
+      <news:title>iOS 27: Cum să dezactivezi AI-ul din Calendar și să activezi Smart Reply</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-03-backbone-launches-free-pc-remote-play/</loc>
     <news:news>
       <news:publication>
@@ -1209,94 +1231,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T11:17:43+00:00</news:publication_date>
       <news:title>iPad Air trece la ecrane OLED: Apple pregătește marea schimbare</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-02-iphone-duo-outsells-galaxy-z-fold8/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T09:09:58+00:00</news:publication_date>
-      <news:title>iPhone Duo Outsells Galaxy Z Fold8 by 37%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-02-iphone-duo-outsells-galaxy-z-fold8/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T09:09:58+00:00</news:publication_date>
-      <news:title>iPhone Duo a depășit cu 37% vânzările Galaxy Z Fold8</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-02-google-upgrades-android-security/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T08:54:02+00:00</news:publication_date>
-      <news:title>Google Upgrades Android Security and Scam Protection Features</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-02-google-upgrades-android-security/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T08:54:02+00:00</news:publication_date>
-      <news:title>Google lansează noi funcții majore de securitate pe Android</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-02-how-to-block-whatsapp-and-sms/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T07:30:02.930488+00:00</news:publication_date>
-      <news:title>How to block WhatsApp and SMS scams with 3 simple settings</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-02-how-to-block-whatsapp-and-sms/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T07:30:02.930488+00:00</news:publication_date>
-      <news:title>Cum blochezi escrocheriile pe WhatsApp și SMS în România</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-02-android-17-beta-pixel-samsung-updates/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T06:58:53+00:00</news:publication_date>
-      <news:title>Android 17 Beta brings major updates to Pixel and Samsung devices</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-02-android-17-beta-pixel-samsung-updates/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T06:58:53+00:00</news:publication_date>
-      <news:title>Android 17 aduce noutăți majore pentru Pixel și One UI 9.5</news:title>
     </news:news>
   </url>
 </urlset>
