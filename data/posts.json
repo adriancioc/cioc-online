@@ -35,29 +35,29 @@
     ]
   },
   {
-    "slug": "2026-12-04-iphone-duo-400k-optimized-apps",
-    "slug_ro": "iphone-duo-400k-aplicatii-optimizate",
+    "slug": "2026-12-04-over-400000-iphone-duo-apps",
+    "slug_ro": "peste-400000-aplicatii-iphone-duo",
     "url": "https://www.gsmarena.com/a_fifth_of_all_ios_apps_are_now_optimized_for_the_iphone_duo-news-75772.php",
     "category": "TELEFOANE",
     "virality_score": 8,
-    "focus_keyword_ro": "iPhone Duo aplicatii optimizate",
-    "focus_keyword_en": "iPhone Duo optimized apps",
-    "title_ro": "iPhone Duo: 400.000 de aplicatii sunt acum optimizate pentru pliabil",
-    "title_en": "iPhone Duo: 400,000 Apps Now Optimized for Apple's Foldable",
-    "summary": "Apple hits a new milestone with 400,000 apps optimized for iPhone Duo. Discover which giants are missing and the state of the foldable ecosystem.",
-    "summary_ro": "Apple atinge un nou prag: 21% din aplicatiile iOS sunt acum optimizate pentru iPhone Duo. Afla ce aplicatii lipsesc si cum arata ecosistemul.",
-    "summary_en": "Apple hits a new milestone with 400,000 apps optimized for iPhone Duo. Discover which giants are missing and the state of the foldable ecosystem.",
-    "body_ro": "<h2>Ecosistemul iPhone Duo creste rapid</h2><p>La doar sase saptamani de la lansarea oficiala a iPhone Duo, Apple a atins un prag impresionant in strategia sa de optimizare software. Greg Joswiak, SVP Worldwide Marketing, a confirmat ca numarul aplicatiilor adaptate pentru ecranul dublu al dispozitivului a ajuns la 400.000, dublandu-se in doar doua saptamani.</p><p>Aceasta cifra inseamna ca peste 21% din totalul de 1,9 milioane de aplicatii disponibile in App Store sunt acum pregatite sa profite de suprafata extinsa a telefonului. Utilizatorii pot identifica aceste aplicatii prin insigna <strong>Made for iPhone Duo</strong> prezenta in magazinul de aplicatii.</p><h2>Cine a facut pasul si cine intarzie</h2><p>Disney+ este cel mai recent nume mare care a primit actualizarea necesara, permitand continutului sa se extinda pe ambele ecrane ale dispozitivului. Totusi, drumul catre o optimizare completa este inca lung. Multe aplicatii esentiale de la companii precum Google (Gmail, Drive, Chrome) si Microsoft (Teams, LinkedIn) nu au primit inca update-urile necesare.</p><p>Problema tehnica principala pare sa fie legata de SDK-ul utilizat. Dezvoltatorii trebuie sa migreze catre iOS 27.1 SDK pentru a debloca functionalitatile de layout dual, in timp ce multe aplicatii populare, inclusiv jocul anului <strong>BALL x PIT</strong>, ruleaza inca pe versiuni mai vechi, limitand experienta pe iPhone Duo.</p><h2>Ce inseamna asta pentru utilizatorii din Romania</h2><p>Pentru posesorii de iPhone Duo din Romania, situatia ramane mixta. In timp ce aplicatiile de streaming si productivitate de baza incep sa se adapteze, lipsa suportului din partea ecosistemului Google ramane un punct nevralgic. Este frustrant sa detii un dispozitiv premium si sa fii limitat de aplicatii care ruleaza in modul de compatibilitate standard.</p><p>Apple mizeaza pe faptul ca dezvoltatorii vor prioritiza aceste optimizari pe masura ce baza de utilizatori creste. Pana atunci, ramane de vazut daca gigantii tech vor accelera procesul in primul trimestru al anului viitor. Pana la urma, un telefon pliabil este la fel de bun ca software-ul care il sustine.</p>",
-    "body_en": "<h2>The iPhone Duo Ecosystem is Expanding</h2><p>Just six weeks after the official launch of the iPhone Duo, Apple has reached a significant milestone in its software optimization strategy. Greg Joswiak, SVP of Worldwide Marketing, confirmed that the number of apps adapted for the dual-screen device has surpassed 400,000, effectively doubling in just two weeks.</p><p>This figure represents over 21% of the approximately 1.9 million unique iOS apps currently available in the App Store. Users can easily identify these apps by looking for the <strong>Made for iPhone Duo</strong> badge on their respective store listings.</p><h2>Who is Onboard and Who is Lagging</h2><p>Disney+ is one of the most recent high-profile additions to the optimized list, allowing the app to fully utilize the dual-display layout. However, the path to full optimization remains challenging. Key apps from major tech giants, including Google (Gmail, Drive, Chrome) and Microsoft (Teams, LinkedIn), have yet to receive the necessary updates.</p><p>The technical bottleneck appears to be the SDK requirement. Developers are required to migrate to the iOS 27.1 SDK to unlock the dual-layout capabilities. Many popular apps, such as the hit game <strong>BALL x PIT</strong>, are still built on the older iOS 27 SDK, which prevents them from taking full advantage of the Duo's unique form factor.</p><h2>The Reality of Foldable Adoption</h2><p>For early adopters, the current state of the iPhone Duo is a mix of innovation and frustration. While streaming and basic productivity apps are beginning to adapt, the lack of support from the Google ecosystem remains a significant pain point. It is difficult to justify a premium foldable experience when essential daily drivers are still running in standard compatibility mode.</p><p>Apple is banking on developer momentum as the user base grows. Whether major tech companies will accelerate their development cycles in the coming months remains to be seen. Ultimately, a foldable device is only as good as the software that powers it, and the race to 100% optimization is far from over.</p>",
+    "focus_keyword_ro": "iPhone Duo optimizare aplicatii",
+    "focus_keyword_en": "iPhone Duo app optimization",
+    "title_ro": "Peste 400.000 de aplicații sunt acum optimizate pentru iPhone Duo",
+    "title_en": "Over 400,000 Apps Now Optimized for iPhone Duo",
+    "summary": "Apple reports 400,000 apps are now optimized for iPhone Duo. Discover which major apps are still missing support for the foldable device.",
+    "summary_ro": "Află cum evoluează ecosistemul iPhone Duo. Peste 20% din aplicațiile iOS sunt acum optimizate pentru ecranul pliabil Apple. Vezi ce lipsește.",
+    "summary_en": "Apple reports 400,000 apps are now optimized for iPhone Duo. Discover which major apps are still missing support for the foldable device.",
+    "body_ro": "<h2>Evoluția rapidă a ecosistemului iPhone Duo</h2><p>La doar șase săptămâni de la lansarea oficială a modelului iPhone Duo, Apple a atins un prag impresionant: peste 400.000 de aplicații sunt acum optimizate pentru noul format de ecran pliabil. Această cifră reprezintă aproximativ 21% din totalul aplicațiilor disponibile în App Store, demonstrând o rată de adopție rapidă din partea dezvoltatorilor.</p><p>Greg Joswiak, SVP de Marketing la Apple, a confirmat dublarea numărului de aplicații compatibile în doar două săptămâni. Utilizatorii pot identifica ușor aceste aplicații datorită etichetei „Made for iPhone Duo” prezentă în App Store, care garantează o experiență adaptată pentru cele două ecrane ale dispozitivului.</p><h2>Cine a făcut pasul și cine a rămas în urmă</h2><p>Recent, Disney+ s-a alăturat listei de aplicații optimizate prin versiunea 5.23.0, oferind o experiență care utilizează întreaga lățime a ecranelor. Totuși, ecosistemul nu este încă complet. Multe nume mari din industrie întârzie să ofere suport pentru noul SDK iOS 27.1, necesar pentru optimizarea pe iPhone Duo.</p><p>Printre aplicațiile care încă nu profită de designul pliabil se numără:</p><ul><li>Google: Gmail, Drive, Chrome, Calendar</li><li>Microsoft: Teams, LinkedIn</li><li>Amazon: Aplicația de cumpărături</li><li>Transport și servicii: Uber, Uber Eats, DoorDash</li><li>Financiar: Bank of America</li></ul><h2>De ce contează SDK-ul iOS 27.1</h2><p>Problema principală nu este doar simpla redimensionare a interfeței. Optimizarea pentru iPhone Duo necesită implementarea SDK-ului iOS 27.1, care permite aplicațiilor să gestioneze dinamic layout-ul între cele două ecrane. Aplicații populare, precum jocul anului BALL x PIT, au fost dezvoltate folosind versiuni anterioare ale SDK-ului, ceea ce le împiedică momentan să ofere o experiență fluidă pe noul hardware.</p><p>Pentru utilizatorii din România, acest lucru înseamnă că, deși experiența de bază este excelentă, anumite aplicații de productivitate pe care le folosim zilnic încă nu sunt la potențialul lor maxim pe iPhone Duo. Rămâne de văzut cât de repede vor reacționa giganții tech pentru a alinia software-ul la ambițiile hardware ale Apple.</p>",
+    "body_en": "<h2>The Rapid Growth of the iPhone Duo Ecosystem</h2><p>Just six weeks after the launch of the iPhone Duo, Apple has hit a significant milestone: over 400,000 apps are now optimized for the foldable device. This figure accounts for approximately 21% of the 1.9 million unique iOS apps available globally, marking a swift transition for developers.</p><p>Greg Joswiak, Apple's SVP of Worldwide Marketing, confirmed that the number of optimized apps has doubled in just two weeks. Users can easily spot these apps by the \"Made for iPhone Duo\" badge in the App Store, which signifies that the software is built to leverage the device's dual-display layout.</p><h2>Notable Adoptions and Missing Players</h2><p>Disney+ is among the latest major apps to receive optimization, with version 5.23.0 now filling the entire width of the device. Despite this progress, several industry giants have yet to update their apps to the iOS 27.1 SDK required for full Duo support.</p><p>Apps currently lacking optimization include:</p><ul><li>Google: Gmail, Drive, Chrome, Calendar</li><li>Microsoft: Teams, LinkedIn</li><li>Amazon: Shopping app</li><li>Services: Uber, Uber Eats, DoorDash</li><li>Finance: Bank of America</li></ul><h2>The SDK Hurdle</h2><p>The challenge lies in the technical requirements of the iOS 27.1 SDK. Many developers, including those behind popular games like BALL x PIT, built their apps on older SDKs. Simply scaling the mobile interface is not enough for the Duo; developers must specifically design for the dual-screen interaction to avoid a subpar experience.</p><p>While the \"Made for iPhone Duo\" library is growing, the absence of daily-driver apps from Google and Microsoft remains a friction point for early adopters. It is expected that as the user base grows, these companies will prioritize updates to match Apple's hardware capabilities.</p>",
     "highlights_ro": [
-      "Apple a confirmat ca peste 400.000 de aplicatii iOS sunt acum optimizate pentru ecranul dublu al iPhone Duo.",
-      "Procentul reprezinta 21% din totalul aplicatiilor din App Store, la doar 6 saptamani de la lansare.",
-      "Giganti precum Google si Microsoft inca intarzie cu update-urile necesare pentru acest format."
+      "Apple a confirmat că peste 400.000 de aplicații iOS sunt acum optimizate pentru iPhone Duo.",
+      "Aproximativ 21% din totalul aplicațiilor din App Store suportă acum formatul dual-display.",
+      "Giganti precum Google, Amazon și Uber încă întârzie cu actualizările necesare."
     ],
     "highlights_en": [
-      "Apple confirmed over 400,000 iOS apps are now optimized for the iPhone Duo display.",
-      "This accounts for 21% of the total App Store library, just six weeks post-launch.",
-      "Major players like Google and Microsoft are still lagging behind in adoption."
+      "Apple confirms over 400,000 apps are now optimized for the iPhone Duo.",
+      "Roughly 21% of all iOS apps now feature the 'Made for iPhone Duo' badge.",
+      "Major players like Google, Microsoft, and Uber have yet to update their apps."
     ],
     "story_type": "general_tech",
     "published_at": "2026-12-04T17:54:02+00:00",
@@ -66,10 +66,10 @@
       "MacRumors"
     ],
     "images": [
-      "assets/images/2026-12-04-iphone-duo-400k-optimized-apps_1.jpg",
-      "assets/images/2026-12-04-iphone-duo-400k-optimized-apps_2.jpg",
-      "assets/images/2026-12-04-iphone-duo-400k-optimized-apps_3.jpg",
-      "assets/images/2026-12-04-iphone-duo-400k-optimized-apps_4.jpg"
+      "assets/images/2026-12-04-over-400000-iphone-duo-apps_1.jpg",
+      "assets/images/2026-12-04-over-400000-iphone-duo-apps_2.jpg",
+      "assets/images/2026-12-04-over-400000-iphone-duo-apps_3.jpg",
+      "assets/images/2026-12-04-over-400000-iphone-duo-apps_4.jpg"
     ]
   },
   {
