@@ -1,5 +1,43 @@
 [
   {
+    "slug": "2026-12-04-iphone-duo-app-optimization-status",
+    "slug_ro": "iphone-duo-optimizare-aplicatii",
+    "url": "https://www.macrumors.com/2026/12/03/400k-apps-optimized-for-iphone-duo/",
+    "category": "TELEFOANE",
+    "virality_score": 8,
+    "focus_keyword_ro": "iPhone Duo optimizare aplicatii",
+    "focus_keyword_en": "iPhone Duo app optimization",
+    "title_ro": "iPhone Duo: 400.000 de aplicații optimizate, dar multe lipsesc",
+    "title_en": "iPhone Duo: 400,000 Apps Optimized, Yet Key Titles Still Lag",
+    "summary": "Apple reports 400,000 apps optimized for iPhone Duo, but major titles are missing. Here is the current state of the foldable app ecosystem.",
+    "summary_ro": "Apple anunță 400.000 de aplicații optimizate pentru iPhone Duo, dar titluri majore încă întârzie. Află stadiul actual al ecosistemului pliabil.",
+    "summary_en": "Apple reports 400,000 apps optimized for iPhone Duo, but major titles are missing. Here is the current state of the foldable app ecosystem.",
+    "body_ro": "<h2>Stadiul actual al ecosistemului iPhone Duo</h2><p>Apple a anunțat recent o creștere semnificativă a numărului de aplicații optimizate pentru noul iPhone Duo, atingând pragul de 400.000. Această cifră reprezintă o dublare față de acum câteva săptămâni, semn că dezvoltatorii încep să adopte noul SDK iOS 27.1. Totuși, în spatele acestor cifre optimiste, realitatea pentru utilizatorii de telefoane pliabile rămâne una mixtă.</p><h2>Problema aplicațiilor neoptimizate</h2><p>Deși Apple laudă progresul, ironia face ca titluri importante, inclusiv „Jocul anului” pe iPhone, BALL x PIT, să nu fie încă optimizate pentru ecranul pliabil. Această discrepanță este vizibilă în multe categorii esențiale: aplicații bancare, de livrare a mâncării, educație sau chiar dispozitive de smart home. Utilizatorii se confruntă adesea cu spații goale sau interfețe care nu profită de spațiul generos al ecranului interior.</p><h2>Cum funcționează optimizarea pe iPhone Duo</h2><p>În prezent, există trei moduri în care aplicațiile rulează pe iPhone Duo:</p><ul><li><strong>Aplicații vechi (iOS 26 SDK):</strong> Rulează, dar lasă mult spațiu neutilizat.</li><li><strong>Aplicații adaptate (iOS 27 SDK):</strong> Se redimensionează pentru a umple ecranul, dar fără funcții avansate.</li><li><strong>Aplicații optimizate (iOS 27.1 SDK):</strong> Folosesc întregul ecran și controale verticale dedicate.</li></ul><p>Apple a anunțat că, începând cu aprilie 2027, toate actualizările și aplicațiile noi vor trebui să utilizeze cel puțin SDK-ul iOS 27. Această măsură va forța o îmbunătățire a experienței generale, însă nu există încă un termen limită pentru adoptarea obligatorie a SDK-ului 27.1, cel care oferă optimizarea completă.</p><h2>Concluzia cioc.online</h2><p>iPhone Duo rămâne un dispozitiv impresionant din punct de vedere hardware, dar software-ul încă încearcă să țină pasul. Dacă ești un utilizator care depinde de aplicații de nișă sau de productivitate, s-ar putea să observi că experiența nu este încă perfectă. Pe termen lung, ecosistemul se va maturiza, dar până atunci, utilizatorii trebuie să verifice compatibilitatea aplicațiilor lor preferate înainte de a face trecerea la acest format.</p>",
+    "body_en": "<h2>The State of the iPhone Duo Ecosystem</h2><p>Apple's marketing chief, Greg Joswiak, recently announced that over 400,000 apps are now optimized for the iPhone Duo. This is a significant jump from the 200,000 reported just a few weeks ago. These apps utilize the iOS 27.1 SDK or later, allowing them to fill the inner and outer displays of the foldable device while incorporating vertical status bar controls.</p><h2>The Gap Between Numbers and Reality</h2><p>Despite the impressive growth, the user experience remains inconsistent. Notably, the iPhone Game of the Year, BALL x PIT, has not been updated for the Duo display. This issue extends to critical categories including banking, smart home management, and food delivery. While some apps like the iPhone App of the Year, (Not Boring) Camera, offer stellar layouts, many others suffer from dead space or poor scaling.</p><h2>How Apps Handle the Duo Display</h2><p>Currently, apps fall into three categories based on their SDK version:</p><ul><li><strong>Legacy (iOS 26 SDK):</strong> Functional but inefficient, often leaving significant dead space.</li><li><strong>Resized (iOS 27 SDK):</strong> These apps fill most of the inner display but lack specific Duo-optimized controls.</li><li><strong>Fully Optimized (iOS 27.1 SDK):</strong> Designed specifically for the foldable form factor.</li></ul><p>Apple is taking steps to rectify this. Starting in April 2027, all new app submissions and updates must be built with the iOS 27 SDK. While this will improve usability, there is currently no deadline for the more advanced 27.1 SDK, meaning some apps may remain unoptimized well into the future.</p><h2>The Bottom Line</h2><p>The iPhone Duo is a hardware marvel, but the software ecosystem is still in its infancy. For power users, the lack of optimization in daily-driver apps can be a frustration. As developers continue to adopt the latest SDKs, the experience will undoubtedly improve, but for now, the transition to foldable hardware is still a work in progress.</p>",
+    "highlights_ro": [
+      "Apple a dublat numărul de aplicații optimizate pentru iPhone Duo la 400.000 în doar câteva săptămâni.",
+      "Jocul anului, BALL x PIT, nu este încă optimizat, subliniind problemele de compatibilitate pentru utilizatori.",
+      "Apple va impune SDK-ul iOS 27 din aprilie 2027, dar optimizarea completă rămâne o provocare pentru dezvoltatori."
+    ],
+    "highlights_en": [
+      "Apple has doubled the number of iPhone Duo optimized apps to 400,000.",
+      "Major titles like the iPhone Game of the Year remain unoptimized for the foldable display.",
+      "Apple mandates iOS 27 SDK usage by April 2027 to improve the user experience."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-04T02:03:43+00:00",
+    "source_names": [
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-04-iphone-duo-app-optimization-status_1.jpg",
+      "assets/images/2026-12-04-iphone-duo-app-optimization-status_2.jpg",
+      "assets/images/2026-12-04-iphone-duo-app-optimization-status_3.jpg",
+      "assets/images/2026-12-04-iphone-duo-app-optimization-status_4.jpg",
+      "assets/images/2026-12-04-iphone-duo-app-optimization-status_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-03-apple-ios-27-3-beta-updates",
     "slug_ro": "noutati-apple-ios-27-3-beta",
     "url": "https://9to5mac.com/2026/12/03/happy-hour-619/",

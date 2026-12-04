@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>iPhone Duo: 400,000 Apps Optimized, Yet Key Titles Still Lag</title>
+    <link>https://cioc.online/en/posts/2026-12-04-iphone-duo-app-optimization-status/</link>
+    <guid>https://cioc.online/en/posts/2026-12-04-iphone-duo-app-optimization-status/</guid>
+    <description>Apple reports 400,000 apps optimized for iPhone Duo, but major titles are missing. Here is the current state of the foldable app ecosystem.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-04-iphone-duo-app-optimization-status_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple Updates: iOS 27.3 Beta 3 and Music Replay</title>
     <link>https://cioc.online/en/posts/2026-12-03-apple-ios-27-3-beta-updates/</link>
     <guid>https://cioc.online/en/posts/2026-12-03-apple-ios-27-3-beta-updates/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-02-iphone-duo-repair-parts-shortage/</guid>
     <description>Apple retail stores are struggling with replacement part shortages for the new iPhone Duo foldable phone following widespread screen issues.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-02-iphone-duo-repair-parts-shortage_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>December Pixel and Watch Update: New Features and Fixes</title>
-    <link>https://cioc.online/en/posts/2026-12-02-december-pixel-watch-update/</link>
-    <guid>https://cioc.online/en/posts/2026-12-02-december-pixel-watch-update/</guid>
-    <description>Google releases the December 2026 update for Pixel phones and Pixel Watch. Discover the new features and security patches.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-02-december-pixel-watch-update_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
