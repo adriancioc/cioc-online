@@ -40,6 +40,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-03-samsung-galaxy-s27-privacy-display_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Google Launches Gemini 4 Live: Near-Instant AI Conversations</title>
+    <link>https://cioc.online/en/posts/2026-12-03-google-launches-gemini-4-live/</link>
+    <guid>https://cioc.online/en/posts/2026-12-03-google-launches-gemini-4-live/</guid>
+    <description>Google introduces Gemini 4 Live and Live Translate. Discover how these models reduce latency to 0.39 seconds for more natural AI interactions.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-03-google-launches-gemini-4-live_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Backbone launches free PC Remote Play app for Android and TVs</title>
     <link>https://cioc.online/en/posts/2026-12-03-backbone-launches-free-pc-remote-play/</link>
     <guid>https://cioc.online/en/posts/2026-12-03-backbone-launches-free-pc-remote-play/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-03-master-chatgpt-gemini-productivity/</guid>
     <description>Learn how to use ChatGPT and Gemini like a pro. 3 settings and tricks that will change the way you work and boost your daily efficiency.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-03-master-chatgpt-gemini-productivity_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Pixel 11 gains the security feature that held back GrapheneOS</title>
-    <link>https://cioc.online/en/posts/2026-12-03-pixel-11-gains-mte-support-grapheneos/</link>
-    <guid>https://cioc.online/en/posts/2026-12-03-pixel-11-gains-mte-support-grapheneos/</guid>
-    <description>Google Pixel 11 receives hardware memory tagging support in the December update, paving the way for full GrapheneOS compatibility.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-03-pixel-11-gains-mte-support-grapheneos_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

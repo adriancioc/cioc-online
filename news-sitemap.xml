@@ -112,6 +112,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-03-google-launches-gemini-4-live/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T20:13:23+00:00</news:publication_date>
+      <news:title>Google Launches Gemini 4 Live: Near-Instant AI Conversations</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-03-google-launches-gemini-4-live/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T20:13:23+00:00</news:publication_date>
+      <news:title>Google lansează Gemini 4 Live: Conversații AI aproape instantanee</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-03-backbone-launches-free-pc-remote-play/</loc>
     <news:news>
       <news:publication>

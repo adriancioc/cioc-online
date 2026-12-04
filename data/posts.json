@@ -184,6 +184,46 @@
     ]
   },
   {
+    "slug": "2026-12-03-google-launches-gemini-4-live",
+    "slug_ro": "google-lanseaza-gemini-4-live",
+    "url": "https://gadget.ro/google-a-lansat-oficial-gemini-4-live-si-gemini-4-live-translate-iata-ce-aduc-nou/",
+    "category": "AI",
+    "virality_score": 9,
+    "focus_keyword_ro": "Gemini 4 Live",
+    "focus_keyword_en": "Gemini 4 Live",
+    "title_ro": "Google lansează Gemini 4 Live: Conversații AI aproape instantanee",
+    "title_en": "Google Launches Gemini 4 Live: Near-Instant AI Conversations",
+    "summary": "Google introduces Gemini 4 Live and Live Translate. Discover how these models reduce latency to 0.39 seconds for more natural AI interactions.",
+    "summary_ro": "Google a lansat Gemini 4 Live și Live Translate. Află cum noile modele reduc latența la 0.39 secunde și schimbă modul în care interacționăm cu AI-ul.",
+    "summary_en": "Google introduces Gemini 4 Live and Live Translate. Discover how these models reduce latency to 0.39 seconds for more natural AI interactions.",
+    "body_ro": "<h2>O nouă eră pentru asistenții vocali</h2><p>Google a făcut un pas important în evoluția inteligenței artificiale prin lansarea oficială a modelelor <strong>Gemini 4 Live</strong> și <strong>Gemini 4 Live Translate</strong>. Acestea promit să elimine acea pauză frustrantă care apare adesea în conversațiile cu asistenții virtuali, oferind o experiență mult mai naturală și fluidă.</p><h2>Performanță și latență redusă</h2><p>Până în prezent, utilizatorii trebuiau să aleagă între viteză și complexitatea răspunsurilor. Gemini 4 Live elimină acest compromis. Modelul este de trei ori mai rapid decât generația anterioară, atingând o latență de doar <strong>0,39 secunde</strong> pentru primul răspuns. Mai mult, sistemul utilizează o tehnică de procesare paralelă: în timp ce AI-ul caută informații complexe, acesta confirmă imediat că a înțeles cerința, menținând conversația activă.</p><h2>Traduceri în timp real</h2><p>Pentru călători sau mediul de afaceri, <strong>Gemini 4 Live Translate</strong> reprezintă un upgrade major. Timpul de așteptare pentru traduceri a scăzut de la peste 3 secunde la sub 2 secunde, acoperind peste 70 de limbi. Google susține că noul model păstrează intonația și naturalețea vocii, oferind o calitate a traducerii superioară față de versiunile anterioare.</p><h2>Funcții proactive și viitorul hardware</h2><p>O noutate spectaculoasă este funcția <strong>Proactive Video</strong>. AI-ul poate analiza fluxul video de la camera telefonului și poate interveni singur dacă detectează schimbări relevante în cadru, o tehnologie deja testată pentru a ajuta persoanele cu deficiențe de vedere. Aceste funcționalități vor fi integrate nu doar în aplicațiile Google, ci și în viitoarele dispozitive de tip <strong>ochelari inteligenți</strong>, a căror lansare este programată pentru 10 decembrie.</p><ul><li><strong>Disponibilitate:</strong> Gemini 4 Live este deja disponibil în aplicația Gemini și Google AI Studio.</li><li><strong>Ecosistem:</strong> Integrarea se extinde către Google Translate, Meet și Search.</li><li><strong>Dezvoltatori:</strong> Peste 2.000 de voci presetate sunt acum disponibile în API-ul Gemini Live.</li></ul><p>Gemini 4 Live nu este doar o actualizare de software, ci o schimbare de paradigmă în modul în care utilizăm vocea pentru a interacționa cu tehnologia. Rămâne de văzut cum va influența această viteză adopția pe scară largă a asistenților AI în viața de zi cu zi.</p>",
+    "body_en": "<h2>A New Era for Voice Assistants</h2><p>Google has taken a significant step in AI evolution with the official release of <strong>Gemini 4 Live</strong> and <strong>Gemini 4 Live Translate</strong>. These models aim to eliminate the awkward pauses often found in AI interactions, providing a much more natural and fluid experience.</p><h2>Performance and Latency</h2><p>Previously, users had to choose between speed and reasoning quality. Gemini 4 Live bridges this gap. The model is over three times faster than its predecessor, achieving a latency of just <strong>0.39 seconds</strong> for the first reply. Furthermore, the system uses parallel processing: while the AI performs complex tasks, it acknowledges the user immediately, keeping the conversation alive.</p><h2>Real-Time Translation</h2><p>For travelers and professionals, <strong>Gemini 4 Live Translate</strong> is a major upgrade. Translation wait times have dropped from over 3 seconds to under 2 seconds, covering more than 70 languages. Google claims the new model preserves intonation and natural speech patterns, offering significantly better translation quality than previous versions.</p><h2>Proactive Features and Hardware</h2><p>A standout feature is <strong>Proactive Video</strong>. The AI can analyze camera feeds and intervene when it detects relevant changes, a technology already being tested to assist visually impaired users. These capabilities will be integrated into Google apps and upcoming <strong>intelligent eyewear</strong>, launching on December 10.</p><ul><li><strong>Availability:</strong> Gemini 4 Live is rolling out in the Gemini app and Google AI Studio.</li><li><strong>Ecosystem:</strong> Integration is expanding to Google Translate, Meet, and Search.</li><li><strong>Developers:</strong> Over 2,000 voice presets are now available in the Gemini Live API.</li></ul><p>Gemini 4 Live is not just a software update; it is a paradigm shift in how we use voice to interact with technology. The focus on reducing latency brings AI one step closer to the cadence of human conversation.</p>",
+    "highlights_ro": [
+      "Google a lansat Gemini 4 Live și Live Translate, modele optimizate pentru interacțiuni vocale ultra-rapide.",
+      "Latența a scăzut la 0.39 secunde pentru conversații și sub 2 secunde pentru traduceri în 70+ limbi.",
+      "Disponibil deja în aplicația Gemini și Google Translate, cu integrare viitoare în ochelari inteligenți."
+    ],
+    "highlights_en": [
+      "Google launched Gemini 4 Live and Live Translate, optimized for ultra-fast voice interactions.",
+      "Latency dropped to 0.39s for conversations and under 2s for translations in 70+ languages.",
+      "Available now in the Gemini app and Google Translate, with upcoming smart eyewear integration."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-03T20:13:23+00:00",
+    "source_names": [
+      "Gadget.ro",
+      "Google The Keyword",
+      "Ars Technica"
+    ],
+    "images": [
+      "assets/images/2026-12-03-google-launches-gemini-4-live_1.jpg",
+      "assets/images/2026-12-03-google-launches-gemini-4-live_2.jpg",
+      "assets/images/2026-12-03-google-launches-gemini-4-live_3.jpg",
+      "assets/images/2026-12-03-google-launches-gemini-4-live_4.jpg",
+      "assets/images/2026-12-03-google-launches-gemini-4-live_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-03-backbone-launches-free-pc-remote-play",
     "slug_ro": "backbone-lanseaza-aplicatie-gratuita-pc-remote",
     "url": "https://www.androidauthority.com/backbone-pc-remote-play-app-launch-3742773/",
