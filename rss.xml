@@ -75,6 +75,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-03-ios-27-2-synthid-watermark-explained_1.jpg" medium="image" />
   </item>
   <item>
+    <title>AI Attacks Hit 100+ Firms: Is Your MFA Still Secure?</title>
+    <link>https://cioc.online/en/posts/2026-12-03-ai-attacks-mfa-vulnerabilities/</link>
+    <guid>https://cioc.online/en/posts/2026-12-03-ai-attacks-mfa-vulnerabilities/</guid>
+    <description>Over 100 firms hit by AI-driven cyber attacks. Learn how hackers are bypassing MFA and what you need to do to secure your digital identity today.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-03-ai-attacks-mfa-vulnerabilities_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Google Updates Pixel Camera, Translate, and Gemini</title>
     <link>https://cioc.online/en/posts/2026-12-03-google-updates-pixel-camera-gemini-translate/</link>
     <guid>https://cioc.online/en/posts/2026-12-03-google-updates-pixel-camera-gemini-translate/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-03-pixel-11-gains-mte-support-grapheneos/</guid>
     <description>Google Pixel 11 receives hardware memory tagging support in the December update, paving the way for full GrapheneOS compatibility.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-03-pixel-11-gains-mte-support-grapheneos_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>BOE starts OLED iPad Air panel production without Apple approval</title>
-    <link>https://cioc.online/en/posts/2026-12-03-boe-starts-oled-ipad-air-production/</link>
-    <guid>https://cioc.online/en/posts/2026-12-03-boe-starts-oled-ipad-air-production/</guid>
-    <description>Chinese display maker BOE has reportedly started risk production of OLED panels for the upcoming 11-inch iPad Air before final Apple sign-off.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-03-boe-starts-oled-ipad-air-production_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

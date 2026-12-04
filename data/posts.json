@@ -363,6 +363,43 @@
     ]
   },
   {
+    "slug": "2026-12-03-ai-attacks-mfa-vulnerabilities",
+    "slug_ro": "atacuri-ai-vulnerabilitati-mfa",
+    "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "atacuri cibernetice AI",
+    "focus_keyword_en": "AI cyber attacks",
+    "title_ro": "Atacuri AI asupra a 100+ firme: Siguranța ta online este în pericol",
+    "title_en": "AI Attacks Hit 100+ Firms: Is Your MFA Still Secure?",
+    "summary": "Over 100 firms hit by AI-driven cyber attacks. Learn how hackers are bypassing MFA and what you need to do to secure your digital identity today.",
+    "summary_ro": "Peste 100 de companii au fost vizate de atacuri AI. Află cum hackerii păcălesc MFA și ce trebuie să faci pentru a-ți proteja conturile și datele personale.",
+    "summary_en": "Over 100 firms hit by AI-driven cyber attacks. Learn how hackers are bypassing MFA and what you need to do to secure your digital identity today.",
+    "body_ro": "<h2>Valul de atacuri AI care schimbă regulile jocului</h2><p>Peisajul securității cibernetice trece printr-o transformare radicală. Recent, peste 100 de companii au căzut victime unor atacuri automatizate prin AI, demonstrând că viteza cu care infractorii digitali operează a depășit capacitatea multor departamente IT de a reacționa. Nu mai vorbim de atacuri izolate, ci de campanii masive care folosesc inteligența artificială pentru a sorta credențiale furate și a identifica vulnerabilități în servere în doar câteva minute.</p><h2>MFA nu mai este o garanție absolută</h2><p>Unul dintre cele mai îngrijorătoare aspecte raportate recent este exploatarea sistemelor de autentificare multi-factor (MFA). Deși MFA a fost considerat mult timp standardul de aur pentru protecția conturilor, atacatorii au învățat să-l ocolească. Prin utilizarea AI pentru a crea kituri de phishing extrem de convingătoare și pentru a orchestra atacuri de tip voice-phishing, hackerii reușesc să convingă utilizatorii să ofere acces voluntar la conturile lor.</p><h2>Cum să te protejezi în acest nou context</h2><p>Nu este suficient să ai MFA activat dacă nu ești atent la contextul în care acesta este solicitat. Atacatorii folosesc acum chiar și procedurile de securitate drept momeală. Iată câteva măsuri esențiale pentru a rămâne în siguranță:</p><ul><li><strong>Verifică sursa:</strong> Nu aproba niciodată cereri MFA nesolicitate, indiferent cât de oficial pare mesajul.</li><li><strong>Atenție la voce:</strong> AI-ul poate clona voci. Dacă primești un apel suspect, închide și sună înapoi la numărul oficial al instituției.</li><li><strong>Actualizări constante:</strong> Asigură-te că toate dispozitivele tale au ultimele patch-uri de securitate instalate.</li></ul><p>Realitatea este că tehnologia AI a făcut atacurile mai ieftine, mai rapide și mult mai greu de detectat. Companiile care nu investesc în educarea angajaților și în sisteme de securitate rezistente la phishing-ul bazat pe AI vor fi următoarele pe listă. Protecția ta digitală începe cu scepticismul sănătos față de orice notificare neașteptată.</p>",
+    "body_en": "<h2>The New Era of AI-Driven Cyber Threats</h2><p>The cybersecurity landscape is shifting beneath our feet. Recent reports indicate that over 100 companies have been targeted by sophisticated AI-driven attacks. These campaigns are not just faster; they are more efficient at identifying vulnerabilities and sorting through stolen credentials. Hackers are leveraging AI to automate the discovery of vulnerable servers, turning a process that once took weeks into a matter of minutes.</p><h2>The MFA Fallacy</h2><p>Perhaps the most alarming trend is the exploitation of Multi-Factor Authentication (MFA). For years, we have been told that enabling MFA is the single most important step for account security. However, attackers are now using AI to craft highly convincing phishing kits and carry out voice-phishing attacks that trick users into granting access. These are not necessarily new techniques, but AI has made them easier to scale and harder to spot.</p><h2>Protecting Your Digital Identity</h2><p>Security is no longer a 'set it and forget it' endeavor. As AI lowers the barrier to entry for cybercriminals, individual users and organizations must adapt. Here is how you can stay ahead:</p><ul><li><strong>Verify Every Prompt:</strong> Never approve an MFA request unless you initiated the login attempt yourself.</li><li><strong>Beware of Voice Phishing:</strong> AI can now mimic voices with terrifying accuracy. Always verify the identity of the caller through a known, official channel.</li><li><strong>Stay Updated:</strong> Ensure your security software is up to date to defend against the latest exploit patterns.</li></ul><p>The reality is that AI has made cybercrime a high-speed industry. Organizations that rely solely on legacy security measures are increasingly vulnerable. Whether it is a GPU root exploit or a clever social engineering scheme, the common denominator is the speed of the attack. Your best defense remains a healthy dose of skepticism and a proactive approach to your digital hygiene.</p>",
+    "highlights_ro": [
+      "Peste 100 de companii au fost compromise prin atacuri AI care automatizează phishing-ul și colectarea de date.",
+      "Sistemele MFA nu mai sunt imune; atacatorii folosesc AI pentru voice-phishing și manipularea utilizatorilor.",
+      "Securitatea ta depinde acum de vigilență sporită, nu doar de parole sau coduri primite prin SMS."
+    ],
+    "highlights_en": [
+      "Over 100 organizations compromised by AI-powered automated phishing and credential harvesting campaigns.",
+      "MFA is no longer a silver bullet as attackers use AI for voice-phishing and social engineering.",
+      "Cybersecurity requires a shift from passive authentication to active vigilance against AI-driven threats."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-03T17:45:35+00:00",
+    "source_names": [
+      "The Hacker News"
+    ],
+    "images": [
+      "assets/images/2026-12-03-ai-attacks-mfa-vulnerabilities_1.jpg",
+      "assets/images/2026-12-03-ai-attacks-mfa-vulnerabilities_2.jpg",
+      "assets/images/2026-12-03-ai-attacks-mfa-vulnerabilities_3.jpg",
+      "assets/images/2026-12-03-ai-attacks-mfa-vulnerabilities_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-03-google-updates-pixel-camera-gemini-translate",
     "slug_ro": "actualizari-google-pixel-camera-gemini-translate",
     "url": "https://9to5google.com/2026/12/03/pixel-camera-11-3/",
