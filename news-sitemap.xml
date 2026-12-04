@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-03-apple-ios-27-3-beta-updates/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T21:57:00+00:00</news:publication_date>
+      <news:title>Apple Updates: iOS 27.3 Beta 3 and Music Replay</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-03-apple-ios-27-3-beta-updates/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T21:57:00+00:00</news:publication_date>
+      <news:title>Noutăți Apple: iOS 27.3 beta 3 și Apple Music Replay</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-03-backbone-launches-free-pc-remote-play/</loc>
     <news:news>
       <news:publication>
@@ -1077,160 +1099,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T06:58:53+00:00</news:publication_date>
       <news:title>Android 17 aduce noutăți majore pentru Pixel și One UI 9.5</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-02-godaddy-adopts-openai-daybreak-security/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T00:00:00+00:00</news:publication_date>
-      <news:title>GoDaddy Adopts OpenAI Daybreak for Enhanced Cybersecurity</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-02-godaddy-adopts-openai-daybreak-security/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T00:00:00+00:00</news:publication_date>
-      <news:title>GoDaddy integrează OpenAI Daybreak pentru securitate cibernetică</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-01-iphone-18-18e-ram-specs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T23:31:02+00:00</news:publication_date>
-      <news:title>iPhone 18 and 18e: Apple Targets 9GB RAM for AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-01-iphone-18-18e-ram-specs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T23:31:02+00:00</news:publication_date>
-      <news:title>iPhone 18 și 18e: Apple pregătește 9GB RAM pentru AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-01-claude-on-apple-watch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T23:25:16+00:00</news:publication_date>
-      <news:title>Claude is now on Apple Watch: AI on your wrist</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-01-claude-on-apple-watch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T23:25:16+00:00</news:publication_date>
-      <news:title>Claude ajunge oficial pe Apple Watch: AI-ul tău la încheietură</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-01-itch-io-announces-indie-festival-after/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T22:30:58+00:00</news:publication_date>
-      <news:title>Itch.io announces indie game festival after Steam cancellation</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-01-itch-io-announces-indie-festival-after/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T22:30:58+00:00</news:publication_date>
-      <news:title>Itch.io lansează un festival indie după anularea Steam Next Fest</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-01-critical-docker-sandboxes-vulnerability/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T21:59:05+00:00</news:publication_date>
-      <news:title>Critical Docker Sandboxes Bug Exposes AI API Keys</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-01-critical-docker-sandboxes-vulnerability/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T21:59:05+00:00</news:publication_date>
-      <news:title>Vulnerabilitate critică în Docker Sandboxes: Cheile tale API sunt în…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-01-android-17-qpr3-beta-5-features/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T21:53:29+00:00</news:publication_date>
-      <news:title>Android 17 QPR3 Beta 5: Key Features and Updates</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-01-android-17-qpr3-beta-5-features/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T21:53:29+00:00</news:publication_date>
-      <news:title>Android 17 QPR3 Beta 5: Ce aduce nou actualizarea Google</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-01-isar-aerospace-super-heavy-rocket/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T21:21:33+00:00</news:publication_date>
-      <news:title>Isar Aerospace Unveils Plans for Super Heavy Rocket</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-01-isar-aerospace-super-heavy-rocket/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01T21:21:33+00:00</news:publication_date>
-      <news:title>Isar Aerospace vrea să domine spațiul cu o rachetă super-grea</news:title>
     </news:news>
   </url>
 </urlset>

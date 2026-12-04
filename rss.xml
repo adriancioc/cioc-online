@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Apple Updates: iOS 27.3 Beta 3 and Music Replay</title>
+    <link>https://cioc.online/en/posts/2026-12-03-apple-ios-27-3-beta-updates/</link>
+    <guid>https://cioc.online/en/posts/2026-12-03-apple-ios-27-3-beta-updates/</guid>
+    <description>We break down the latest iOS 27.3 beta 3 features, Apple Music Replay updates, and Apple&#x27;s new AI strategy for Siri.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-03-apple-ios-27-3-beta-updates_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Backbone launches free PC Remote Play app for Android and TVs</title>
     <link>https://cioc.online/en/posts/2026-12-03-backbone-launches-free-pc-remote-play/</link>
     <guid>https://cioc.online/en/posts/2026-12-03-backbone-launches-free-pc-remote-play/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-02-december-pixel-watch-update/</guid>
     <description>Google releases the December 2026 update for Pixel phones and Pixel Watch. Discover the new features and security patches.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-02-december-pixel-watch-update_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>iOS 27 brings a major upgrade to Apple Mail Smart Reply</title>
-    <link>https://cioc.online/en/posts/2026-12-02-ios-27-apple-mail-smart-reply/</link>
-    <guid>https://cioc.online/en/posts/2026-12-02-ios-27-apple-mail-smart-reply/</guid>
-    <description>Discover how the new personalized Smart Reply in iOS 27 works for Apple Mail and why it is turned off by default on your iPhone.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-02-ios-27-apple-mail-smart-reply_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
