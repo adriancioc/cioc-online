@@ -36,6 +36,42 @@
     ]
   },
   {
+    "slug": "2026-12-04-github-shadowcloud-espionage-campaign",
+    "slug_ro": "github-spionaj-cibernetic-shadowcloud",
+    "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "spionaj cibernetic GitHub",
+    "focus_keyword_en": "GitHub cyber espionage",
+    "title_ro": "Spionaj cibernetic: 80.000 de comenzi descoperite pe GitHub",
+    "title_en": "GitHub Commit History Exposes Massive Espionage Campaign",
+    "summary": "A major cyber espionage campaign dubbed ShadowCloud used GitHub for C2. Over 80,000 malicious commands were found in commit history.",
+    "summary_ro": "O campanie de spionaj numită ShadowCloud a fost expusă prin istoricul de commit-uri GitHub. Află cum au fost compromise date guvernamentale.",
+    "summary_en": "A major cyber espionage campaign dubbed ShadowCloud used GitHub for C2. Over 80,000 malicious commands were found in commit history.",
+    "body_ro": "<h2>O breșă de securitate fără precedent pe GitHub</h2><p>Recent, cercetătorii în securitate cibernetică au scos la iveală o campanie de spionaj de amploare, denumită <strong>Operation ShadowCloud</strong>. Aceasta a folosit platforma GitHub nu doar pentru găzduirea codului, ci ca un mecanism sofisticat de comandă și control (C2) pentru atacuri cibernetice. Analiza istorică a commit-urilor a dezvăluit nu mai puțin de 80.409 de comenzi maligne, active în ultimii doi ani.</p><h2>Cum a funcționat ShadowCloud</h2><p>Atacatorii, despre care se crede că vorbesc limba chineză, au exploatat funcționalitățile legitime ale GitHub pentru a-și ascunde traficul de tip backdoor. Prin inserarea comenzilor direct în istoricul de commit-uri, aceștia au reușit să evite detectarea de către soluțiile tradiționale de securitate. Țintele principale au fost instituțiile guvernamentale din Asia și Africa, unde au fost instalate backdoor-uri complexe.</p><h2>Impactul asupra securității globale</h2><p>Această descoperire ridică semne de întrebare serioase privind utilizarea platformelor de dezvoltare pentru activități ilegale. Deși GitHub a luat măsuri pentru a elimina repository-urile compromise, incidentul demonstrează cât de ușor pot fi deturnate instrumentele de colaborare pentru spionaj. Utilizatorii și companiile trebuie să fie mult mai vigilenți în ceea ce privește auditarea activității pe platformele de versionare a codului.</p><h2>Ce trebuie să facă echipele IT</h2><p>Pentru a preveni astfel de incidente, recomandăm implementarea unor politici stricte de monitorizare a commit-urilor. Nu este suficient să verifici cine a scris codul, ci trebuie să analizezi și conținutul acestuia pentru a detecta anomalii. În articolul nostru complet, detaliem indicatorii de compromitere (IoC) pe care orice administrator de sistem ar trebui să îi verifice imediat pentru a se asigura că infrastructura lor nu a fost vizată de ShadowCloud.</p>",
+    "body_en": "<h2>The ShadowCloud Espionage Operation</h2><p>A recently disclosed intrusion set has exposed a massive cyber espionage campaign that has been operating under the radar for over two years. Dubbed <strong>Operation ShadowCloud</strong>, the threat actors have been using GitHub as a command-and-control (C2) infrastructure to manage backdoors installed on government systems across Asia and Africa.</p><h2>Abusing Legitimate Infrastructure</h2><p>The attackers utilized GitHub's commit history to hide their malicious commands, making them appear as legitimate development activity. By embedding over 80,409 commands within the repository history, the actors successfully bypassed traditional security monitoring tools. This method highlights a growing trend where threat actors leverage trusted platforms to conduct their operations.</p><h2>Security Implications for Developers</h2><p>This incident serves as a stark reminder that even trusted development platforms can be weaponized. The ability to hide C2 traffic within standard version control workflows presents a significant challenge for security teams. Organizations must now treat repository activity as a potential attack vector, requiring deeper inspection of commit contents rather than just metadata.</p><h2>Protecting Your Infrastructure</h2><p>Security researchers emphasize that monitoring for anomalous commit patterns is now essential. If your organization relies on GitHub for sensitive project management, you need to implement automated checks to identify suspicious code injections. We provide a full breakdown of the technical indicators and mitigation strategies in our extended analysis, helping you secure your development environment against similar threats.</p>",
+    "highlights_ro": [
+      "O campanie de spionaj numită ShadowCloud a fost descoperită în istoricul de commit-uri GitHub.",
+      "Peste 80.000 de comenzi de control au fost identificate, vizând sectoare guvernamentale din Asia și Africa.",
+      "Analiza noastră arată că GitHub a fost folosit ca infrastructură de comandă și control (C2) timp de doi ani."
+    ],
+    "highlights_en": [
+      "A cyber espionage campaign named ShadowCloud was exposed via GitHub commit history.",
+      "Over 80,000 command-and-control commands were identified targeting government sectors.",
+      "The campaign has been active for over two years, abusing legitimate GitHub features."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-04T12:02:04+00:00",
+    "source_names": [
+      "The Hacker News"
+    ],
+    "images": [
+      "assets/images/2026-12-04-github-shadowcloud-espionage-campaign_1.jpg",
+      "assets/images/2026-12-04-github-shadowcloud-espionage-campaign_2.jpg",
+      "assets/images/2026-12-04-github-shadowcloud-espionage-campaign_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-04-googlebook-update-caps-lock-remap",
     "slug_ro": "googlebook-update-caps-lock-remap",
     "url": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
