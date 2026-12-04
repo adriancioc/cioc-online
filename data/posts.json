@@ -38,6 +38,44 @@
     ]
   },
   {
+    "slug": "2026-12-04-doordash-rotterdam-data-breach",
+    "slug_ro": "brese-securitate-doordash-rotterdam",
+    "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "breșă securitate date",
+    "focus_keyword_en": "data breach AI attack",
+    "title_ro": "Val de atacuri cibernetice: DoorDash și Portul Rotterdam compromise",
+    "title_en": "DoorDash and Port of Rotterdam hit by major data breaches",
+    "summary": "DoorDash and the Port of Rotterdam confirm data breaches involving AI-powered attacks. Here is what you need to know about your data security.",
+    "summary_ro": "DoorDash și Portul Rotterdam au raportat breșe de securitate. Află ce date au fost expuse și cum te poți proteja de atacurile cibernetice bazate pe AI.",
+    "summary_en": "DoorDash and the Port of Rotterdam confirm data breaches involving AI-powered attacks. Here is what you need to know about your data security.",
+    "body_ro": "<h2>Atacuri cibernetice alimentate de AI</h2><p>Securitatea digitală a primit o lovitură dură în ultimele zile, după ce două entități majore, DoorDash și Autoritatea Portului Rotterdam, au confirmat breșe de securitate semnificative. Aceste incidente subliniază o tendință îngrijorătoare: utilizarea instrumentelor de inteligență artificială de către grupările infracționale pentru a identifica și exploata vulnerabilități în sistemele companiilor mari.</p><h2>Ce s-a întâmplat la DoorDash?</h2><p>DoorDash a notificat utilizatorii cu privire la un acces neautorizat care a avut loc între 22 octombrie și 25 noiembrie 2026. Compania a confirmat că atacatorii au utilizat instrumente AI automatizate pentru a pătrunde în infrastructura lor. Din fericire, datele financiare sensibile, cum ar fi parolele, informațiile bancare sau numerele de card, nu au fost accesate.</p><p>Totuși, baza de date expusă conține informații de contact precum nume, adrese de livrare, adrese de e-mail și numere de telefon. Pentru livratorii (Dashers), au fost expuse detalii despre istoricul livrărilor și bonusurile de recomandare. DoorDash a declarat că a remediat vulnerabilitatea și colaborează cu autoritățile pentru a preveni incidente viitoare.</p><h2>Incidentul de la Portul Rotterdam</h2><p>În paralel, Autoritatea Portului Rotterdam, cel mai mare port din Europa, a raportat o breșă care a vizat datele personale ale angajaților. Deși atacul a fost unul serios, oficialii portuari au precizat că operațiunile logistice și traficul maritim nu au fost afectate. Datele compromise se limitează la nume, funcții, numere de telefon de serviciu și adrese de e-mail ale personalului.</p><p>Acest incident vine într-un context în care infrastructura critică europeană este tot mai des ținta grupărilor de hackeri, precum NoName057(16), care au vizat anterior diverse instituții europene. Portul Rotterdam a securizat sistemele imediat după detectare și a demarat o investigație alături de experți externi.</p><h2>Cum să te protejezi</h2><p>Chiar dacă nu au fost expuse date financiare directe, riscul principal în urma acestor breșe este creșterea tentativelor de phishing. Atacatorii pot folosi datele de contact furate pentru a crea mesaje extrem de convingătoare, pretinzând că sunt reprezentanți ai companiilor respective.</p><ul><li><strong>Verifică sursa:</strong> Nu accesa link-uri din e-mailuri sau SMS-uri nesolicitate, chiar dacă par a veni de la DoorDash.</li><li><strong>Autentificare:</strong> Activează autentificarea în doi pași (2FA) pe toate conturile tale.</li><li><strong>Vigilență:</strong> Fii sceptic față de orice comunicare care îți cere să îți actualizezi datele personale sau financiare.</li></ul><p>Companiile mari sunt obligate prin legislația UE (precum GDPR și DMA) să raporteze aceste breșe, însă responsabilitatea finală pentru siguranța conturilor rămâne la utilizator. Rămâneți vigilenți și monitorizați orice activitate neobișnuită în conturile voastre.</p>",
+    "body_en": "<h2>AI-powered cyberattacks on the rise</h2><p>Digital security is facing a new wave of threats as major organizations, including DoorDash and the Port of Rotterdam Authority, have confirmed significant data breaches. These incidents highlight a growing trend: cybercriminals are increasingly leveraging artificial intelligence to scan for and exploit vulnerabilities in corporate systems at scale.</p><h2>The DoorDash security incident</h2><p>DoorDash has officially notified users of unauthorized access occurring between October 22 and November 25, 2026. The company confirmed that attackers utilized automated AI tools to bypass their security measures. While the breach is concerning, DoorDash stated that passwords, full bank account details, and payment card information remained secure.</p><p>However, the exposed dataset includes contact information such as names, email addresses, phone numbers, and delivery addresses. For delivery drivers, known as Dashers, information regarding delivery history and referral bonuses was also accessed. DoorDash has since patched the vulnerability and is working with law enforcement to strengthen their defenses against future AI-driven probes.</p><h2>Port of Rotterdam breach</h2><p>Simultaneously, the Port of Rotterdam Authority—Europe's largest seaport—reported a cyberattack that compromised the personal data of its employees. The Port Authority confirmed that the breach did not impact shipping operations or customer data. The exposed information is limited to employee names, job titles, business email addresses, and business phone numbers.</p><p>This incident occurs as critical European infrastructure faces persistent threats from various hacking groups. The Port Authority immediately secured its internal systems and launched an investigation with external cybersecurity specialists to ensure no further unauthorized access persists within their network.</p><h2>Protecting your digital footprint</h2><p>Even though financial data was not directly compromised in these specific cases, the primary risk for users is the surge in targeted phishing attacks. Attackers can use the stolen contact information to craft highly convincing messages, posing as legitimate service providers to steal credentials or install malware.</p><ul><li><strong>Verify communications:</strong> Always double-check the sender's address before clicking any links, especially those requesting account updates.</li><li><strong>Enable 2FA:</strong> Ensure multi-factor authentication is active on all your sensitive accounts to add an extra layer of protection.</li><li><strong>Stay skeptical:</strong> Be wary of unsolicited messages, even if they appear to come from trusted platforms like DoorDash.</li></ul><p>As AI continues to change the landscape of cyber warfare, companies are under increasing pressure to adapt their defensive strategies. For users, the best defense remains a combination of skepticism and proactive account management. Stay informed and monitor your accounts for any suspicious activity in the coming weeks.</p>",
+    "highlights_ro": [
+      "Atacatori au folosit instrumente AI pentru a exploata vulnerabilități la DoorDash și Portul Rotterdam.",
+      "Datele expuse includ nume, adrese și contacte de business, fără parole sau carduri bancare.",
+      "Cioc.online recomandă vigilență sporită la tentativele de phishing în perioada următoare."
+    ],
+    "highlights_en": [
+      "Threat actors used AI tools to exploit vulnerabilities at DoorDash and the Port of Rotterdam.",
+      "Exposed data includes contact info and business details, with no banking data compromised.",
+      "Cioc.online advises users to stay alert for targeted phishing attempts."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-04T01:08:48+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-04-doordash-rotterdam-data-breach_1.jpg",
+      "assets/images/2026-12-04-doordash-rotterdam-data-breach_2.jpg",
+      "assets/images/2026-12-04-doordash-rotterdam-data-breach_3.jpg",
+      "assets/images/2026-12-04-doordash-rotterdam-data-breach_4.jpg",
+      "assets/images/2026-12-04-doordash-rotterdam-data-breach_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-04-tesla-spacex-merger-trillion-dollar-bet",
     "slug_ro": "fuziune-tesla-spacex-miza-trilioane",
     "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
