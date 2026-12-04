@@ -19,6 +19,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-04-android-18-beta-youtube-auto_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Critical JetBrains TeamCity Flaw: Update Immediately</title>
+    <link>https://cioc.online/en/posts/2026-12-04-critical-jetbrains-teamcity-flaw/</link>
+    <guid>https://cioc.online/en/posts/2026-12-04-critical-jetbrains-teamcity-flaw/</guid>
+    <description>A critical authentication bypass vulnerability in JetBrains TeamCity is being actively exploited. Update your build agents now to stay secure.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-04-critical-jetbrains-teamcity-flaw_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Over 400,000 Apps Now Optimized for iPhone Duo</title>
     <link>https://cioc.online/en/posts/2026-12-04-over-400000-iphone-duo-apps/</link>
     <guid>https://cioc.online/en/posts/2026-12-04-over-400000-iphone-duo-apps/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-03-ios-27-2-synthid-watermark-explained/</guid>
     <description>Apple&#x27;s iOS 27.2 update brings invisible SynthID watermarking to AI-edited images. Here is what you need to know about this new authenticity feature.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-03-ios-27-2-synthid-watermark-explained_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google Introduces Mid-Conversation Updates for Gemini API</title>
-    <link>https://cioc.online/en/posts/2026-12-03-gemini-api-mid-conversation-updates/</link>
-    <guid>https://cioc.online/en/posts/2026-12-03-gemini-api-mid-conversation-updates/</guid>
-    <description>Google&#x27;s new Interactions API allows developers to update system instructions and tools mid-session without invalidating prompt cache.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-03-gemini-api-mid-conversation-updates_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

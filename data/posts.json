@@ -74,6 +74,42 @@
     ]
   },
   {
+    "slug": "2026-12-04-critical-jetbrains-teamcity-flaw",
+    "slug_ro": "vulnerabilitate-critica-jetbrains-teamcity",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "vulnerabilitate JetBrains TeamCity",
+    "focus_keyword_en": "JetBrains TeamCity vulnerability",
+    "title_ro": "Vulnerabilitate critică în JetBrains TeamCity: Update urgent necesar",
+    "title_en": "Critical JetBrains TeamCity Flaw: Update Immediately",
+    "summary": "A critical authentication bypass vulnerability in JetBrains TeamCity is being actively exploited. Update your build agents now to stay secure.",
+    "summary_ro": "O vulnerabilitate critică în JetBrains TeamCity este exploatată activ. Află cum să-ți securizezi build agent-urile și ce versiuni trebuie să instalezi.",
+    "summary_en": "A critical authentication bypass vulnerability in JetBrains TeamCity is being actively exploited. Update your build agents now to stay secure.",
+    "body_ro": "<h2>O amenințare majoră pentru infrastructura de dezvoltare</h2><p>O vulnerabilitate critică, identificată sub codul CVE-2026-136858, afectează platforma JetBrains TeamCity On-Premises, permițând atacatorilor să preia controlul asupra build agent-urilor. Această breșă de securitate, care permite bypass-ul autentificării, a fost deja observată fiind exploatată în mediul real la doar 24 de ore de la dezvăluirea publică.</p><p>TeamCity este un instrument esențial pentru automatizarea construcției și lansării software-ului, fiind utilizat de numeroase echipe de dezvoltare pentru a compila codul și a rula teste. Un build agent este software-ul care execută sarcinile primite de la server. Prin exploatarea acestei vulnerabilități, un atacator poate impersona un worker de încredere, primind astfel acces la job-urile destinate acestuia.</p><h2>Riscuri și impact asupra securității</h2><p>Consecințele unui astfel de atac sunt severe. Atacatorii pot accesa credențialele transmise către job-urile de build, pot raporta rezultate false sau pot returna fișiere modificate care, ulterior, ar putea executa cod malițios în cadrul altor procese de dezvoltare. Practic, integritatea întregului pipeline de CI/CD poate fi compromisă.</p><p>Cercetătorii în securitate au subliniat că, deși exploatarea necesită ghicirea unui ID de build agent, acest lucru este extrem de facil, deoarece ID-urile tind să fie secvențiale, începând adesea cu valoarea 1.</p><h2>Ce trebuie să faci acum</h2><p>JetBrains a publicat un buletin de securitate în data de 2 decembrie, recomandând cu fermitate actualizarea imediată a serverelor. Versiunile care rezolvă această problemă sunt 2026.1.7, 2026.2.3 și 2026.3. Dacă rulezi o versiune mai veche, este imperativ să aplici patch-ul disponibil.</p><ul><li><strong>Utilizatori Cloud:</strong> Nu este necesară nicio acțiune, deoarece platforma a fost deja actualizată.</li><li><strong>Utilizatori On-Premises:</strong> Instalați patch-ul oficial sau actualizați la versiunile menționate mai sus.</li><li><strong>Plugin de securitate:</strong> Pentru versiunile 2021.2 și ulterioare, există un plugin de securitate care poate fi instalat fără repornirea serverului.</li></ul><p>Dacă suspectați că ați fost deja ținta unui atac, JetBrains recomandă păstrarea log-urilor și a rezultatelor build-urilor, rotirea tuturor credențialelor care ar fi putut fi expuse și tratarea artefactelor generate ca fiind nesigure până la o verificare amănunțită.</p>",
+    "body_en": "<h2>A Major Threat to Development Infrastructure</h2><p>A critical vulnerability, tracked as CVE-2026-136858, is currently affecting JetBrains TeamCity On-Premises, allowing attackers to hijack build agents. This authentication bypass flaw has been observed being exploited in the wild just one day after its public disclosure.</p><p>TeamCity is a cornerstone tool for build and release automation, used by developers worldwide to compile code and deploy software. A build agent acts as the worker software that executes tasks assigned by the TeamCity server. By exploiting this vulnerability, an attacker can impersonate a trusted worker, gaining access to jobs and sensitive data.</p><h2>The Risks of Compromised Build Pipelines</h2><p>The implications of this exploit are significant. Attackers can intercept credentials passed to build jobs, report false build results, or inject malicious code into output files. This could lead to a supply chain attack where compromised artifacts are used in subsequent builds, potentially affecting the final software product.</p><p>Security researchers noted that while exploitation requires guessing a build agent ID, this is not a significant barrier, as these IDs are often sequential and easy to predict.</p><h2>Immediate Action Required</h2><p>JetBrains has issued a security bulletin strongly recommending that all users update their instances immediately. The vulnerability affects all versions prior to 2026.1.7, 2026.2.3, and 2026.3. If you are running an older version, you must apply the patch.</p><ul><li><strong>Cloud Customers:</strong> No action is required as the fix has already been deployed.</li><li><strong>On-Premises Users:</strong> Update to the latest patched versions or apply the security patch plugin for versions 2021.2 and later.</li><li><strong>Automated Patching:</strong> For versions 2026.2.2 and later, TeamCity can install the patch automatically if the feature is enabled.</li></ul><p>If you suspect your environment has been compromised, JetBrains advises preserving logs, rotating all credentials that might have been exposed, and treating any artifacts generated during the period of potential exploitation as untrusted until they can be verified.</p>",
+    "highlights_ro": [
+      "O breșă de autentificare (CVE-2026-136858) permite atacatorilor să preia controlul asupra build agent-urilor.",
+      "JetBrains a lansat patch-uri pentru versiunile 2026.1.7, 2026.2.3 și 2026.3; utilizatorii cloud sunt deja protejați.",
+      "Verifică log-urile serverului pentru activități suspecte și rotește imediat credențialele expuse."
+    ],
+    "highlights_en": [
+      "A critical authentication bypass (CVE-2026-136858) allows attackers to hijack build agents.",
+      "JetBrains released patches for versions 2026.1.7, 2026.2.3, and 2026.3; cloud users are safe.",
+      "Check server logs for suspicious tokens and rotate potentially exposed credentials immediately."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-04T19:18:19+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-04-critical-jetbrains-teamcity-flaw_1.jpg",
+      "assets/images/2026-12-04-critical-jetbrains-teamcity-flaw_2.jpg",
+      "assets/images/2026-12-04-critical-jetbrains-teamcity-flaw_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-04-over-400000-iphone-duo-apps",
     "slug_ro": "peste-400000-aplicatii-iphone-duo",
     "url": "https://www.gsmarena.com/a_fifth_of_all_ios_apps_are_now_optimized_for_the_iphone_duo-news-75772.php",
