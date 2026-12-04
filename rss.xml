@@ -12,6 +12,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-04-apple-jon-prosser-lawsuit-delay_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Googlebook update adds Caps Lock remapping</title>
+    <link>https://cioc.online/en/posts/2026-12-04-googlebook-update-caps-lock-remap/</link>
+    <guid>https://cioc.online/en/posts/2026-12-04-googlebook-update-caps-lock-remap/</guid>
+    <description>The latest Googlebook update finally allows users to remap the Quick Insert key to Caps Lock and adds new productivity features. Read more.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-04-googlebook-update-caps-lock-remap_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Gemini 4 Neon Now Available in Google Search AI Mode</title>
     <link>https://cioc.online/en/posts/2026-12-04-gemini-4-neon-google-search/</link>
     <guid>https://cioc.online/en/posts/2026-12-04-gemini-4-neon-google-search/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-03-apple-music-vs-spotify-romania-en/</guid>
     <description>Comparing Apple Music and Spotify in Romania: Lossless audio quality, pricing in RON and EUR, smart features, and the final verdict.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-03-apple-music-vs-spotify-romania-en_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Tech Giants Urge Urgent Upgrade to Post-Quantum Cryptography</title>
-    <link>https://cioc.online/en/posts/2026-12-03-tech-giants-urge-post-quantum-encryption/</link>
-    <guid>https://cioc.online/en/posts/2026-12-03-tech-giants-urge-post-quantum-encryption/</guid>
-    <description>OpenAI, Apple, Google, and Anthropic unite to call for rapid adoption of post-quantum encryption standards amidst growing AI security risks.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-03-tech-giants-urge-post-quantum-encryption_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

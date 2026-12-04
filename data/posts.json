@@ -36,6 +36,40 @@
     ]
   },
   {
+    "slug": "2026-12-04-googlebook-update-caps-lock-remap",
+    "slug_ro": "googlebook-update-caps-lock-remap",
+    "url": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
+    "category": "GADGETURI",
+    "virality_score": 7,
+    "focus_keyword_ro": "Googlebook update",
+    "focus_keyword_en": "Googlebook update",
+    "title_ro": "Googlebook permite acum reconfigurarea tastei Caps Lock",
+    "title_en": "Googlebook update adds Caps Lock remapping",
+    "summary": "The latest Googlebook update finally allows users to remap the Quick Insert key to Caps Lock and adds new productivity features. Read more.",
+    "summary_ro": "Google a lansat un update pentru Googlebook care permite reconfigurarea tastei Quick Insert și aduce funcții noi de productivitate. Află detaliile.",
+    "summary_en": "The latest Googlebook update finally allows users to remap the Quick Insert key to Caps Lock and adds new productivity features. Read more.",
+    "body_ro": "<h2>O schimbare mult așteptată pentru utilizatorii Googlebook</h2><p>Google a ascultat feedback-ul utilizatorilor și a lansat o actualizare importantă pentru ecosistemul Googlebook. Cea mai notabilă modificare este posibilitatea de a reconfigura tasta Quick Insert, care până acum ocupa locul tradițional al tastei Caps Lock. Această schimbare a fost o sursă constantă de nemulțumire pentru cei care au nevoie de acces rapid la majuscule fără a folosi combinații complexe de taste.</p><h2>Cum poți reconfigura tasta Caps Lock</h2><p>Procesul este simplu și intuitiv. Utilizatorii pot accesa setările de sistem, secțiunea dedicată tastaturii, unde vor găsi opțiunea pentru modificarea tastelor de control (Modifier keys). Aici, tasta Quick Insert poate fi mapată direct pentru funcția Caps Lock. Această flexibilitate extinsă se aplică și tastei G, oferind un control mai bun asupra fluxului de lucru zilnic.</p><h2>Funcții noi pentru productivitate sporită</h2><p>Pe lângă reconfigurarea tastaturii, actualizarea din decembrie 2026 aduce și alte îmbunătățiri semnificative:</p><ul><li><strong>Desktop switcher pe taskbar:</strong> Acum poți glisa ferestrele aplicațiilor direct între desktop-uri virtuale, facilitând organizarea spațiului de lucru.</li><li><strong>Accelerare GPU experimentală:</strong> Această funcție este menită să îmbunătățească performanța aplicațiilor Linux care rulează pe Googlebook, oferind o experiență mai fluidă și mai stabilă.</li></ul><p>Aceste noutăți demonstrează angajamentul Google de a rafina experiența utilizatorilor pe dispozitivele Googlebook, transformându-le în unelte de productivitate mai capabile. Deși funcțiile par minore la prima vedere, ele adresează direct nevoile utilizatorilor care folosesc aceste dispozitive pentru sarcini complexe.</p><h2>Disponibilitate și impact</h2><p>Actualizarea a început deja să fie distribuită către utilizatorii din România și din restul lumii. Nu este nevoie de achiziții suplimentare sau abonamente pentru a accesa aceste funcționalități. Dacă deții un dispozitiv Googlebook, verifică secțiunea de update-uri din setări pentru a te asigura că ai instalat cea mai recentă versiune a sistemului de operare.</p>",
+    "body_en": "<h2>Googlebook finally addresses the Caps Lock issue</h2><p>Google has released a significant update for Googlebook devices, addressing one of the most common user complaints. The Quick Insert key, which replaced the traditional Caps Lock position, can now be remapped. This change provides much-needed flexibility for power users who rely on a dedicated Caps Lock key for their daily tasks.</p><h2>How to customize your keyboard</h2><p>To enable the change, users simply need to navigate to the system settings under the keyboard configuration menu. Within the \"Modifier keys\" section, you can now assign the Caps Lock functionality to the Quick Insert key. This level of customization also extends to the G key, allowing for a more personalized hardware experience.</p><h2>New features for better workflow</h2><p>Beyond keyboard remapping, the December 2026 update introduces several productivity enhancements:</p><ul><li><strong>Taskbar Desktop Switcher:</strong> Users can now drag app windows directly between desktop cards in Overview, making multitasking significantly more efficient.</li><li><strong>Experimental GPU Acceleration:</strong> This update aims to improve the performance of graphical Linux applications, ensuring a smoother experience for developers and power users.</li></ul><p>These features represent a clear effort by Google to refine the Googlebook experience. By listening to community feedback, the company is ensuring that its hardware remains competitive and user-friendly for a wide range of professionals.</p><h2>Global rollout</h2><p>The update is currently rolling out to all compatible Googlebook devices worldwide. Users are encouraged to check their system settings to ensure they have received the latest firmware. These improvements come at no extra cost, reinforcing the value proposition of the Googlebook platform for users across Europe and beyond.</p>",
+    "highlights_ro": [
+      "Google a introdus posibilitatea de a reconfigura tasta Quick Insert pentru a funcționa ca un Caps Lock dedicat.",
+      "Update-ul este disponibil gratuit pentru toate dispozitivele compatibile Googlebook la nivel global.",
+      "O schimbare binevenită pentru productivitate, care elimină frustrarea utilizatorilor power-user."
+    ],
+    "highlights_en": [
+      "Google now allows remapping the Quick Insert key to a dedicated Caps Lock button.",
+      "The update is rolling out globally to all compatible Googlebook devices.",
+      "Includes taskbar desktop switching and experimental GPU acceleration for Linux apps."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-04T11:02:49+00:00",
+    "source_names": [
+      "The Verge"
+    ],
+    "images": [
+      "assets/images/2026-12-04-googlebook-update-caps-lock-remap_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-04-gemini-4-neon-google-search",
     "slug_ro": "gemini-4-neon-google-search",
     "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/",
