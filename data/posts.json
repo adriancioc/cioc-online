@@ -468,6 +468,40 @@
     ]
   },
   {
+    "slug": "2026-12-03-gemini-android-pdf-bug",
+    "slug_ro": "bug-gemini-android-pdf",
+    "url": "https://www.androidauthority.com/gemini-android-file-attachment-bug-3742657/",
+    "category": "AI",
+    "virality_score": 7,
+    "focus_keyword_ro": "Google Gemini bug Android",
+    "focus_keyword_en": "Google Gemini Android bug",
+    "title_ro": "Bug in aplicatia Gemini pentru Android: PDF-urile nu se incarca",
+    "title_en": "Google Gemini Android App Bug Prevents PDF Attachments",
+    "summary": "Google Gemini users on Android are reporting issues with PDF attachments. Here is what we know about the current bug.",
+    "summary_ro": "Utilizatorii Gemini pe Android raporteaza probleme la atasarea fisierelor PDF. Afla cum poti remedia temporar eroarea.",
+    "summary_en": "Google Gemini users on Android are reporting issues with PDF attachments. Here is what we know about the current bug.",
+    "body_ro": "<h2>Probleme tehnice pentru utilizatorii Gemini pe Android</h2><p>Recent, un numar tot mai mare de utilizatori de Android au semnalat dificultati in utilizarea functiei de atasare a fisierelor in aplicatia Google Gemini. Desi interfata de selectare a fisierelor se deschide corect, documentele de tip PDF nu sunt incarcate in fereastra de chat, lasand utilizatorii fara nicio notificare de eroare.</p><h2>Ce stim despre acest bug</h2><p>Problema a fost raportata pe forumurile de suport Google si pe Reddit. Interesant este faptul ca atasarea fotografiilor si a capturilor de ecran functioneaza in parametri normali. Doar documentele par sa fie afectate, ceea ce sugereaza o eroare specifica de procesare a fisierelor in cadrul aplicatiei Gemini pentru Android.</p><p>Utilizatorii afectati folosesc diverse dispozitive, de la seria Pixel 10 pana la terminale pliabile precum HONOR Magic V6. Aceasta diversitate indica faptul ca problema nu este limitata la un singur producator sau versiune de software, ci pare sa fie o eroare la nivelul aplicatiei Google sau a integrarii Gemini.</p><h2>Solutii temporare si asteptari</h2><p>In prezent, singura metoda raportata pentru a restabili functionalitatea este curatarea cache-ului aplicatiei Google din setarile sistemului de operare. Totusi, aceasta solutie este doar una temporara, bug-ul revenind dupa o scurta perioada de utilizare. Google nu a oferit inca o pozitie oficiala sau un patch de remediere.</p><p>Daca te confrunti cu aceasta problema, iti recomandam sa verifici daca exista actualizari disponibile in Google Play Store. Pana la o rezolvare definitiva, poti utiliza varianta web a Gemini in browserul telefonului pentru a incarca documentele PDF necesare, o metoda care ramane stabila si functionala.</p><p><strong>Concluzia cioc.online:</strong> Desi Gemini devine un asistent indispensabil, instabilitatea aplicatiei pe Android subliniaza faptul ca integrarea AI-ului in sistemele mobile este inca un proces in dezvoltare. Vom monitoriza situatia si vom reveni cu detalii imediat ce Google lanseaza o actualizare oficiala.</p>",
+    "body_en": "<h2>Gemini Android App Attachment Issues</h2><p>A growing number of Android users are reporting a frustrating bug within the Google Gemini app. While the file picker interface appears to function correctly, users are unable to successfully attach PDF documents to their prompts. The files simply fail to appear in the text box, and no error message is displayed to explain the failure.</p><h2>Scope of the Problem</h2><p>Reports from the Google Support forum and Reddit indicate that this issue is not universal, but it is widespread enough to cause concern. Interestingly, image and screenshot attachments appear to be working perfectly, suggesting that the bug is specific to document processing within the Gemini Android client.</p><p>The issue has been observed across a variety of hardware, ranging from the latest Pixel 10 devices to foldable phones like the HONOR Magic V6. This suggests that the root cause lies within the Google app framework or the Gemini integration itself, rather than being hardware-specific.</p><h2>Workarounds and Future Fixes</h2><p>Currently, the only known workaround is to clear the cache of the Google app via Android system settings. However, users have noted that this is merely a temporary solution, as the bug tends to return shortly after. Google has yet to provide an official statement or a permanent software patch.</p><p>If you rely on Gemini for document analysis, we recommend using the web version of Gemini via your mobile browser as a stable alternative until Google pushes an update. The web interface does not suffer from this specific attachment bug.</p><p><strong>cioc.online Verdict:</strong> While Gemini is rapidly becoming a daily driver for many, this bug highlights the growing pains of integrating complex AI features into mobile environments. We are keeping a close eye on this and will update as soon as a fix is deployed.</p>",
+    "highlights_ro": [
+      "Utilizatorii raporteaza ca fisierele PDF nu pot fi atasate in aplicatia Gemini pe Android.",
+      "Problema pare sa fie intermitenta, afectand diverse modele de telefoane, inclusiv seria Pixel.",
+      "Golirea cache-ului aplicatiei Google ofera o solutie temporara, dar bug-ul revine rapid."
+    ],
+    "highlights_en": [
+      "Users are reporting that PDF files fail to attach in the Gemini Android app.",
+      "The issue appears to be intermittent, affecting various devices including Pixel and HONOR.",
+      "Clearing the Google app cache provides a temporary fix, but the bug persists."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-03T15:11:29+00:00",
+    "source_names": [
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-03-gemini-android-pdf-bug_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-03-apple-announces-2026-iphone-app-of",
     "slug_ro": "apple-anunta-aplicatia-anului-2026-iphone",
     "url": "https://www.macrumors.com/2026/12/03/apple-announces-2026-iphone-app-of-year/",

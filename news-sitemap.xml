@@ -288,6 +288,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-03-gemini-android-pdf-bug/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T15:11:29+00:00</news:publication_date>
+      <news:title>Google Gemini Android App Bug Prevents PDF Attachments</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-03-gemini-android-pdf-bug/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T15:11:29+00:00</news:publication_date>
+      <news:title>Bug in aplicatia Gemini pentru Android: PDF-urile nu se incarca</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-03-apple-announces-2026-iphone-app-of/</loc>
     <news:news>
       <news:publication>
