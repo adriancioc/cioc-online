@@ -105,6 +105,45 @@
     ]
   },
   {
+    "slug": "2026-12-04-critical-acronis-backup-vulnerability",
+    "slug_ro": "vulnerabilitate-critica-acronis-backup",
+    "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "vulnerabilitate Acronis Backup",
+    "focus_keyword_en": "Acronis Backup vulnerability",
+    "title_ro": "Vulnerabilitate critică în Acronis Backup: Update obligatoriu",
+    "title_en": "Critical Acronis Backup Flaw: Update Immediately",
+    "summary": "Hackers are actively exploiting a critical vulnerability in Acronis Backup plugins for cPanel and Plesk. Patch your servers now.",
+    "summary_ro": "Atacatorii exploatează activ o breșă în plugin-urile Acronis pentru cPanel și Plesk. Află cum să-ți securizezi serverele imediat.",
+    "summary_en": "Hackers are actively exploiting a critical vulnerability in Acronis Backup plugins for cPanel and Plesk. Patch your servers now.",
+    "body_ro": "<h2>Breșă de securitate majoră în infrastructura de backup</h2><p>O vulnerabilitate de securitate cu severitate ridicată, identificată sub codul <strong>CVE-2026-87887</strong>, afectează în prezent plugin-urile Acronis Backup utilizate pe platformele de hosting cPanel, WebHost Manager (WHM) și Plesk. Această breșă permite atacatorilor de la distanță, fără privilegii, să acceseze informații sensibile, compromițând astfel securitatea datelor stocate.</p><h2>Exploatare activă și avertisment CISA</h2><p>Acronis a confirmat că vulnerabilitatea este deja exploatată în atacuri țintite. Situația a devenit atât de critică încât Agenția pentru Securitate Cibernetică și Infrastructură din SUA (CISA) a inclus această breșă în catalogul <strong>Known Exploited Vulnerabilities (KEV)</strong>. Deși directiva vizează în principal agențiile federale, experții recomandă tuturor administratorilor de sisteme din sectorul privat să aplice patch-urile fără întârziere.</p><h2>Pași necesari pentru securizare</h2><p>Administratorii de servere trebuie să verifice imediat versiunile instalate. Pentru extensia Acronis Backup destinată Plesk, este necesară actualizarea la <strong>build 1.8.12-659</strong>. În cazul cPanel și WHM, situația este mai complexă: utilizatorii versiunii 1.9.4 sunt sfătuiți să facă downgrade la versiunea anterioară și apoi să aplice patch-ul pentru <strong>Acronis Backup 1.9.3.1031</strong>.</p><p>Pe lângă actualizarea software-ului, este esențial să monitorizați planurile de protecție pentru orice modificare neautorizată sau comenzi pre/post configurate suspect. Acronis a subliniat importanța vigilenței, având în vedere că acest tip de vector de atac este frecvent utilizat pentru a obține controlul asupra infrastructurii critice de date.</p>",
+    "body_en": "<h2>Critical Security Flaw in Backup Infrastructure</h2><p>A high-severity security vulnerability, tracked as <strong>CVE-2026-87887</strong>, is currently impacting Acronis Backup plugins integrated with cPanel, WebHost Manager (WHM), and Plesk. This flaw stems from an incorrect authorization weakness, allowing unprivileged remote attackers to gain unauthorized access to sensitive information.</p><h2>Active Exploitation and CISA Warning</h2><p>Acronis has confirmed that threat actors are actively exploiting this vulnerability in targeted attacks. The situation has escalated to the point where the U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added the flaw to its <strong>Known Exploited Vulnerabilities (KEV)</strong> catalog. While the mandate primarily targets federal agencies, security teams across all sectors are urged to patch their systems immediately to prevent data breaches.</p><h2>Required Remediation Steps</h2><p>System administrators must verify their current plugin versions immediately. For the Acronis Backup extension for Plesk, users must upgrade to <strong>build 1.8.12-659</strong>. For cPanel and WHM, the process requires careful attention: users on version 1.9.4 are advised to downgrade to the previous version before upgrading to <strong>Acronis Backup 1.9.3.1031</strong>.</p><p>Beyond applying the hotfixes, administrators should audit their protection plans for any unexpected changes or unauthorized pre/post commands. Given that this vulnerability serves as a frequent attack vector for malicious actors, proactive monitoring and immediate patching are the only ways to ensure the integrity of your hosting environment.</p>",
+    "highlights_ro": [
+      "O vulnerabilitate critică (CVE-2026-87887) în plugin-urile Acronis pentru cPanel, WHM și Plesk este exploatată activ de hackeri.",
+      "Utilizatorii trebuie să actualizeze imediat la versiunile patch-uite sau să urmeze instrucțiunile specifice de downgrade/upgrade furnizate de Acronis.",
+      "CISA a inclus breșa în catalogul KEV, subliniind riscul major pentru securitatea datelor și integritatea serverelor de hosting."
+    ],
+    "highlights_en": [
+      "A critical vulnerability (CVE-2026-87887) in Acronis Backup plugins for cPanel, WHM, and Plesk is being actively exploited.",
+      "Users must immediately update to patched versions or follow specific downgrade/upgrade paths provided by Acronis.",
+      "CISA has added the flaw to its KEV catalog, highlighting the significant risk to hosting infrastructure and data integrity."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-04T07:37:14+00:00",
+    "source_names": [
+      "BleepingComputer",
+      "The Hacker News"
+    ],
+    "images": [
+      "assets/images/2026-12-04-critical-acronis-backup-vulnerability_1.jpg",
+      "assets/images/2026-12-04-critical-acronis-backup-vulnerability_2.jpg",
+      "assets/images/2026-12-04-critical-acronis-backup-vulnerability_3.jpg",
+      "assets/images/2026-12-04-critical-acronis-backup-vulnerability_4.jpg",
+      "assets/images/2026-12-04-critical-acronis-backup-vulnerability_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-04-samsung-galaxy-s27-leaks-specs",
     "slug_ro": "samsung-galaxy-s27-zvonuri-preturi",
     "url": "https://www.androidauthority.com/samsung-galaxy-s27-a18-5g-launch-rumor-3742875/",
