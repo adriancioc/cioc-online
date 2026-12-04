@@ -82,6 +82,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-03-ios-27-2-synthid-watermark-explained_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Google Introduces Mid-Conversation Updates for Gemini API</title>
+    <link>https://cioc.online/en/posts/2026-12-03-gemini-api-mid-conversation-updates/</link>
+    <guid>https://cioc.online/en/posts/2026-12-03-gemini-api-mid-conversation-updates/</guid>
+    <description>Google&#x27;s new Interactions API allows developers to update system instructions and tools mid-session without invalidating prompt cache.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-03-gemini-api-mid-conversation-updates_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>AI Attacks Hit 100+ Firms: Is Your MFA Still Secure?</title>
     <link>https://cioc.online/en/posts/2026-12-03-ai-attacks-mfa-vulnerabilities/</link>
     <guid>https://cioc.online/en/posts/2026-12-03-ai-attacks-mfa-vulnerabilities/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-03-samsung-the-first-look-2027/</guid>
     <description>Samsung confirms The First Look 2027 event ahead of CES. Discover what the tech giant is planning for its Device eXperience division.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-03-samsung-the-first-look-2027_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>3 Essential Tips for ChatGPT and Gemini Productivity</title>
-    <link>https://cioc.online/en/posts/2026-12-03-master-chatgpt-gemini-productivity/</link>
-    <guid>https://cioc.online/en/posts/2026-12-03-master-chatgpt-gemini-productivity/</guid>
-    <description>Learn how to use ChatGPT and Gemini like a pro. 3 settings and tricks that will change the way you work and boost your daily efficiency.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-03-master-chatgpt-gemini-productivity_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

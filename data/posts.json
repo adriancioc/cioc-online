@@ -403,6 +403,44 @@
     ]
   },
   {
+    "slug": "2026-12-03-gemini-api-mid-conversation-updates",
+    "slug_ro": "gemini-api-instructiuni-dinamice",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "category": "AI",
+    "virality_score": 7,
+    "focus_keyword_ro": "Gemini API",
+    "focus_keyword_en": "Gemini API",
+    "title_ro": "Google lansează instrucțiuni dinamice pentru Gemini API",
+    "title_en": "Google Introduces Mid-Conversation Updates for Gemini API",
+    "summary": "Google's new Interactions API allows developers to update system instructions and tools mid-session without invalidating prompt cache.",
+    "summary_ro": "Dezvoltatorii pot acum actualiza instrucțiunile de sistem și uneltele în Gemini API fără a pierde cache-ul prompt-ului. Află cum funcționează.",
+    "summary_en": "Google's new Interactions API allows developers to update system instructions and tools mid-session without invalidating prompt cache.",
+    "body_ro": "<h2>O nouă erabilitate pentru dezvoltatorii Gemini</h2><p>Google a anunțat o actualizare importantă pentru Gemini API, introducând posibilitatea de a modifica instrucțiunile de sistem și uneltele (tools) în mijlocul unei conversații. Această funcționalitate, disponibilă acum în preview prin Interactions API, rezolvă una dintre cele mai mari probleme ale agenților AI de lungă durată: invalidarea cache-ului prompt-ului.</p><h2>Cum funcționează și de ce contează</h2><p>Până acum, orice modificare a regulilor sau a uneltelor disponibile forța modelul să reanalizeze întreaga conversație, crescând exponențial costurile și latența. Prin noul <strong>system_input</strong>, dezvoltatorii pot trimite actualizări la orice pas al interacțiunii. Aceste instrucțiuni noi au prioritate față de mesajele utilizatorului, dar păstrează intact contextul anterior.</p><ul><li><strong>Eficiență:</strong> Cache-ul prompt-ului rămâne valid, deoarece prefixul conversației nu se schimbă.</li><li><strong>Flexibilitate:</strong> Poți adăuga sau elimina unelte (tools) dinamic, pe măsură ce sesiunea evoluează.</li><li><strong>Control:</strong> Modelul favorizează întotdeauna cea mai recentă instrucțiune în caz de conflict.</li></ul><h2>Impactul pentru agenții AI</h2><p>Această actualizare este crucială pentru scenarii precum asistenții de suport care trebuie să schimbe permisiunile după autentificare sau pentru agenții care trebuie să se adapteze la schimbări operaționale live. De exemplu, dacă un serviciu extern devine indisponibil, poți dezactiva unealta corespondentă în timp real, fără a întrerupe fluxul conversației.</p><p>Dezvoltatorii sunt încurajați să utilizeze <strong>added_tools</strong> și <strong>removed_tools</strong> pentru a gestiona funcțiile, menținând în același timp lista principală de unelte neschimbată pentru a maximiza eficiența cache-ului. Este un pas înainte major pentru crearea de agenți AI care se comportă mai natural și răspund mai rapid la contextul schimbător al utilizatorului.</p>",
+    "body_en": "<h2>A Major Leap for Gemini API Developers</h2><p>Google has officially introduced mid-conversation system instruction and tool updates to the Gemini API. Available in preview through the new Interactions API, this update addresses a critical bottleneck for developers building long-running AI agents: the frequent invalidation of the prompt cache.</p><h2>The Power of Dynamic Instructions</h2><p>Previously, updating system instructions or tool definitions mid-session forced the model to re-read the entire conversation history, leading to higher latency and increased costs. With the new <strong>system_input</strong> step, developers can now inject new rules or tool updates at any turn while keeping the preceding tokens cached.</p><ul><li><strong>Cost Efficiency:</strong> By keeping the prompt prefix unchanged, the cache remains active throughout the session.</li><li><strong>Seamless Adaptation:</strong> Agents can now switch modes, update permissions, or change operational tools on the fly.</li><li><strong>Conflict Resolution:</strong> The model is designed to favor the most recent system instruction when conflicts arise.</li></ul><h2>Practical Use Cases</h2><p>This update is particularly powerful for complex agent workflows. Whether it is a customer support agent that needs to enable specific write-access tools after user authentication or an operational agent that must disable a tool when a downstream dependency goes offline, the new API provides the necessary control without breaking the conversation flow.</p><p>Developers should focus on using <strong>added_tools</strong> and <strong>removed_tools</strong> to manage function availability, ensuring the top-level tool list remains consistent to preserve cache hits. This update marks a significant shift toward more responsive, cost-effective, and context-aware AI agents in the Gemini ecosystem.</p>",
+    "highlights_ro": [
+      "Google introduce 'Interactions API' pentru a permite modificări ale instrucțiunilor de sistem în timpul unei conversații.",
+      "Funcționalitatea menține cache-ul prompt-ului intact, reducând semnificativ costurile de operare pentru agenții AI.",
+      "O schimbare majoră pentru dezvoltatorii care creează agenți AI complecși și dinamici."
+    ],
+    "highlights_en": [
+      "Google launches mid-conversation system instruction and tool changes via Interactions API.",
+      "Maintains prompt cache integrity, significantly lowering costs for long-running AI agents.",
+      "Enables dynamic agent behavior without re-processing entire conversation history."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-03T18:00:00+00:00",
+    "source_names": [
+      "Google The Keyword"
+    ],
+    "images": [
+      "assets/images/2026-12-03-gemini-api-mid-conversation-updates_1.jpg",
+      "assets/images/2026-12-03-gemini-api-mid-conversation-updates_2.jpg",
+      "assets/images/2026-12-03-gemini-api-mid-conversation-updates_3.jpg",
+      "assets/images/2026-12-03-gemini-api-mid-conversation-updates_4.jpg",
+      "assets/images/2026-12-03-gemini-api-mid-conversation-updates_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-03-ai-attacks-mfa-vulnerabilities",
     "slug_ro": "atacuri-ai-vulnerabilitati-mfa",
     "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
