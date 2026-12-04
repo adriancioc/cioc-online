@@ -582,6 +582,45 @@
     ]
   },
   {
+    "slug": "2026-12-04-google-chrome-distrust-p256-certs",
+    "slug_ro": "google-chrome-blocheaza-certificate-securitate",
+    "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "Google Chrome securitate P-256",
+    "focus_keyword_en": "Google Chrome P-256 security",
+    "title_ro": "Google Chrome va bloca site-uri importante din 2027",
+    "title_en": "Google Chrome to block P-256 certificates by 2027",
+    "summary": "Google Chrome will stop trusting P-256 CA keys in March 2027. Learn why this security shift is happening and what website operators need to do.",
+    "summary_ro": "Google Chrome va înceta să mai aibă încredere în certificatele P-256 din 2027. Află cum te afectează și ce trebuie să facă administratorii de site-uri.",
+    "summary_en": "Google Chrome will stop trusting P-256 CA keys in March 2027. Learn why this security shift is happening and what website operators need to do.",
+    "body_ro": "<h2>O schimbare majoră pentru securitatea web</h2><p>Google a anunțat o modificare radicală în modul în care browserul Chrome gestionează securitatea conexiunilor HTTPS. Începând cu data de 15 martie 2027, Chrome nu va mai accepta certificatele emise de autorități de certificare (CA) care utilizează chei ECDSA P-256. Această decizie vizează protejarea utilizatorilor împotriva unor amenințări criptografice emergente.</p><h2>De ce este afectat internetul?</h2><p>Standardul P-256 (secp256r1) este în prezent unul dintre cele mai utilizate mecanisme de criptare pentru securizarea traficului web. Multe platforme gigant, inclusiv Google, Cloudflare, OpenAI și chiar agenții guvernamentale, se bazează pe acest tip de infrastructură pentru a verifica identitatea site-urilor. Dacă o cheie privată a unei autorități de certificare este compromisă, atacatorii pot imita site-uri legitime, punând în pericol datele utilizatorilor.</p><h2>Tranziția către post-quantum</h2><p>Această decizie nu este doar o măsură preventivă, ci un pas accelerat către criptografia post-cuantică. Google lucrează deja cu autoritățile de certificare pentru a introduce suportul pentru Merkle Tree Certificates (MTCs), o tehnologie capabilă să reziste atacurilor viitoare realizate de computerele cuantice. Google recomandă administratorilor de site-uri să nu aștepte termenul limită și să înceapă tranziția către chei mai robuste și algoritmi hibrizi precum ML-KEM.</p><h2>Ce trebuie să faci?</h2><p>Dacă ești un utilizator obișnuit, nu trebuie să faci nimic acum, în afară de a te asigura că browserul tău este mereu actualizat. Totuși, pentru administratorii de site-uri, avertismentul este clar: contactați furnizorul de certificate sau serviciul de hosting pentru a verifica dacă lanțul de certificate actual utilizează P-256. Ignorarea acestei schimbări va duce la afișarea unui avertisment de securitate pe tot ecranul pentru vizitatorii site-ului tău, ceea ce va duce la pierderea imediată a încrederii și a traficului.</p>",
+    "body_en": "<h2>A major shift in web security</h2><p>Google has announced a significant change in how the Chrome browser handles HTTPS connection security. Starting March 15, 2027, Chrome will no longer trust digital certificates issued by certificate authorities (CAs) that rely on ECDSA P-256 keys. This decision is part of a broader effort to protect users against emerging cryptographic threats.</p><h2>Why the web is affected</h2><p>The P-256 standard (secp256r1) is currently one of the most widely used encryption mechanisms for securing web traffic. Major platforms, including Google, Cloudflare, OpenAI, and various government agencies, currently rely on this infrastructure to verify website identities. If an attacker manages to break the cryptography protecting a CA's private key, they could successfully impersonate legitimate websites, leading to massive security breaches.</p><h2>Transitioning to post-quantum</h2><p>This move is an accelerated step toward post-quantum cryptography. Google is actively collaborating with certificate authorities to introduce support for Merkle Tree Certificates (MTCs), a technology designed to withstand future threats posed by quantum computing. Google strongly encourages website operators to adopt hybrid ML-KEM key agreements to protect HTTPS traffic against modern vulnerabilities.</p><h2>What you need to know</h2><p>For the average user, no immediate action is required other than keeping your browser updated. However, for website operators, the warning is critical: reach out to your certificate authority or hosting provider immediately to determine if your current certificate chain uses P-256. Failing to replace these certificates before the March 2027 deadline will result in a full-page security warning for all visitors, effectively rendering your site inaccessible to Chrome users.</p>",
+    "highlights_ro": [
+      "Google Chrome va bloca site-urile care folosesc chei de autoritate P-256 începând cu 15 martie 2027.",
+      "Măsura vine pe fondul temerilor privind vulnerabilități criptografice și tranziția către post-quantum.",
+      "Administratorii trebuie să migreze urgent la noi standarde de criptare pentru a evita avertismentele de securitate."
+    ],
+    "highlights_en": [
+      "Google Chrome will block websites using P-256 CA keys starting March 15, 2027.",
+      "The move is part of an accelerated shift toward post-quantum cryptography standards.",
+      "Website operators must replace affected certificates to avoid full-page security warnings."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-04T09:56:39+00:00",
+    "source_names": [
+      "The Hacker News",
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-04-google-chrome-distrust-p256-certs_1.jpg",
+      "assets/images/2026-12-04-google-chrome-distrust-p256-certs_2.jpg",
+      "assets/images/2026-12-04-google-chrome-distrust-p256-certs_3.jpg",
+      "assets/images/2026-12-04-google-chrome-distrust-p256-certs_4.jpg",
+      "assets/images/2026-12-04-google-chrome-distrust-p256-certs_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-04-critical-acronis-backup-vulnerability",
     "slug_ro": "vulnerabilitate-critica-acronis-backup",
     "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
