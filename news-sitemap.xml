@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-04-whatsapp-security-warning-iphone/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T20:15:29+00:00</news:publication_date>
+      <news:title>WhatsApp Security Alert: Update Your iPhone Immediately</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-04-whatsapp-security-warning-iphone/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T20:15:29+00:00</news:publication_date>
+      <news:title>Alertă WhatsApp: Actualizează-ți iPhone-ul imediat pentru a evita…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-04-iphone-duo-400k-optimized-apps/</loc>
     <news:news>
       <news:publication>
@@ -1143,116 +1165,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T20:59:51+00:00</news:publication_date>
       <news:title>Criza de piese pentru ecranul iPhone Duo in magazinele Apple</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-02-december-pixel-watch-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T20:03:35+00:00</news:publication_date>
-      <news:title>December Pixel and Watch Update: New Features and Fixes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-02-december-pixel-watch-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T20:03:35+00:00</news:publication_date>
-      <news:title>Update decembrie pentru Google Pixel și Pixel Watch: Ce este nou</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-02-ios-27-apple-mail-smart-reply/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T19:19:03+00:00</news:publication_date>
-      <news:title>iOS 27 brings a major upgrade to Apple Mail Smart Reply</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-02-ios-27-apple-mail-smart-reply/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T19:19:03+00:00</news:publication_date>
-      <news:title>iOS 27 aduce un update major pentru Apple Mail și Smart Reply</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-02-google-launches-gemini-4-live/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T19:01:43+00:00</news:publication_date>
-      <news:title>Google Launches Gemini 4: AI That Sees Your World in Real-Time</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-02-google-launches-gemini-4-live/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T19:01:43+00:00</news:publication_date>
-      <news:title>Google lansează Gemini 4: AI-ul care îți vede lumea în timp real</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-02-apple-homeview-27-2-2-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T18:44:47+00:00</news:publication_date>
-      <news:title>Apple Releases HomeView 27.2.2 Software Update</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-02-apple-homeview-27-2-2-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T18:44:47+00:00</news:publication_date>
-      <news:title>Apple lansează update-ul HomeView 27.2.2: Ce trebuie să știi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-02-google-announces-gemini-4-live/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T18:15:14+00:00</news:publication_date>
-      <news:title>Google Announces Gemini 4 Live with Ultra-Low Latency and XR</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-02-google-announces-gemini-4-live/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T18:15:14+00:00</news:publication_date>
-      <news:title>Google lansează Gemini 4 Live: latență redusă și AI vocal avansat</news:title>
     </news:news>
   </url>
 </urlset>

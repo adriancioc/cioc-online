@@ -1,5 +1,40 @@
 [
   {
+    "slug": "2026-12-04-whatsapp-security-warning-iphone",
+    "slug_ro": "whatsapp-avertisment-securitate-iphone",
+    "url": "https://9to5mac.com/2026/12/04/whatsapp-is-urging-iphone-users-to-update-ios-amid-ongoing-security-threats/",
+    "category": "SECURITATE",
+    "virality_score": 10,
+    "focus_keyword_ro": "actualizare iOS securitate",
+    "focus_keyword_en": "iOS security update",
+    "title_ro": "Alertă WhatsApp: Actualizează-ți iPhone-ul imediat pentru a evita…",
+    "title_en": "WhatsApp Security Alert: Update Your iPhone Immediately",
+    "summary": "WhatsApp and Telegram are urging iPhone users to update iOS due to critical security vulnerabilities that allow device compromise via malicious websites.",
+    "summary_ro": "WhatsApp și Telegram avertizează utilizatorii de iPhone: versiunile vechi de iOS permit preluarea controlului prin site-uri malițioase. Actualizează acum.",
+    "summary_en": "WhatsApp and Telegram are urging iPhone users to update iOS due to critical security vulnerabilities that allow device compromise via malicious websites.",
+    "body_ro": "<h2>O amenințare critică pentru utilizatorii de iPhone</h2><p>Dacă folosești WhatsApp sau Telegram pe un iPhone care nu a mai primit actualizări de ceva timp, este momentul să acționezi. Ambele platforme de mesagerie au emis avertismente urgente pentru utilizatori, subliniind că versiunile mai vechi de iOS conțin vulnerabilități grave care pot fi exploatate prin simpla vizitare a unui site web malițios.</p><p>Această problemă nu este cauzată direct de aplicațiile de mesagerie, ci de o breșă la nivelul sistemului de operare Apple. Odată ce un atacator compromite dispozitivul prin browser, acesta poate accesa orice aplicație instalată, inclusiv istoricul tău de chat, chiar dacă mesajele sunt protejate prin criptare end-to-end.</p><h2>Dispozitivele vizate și soluția</h2><p>Vulnerabilitățile identificate vizează o gamă largă de versiuni software, inclusiv iOS 15, 16, 17 și chiar anumite iterații ale iOS 18. WhatsApp a confirmat că, în următoarele săptămâni, utilizatorii care rulează versiuni vulnerabile vor fi obligați să își actualizeze dispozitivele pentru a putea continua să utilizeze aplicația.</p><p>Pentru a te proteja, trebuie să te asiguri că ai instalat cel puțin următoarele versiuni de sistem:</p><ul><li><strong>iOS 15.8.7</strong></li><li><strong>iOS 16.7.15</strong></li><li><strong>iOS 17.5</strong></li><li><strong>iOS 18.7.7</strong></li></ul><p>Verifică secțiunea <em>Configurări > General > Actualizare software</em> și instalează orice update disponibil imediat. Nu lăsa acest proces pe mai târziu; securitatea dispozitivului tău este prima linie de apărare.</p><h2>De ce este acest risc diferit?</h2><p>Spre deosebire de atacurile clasice de tip phishing, unde trebuie să dai click pe un link suspect, aceste exploit-uri (precum Coruna sau DarkSword) pot infecta dispozitivul doar prin încărcarea unei pagini web compromise. Odată ce malware-ul a pătruns, acesta poate extrage date din orice aplicație, indiferent de nivelul de securitate al aplicației respective.</p><p>Este un memento dur că, în ecosistemul digital actual, actualizările de sistem nu sunt doar pentru funcții noi, ci pentru supraviețuirea digitală. Dacă ai prieteni sau membri ai familiei care folosesc iPhone-uri mai vechi, ajută-i să verifice versiunea de iOS. O simplă actualizare poate face diferența între un dispozitiv sigur și unul complet compromis.</p>",
+    "body_en": "<h2>A Critical Threat to iPhone Users</h2><p>If you are using WhatsApp or Telegram on an iPhone that hasn't been updated in a while, it is time to take immediate action. Both major messaging platforms have issued urgent warnings, highlighting that older versions of iOS contain severe vulnerabilities that can be exploited simply by visiting a malicious website.</p><p>This issue is not caused by the messaging apps themselves, but by a flaw within Apple's operating system. Once an attacker compromises the device via the browser, they can access any installed app, including your chat history, even though the messages themselves are protected by end-to-end encryption.</p><h2>Affected Devices and the Solution</h2><p>The identified vulnerabilities target a wide range of software versions, including iOS 15, 16, 17, and even specific iterations of iOS 18. WhatsApp has confirmed that in the coming weeks, users running vulnerable versions will be required to update their iPhones to continue using the app.</p><p>To protect yourself, you must ensure you have installed at least the following system versions:</p><ul><li><strong>iOS 15.8.7</strong></li><li><strong>iOS 16.7.15</strong></li><li><strong>iOS 17.5</strong></li><li><strong>iOS 18.7.7</strong></li></ul><p>Check your <em>Settings > General > Software Update</em> and install any available updates immediately. Do not put this off; your device's security is your first line of defense.</p><h2>Why This Risk Is Different</h2><p>Unlike classic phishing attacks, where you have to click a suspicious link, these exploits (such as Coruna and DarkSword) can infect a device simply by loading a compromised webpage. Once the malware is in, it can extract data from any app, regardless of the app's own security level.</p><p>This is a stark reminder that in today's digital ecosystem, system updates are not just about new features, but about digital survival. If you have friends or family members using older iPhones, help them check their iOS version. A simple update can make the difference between a secure device and one that is completely compromised.</p>",
+    "highlights_ro": [
+      "WhatsApp și Telegram avertizează că versiunile vechi de iOS sunt vulnerabile la atacuri prin simpla accesare a unui site web.",
+      "Nu există costuri pentru actualizare; este esențial să instalezi cele mai recente versiuni de iOS pentru a închide breșele de securitate.",
+      "Verdict: Nu amâna actualizarea. Securitatea datelor tale din aplicații depinde direct de versiunea sistemului de operare."
+    ],
+    "highlights_en": [
+      "WhatsApp and Telegram warn that outdated iOS versions are vulnerable to exploits triggered by simply visiting malicious websites.",
+      "No costs involved; users must update to the latest iOS versions to patch these critical security holes.",
+      "Verdict: Do not delay. Your app data security is entirely dependent on your OS version."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-04T20:15:29+00:00",
+    "source_names": [
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-04-whatsapp-security-warning-iphone_1.jpg",
+      "assets/images/2026-12-04-whatsapp-security-warning-iphone_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-04-iphone-duo-400k-optimized-apps",
     "slug_ro": "iphone-duo-400k-aplicatii-optimizate",
     "url": "https://www.gsmarena.com/a_fifth_of_all_ios_apps_are_now_optimized_for_the_iphone_duo-news-75772.php",
