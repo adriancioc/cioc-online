@@ -24,6 +24,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-04-ios-27-3-security-update-whatsapp/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:10:23+00:00</news:publication_date>
+      <news:title>iOS 27.3: New iPhone Duo features and critical security patch</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-04-ios-27-3-security-update-whatsapp/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T15:10:23+00:00</news:publication_date>
+      <news:title>iOS 27.3: Funcții noi pentru iPhone Duo și alertă de securitate</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-04-airpods-pro-vs-sony-xm5-review/</loc>
     <news:news>
       <news:publication>

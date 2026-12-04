@@ -36,6 +36,43 @@
     ]
   },
   {
+    "slug": "2026-12-04-ios-27-3-security-update-whatsapp",
+    "slug_ro": "ios-27-3-securitate-whatsapp-iphone",
+    "url": "https://9to5mac.com/2026/12/04/ios-27-3-adds-new-setting-that-lots-of-iphone-duo-users-will-want-to-turn-on/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "iOS 27.3 noutăți",
+    "focus_keyword_en": "iOS 27.3 features",
+    "title_ro": "iOS 27.3: Funcții noi pentru iPhone Duo și alertă de securitate",
+    "title_en": "iOS 27.3: New iPhone Duo features and critical security patch",
+    "summary": "iOS 27.3 is here with a new 'Close to Lock' setting for iPhone Duo and a critical security update for WhatsApp users. Update your device now.",
+    "summary_ro": "Apple lansează iOS 27.3 cu setări noi pentru iPhone Duo și patch-uri critice de securitate pentru WhatsApp. Află ce trebuie să faci acum.",
+    "summary_en": "iOS 27.3 is here with a new 'Close to Lock' setting for iPhone Duo and a critical security update for WhatsApp users. Update your device now.",
+    "body_ro": "<h2>iOS 27.3 aduce noutăți pentru iPhone Duo</h2><p>Apple a început distribuția actualizării iOS 27.3, un update care pune accent atât pe experiența utilizatorilor de dispozitive pliabile, cât și pe securitatea generală a ecosistemului. Cea mai așteptată noutate pentru posesorii de <strong>iPhone Duo</strong> este setarea 'Close to Lock'. Până acum, utilizatorii trebuiau să apeleze la scurtături complexe pentru a bloca ecranul la închiderea dispozitivului. Acum, opțiunea este integrată nativ în meniul Display & Brightness.</p><h2>Alertă critică de securitate WhatsApp</h2><p>Dincolo de funcțiile estetice, actualizarea este vitală din motive de securitate. WhatsApp a emis un avertisment urgent pentru utilizatorii de iOS, semnalând existența unor atacuri malware care pot compromite dispozitivele prin simpla accesare a unor site-uri web malițioase. Vulnerabilitatea afectează versiunile mai vechi de iOS, făcând instalarea acestui update obligatorie pentru protecția datelor personale.</p><h2>Cum să îți protejezi iPhone-ul</h2><p>Pentru a activa noua funcție pe iPhone Duo, accesează <strong>Settings > Display & Brightness</strong> și activează 'Close to Lock'. În ceea ce privește securitatea, nu amâna instalarea iOS 27.3. Meta a confirmat că atacurile profită de lacune în gestionarea memoriei browserului, iar singura metodă sigură de prevenție rămâne actualizarea la cea mai recentă versiune de sistem de operare.</p><p>Este esențial să înțelegem că, în peisajul actual al amenințărilor cibernetice, un update de sistem nu mai este doar o opțiune pentru funcții noi, ci o necesitate pentru siguranța digitală. Dacă folosești un iPhone Duo, vei aprecia cu siguranță noul control asupra blocării ecranului, dar nu uita că prioritatea zero rămâne securitatea aplicațiilor tale de mesagerie.</p>",
+    "body_en": "<h2>iOS 27.3 brings new features for iPhone Duo</h2><p>Apple has released iOS 27.3, a significant update that balances new hardware-specific features with essential security improvements. For <strong>iPhone Duo</strong> owners, the highlight is the new 'Close to Lock' setting. Previously, users relied on complex Shortcuts to manage screen locking behavior when folding the device. Now, this functionality is natively integrated under the Display & Brightness settings menu.</p><h2>Critical WhatsApp security warning</h2><p>Beyond the quality-of-life improvements, this update addresses a severe security threat. WhatsApp has issued an urgent warning regarding malware campaigns that can compromise iPhones simply by visiting malicious websites. This vulnerability targets older versions of iOS, making the upgrade to 27.3 a non-negotiable step for any user concerned about privacy and data integrity.</p><h2>Securing your device</h2><p>To enable the new feature on your iPhone Duo, navigate to <strong>Settings > Display & Brightness</strong> and toggle 'Close to Lock'. Regarding security, do not delay the update process. Meta has confirmed that these malware attacks exploit browser-based vulnerabilities, and the only effective mitigation is to patch your operating system immediately.</p><p>In today's digital environment, system updates are no longer just about new features; they are the primary line of defense against sophisticated cyber threats. While iPhone Duo users will certainly appreciate the refined control over their device's locking mechanism, the underlying security patches remain the most important aspect of this release. Ensure your device is updated to stay protected against evolving web-based exploits.</p>",
+    "highlights_ro": [
+      "iOS 27.3 introduce setarea 'Close to Lock' pentru iPhone Duo și rezolvă vulnerabilități critice WhatsApp.",
+      "Update-ul este disponibil gratuit pentru toți utilizatorii de iPhone compatibile.",
+      "Recomandăm instalarea imediată pentru a evita atacurile malware prin browser."
+    ],
+    "highlights_en": [
+      "iOS 27.3 adds a native 'Close to Lock' feature for iPhone Duo users.",
+      "A critical WhatsApp security vulnerability is patched in this release.",
+      "Users are urged to update immediately to prevent malware infection."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-04T15:10:23+00:00",
+    "source_names": [
+      "9to5Mac",
+      "The Hacker News"
+    ],
+    "images": [
+      "assets/images/2026-12-04-ios-27-3-security-update-whatsapp_1.jpg",
+      "assets/images/2026-12-04-ios-27-3-security-update-whatsapp_2.jpg",
+      "assets/images/2026-12-04-ios-27-3-security-update-whatsapp_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-04-airpods-pro-vs-sony-xm5-review",
     "slug_ro": "airpods-pro-vs-sony-xm5-romania",
     "url": "https://cioc.online/evergreen/vs-airpods-pro-vs-sony-wf",
