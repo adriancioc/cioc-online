@@ -19,6 +19,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-04-itel-nano-pro-card-phone_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Samsung Galaxy S27: Specs, Pricing and Launch Rumors</title>
+    <link>https://cioc.online/en/posts/2026-12-04-samsung-galaxy-s27-leaks-specs/</link>
+    <guid>https://cioc.online/en/posts/2026-12-04-samsung-galaxy-s27-leaks-specs/</guid>
+    <description>Everything we know about the upcoming Samsung Galaxy S27 series: specs, rumored European pricing, and expected 2027 launch timeline.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-04-samsung-galaxy-s27-leaks-specs_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>iPhone Duo: 400k Apps Ready, But Screen Repairs Are Failing</title>
     <link>https://cioc.online/en/posts/2026-12-04-iphone-duo-apps-and-repairs/</link>
     <guid>https://cioc.online/en/posts/2026-12-04-iphone-duo-apps-and-repairs/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-03-windows-11-autodesk-sync-bug/</guid>
     <description>Microsoft confirms that November 2026 Windows 11 updates cause data corruption in Autodesk Desktop Connector. Here is what you need to know.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-03-windows-11-autodesk-sync-bug_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>What is Post-Quantum Cryptography and Why It Matters</title>
-    <link>https://cioc.online/en/posts/2026-12-03-what-is-post-quantum-cryptography/</link>
-    <guid>https://cioc.online/en/posts/2026-12-03-what-is-post-quantum-cryptography/</guid>
-    <description>Tech giants like Google and OpenAI are pushing for post-quantum cryptography. Here is why your data needs protection against future quantum threats.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-03-what-is-post-quantum-cryptography_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
