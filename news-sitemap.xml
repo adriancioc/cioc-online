@@ -46,6 +46,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-03-samsung-galaxy-s27-privacy-display/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T21:03:02+00:00</news:publication_date>
+      <news:title>Samsung Galaxy S27 Ultra: Privacy Display 2.0 and Zoom Leaks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-03-samsung-galaxy-s27-privacy-display/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T21:03:02+00:00</news:publication_date>
+      <news:title>Samsung Galaxy S27 Ultra: Ecran Privacy 2.0 și zoom avansat</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-03-backbone-launches-free-pc-remote-play/</loc>
     <news:news>
       <news:publication>
