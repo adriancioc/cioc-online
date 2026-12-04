@@ -398,6 +398,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-03-december-googlebook-update-features/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:30:00+00:00</news:publication_date>
+      <news:title>Googlebook December Update: New Features and Security</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-03-december-googlebook-update-features/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03T18:30:00+00:00</news:publication_date>
+      <news:title>Update decembrie pentru Googlebook: Ce funcții noi primești</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-03-ios-27-2-synthid-watermark-explained/</loc>
     <news:news>
       <news:publication>
