@@ -1,5 +1,41 @@
 [
   {
+    "slug": "2026-12-04-apple-jon-prosser-lawsuit-delay",
+    "slug_ro": "proces-apple-jon-prosser-amanare",
+    "url": "https://www.macrumors.com/2026/12/04/jon-prosser-year-long-delay-ios-26-leaks-case/",
+    "category": "TECH",
+    "virality_score": 6,
+    "focus_keyword_ro": "proces Apple Jon Prosser",
+    "focus_keyword_en": "Apple Jon Prosser lawsuit",
+    "title_ro": "Procesul Apple vs Jon Prosser: Leaker-ul cere o amânare de un an",
+    "title_en": "Apple vs Jon Prosser: Leaker Seeks One-Year Trial Delay",
+    "summary": "Jon Prosser is pushing for a one-year delay in Apple's trade secrets lawsuit regarding iOS 26 leaks. Here is the latest on the legal battle.",
+    "summary_ro": "Jon Prosser solicită o amânare de un an în procesul cu Apple privind scurgerile de informații despre iOS 26. Află detaliile conflictului juridic.",
+    "summary_en": "Jon Prosser is pushing for a one-year delay in Apple's trade secrets lawsuit regarding iOS 26 leaks. Here is the latest on the legal battle.",
+    "body_ro": "<h2>Conflictul juridic dintre Apple și Jon Prosser se prelungește</h2><p>Lumea tehnologiei urmărește cu atenție un proces de referință în care gigantul din Cupertino se confruntă cu cunoscutul creator de conținut Jon Prosser. Miza? Scurgerile de informații legate de iOS 26, mai exact designul „Liquid Glass”, care a ajuns în spațiul public înainte de lansarea oficială. Recent, avocații lui Prosser au depus o cerere oficială pentru amânarea procesului cu aproximativ un an.</p><h2>De ce cere Prosser amânarea?</h2><p>În raportul depus pe 2 decembrie, echipa juridică a lui Prosser susține că termenul limită propus de Apple pentru ianuarie 2027 este nerealist. Aceștia argumentează că nu au avut suficient timp pentru a solicita documente esențiale și pentru a desfășura depoziții necesare apărării. În schimb, Apple acuză leaker-ul că tergiversează procesul și că refuză să predea documente financiare cheie, inclusiv rapoarte de venituri YouTube și analize de canal care ar putea demonstra câștigurile obținute din informațiile confidențiale.</p><h2>Miezul disputei: Ce reprezintă un secret comercial?</h2><p>Apple a dat în judecată pe Prosser și pe co-inculpatul Michael Ramacciotti în iulie 2025. Acuzația principală este că aceștia au accesat un iPhone de dezvoltare aparținând unui inginer Apple, Ethan Lipnik, și au extras detalii despre viitorul sistem de operare. Prosser a recunoscut că a văzut funcțiile pe un apel FaceTime, dar neagă orice efort coordonat de a obține secrete comerciale, susținând că ceea ce a văzut nu se încadrează în această categorie legală.</p><h2>Ce urmează pentru acest caz?</h2><p>Prosser propune acum ca un judecător să examineze în privat ce anume consideră Apple a fi „secrete comerciale”. Această mișcare este strategică: dacă informațiile scurse au devenit deja publice prin lansarea iOS 26, apărarea speră să demonstreze că acuzațiile nu mai au fundament legal. În timp ce Apple insistă că a furnizat deja toate detaliile necesare în septembrie, tensiunile dintre cele două părți rămân ridicate. Rămâne de văzut dacă instanța va accepta această amânare masivă sau dacă procesul va continua conform calendarului inițial.</p>",
+    "body_en": "<h2>The Legal Standoff Between Apple and Jon Prosser</h2><p>The tech industry is closely monitoring a high-stakes legal battle between Apple and prominent leaker Jon Prosser. The lawsuit, which centers on the unauthorized disclosure of iOS 26 features—specifically the 'Liquid Glass' redesign—has hit a new hurdle. Prosser's legal team has officially requested a one-year delay in the proceedings, citing an insufficient timeline for evidence discovery.</p><h2>Why the Delay?</h2><p>In a joint status report filed on December 2, Prosser's lawyers argued that Apple’s proposed January 2027 deadline for fact discovery is unrealistic. They claim they need more time to request documents and conduct depositions. Apple, however, paints a different picture. The company alleges that Prosser is intentionally withholding evidence, specifically YouTube revenue reports and channel analytics that could link the leaks to direct financial gain.</p><h2>The Definition of Trade Secrets</h2><p>Apple sued Prosser and Michael Ramacciotti in July 2025, alleging they misappropriated trade secrets by accessing a development iPhone belonging to an Apple engineer. Prosser has admitted to seeing features on a FaceTime call but disputes that the information constituted protected trade secrets. His defense is now pushing for a private judicial review of what Apple defines as a 'trade secret,' arguing that much of the leaked information is now in the public domain.</p><h2>What Happens Next?</h2><p>The discovery process has been fraught with delays, ranging from Prosser's personal life events to disputes over document production. With Apple insisting that it has already provided sufficient evidence and Prosser’s team questioning the relevance of the remaining discovery requests, the court faces a difficult decision. Whether the judge grants the one-year extension or forces the case to move forward remains the critical question in this ongoing saga of tech journalism and corporate intellectual property.</p>",
+    "highlights_ro": [
+      "Jon Prosser cere amânarea procesului cu un an, invocând nevoia de timp pentru descoperirea probelor.",
+      "Apple susține că Prosser ascunde documente financiare și date despre veniturile obținute din leak-uri.",
+      "Cazul vizează dezvăluirea designului Liquid Glass din iOS 26, obținut printr-un iPhone de test."
+    ],
+    "highlights_en": [
+      "Jon Prosser requests a one-year delay in the Apple lawsuit, citing discovery timeline issues.",
+      "Apple accuses the leaker of withholding financial records and YouTube revenue data.",
+      "The case centers on the unauthorized disclosure of the iOS 26 Liquid Glass redesign."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-04T12:26:17+00:00",
+    "source_names": [
+      "MacRumors",
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-04-apple-jon-prosser-lawsuit-delay_1.jpg",
+      "assets/images/2026-12-04-apple-jon-prosser-lawsuit-delay_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-04-iphone-duo-apps-and-repairs",
     "slug_ro": "probleme-si-optimizare-iphone-duo",
     "url": "https://www.macrumors.com/2026/12/03/400k-apps-optimized-for-iphone-duo/",
