@@ -291,6 +291,41 @@
     ]
   },
   {
+    "slug": "2026-12-03-google-updates-pixel-camera-gemini-translate",
+    "slug_ro": "actualizari-google-pixel-camera-gemini-translate",
+    "url": "https://9to5google.com/2026/12/03/pixel-camera-11-3/",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "actualizari Google Android",
+    "focus_keyword_en": "Google Android updates",
+    "title_ro": "Google actualizează Pixel Camera, Translate și Gemini",
+    "title_en": "Google Updates Pixel Camera, Translate, and Gemini",
+    "summary": "Google rolls out Pixel Camera 11.3, a new Translate design, and expands Gemini Tasks. Here is what is new for your Android device.",
+    "summary_ro": "Google lansează Pixel Camera 11.3, un nou design pentru Translate și extinde Gemini Tasks. Află ce noutăți primesc telefoanele tale Android.",
+    "summary_en": "Google rolls out Pixel Camera 11.3, a new Translate design, and expands Gemini Tasks. Here is what is new for your Android device.",
+    "body_ro": "<h2>Pixel Camera 11.3: Control mai precis pentru toți</h2><p>Google a început distribuția versiunii 11.3 a aplicației Pixel Camera către modelele mai vechi de telefoane Pixel. Cea mai importantă schimbare vizează interfața de control, care permite acum personalizarea sliderelor pentru expunere, balans de alb și umbre. Utilizatorii pot alege dacă aceste controale apar pe partea stângă sau dreaptă a ecranului, oferind o precizie mult mai mare în timpul fotografierii.</p><p>În plus, noua funcție <strong>Launch mode</strong> permite setarea modului implicit la deschiderea camerei (Foto sau Video), fie că folosești iconița de pe ecran sau scurtătura de dublu-click pe butonul Power. De asemenea, Google a integrat vizibil indicatorul <strong>Content Credentials</strong>, care semnalează dacă o fotografie a fost editată cu instrumente AI, o măsură de transparență preluată de la seria Pixel 10.</p><h2>Google Translate trece la un design modern</h2><p>Aplicația Google Translate pentru Android a primit un update major de interfață, adoptând o bară de navigare inferioară. Aceasta organizează funcțiile în patru tab-uri distincte, facilitând accesul rapid la traduceri, modul Live și funcția de practică. Selectorul de limbi a fost mutat în partea de sus, iar istoricul traducerilor este acum accesibil printr-un buton dedicat pentru activitate.</p><p>Deși designul este mai curat, este interesant de observat că Google a renunțat la temele dinamice (Material You) în favoarea unui accent albastru constant. Această actualizare este distribuită treptat prin server-side update, deci s-ar putea să fie nevoie de o forțare a închiderii aplicației pentru a vedea noutățile.</p><h2>Gemini Tasks: Automatizarea care ocolește Europa</h2><p>Google extinde disponibilitatea funcției <strong>Gemini Tasks</strong> în 190 de țări, permițând utilizatorilor să atribuie sarcini complexe agentului AI. Această funcție poate automatiza fluxuri de lucru, folosind date din aplicațiile conectate și istoricul conversațiilor. Din păcate, utilizatorii din Uniunea Europeană rămân momentan în afara acestei lansări, din cauza reglementărilor stricte privind inteligența artificială.</p><p>Pentru cei care au acces, Gemini poate gestiona până la 15 sarcini simultane, trimițând notificări în fundal pe măsură ce acestea progresează. Este un pas important pentru transformarea Gemini dintr-un simplu chatbot într-un asistent personal capabil să execute acțiuni concrete în ecosistemul Google.</p>",
+    "body_en": "<h2>Pixel Camera 11.3: Precision Controls for Everyone</h2><p>Google has begun rolling out version 11.3 of the Pixel Camera app to older Pixel models. The most significant change is the revamped control interface, which allows for granular customization of sliders for exposure, white balance, and shadows. Users can now choose whether these controls appear on the left or right edge of the viewfinder, offering much higher precision during shooting.</p><p>Additionally, the new <strong>Launch mode</strong> allows users to set the default mode upon opening the camera (Photo or Video), whether using the home screen icon or the power button double-tap shortcut. Google has also integrated a clear <strong>Content Credentials</strong> status, signaling whether a photo was edited with AI tools, a transparency measure carried over from the Pixel 10 series.</p><h2>Google Translate Gets a Modern Redesign</h2><p>The Google Translate app for Android has received a major interface update, adopting a floating bottom navigation bar. This organizes features into four distinct tabs, making it easier to access translations, the Live mode, and the Practice feature. The language picker has been moved to the top of the screen, and translation history is now accessible via a dedicated activity button.</p><p>While the design is cleaner, it is interesting to note that Google has moved away from dynamic theming (Material You) in favor of a constant blue accent. This update is being distributed via a server-side rollout, so you may need to force-stop the app to see the changes.</p><h2>Gemini Tasks: Automation Expands Globally</h2><p>Google is expanding the availability of <strong>Gemini Tasks</strong> to 190 countries, allowing users to assign complex actions to the AI agent. This feature can automate workflows by utilizing data from connected apps and chat history. Unfortunately, users in the European Union remain excluded from this launch for the time being, due to strict AI regulations.</p><p>For those with access, Gemini can manage up to 15 concurrent tasks, sending background notifications as they progress. It is a significant step toward transforming Gemini from a simple chatbot into a personal assistant capable of executing concrete actions within the Google ecosystem.</p>",
+    "highlights_ro": [
+      "Pixel Camera 11.3 aduce controale glisante personalizabile și mod de lansare rapidă pe modele mai vechi.",
+      "Google Translate primește o bară de navigare inferioară nouă, iar Gemini Tasks se extinde global (excluzând UE).",
+      "cioc.online consideră aceste schimbări ca fiind esențiale pentru productivitatea zilnică pe Android."
+    ],
+    "highlights_en": [
+      "Pixel Camera 11.3 introduces customizable sliders and launch modes for older Pixel phones.",
+      "Google Translate gets a bottom navigation bar, while Gemini Tasks expands to 190 countries.",
+      "cioc.online believes these updates significantly improve daily Android productivity."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-03T17:25:02+00:00",
+    "source_names": [
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-03-google-updates-pixel-camera-gemini-translate_1.jpg",
+      "assets/images/2026-12-03-google-updates-pixel-camera-gemini-translate_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-03-iphone-duo-repair-shortage",
     "slug_ro": "probleme-reparatii-iphone-duo",
     "url": "https://zonait.ro/reparatii-iphone-duo/",

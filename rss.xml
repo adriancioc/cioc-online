@@ -61,6 +61,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-03-ios-27-2-synthid-watermark-explained_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Google Updates Pixel Camera, Translate, and Gemini</title>
+    <link>https://cioc.online/en/posts/2026-12-03-google-updates-pixel-camera-gemini-translate/</link>
+    <guid>https://cioc.online/en/posts/2026-12-03-google-updates-pixel-camera-gemini-translate/</guid>
+    <description>Google rolls out Pixel Camera 11.3, a new Translate design, and expands Gemini Tasks. Here is what is new for your Android device.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-03-google-updates-pixel-camera-gemini-translate_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>iPhone Duo Repair Crisis: Apple Facing Spare Parts Shortage</title>
     <link>https://cioc.online/en/posts/2026-12-03-iphone-duo-repair-shortage/</link>
     <guid>https://cioc.online/en/posts/2026-12-03-iphone-duo-repair-shortage/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-02-proton-mail-local-search-ios/</guid>
     <description>Proton Mail now supports searching the body of encrypted emails on iOS using local device indexing. Learn how it keeps your data private.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-02-proton-mail-local-search-ios_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>iOS 27.2 Introduces Selfie Age Verification: How It Works</title>
-    <link>https://cioc.online/en/posts/2026-12-02-ios-27-2-selfie-age-verification/</link>
-    <guid>https://cioc.online/en/posts/2026-12-02-ios-27-2-selfie-age-verification/</guid>
-    <description>Apple&#x27;s iOS 27.2 adds a new selfie-based age verification feature. Learn how Apple handles your privacy and data with this new on-device estimation tool.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-02-ios-27-2-selfie-age-verification_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
