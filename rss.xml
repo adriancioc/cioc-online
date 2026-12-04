@@ -12,6 +12,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-04-iphone-duo-app-optimization-status_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Tesla-SpaceX Merger: The 3.7 Trillion Dollar Bet</title>
+    <link>https://cioc.online/en/posts/2026-12-04-tesla-spacex-merger-trillion-dollar-bet/</link>
+    <guid>https://cioc.online/en/posts/2026-12-04-tesla-spacex-merger-trillion-dollar-bet/</guid>
+    <description>Tesla and SpaceX might merge into a 3.7 trillion USD entity. What this means for shareholders and the future of robotics.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-04-tesla-spacex-merger-trillion-dollar-bet_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple Updates: iOS 27.3 Beta 3 and Music Replay</title>
     <link>https://cioc.online/en/posts/2026-12-03-apple-ios-27-3-beta-updates/</link>
     <guid>https://cioc.online/en/posts/2026-12-03-apple-ios-27-3-beta-updates/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-02-android-17-december-update-features/</guid>
     <description>Android 17 December update brings HiLight priority notifications for Pixel 11, critical security patches, and new Auracast capabilities.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-02-android-17-december-update-features_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Proton Mail adds local encrypted email search to iOS</title>
-    <link>https://cioc.online/en/posts/2026-12-02-proton-mail-local-search-ios/</link>
-    <guid>https://cioc.online/en/posts/2026-12-02-proton-mail-local-search-ios/</guid>
-    <description>Proton Mail now supports searching the body of encrypted emails on iOS using local device indexing. Learn how it keeps your data private.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-02-proton-mail-local-search-ios_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
