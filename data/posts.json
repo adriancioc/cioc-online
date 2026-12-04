@@ -35,6 +35,45 @@
     ]
   },
   {
+    "slug": "2026-12-04-android-18-beta-youtube-auto",
+    "slug_ro": "android-18-beta-youtube-auto",
+    "url": "https://9to5google.com/2026/12/04/android-18-beta-1-pixel/",
+    "category": "TECH",
+    "virality_score": 9,
+    "focus_keyword_ro": "Android 18 Beta",
+    "focus_keyword_en": "Android 18 Beta",
+    "title_ro": "Android 18 Beta și YouTube pe Android Auto: Noutăți Google",
+    "title_en": "Android 18 Beta and YouTube for Android Auto Released",
+    "summary": "Google rolls out Android 18 Beta 1 for Pixel devices and brings official YouTube support to Android Auto. Check out the latest features and updates.",
+    "summary_ro": "Google lansează Android 18 Beta 1 pentru seria Pixel și aduce oficial YouTube pe Android Auto. Află ce funcții noi primești și cum le activezi.",
+    "summary_en": "Google rolls out Android 18 Beta 1 for Pixel devices and brings official YouTube support to Android Auto. Check out the latest features and updates.",
+    "body_ro": "<h2>Android 18 Beta 1 este aici</h2><p>Google a surprins piața lansând Android 18 Beta 1 mult mai devreme decât ne-am obișnuit. Sub numele de cod „daifuku”, acest build este disponibil pentru o gamă largă de dispozitive, de la seria Pixel 6 până la cele mai noi modele Pixel 11. Utilizatorii pot accesa acest build prin Android Flash Tool sau prin înscrierea în programul oficial Android Beta.</p><p>Această lansare timpurie sugerează că Google accelerează ciclul de dezvoltare pentru noul sistem de operare. Dacă ești un entuziast tech, poți testa noile funcții, dar reține că versiunile beta pot conține bug-uri care afectează stabilitatea zilnică a telefonului.</p><h2>YouTube vine oficial pe Android Auto</h2><p>După ce a fost anunțat la Google I/O, YouTube a început să apară oficial pe interfața Android Auto. Aceasta este o schimbare majoră pentru șoferi, mai ales pentru cei care dețin mașini electrice și petrec timp în stațiile de încărcare.</p><p><strong>Limitări importante de siguranță:</strong></p><ul><li>Aplicația funcționează exclusiv atunci când mașina este staționată.</li><li>Interfața este optimizată pentru ecranele auto, oferind controale de redare standard.</li><li>Nu este permisă redarea video în timpul mersului, pentru a preveni distragerile periculoase.</li></ul><p>Deși unii utilizatori sperau la redare în fundal în timp ce conduc, Google a menținut restricțiile stricte de siguranță. Este o soluție ideală pentru momentele în care aștepți în mașină sau încarci bateria.</p><h2>Calculator 10.0: Conversii valutare la îndemână</h2><p>O altă noutate inclusă în pachetul de actualizări este Google Calculator 10.0. Aplicația a primit o funcție de conversie valutară și unități de măsură, integrând date în timp real de la Google Finance. Poți converti acum peste 130 de monede direct din calculator, fără a mai accesa browserul.</p><p>Această actualizare face parte din pachetul de îmbunătățiri Pixel Drop pentru luna noiembrie 2026. Pe lângă valute, poți converti lungime, greutate, temperatură și multe altele, făcând din calculatorul Google un instrument mult mai versatil pentru utilizatorii de zi cu zi.</p>",
+    "body_en": "<h2>Android 18 Beta 1 Arrives Early</h2><p>Google has officially kicked off the Android 18 testing cycle with the release of Beta 1, codenamed \"daifuku.\" The update is available for a wide range of devices, starting from the Pixel 6 series all the way up to the latest Pixel 11 models. This early release indicates a shift in Google's development timeline, giving developers and enthusiasts more time to test the upcoming OS features.</p><p>Users can install the update via the Android Flash Tool or by enrolling in the Android Beta Program. As with any beta software, it is recommended to back up your data before proceeding, as early builds may contain stability issues.</p><h2>YouTube Officially Lands on Android Auto</h2><p>After being teased at Google I/O earlier this year, YouTube is finally rolling out to Android Auto. This is a significant update for drivers, particularly those with electric vehicles who spend time at charging stations.</p><p><strong>Key Safety and Feature Details:</strong></p><ul><li>Video streaming is strictly limited to when the vehicle is in park.</li><li>The interface is tailored for dashboard screens, providing familiar playback controls.</li><li>Safety protocols prevent video playback while the vehicle is in motion.</li></ul><p>While some users were hoping for background audio playback while driving, Google has maintained strict safety standards. The experience is designed to be a companion for stationary moments, such as waiting in pickup lines or charging your EV.</p><h2>Google Calculator 10.0 Adds Conversions</h2><p>Alongside the OS updates, Google is rolling out Calculator 10.0. This version introduces built-in currency and unit conversions, powered by real-time data from Google Finance. You can now convert between over 130 global currencies directly within the app.</p><p>This update is part of the November 2026 Pixel Drop. In addition to currency, the app now supports conversions for length, weight, temperature, volume, and more. It is a welcome quality-of-life improvement that makes the stock calculator a much more powerful tool for daily tasks.</p>",
+    "highlights_ro": [
+      "Google a lansat Android 18 Beta 1 pentru dispozitivele Pixel și a început distribuția YouTube pe Android Auto.",
+      "Update-urile sunt gratuite, disponibile prin programul Beta și Play Store; funcția YouTube necesită mașina staționată.",
+      "Cioc.online consideră că YouTube pe mașină este util pentru încărcarea EV-urilor, dar limitările de siguranță rămân stricte."
+    ],
+    "highlights_en": [
+      "Google has released Android 18 Beta 1 for Pixel devices and started the rollout of YouTube for Android Auto.",
+      "Updates are free via the Beta program and Play Store; YouTube video playback is restricted to parked vehicles.",
+      "Cioc.online finds the YouTube integration perfect for EV charging sessions, despite strict safety limitations."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-04T20:00:02+00:00",
+    "source_names": [
+      "9to5Google",
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-04-android-18-beta-youtube-auto_1.jpg",
+      "assets/images/2026-12-04-android-18-beta-youtube-auto_2.jpg",
+      "assets/images/2026-12-04-android-18-beta-youtube-auto_3.jpg",
+      "assets/images/2026-12-04-android-18-beta-youtube-auto_4.jpg",
+      "assets/images/2026-12-04-android-18-beta-youtube-auto_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-04-over-400000-iphone-duo-apps",
     "slug_ro": "peste-400000-aplicatii-iphone-duo",
     "url": "https://www.gsmarena.com/a_fifth_of_all_ios_apps_are_now_optimized_for_the_iphone_duo-news-75772.php",

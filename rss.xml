@@ -12,6 +12,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-04-whatsapp-security-warning-iphone_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Android 18 Beta and YouTube for Android Auto Released</title>
+    <link>https://cioc.online/en/posts/2026-12-04-android-18-beta-youtube-auto/</link>
+    <guid>https://cioc.online/en/posts/2026-12-04-android-18-beta-youtube-auto/</guid>
+    <description>Google rolls out Android 18 Beta 1 for Pixel devices and brings official YouTube support to Android Auto. Check out the latest features and updates.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-04-android-18-beta-youtube-auto_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Over 400,000 Apps Now Optimized for iPhone Duo</title>
     <link>https://cioc.online/en/posts/2026-12-04-over-400000-iphone-duo-apps/</link>
     <guid>https://cioc.online/en/posts/2026-12-04-over-400000-iphone-duo-apps/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-03-ai-attacks-mfa-vulnerabilities/</guid>
     <description>Over 100 firms hit by AI-driven cyber attacks. Learn how hackers are bypassing MFA and what you need to do to secure your digital identity today.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-03-ai-attacks-mfa-vulnerabilities_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google Updates Pixel Camera, Translate, and Gemini</title>
-    <link>https://cioc.online/en/posts/2026-12-03-google-updates-pixel-camera-gemini-translate/</link>
-    <guid>https://cioc.online/en/posts/2026-12-03-google-updates-pixel-camera-gemini-translate/</guid>
-    <description>Google rolls out Pixel Camera 11.3, a new Translate design, and expands Gemini Tasks. Here is what is new for your Android device.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-03-google-updates-pixel-camera-gemini-translate_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
