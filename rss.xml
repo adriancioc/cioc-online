@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>iPhone Duo: 400,000 Apps Now Optimized for Apple&#x27;s Foldable</title>
+    <link>https://cioc.online/en/posts/2026-12-04-iphone-duo-400k-optimized-apps/</link>
+    <guid>https://cioc.online/en/posts/2026-12-04-iphone-duo-400k-optimized-apps/</guid>
+    <description>Apple hits a new milestone with 400,000 apps optimized for iPhone Duo. Discover which giants are missing and the state of the foldable ecosystem.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-04-iphone-duo-400k-optimized-apps_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Sonos Finally Brings Home Screen Widgets to iPhone Users</title>
     <link>https://cioc.online/en/posts/2026-12-04-sonos-iphone-home-screen-widgets-update/</link>
     <guid>https://cioc.online/en/posts/2026-12-04-sonos-iphone-home-screen-widgets-update/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-03-the-morning-show-season-5-final/</guid>
     <description>Apple has confirmed the release date for the final season of The Morning Show. Jennifer Aniston and Reese Witherspoon return for the grand finale.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-03-the-morning-show-season-5-final_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google Gemini Android App Bug Prevents PDF Attachments</title>
-    <link>https://cioc.online/en/posts/2026-12-03-gemini-android-pdf-bug/</link>
-    <guid>https://cioc.online/en/posts/2026-12-03-gemini-android-pdf-bug/</guid>
-    <description>Google Gemini users on Android are reporting issues with PDF attachments. Here is what we know about the current bug.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-03-gemini-android-pdf-bug_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

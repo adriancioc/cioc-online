@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-04-iphone-duo-400k-optimized-apps/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T17:54:02+00:00</news:publication_date>
+      <news:title>iPhone Duo: 400,000 Apps Now Optimized for Apple&#x27;s Foldable</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-04-iphone-duo-400k-optimized-apps/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T17:54:02+00:00</news:publication_date>
+      <news:title>iPhone Duo: 400.000 de aplicatii sunt acum optimizate pentru pliabil</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-04-sonos-iphone-home-screen-widgets-update/</loc>
     <news:news>
       <news:publication>
@@ -1231,28 +1253,6 @@
       </news:publication>
       <news:publication_date>2026-12-02T18:15:14+00:00</news:publication_date>
       <news:title>Google lansează Gemini 4 Live: latență redusă și AI vocal avansat</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-02-samsung-launches-newsrooms-denmark-finland/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T17:00:00+00:00</news:publication_date>
-      <news:title>Samsung Expands Official Media Presence in Nordic Countries</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-02-samsung-launches-newsrooms-denmark-finland/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T17:00:00+00:00</news:publication_date>
-      <news:title>Samsung își extinde prezența media oficială în țările nordice</news:title>
     </news:news>
   </url>
 </urlset>
