@@ -54,6 +54,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-04-yo-app-returns-with-encryption_1.jpg" medium="image" />
   </item>
   <item>
+    <title>TSMC Announces $100B Expansion for Arizona Chip Factories</title>
+    <link>https://cioc.online/en/posts/2026-12-04-tsmc-100-billion-arizona-investment/</link>
+    <guid>https://cioc.online/en/posts/2026-12-04-tsmc-100-billion-arizona-investment/</guid>
+    <description>TSMC is investing an additional $100 billion into its Arizona chip manufacturing campus to meet the soaring global demand for advanced semiconductors.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-04-tsmc-100-billion-arizona-investment_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple and TSMC Expand Advanced Chip Production in Arizona</title>
     <link>https://cioc.online/en/posts/2026-12-04-apple-tsmc-arizona-chip-expansion/</link>
     <guid>https://cioc.online/en/posts/2026-12-04-apple-tsmc-arizona-chip-expansion/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-04-googlebook-update-caps-lock-remap/</guid>
     <description>The latest Googlebook update finally allows users to remap the Quick Insert key to Caps Lock and adds new productivity features. Read more.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-04-googlebook-update-caps-lock-remap_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Pixel 11 Pro XL vs iPhone 18 Pro Max: Camera Shootout</title>
-    <link>https://cioc.online/en/posts/2026-12-04-pixel-11-pro-xl-vs-iphone/</link>
-    <guid>https://cioc.online/en/posts/2026-12-04-pixel-11-pro-xl-vs-iphone/</guid>
-    <description>We tested the Pixel 11 Pro XL and iPhone 18 Pro Max cameras. Which flagship takes the best photos? Read our full comparison.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-04-pixel-11-pro-xl-vs-iphone_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
