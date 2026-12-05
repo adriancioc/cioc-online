@@ -24,6 +24,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-05-ultramob-spyware-app-store-breach/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T05:55:22+00:00</news:publication_date>
+      <news:title>Dangerous UltraMob Spyware Found on Apple App Store</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-05-ultramob-spyware-app-store-breach/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T05:55:22+00:00</news:publication_date>
+      <news:title>Spyware periculos pe App Store: UltraMob a spionat utilizatori</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-05-huawei-pura-100-pro-max-leaks/</loc>
     <news:news>
       <news:publication>

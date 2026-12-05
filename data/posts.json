@@ -39,6 +39,42 @@
     ]
   },
   {
+    "slug": "2026-12-05-ultramob-spyware-app-store-breach",
+    "slug_ro": "spyware-ultramob-app-store-italia",
+    "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "spyware iPhone App Store",
+    "focus_keyword_en": "iPhone spyware App Store",
+    "title_ro": "Spyware periculos pe App Store: UltraMob a spionat utilizatori",
+    "title_en": "Dangerous UltraMob Spyware Found on Apple App Store",
+    "summary": "A spyware app named UltraMob remained on the App Store for six months. Learn how it operated and what this means for iOS security.",
+    "summary_ro": "O aplicație spyware numită UltraMob a stat 6 luni în App Store. Află cum a fost descoperită și cum să te protejezi de astfel de amenințări.",
+    "summary_en": "A spyware app named UltraMob remained on the App Store for six months. Learn how it operated and what this means for iOS security.",
+    "body_ro": "<h2>O breșă de securitate majoră în ecosistemul Apple</h2><p>Într-o lume în care ne bazăm pe siguranța oferită de App Store, vestea că un spyware comercial a reușit să treacă de filtrele Apple timp de șase luni este îngrijorătoare. Aplicația, denumită UltraMob și dezvoltată de compania italiană Robco SpA, a operat sub numele fals de MySupport, reușind să păcălească atât sistemele de verificare, cât și utilizatorii.</p><h2>Cum a operat UltraMob</h2><p>Conform raportului publicat de grupul Osservatorio Nessuno, spyware-ul a fost conceput pentru a extrage date sensibile de pe dispozitivele iPhone infectate. Deși ținta principală a fost piața din Italia, natura globală a App Store-ului face ca astfel de incidente să fie un semnal de alarmă pentru toți utilizatorii de iOS. Aplicația a fost descărcată și instalată de utilizatori care credeau că accesează un serviciu legitim de suport tehnic.</p><h2>Riscurile pentru utilizatorii din România</h2><p>Deși acest caz specific a vizat utilizatori din Italia, este esențial ca utilizatorii din România să rămână vigilenți. Chiar dacă Apple implementează măsuri stricte de securitate, niciun sistem nu este infailibil. Utilizatorii ar trebui să verifice întotdeauna permisiunile solicitate de aplicații și să evite descărcarea de utilitare care par suspecte sau care nu au recenzii solide.</p><h2>Concluzia cioc.online</h2><p>Acest incident demonstrează că securitatea digitală nu este un dat, ci un proces continuu. Apple trebuie să își reevalueze procesele de vetting pentru aplicațiile de tip utilitar. Până atunci, recomandăm utilizatorilor să fie extrem de atenți la aplicațiile pe care le instalează, indiferent de sursa oficială din care provin acestea.</p>",
+    "body_en": "<h2>A Major Security Breach in the Apple Ecosystem</h2><p>In an era where we rely heavily on the security of the App Store, the news that commercial spyware managed to bypass Apple's filters for six months is deeply concerning. The app, dubbed UltraMob and developed by the Italian company Robco SpA, operated under the guise of an app named MySupport, successfully deceiving both verification systems and users.</p><h2>How UltraMob Operated</h2><p>According to a report by the Italian digital rights group Osservatorio Nessuno, the spyware was designed to harvest sensitive data from infected iPhones. While the primary targets were users in Italy, the global nature of the App Store makes such incidents a wake-up call for iOS users everywhere. Victims were tricked into installing the app under the impression that it was a legitimate technical support tool.</p><h2>The Broader Impact on iOS Security</h2><p>While this specific campaign was geographically focused, it highlights the persistent threat of commercial spyware. Even with Apple's stringent security measures, no system is entirely immune to sophisticated social engineering and obfuscation techniques used by developers like Robco SpA. This incident underscores the importance of user vigilance, even when downloading apps from official marketplaces.</p><h2>The cioc.online Verdict</h2><p>This breach serves as a stark reminder that digital security is not a static state but a continuous battle. Apple must urgently re-evaluate its vetting processes for utility-style apps. Until then, we strongly advise users to scrutinize app permissions and avoid installing tools that lack transparent developer history or credible reviews.</p>",
+    "highlights_ro": [
+      "O aplicație spyware numită UltraMob a fost activă în App Store timp de 6 luni sub masca unei aplicații de suport.",
+      "Amenințarea a vizat utilizatori din Italia, fiind dezvoltată de compania italiană Robco SpA.",
+      "Apple a eliminat aplicația, dar incidentul ridică semne mari de întrebare privind procesul de verificare."
+    ],
+    "highlights_en": [
+      "The UltraMob spyware hid in the App Store for six months disguised as a support app.",
+      "Developed by Italy-based Robco SpA, it targeted iPhone users in the Italian region.",
+      "Apple has removed the app, but the discovery highlights critical gaps in app vetting."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-05T05:55:22+00:00",
+    "source_names": [
+      "The Hacker News"
+    ],
+    "images": [
+      "assets/images/2026-12-05-ultramob-spyware-app-store-breach_1.jpg",
+      "assets/images/2026-12-05-ultramob-spyware-app-store-breach_2.jpg",
+      "assets/images/2026-12-05-ultramob-spyware-app-store-breach_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-05-huawei-pura-100-pro-max-leaks",
     "slug_ro": "huawei-pura-100-pro-max-zvonuri",
     "url": "https://www.gsmarena.com/huaweis_wide_pura_flagship_said_to_feature_dual_periscope_cameras-news-75780.php",
