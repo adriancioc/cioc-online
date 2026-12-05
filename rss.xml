@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Android 18 Beta Is Here: What You Need to Know</title>
+    <link>https://cioc.online/en/posts/2026-12-04-android-18-beta-pixel-guide/</link>
+    <guid>https://cioc.online/en/posts/2026-12-04-android-18-beta-pixel-guide/</guid>
+    <description>Google has surprisingly released the first Android 18 Beta for Pixel devices. Check compatibility, new features, and installation requirements.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-04-android-18-beta-pixel-guide_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>WhatsApp Security Alert: Update Your iPhone Immediately</title>
     <link>https://cioc.online/en/posts/2026-12-04-whatsapp-security-warning-iphone/</link>
     <guid>https://cioc.online/en/posts/2026-12-04-whatsapp-security-warning-iphone/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-03-backbone-launches-free-pc-remote-play/</guid>
     <description>Discover Backbone&#x27;s new free PC Remote Play app allowing you to stream computer games to mobile devices and smart TVs without needing their controller.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-03-backbone-launches-free-pc-remote-play_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Critical Linux Vulnerabilities: What You Need to Know</title>
-    <link>https://cioc.online/en/posts/2026-12-03-critical-linux-vulnerabilities-security/</link>
-    <guid>https://cioc.online/en/posts/2026-12-03-critical-linux-vulnerabilities-security/</guid>
-    <description>A 21-year-old Linux kernel flaw and critical industrial software vulnerabilities are putting systems at risk. Here is how to protect your infrastructure.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-03-critical-linux-vulnerabilities-security_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

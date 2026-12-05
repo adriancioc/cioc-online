@@ -1,5 +1,44 @@
 [
   {
+    "slug": "2026-12-04-android-18-beta-pixel-guide",
+    "slug_ro": "android-18-beta-lansare-pixel",
+    "url": "https://9to5google.com/2026/12/04/how-to-install-android-18-beta-google-pixel/",
+    "category": "TECH",
+    "virality_score": 9,
+    "focus_keyword_ro": "Android 18 Beta",
+    "focus_keyword_en": "Android 18 Beta",
+    "title_ro": "Android 18 Beta a sosit: Ce trebuie să știi înainte de instalare",
+    "title_en": "Android 18 Beta Is Here: What You Need to Know",
+    "summary": "Google has surprisingly released the first Android 18 Beta for Pixel devices. Check compatibility, new features, and installation requirements.",
+    "summary_ro": "Google a lansat surprinzător Android 18 Beta pentru telefoanele Pixel. Află ce dispozitive sunt compatibile și ce noutăți aduce acest build preliminar.",
+    "summary_en": "Google has surprisingly released the first Android 18 Beta for Pixel devices. Check compatibility, new features, and installation requirements.",
+    "body_ro": "<h2>Android 18 Beta: O surpriză timpurie de la Google</h2><p>Google a surprins comunitatea tech lansând prima versiune Beta pentru Android 18, cu mult înainte de fereastra obișnuită de lansare din februarie. Această mișcare marchează o schimbare de strategie, Google vizând atingerea stabilității platformei mult mai devreme în 2027.</p><p>Pentru utilizatorii de telefoane Google Pixel, acest build reprezintă prima oportunitate de a testa viitorul sistem de operare. Totuși, este important de reținut că, în acest stadiu, build-ul este orientat strict către dezvoltatori și entuziaști, nefiind recomandat pentru dispozitivele principale de zi cu zi.</p><h2>Dispozitive compatibile și limitări</h2><p>Vestea mai puțin bună vizează posesorii de dispozitive mai vechi. Odată cu acest release, seria Pixel 6, inclusiv modelul 6a, a ieșit oficial din perioada de suport pentru actualizări majore de sistem. Astfel, Android 18 Beta este disponibil începând cu seria Pixel 7 și până la cele mai noi modele din gama Pixel 11.</p><p>Instalarea se poate face prin programul oficial Android Beta pentru Pixel sau prin flash-ul manual al imaginilor de fabrică. Recomandăm prudență maximă: instalarea unei imagini de fabrică va șterge complet datele de pe telefon, motiv pentru care backup-ul este obligatoriu.</p><h2>Ce aduce nou Android 18?</h2><p>Deși interfața pare familiară la prima vedere, sub capotă se pregătesc schimbări interesante. Printre noutățile identificate în cod se numără:</p><ul><li><strong>Scurtături personalizabile pe ecranul de blocare:</strong> Utilizatorii vor putea în curând să adauge orice aplicație ca scurtătură direct pe lock screen.</li><li><strong>Badge-uri de notificare stil iOS:</strong> Google testează posibilitatea de a afișa numărul notificărilor în badge-uri numerice, nu doar sub forma punctelor clasice.</li><li><strong>Setări avansate:</strong> Se pregătește o interfață separată pentru setările DNS privat, oferind un control mai granular.</li></ul><p>Este esențial să înțelegeți că multe dintre aceste funcții nu sunt active implicit în acest prim build. Google le introduce treptat, iar stabilitatea sistemului poate fi precară în acest moment. Dacă decideți să instalați versiunea Beta, asigurați-vă că aveți bootloader-ul deblocat sau cel puțin opțiunea OEM Unlocking activată pentru a evita blocarea dispozitivului în caz de eroare.</p>",
+    "body_en": "<h2>Android 18 Beta: An Unexpected Early Arrival</h2><p>Google has surprised the tech world by releasing the first Android 18 Beta, significantly earlier than the typical February rollout. This shift in the development cycle suggests that Google is aiming for platform stability much earlier in 2027, signaling a more aggressive update strategy.</p><p>For Google Pixel users, this build is the first chance to peek into the future of Android. However, it is crucial to note that this release is primarily targeted at developers and enthusiasts. It is not intended for daily drivers, as stability and app compatibility are not guaranteed at this early stage.</p><h2>Compatibility and Device Support</h2><p>The release brings a bittersweet reality for older hardware owners. With the Android 18 cycle, the Pixel 6 series—including the 6a—has officially reached the end of its major OS update support. Consequently, the Android 18 Beta is available starting from the Pixel 7 series up to the latest Pixel 11 models.</p><p>Installation is possible via the official Android Beta for Pixel program or by manually flashing factory images. Users should be aware that flashing a factory image will wipe all data from the device. Always ensure you have a comprehensive backup before proceeding.</p><h2>Key Features and Pipeline Additions</h2><p>While the initial build might look sparse, there are several features currently in the pipeline that Google is preparing to flip on in future updates:</p><ul><li><strong>Expanded Lock Screen Shortcuts:</strong> Users will soon be able to assign any app as a shortcut on the lock screen, moving beyond the current limited selection.</li><li><strong>Notification Badge Styles:</strong> Google is testing an iOS-style numeric notification badge, providing an alternative to the traditional notification dots.</li><li><strong>Settings Overhaul:</strong> A dedicated settings page for Private DNS is in the works, allowing for more granular network control.</li></ul><p>It is important to manage expectations: many of these features are not live by default in the first build. Google is likely to enable them in subsequent biweekly updates. If you choose to install the beta, ensure your bootloader is managed correctly, and keep in mind that this is a testing environment meant for early adopters and developers.</p>",
+    "highlights_ro": [
+      "Google a lansat neașteptat prima versiune Beta pentru Android 18, devansând calendarul obișnuit.",
+      "Disponibil pentru Pixel 7 și modelele ulterioare; Pixel 6 și 6a au ieșit oficial din ciclul de suport.",
+      "Versiunea actuală este destinată dezvoltatorilor, cu funcții noi precum scurtături pe ecranul de blocare."
+    ],
+    "highlights_en": [
+      "Google released the first Android 18 Beta ahead of schedule, shifting the development cycle.",
+      "Compatible with Pixel 7 and newer; Pixel 6 series is officially dropped from support.",
+      "The build focuses on developer testing, featuring lock screen shortcuts and notification badges."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-04T21:50:00+00:00",
+    "source_names": [
+      "9to5Google",
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-04-android-18-beta-pixel-guide_1.jpg",
+      "assets/images/2026-12-04-android-18-beta-pixel-guide_2.jpg",
+      "assets/images/2026-12-04-android-18-beta-pixel-guide_3.jpg",
+      "assets/images/2026-12-04-android-18-beta-pixel-guide_4.jpg",
+      "assets/images/2026-12-04-android-18-beta-pixel-guide_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-04-whatsapp-security-warning-iphone",
     "slug_ro": "whatsapp-avertisment-securitate-iphone",
     "url": "https://9to5mac.com/2026/12/04/whatsapp-is-urging-iphone-users-to-update-ios-amid-ongoing-security-threats/",
