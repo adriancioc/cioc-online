@@ -26,6 +26,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-05-huawei-pura-100-pro-max-leaks_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Chamberlain MyQ: New Terms Allow AI Training on Your Video Data</title>
+    <link>https://cioc.online/en/posts/2026-12-04-chamberlain-myq-privacy-ai-terms/</link>
+    <guid>https://cioc.online/en/posts/2026-12-04-chamberlain-myq-privacy-ai-terms/</guid>
+    <description>Chamberlain is updating its ToS to claim perpetual rights to your video data for AI training. Here is what you need to know about your smart home privacy.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-04-chamberlain-myq-privacy-ai-terms_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Yo is back: The minimalist messenger returns with encryption</title>
     <link>https://cioc.online/en/posts/2026-12-04-yo-app-returns-with-encryption/</link>
     <guid>https://cioc.online/en/posts/2026-12-04-yo-app-returns-with-encryption/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-04-itel-nano-pro-card-phone/</guid>
     <description>Itel introduces the Nano Pro, a compact, card-sized feature phone with a metal frame and USB-C charging. Check out the specs.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-04-itel-nano-pro-card-phone_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google Chrome to block P-256 certificates by 2027</title>
-    <link>https://cioc.online/en/posts/2026-12-04-google-chrome-distrust-p256-certs/</link>
-    <guid>https://cioc.online/en/posts/2026-12-04-google-chrome-distrust-p256-certs/</guid>
-    <description>Google Chrome will stop trusting P-256 CA keys in March 2027. Learn why this security shift is happening and what website operators need to do.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-04-google-chrome-distrust-p256-certs_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

@@ -110,6 +110,41 @@
     ]
   },
   {
+    "slug": "2026-12-04-chamberlain-myq-privacy-ai-terms",
+    "slug_ro": "chamberlain-myq-termeni-confidentialitate-ai",
+    "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "Chamberlain MyQ securitate date",
+    "focus_keyword_en": "Chamberlain MyQ privacy terms",
+    "title_ro": "Chamberlain MyQ: Termeni noi care îți pun intimitatea în pericol",
+    "title_en": "Chamberlain MyQ: New Terms Allow AI Training on Your Video Data",
+    "summary": "Chamberlain is updating its ToS to claim perpetual rights to your video data for AI training. Here is what you need to know about your smart home privacy.",
+    "summary_ro": "Chamberlain schimbă termenii de utilizare: își rezervă dreptul perpetuu de a folosi datele video și audio pentru antrenarea AI. Află ce se întâmplă.",
+    "summary_en": "Chamberlain is updating its ToS to claim perpetual rights to your video data for AI training. Here is what you need to know about your smart home privacy.",
+    "body_ro": "<h2>O schimbare radicală pentru siguranța casei tale</h2><p>Dacă folosești dispozitive Chamberlain, LiftMaster sau MyQ, trebuie să fii extrem de atent. Începând cu 6 ianuarie 2027, compania Chamberlain Group implementează o serie de modificări în termenii și condițiile sale de utilizare care ar trebui să ridice semne de întrebare oricărui utilizator preocupat de intimitate. Practic, compania își rezervă dreptul de a accesa și utiliza orice date capturate de camerele tale smart pentru scopuri proprii, inclusiv antrenarea algoritmilor de inteligență artificială.</p><h2>Ce înseamnă acești termeni pentru utilizatori?</h2><p>Documentul oficial stipulează că utilizatorii acordă companiei o licență <strong>perpetuă, irevocabilă și sublicențiabilă</strong> pentru a stoca, procesa și distribui orice conținut video sau audio capturat prin sistemele MyQ. Această licență acoperă aproape orice acțiune imaginabilă, de la modificarea materialelor până la crearea de produse derivate, fără a oferi utilizatorului vreo compensație sau posibilitate reală de retragere a consimțământului.</p><h2>Antrenarea AI pe datele tale private</h2><p>Chamberlain introduce funcții noi precum „Video Search” și „Anomaly Detection”, care promit să detecteze tipare de comportament ale membrilor familiei tale. Deși aceste funcții pot părea utile la prima vedere, ele vin cu un cost ridicat: datele tale video devin combustibil pentru modelele lor de AI. Mai mult, chiar dacă alegi să dezactivezi funcțiile de procesare AI din aplicație, licența pe care ai acordat-o companiei rămâne valabilă. Aceasta înseamnă că datele tale deja colectate sunt în continuare la dispoziția lor.</p><h2>Concluzia cioc.online</h2><p>Această mișcare este una dintre cele mai nefirești și invazive politici de confidențialitate întâlnite în segmentul smart home. În contextul legislației europene privind protecția datelor (GDPR), o astfel de clauză ar fi extrem de greu de susținut, dar pentru utilizatorii care au deja aceste echipamente instalate, riscul este real. Recomandăm tuturor posesorilor de sisteme MyQ să reevalueze necesitatea acestor camere în interiorul locuinței și să verifice setările de confidențialitate imediat ce noii termeni intră în vigoare.</p>",
+    "body_en": "<h2>A Major Privacy Shift for Smart Home Users</h2><p>If you own Chamberlain, LiftMaster, or MyQ smart home devices, you need to pay close attention to your inbox. Starting January 6th, 2027, Chamberlain Group is implementing a massive overhaul of its Terms of Service that effectively grants the company permanent access to your home data. This includes video and audio feeds, which the company intends to use for training its artificial intelligence models.</p><h2>What the New Terms Actually Say</h2><p>The updated legal document states that by using MyQ offerings, you grant Chamberlain a <strong>non-exclusive, worldwide, royalty-free, perpetual, and irrevocable</strong> license to store, process, and distribute your content. This license is incredibly broad, covering everything from reproducing and modifying your video footage to creating derivative works for any purpose, including the development of new products and services.</p><h2>AI Training and the Illusion of Control</h2><p>Chamberlain is introducing new AI-powered features such as anomaly detection, which attempts to recognize patterns in when you and your household members arrive or leave home. While these features are marketed as convenience tools, they are powered by your personal data. Crucially, the fine print reveals that even if you choose to disable these AI processing features within the MyQ app, your initial grant of rights remains intact. You cannot simply opt out of the license you have already provided.</p><h2>The Cioc.online Verdict</h2><p>This policy is a significant overreach that undermines the basic expectation of privacy within one's own home. While Chamberlain claims these rights are necessary to provide their services, a perpetual, irrevocable license is far beyond what is required for standard smart home functionality. We strongly advise users to scrutinize these changes and consider whether the convenience of these features is worth the permanent surrender of their home video data rights.</p>",
+    "highlights_ro": [
+      "Chamberlain/MyQ impune din 6 ianuarie 2027 termeni de utilizare extrem de invazivi pentru utilizatori.",
+      "Compania își rezervă dreptul perpetuu de a folosi datele video și audio pentru antrenarea modelelor AI.",
+      "Cioc.online recomandă prudență maximă: drepturile acordate nu pot fi revocate nici după dezactivarea funcțiilor AI."
+    ],
+    "highlights_en": [
+      "Chamberlain/MyQ is overhauling its Terms of Service effective January 6th, 2027.",
+      "The company claims a perpetual, irrevocable right to use your video and audio data for AI training.",
+      "Cioc.online warns that these rights remain in effect even if you disable AI features in the app."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-04T23:32:35+00:00",
+    "source_names": [
+      "The Verge"
+    ],
+    "images": [
+      "assets/images/2026-12-04-chamberlain-myq-privacy-ai-terms_1.jpg",
+      "assets/images/2026-12-04-chamberlain-myq-privacy-ai-terms_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-04-yo-app-returns-with-encryption",
     "slug_ro": "aplicatia-yo-revine-cu-criptare",
     "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
