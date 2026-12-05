@@ -108,6 +108,42 @@
     ]
   },
   {
+    "slug": "2026-12-04-apple-tsmc-arizona-chip-expansion",
+    "slug_ro": "productie-cipuri-apple-arizona-tsmc",
+    "url": "https://9to5mac.com/2026/12/04/tim-cook-touts-apples-us-chip-production-as-tsmc-breaks-ground-on-arizona-expansion/",
+    "category": "TECH",
+    "virality_score": 6,
+    "focus_keyword_ro": "productie cipuri Apple Arizona",
+    "focus_keyword_en": "Apple TSMC Arizona chip production",
+    "title_ro": "Apple și TSMC extind producția de cipuri avansate în SUA",
+    "title_en": "Apple and TSMC Expand Advanced Chip Production in Arizona",
+    "summary": "Apple and TSMC break ground on a new Arizona facility, aiming for over 100 million chips produced annually in the US. Here is the strategic impact.",
+    "summary_ro": "Apple confirmă producția a peste 100 de milioane de cipuri în Arizona. Află ce înseamnă acest pas pentru viitorul dispozitivelor tale.",
+    "summary_en": "Apple and TSMC break ground on a new Arizona facility, aiming for over 100 million chips produced annually in the US. Here is the strategic impact.",
+    "body_ro": "<h2>O nouă etapă pentru producția Apple în SUA</h2><p>Într-un moment marcat de o competiție globală acerbă pentru supremația tehnologică, Apple și TSMC au marcat un punct de cotitură prin începerea lucrărilor la cea de-a cincea unitate de producție din Arizona. Tim Cook, prezent la eveniment alături de liderii industriei, a subliniat importanța acestui parteneriat pentru viitorul hardware-ului Apple.</p><h2>Peste 100 de milioane de cipuri „Made in USA”</h2><p>Apple nu mai este doar un client, ci cel mai mare partener al TSMC în Statele Unite. În cursul acestui an, facilitățile din Arizona au livrat deja peste 100 de milioane de cipuri utilizate în gama iPhone, iPad și Apple Watch. Această capacitate de producție este esențială pentru strategia de diversificare a gigantului din Cupertino, reducând dependența de fabricile din Taiwan.</p><h2>Tehnologia de 3 nanometri devine realitate</h2><p>Dincolo de volumele de producție, marea noutate este tranziția către procesul de fabricație pe 3 nanometri. Această tehnologie, mult mai eficientă energetic, va fi implementată în a doua fabrică din Arizona, cu producția programată să înceapă în a doua jumătate a anului 2027. Este un salt tehnologic major care va aduce performanțe superioare pentru viitoarele generații de procesoare Apple Silicon.</p><h2>Impactul pentru consumatorii din România</h2><p>Deși producția are loc în SUA, impactul este global. Diversificarea lanțului de aprovizionare înseamnă o mai mare reziliență în fața crizelor logistice, ceea ce ajută la menținerea disponibilității produselor pe piața europeană. Totuși, costurile de producție în SUA rămân semnificativ mai mari decât în Asia, ceea ce ar putea influența prețurile finale ale dispozitivelor premium pe termen lung. Rămâne de văzut cum va echilibra Apple aceste investiții masive de 600 de miliarde de dolari cu așteptările consumatorilor privind prețurile din magazinele din România.</p>",
+    "body_en": "<h2>A Strategic Shift in Chip Manufacturing</h2><p>The semiconductor landscape is undergoing a massive transformation as Apple and TSMC solidify their partnership in the United States. During a recent groundbreaking ceremony in Phoenix, Arizona, Apple executive chairman Tim Cook highlighted the company's commitment to expanding domestic chip production, marking a significant milestone in the American Manufacturing Program.</p><h2>Scaling Up to 100 Million Units</h2><p>Apple currently stands as TSMC Arizona's largest customer. With the latest expansion, the company is on track to produce over 100 million cutting-edge chips this year alone. These components are powering a wide range of devices, including the iPhone, iPad, and Apple Watch, signaling that domestic production is no longer just a pilot project but a core pillar of Apple's supply chain.</p><h2>The 3nm Milestone</h2><p>The most anticipated development is the introduction of 3-nanometer process technology in the US. TSMC has confirmed that its second Arizona factory will be equipped to handle this advanced node, with production now slated to begin in the second half of 2027—a timeline that has been pulled forward from initial 2028 projections. This will bring the most efficient chip manufacturing capabilities directly to American soil.</p><h2>Global Implications</h2><p>While the investment is centered in Arizona, the implications are global. By investing over $265 billion into US manufacturing, TSMC is creating a more robust supply chain that benefits international markets, including Europe. However, the high costs associated with domestic production raise questions about the long-term pricing strategy for premium consumer electronics. As Apple continues its $600 billion commitment to the US, the balance between supply chain security and consumer affordability remains the primary challenge for the coming years.</p>",
+    "highlights_ro": [
+      "Apple și TSMC au demarat construcția celei de-a cincea fabrici de cipuri în Arizona.",
+      "Peste 100 de milioane de cipuri pentru iPhone, iPad și Apple Watch sunt produse anual în SUA.",
+      "O mișcare strategică pentru diversificarea lanțului de aprovizionare, dincolo de Taiwan."
+    ],
+    "highlights_en": [
+      "Apple and TSMC have broken ground on the fifth chip fabrication plant in Phoenix, Arizona.",
+      "The facility is set to produce over 100 million chips for Apple devices this year.",
+      "TSMC is accelerating its 3nm production timeline for US facilities to late 2027."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-04T21:50:32+00:00",
+    "source_names": [
+      "9to5Mac",
+      "The Verge"
+    ],
+    "images": [
+      "assets/images/2026-12-04-apple-tsmc-arizona-chip-expansion_1.jpg",
+      "assets/images/2026-12-04-apple-tsmc-arizona-chip-expansion_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-04-android-18-beta-pixel-guide",
     "slug_ro": "android-18-beta-lansare-pixel",
     "url": "https://9to5google.com/2026/12/04/how-to-install-android-18-beta-google-pixel/",
