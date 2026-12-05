@@ -2,25 +2,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://cioc.online/en/posts/2026-12-05-post-black-friday-apple-deals/</loc>
+    <loc>https://cioc.online/en/posts/2026-12-05-apple-holiday-deals-analysis/</loc>
     <news:news>
       <news:publication>
         <news:name>DC — Daniel Cioc</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-05T16:33:39+00:00</news:publication_date>
-      <news:title>Post-Black Friday Apple Deals: What Is Still Worth Buying</news:title>
+      <news:title>Apple Holiday Deals: A Reality Check for Global Buyers</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://cioc.online/posts/2026-12-05-post-black-friday-apple-deals/</loc>
+    <loc>https://cioc.online/posts/2026-12-05-apple-holiday-deals-analysis/</loc>
     <news:news>
       <news:publication>
         <news:name>DC — Daniel Cioc</news:name>
         <news:language>ro</news:language>
       </news:publication>
       <news:publication_date>2026-12-05T16:33:39+00:00</news:publication_date>
-      <news:title>Reduceri Apple post-Black Friday: Ce merită atenția ta acum</news:title>
+      <news:title>Reducerile Apple de decembrie: Ce merită și ce este doar marketing</news:title>
     </news:news>
   </url>
   <url>
@@ -1055,182 +1055,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T21:03:02+00:00</news:publication_date>
       <news:title>Samsung Galaxy S27 Ultra: Ecran Privacy 2.0 și zoom avansat</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-google-launches-gemini-4-live/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T20:13:23+00:00</news:publication_date>
-      <news:title>Google Launches Gemini 4 Live: Near-Instant AI Conversations</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-google-launches-gemini-4-live/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T20:13:23+00:00</news:publication_date>
-      <news:title>Google lansează Gemini 4 Live: Conversații AI aproape instantanee</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-disable-natural-language-calendar-ios-27/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T20:05:05+00:00</news:publication_date>
-      <news:title>How to disable natural language detection in iOS 27 Calendar</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-disable-natural-language-calendar-ios-27/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T20:05:05+00:00</news:publication_date>
-      <news:title>Cum dezactivezi detecția limbajului natural în Calendar pe iOS 27</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-backbone-launches-free-pc-remote-play/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T19:56:55+00:00</news:publication_date>
-      <news:title>Backbone launches free PC Remote Play app for Android and TVs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-backbone-launches-free-pc-remote-play/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T19:56:55+00:00</news:publication_date>
-      <news:title>Backbone lansează o aplicație gratuită de PC Remote Play pentru Android…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-critical-linux-vulnerabilities-security/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T19:21:39+00:00</news:publication_date>
-      <news:title>Critical Linux Vulnerabilities: What You Need to Know</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-critical-linux-vulnerabilities-security/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T19:21:39+00:00</news:publication_date>
-      <news:title>Vulnerabilități critice în Linux: Ce trebuie să știi acum</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-googlebook-december-update-features/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T19:04:46+00:00</news:publication_date>
-      <news:title>Googlebook December Update: 48 New Features and Fixes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-googlebook-december-update-features/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T19:04:46+00:00</news:publication_date>
-      <news:title>Update major pentru Googlebook: 48 de funcții noi și securitate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-amazon-best-buy-gaming-deals/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:42:42+00:00</news:publication_date>
-      <news:title>Amazon and Best Buy launch new video game B2G1 deals</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-amazon-best-buy-gaming-deals/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:42:42+00:00</news:publication_date>
-      <news:title>Promotii jocuri video: Amazon si Best Buy lanseaza oferte noi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-december-googlebook-update-features/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:30:00+00:00</news:publication_date>
-      <news:title>Googlebook December Update: New Features and Security</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-december-googlebook-update-features/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:30:00+00:00</news:publication_date>
-      <news:title>Update decembrie pentru Googlebook: Ce funcții noi primești</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-ios-27-2-synthid-watermark-explained/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:25:11+00:00</news:publication_date>
-      <news:title>iOS 27.2 Adds Invisible SynthID Watermarks to AI Photos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-ios-27-2-synthid-watermark-explained/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:25:11+00:00</news:publication_date>
-      <news:title>iOS 27.2: Apple introduce marcaje invizibile SynthID pentru poze</news:title>
     </news:news>
   </url>
 </urlset>
