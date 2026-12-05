@@ -131,6 +131,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-04-openai-california-government-partnership_1.jpg" medium="image" />
   </item>
   <item>
+    <title>AirPods 5 Drop to $99: Is the Amazon Deal Worth It?</title>
+    <link>https://cioc.online/en/posts/2026-12-04-airpods-5-amazon-deal-analysis/</link>
+    <guid>https://cioc.online/en/posts/2026-12-04-airpods-5-amazon-deal-analysis/</guid>
+    <description>Apple&#x27;s AirPods 5 hit an all-time low of $99 on Amazon US. We analyze the deal and whether it&#x27;s worth the hassle for international buyers.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-04-airpods-5-amazon-deal-analysis_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>iOS 27.3: New iPhone Duo features and critical security patch</title>
     <link>https://cioc.online/en/posts/2026-12-04-ios-27-3-security-update-whatsapp/</link>
     <guid>https://cioc.online/en/posts/2026-12-04-ios-27-3-security-update-whatsapp/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-04-google-chrome-distrust-p256-certs/</guid>
     <description>Google Chrome will stop trusting P-256 CA keys in March 2027. Learn why this security shift is happening and what website operators need to do.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-04-google-chrome-distrust-p256-certs_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Critical Acronis Backup Flaw: Update Immediately</title>
-    <link>https://cioc.online/en/posts/2026-12-04-critical-acronis-backup-vulnerability/</link>
-    <guid>https://cioc.online/en/posts/2026-12-04-critical-acronis-backup-vulnerability/</guid>
-    <description>Hackers are actively exploiting a critical vulnerability in Acronis Backup plugins for cPanel and Plesk. Patch your servers now.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-04-critical-acronis-backup-vulnerability_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
