@@ -552,6 +552,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-04-critical-zimbra-vulnerability-security/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T07:26:58+00:00</news:publication_date>
+      <news:title>Critical Zimbra Flaw Keeps Hackers Inside After Password Reset</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-04-critical-zimbra-vulnerability-security/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T07:26:58+00:00</news:publication_date>
+      <news:title>Vulnerabilitate critică Zimbra: Hackerii păstrează accesul la mail</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-04-samsung-galaxy-s27-leaks-specs/</loc>
     <news:news>
       <news:publication>

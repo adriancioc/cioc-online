@@ -911,6 +911,42 @@
     ]
   },
   {
+    "slug": "2026-12-04-critical-zimbra-vulnerability-security",
+    "slug_ro": "vulnerabilitate-critica-zimbra-securitate",
+    "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "vulnerabilitate Zimbra",
+    "focus_keyword_en": "Zimbra vulnerability",
+    "title_ro": "Vulnerabilitate critică Zimbra: Hackerii păstrează accesul la mail",
+    "title_en": "Critical Zimbra Flaw Keeps Hackers Inside After Password Reset",
+    "summary": "A new unpatched Zimbra vulnerability allows attackers to maintain mailbox access even after password resets. Learn how to protect your infrastructure.",
+    "summary_ro": "O nouă breșă de securitate în Zimbra permite atacatorilor să mențină accesul la conturile de email chiar și după schimbarea parolei. Află riscurile.",
+    "summary_en": "A new unpatched Zimbra vulnerability allows attackers to maintain mailbox access even after password resets. Learn how to protect your infrastructure.",
+    "body_ro": "<h2>O breșă de securitate majoră în Zimbra</h2><p>Securitatea platformelor de colaborare self-hosted a primit o lovitură dură. O nouă vulnerabilitate descoperită în Zimbra Collaboration Suite permite atacatorilor să mențină accesul la conturile de email compromise, chiar și după ce utilizatorul a schimbat parola. Această metodă de persistență transformă un incident de securitate obișnuit într-o amenințare de lungă durată pentru companii.</p><h2>Cum funcționează atacul</h2><p>Conform raportului publicat de compania de securitate Rapid7, atacatorii pot exploata această breșă pentru a-și securiza prezența în interiorul infrastructurii de email. Chiar dacă administratorul sau utilizatorul resetează credențialele, accesul rămâne activ, permițând exfiltrarea continuă de date sensibile. Aceasta este doar una dintre cele nouă vulnerabilități identificate recent, dintre care cinci nu au încă un patch disponibil.</p><h2>Impactul asupra companiilor din România</h2><p>Zimbra este utilizat pe scară largă de organizații care preferă soluții self-hosted pentru controlul datelor. Faptul că nu există o soluție imediată pentru toate problemele raportate pune presiune pe echipele IT din România. Este esențial ca administratorii să verifice logurile de acces pentru activități neobișnuite și să izoleze conturile suspecte până la lansarea patch-urilor oficiale.</p><h2>Ce trebuie să faci acum</h2><p>Deși Zimbra a lansat versiunea 10.1.22, aceasta nu acoperă toate riscurile semnalate de Rapid7. Recomandăm o auditare riguroasă a serverelor de mail și implementarea unor măsuri suplimentare de autentificare, cum ar fi MFA, deși, în acest caz specific, persistența atacatorului poate ocoli metodele tradiționale de resetare a parolei. Monitorizarea traficului de rețea rămâne cea mai sigură metodă de detectare a intrușilor.</p>",
+    "body_en": "<h2>A Major Security Breach in Zimbra</h2><p>The security of self-hosted collaboration platforms has been compromised. A newly discovered vulnerability in the Zimbra Collaboration Suite allows attackers to maintain access to compromised email accounts even after the user has changed their password. This persistence technique turns a standard security incident into a long-term threat for enterprises relying on the platform.</p><h2>The Mechanics of the Attack</h2><p>According to a report by cybersecurity firm Rapid7, attackers can exploit this flaw to secure their presence within the email infrastructure. Even if an administrator or user resets credentials, the unauthorized access remains active, facilitating ongoing data exfiltration. This is just one of nine vulnerabilities recently identified, five of which currently have no public fix available.</p><h2>Impact on Global Enterprises</h2><p>Zimbra is widely used by organizations that prefer self-hosted solutions for data sovereignty. The lack of an immediate fix for all reported issues puts significant pressure on IT teams. It is crucial for administrators to audit access logs for anomalous activity and isolate suspicious accounts until official patches are released by the vendor.</p><h2>Immediate Mitigation Steps</h2><p>While Zimbra has released version 10.1.22, it does not address all the risks highlighted by Rapid7. We strongly recommend a rigorous audit of mail servers and the implementation of enhanced network monitoring. While Multi-Factor Authentication (MFA) is standard practice, this specific vulnerability demonstrates that persistent access can sometimes bypass traditional password reset protocols, making behavioral analysis of network traffic essential.</p>",
+    "highlights_ro": [
+      "O vulnerabilitate nepatchuită în Zimbra permite accesul persistent la mesaje.",
+      "Rapid7 a identificat 9 breșe, 5 fiind încă fără o soluție oficială de remediere.",
+      "Companiile care folosesc Zimbra trebuie să monitorizeze logurile de acces imediat."
+    ],
+    "highlights_en": [
+      "A critical unpatched flaw in Zimbra allows persistent mailbox access.",
+      "Rapid7 identified 9 vulnerabilities, with 5 currently lacking a public fix.",
+      "Immediate monitoring of mail server logs is required for all Zimbra users."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-04T07:26:58+00:00",
+    "source_names": [
+      "The Hacker News"
+    ],
+    "images": [
+      "assets/images/2026-12-04-critical-zimbra-vulnerability-security_1.jpg",
+      "assets/images/2026-12-04-critical-zimbra-vulnerability-security_2.jpg",
+      "assets/images/2026-12-04-critical-zimbra-vulnerability-security_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-04-samsung-galaxy-s27-leaks-specs",
     "slug_ro": "samsung-galaxy-s27-zvonuri-preturi",
     "url": "https://www.androidauthority.com/samsung-galaxy-s27-a18-5g-launch-rumor-3742875/",
