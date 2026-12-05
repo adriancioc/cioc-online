@@ -1083,6 +1083,42 @@
     ]
   },
   {
+    "slug": "2026-12-04-critical-veeam-flaws-exploited",
+    "slug_ro": "vulnerabilitati-critice-veeam-exploatate",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "vulnerabilități Veeam",
+    "focus_keyword_en": "critical Veeam vulnerabilities",
+    "title_ro": "Atenție: Vulnerabilități critice Veeam sunt exploatate activ",
+    "title_en": "Critical Veeam vulnerabilities are being actively exploited",
+    "summary": "Two critical Veeam vulnerabilities patched in August are now being exploited in the wild. Update your Veeam Service Provider Console immediately.",
+    "summary_ro": "Două vulnerabilități critice în Veeam Service Provider Console sunt exploatate activ. Actualizează imediat serverele pentru a evita atacurile ransomware.",
+    "summary_en": "Two critical Veeam vulnerabilities patched in August are now being exploited in the wild. Update your Veeam Service Provider Console immediately.",
+    "body_ro": "<h2>Pericol major pentru utilizatorii Veeam</h2><p>Dacă gestionezi infrastructură IT sau ești administrator de sistem, trebuie să acționezi imediat. Două vulnerabilități critice descoperite în Veeam Service Provider Console, care au fost patch-uite oficial în luna august, sunt acum exploatate activ de grupări de hackeri. Avertismentul vine direct de la Centrul Canadian pentru Securitate Cibernetică.</p><h2>Ce sunt CVE-2026-58072 și CVE-2026-58073?</h2><p>Aceste două breșe de securitate permit atacatorilor să preia controlul asupra serverelor de management. Prima vulnerabilitate permite unui atacator cu privilegii reduse să scrie fișiere arbitrare pe server, ducând la execuția de cod de la distanță (RCE). A doua vulnerabilitate permite atacatorilor neautentificați să impersonifice un agent gestionat și să fure credențialele acestuia.</p><p>Veeam a lansat actualizări de securitate încă din august pentru a remedia aceste probleme în Veeam Service Provider Console 9.2.1.33875 și versiunile anterioare. Dacă nu ai făcut deja upgrade la versiunea 9.3.0.35057, sistemele tale sunt expuse unui risc major de compromitere.</p><h2>Riscul de ransomware este real</h2><p>Istoricul ne arată că serverele de backup sunt țintele preferate ale grupărilor de ransomware. Prin compromiterea Veeam, atacatorii pot șterge backup-urile existente, blocând orice posibilitate de restaurare a datelor după un atac. Grupări precum Akira, Fog sau Frag au utilizat în trecut breșe similare pentru a paraliza companii mari.</p><p>Veeam deservește peste 550.000 de clienți la nivel mondial, inclusiv o mare parte din companiile Fortune 500. Această bază imensă de utilizatori face ca orice vulnerabilitate nepatch-uită să fie o mină de aur pentru atacatorii cibernetici. Nu ignora acest avertisment; verifică versiunea consolei tale chiar acum.</p><h2>Pașii pe care trebuie să îi urmezi</h2><ul><li>Verifică imediat versiunea Veeam Service Provider Console instalată.</li><li>Dacă rulezi versiunea 9.2.1.33875 sau mai veche, instalează patch-ul 9.3.0.35057 fără întârziere.</li><li>Monitorizează log-urile de sistem pentru activități neobișnuite sau tentative de acces neautorizat.</li><li>Asigură-te că serverele de backup sunt izolate și au politici de acces stricte (principiul privilegiului minim).</li></ul><p>Securitatea datelor tale nu este opțională. Într-o lume în care ransomware-ul devine tot mai sofisticat, actualizarea software-ului este prima linie de apărare. Nu aștepta ca sistemele tale să devină următoarea victimă a unui atac care putea fi prevenit printr-un simplu update.</p>",
+    "body_en": "<h2>Urgent Security Warning for Veeam Users</h2><p>A critical security situation has emerged for IT administrators and Managed Service Providers (MSPs) using Veeam software. Two critical-severity vulnerabilities, which were addressed by Veeam in August, are now being actively exploited in the wild, according to the Canadian Centre for Cyber Security. Immediate action is required to secure your backup infrastructure.</p><h2>Understanding the Vulnerabilities</h2><p>The flaws, tracked as CVE-2026-58072 and CVE-2026-58073, were identified in the Veeam Service Provider Console. These vulnerabilities allow attackers to bypass security measures and gain unauthorized control over management servers. The first issue allows for arbitrary file writing, leading to remote code execution (RCE), while the second allows unauthenticated attackers to impersonate managed agents and steal credentials.</p><p>Veeam released security updates in August for Veeam Service Provider Console 9.2.1.33875 and all earlier version 9 builds. The company explicitly advised customers to upgrade to version 9.3.0.35057. If your infrastructure is still running older versions, you are currently vulnerable to these exploits.</p><h2>The Ransomware Threat</h2><p>Cybersecurity agencies have long warned that backup servers are prime targets for ransomware gangs. By compromising Veeam, attackers can delete backups, effectively removing the victim's ability to recover data without paying a ransom. Ransomware groups such as Akira, Fog, and Frag have previously weaponized Veeam flaws to cause significant operational damage.</p><p>With over 550,000 customers worldwide, including 82% of Fortune 500 companies, Veeam is a high-value target. Attackers are constantly scanning for unpatched systems, and the active exploitation of these August-patched flaws suggests that many organizations have failed to apply the necessary security updates.</p><h2>Recommended Mitigation Steps</h2><ul><li>Audit your Veeam Service Provider Console version immediately.</li><li>Upgrade to version 9.3.0.35057 if you are on any older build.</li><li>Review system logs for signs of unauthorized access or suspicious agent activity.</li><li>Implement strict network segmentation for your backup servers to limit potential attack surfaces.</li></ul><p>The window for patching has long been open, but the shift to active exploitation means that the risk is now critical. Do not assume your systems are safe; verify your patch status today to prevent potential data loss and ransomware incidents. Security is a continuous process, and keeping your management platforms updated is the most effective way to stay ahead of threat actors.</p>",
+    "highlights_ro": [
+      "Două vulnerabilități critice (CVE-2026-58072 și CVE-2026-58073) sunt exploatate activ în atacuri cibernetice.",
+      "Problemele afectează Veeam Service Provider Console versiunea 9.2.1.33875 și anterioare.",
+      "Actualizează urgent la versiunea 9.3.0.35057 pentru a preveni accesul neautorizat și ransomware-ul."
+    ],
+    "highlights_en": [
+      "Two critical vulnerabilities (CVE-2026-58072 and CVE-2026-58073) are under active exploitation.",
+      "The flaws affect Veeam Service Provider Console version 9.2.1.33875 and earlier builds.",
+      "Administrators must upgrade to version 9.3.0.35057 to mitigate ransomware risks."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-04T10:50:25+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-04-critical-veeam-flaws-exploited_1.jpg",
+      "assets/images/2026-12-04-critical-veeam-flaws-exploited_2.jpg",
+      "assets/images/2026-12-04-critical-veeam-flaws-exploited_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-04-google-chrome-distrust-p256-certs",
     "slug_ro": "google-chrome-blocheaza-certificate-securitate",
     "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
