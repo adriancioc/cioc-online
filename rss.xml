@@ -19,6 +19,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-04-android-18-beta-pixel-guide_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Apple Increases AppleCare+ Prices for Several Mac Models</title>
+    <link>https://cioc.online/en/posts/2026-12-04-applecare-plus-price-increase-mac/</link>
+    <guid>https://cioc.online/en/posts/2026-12-04-applecare-plus-price-increase-mac/</guid>
+    <description>Apple has adjusted AppleCare+ pricing for various Mac models. Learn about the price hikes and which plans remain unaffected.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-04-applecare-plus-price-increase-mac_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>WhatsApp Security Alert: Update Your iPhone Immediately</title>
     <link>https://cioc.online/en/posts/2026-12-04-whatsapp-security-warning-iphone/</link>
     <guid>https://cioc.online/en/posts/2026-12-04-whatsapp-security-warning-iphone/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-03-google-launches-gemini-4-live/</guid>
     <description>Google introduces Gemini 4 Live and Live Translate. Discover how these models reduce latency to 0.39 seconds for more natural AI interactions.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-03-google-launches-gemini-4-live_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>How to disable natural language detection in iOS 27 Calendar</title>
-    <link>https://cioc.online/en/posts/2026-12-03-disable-natural-language-calendar-ios-27/</link>
-    <guid>https://cioc.online/en/posts/2026-12-03-disable-natural-language-calendar-ios-27/</guid>
-    <description>Is the new AI-powered event creation in Apple Calendar bothering you? Here is the simple guide to turning off natural language detection on iOS 27.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-03-disable-natural-language-calendar-ios-27_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

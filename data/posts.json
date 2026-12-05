@@ -74,6 +74,40 @@
     ]
   },
   {
+    "slug": "2026-12-04-applecare-plus-price-increase-mac",
+    "slug_ro": "crestere-preturi-applecare-mac",
+    "url": "https://www.macrumors.com/2026/12/04/applecare-price-increase-macs/",
+    "category": "TECH",
+    "virality_score": 7,
+    "focus_keyword_ro": "preturi AppleCare+ Mac",
+    "focus_keyword_en": "AppleCare+ price increase",
+    "title_ro": "Apple a scumpit abonamentele AppleCare+ pentru Mac",
+    "title_en": "Apple Increases AppleCare+ Prices for Several Mac Models",
+    "summary": "Apple has adjusted AppleCare+ pricing for various Mac models. Learn about the price hikes and which plans remain unaffected.",
+    "summary_ro": "Apple a ajustat prețurile pentru AppleCare+ pe mai multe modele Mac. Află cum te afectează noile tarife și ce planuri rămân neschimbate.",
+    "summary_en": "Apple has adjusted AppleCare+ pricing for various Mac models. Learn about the price hikes and which plans remain unaffected.",
+    "body_ro": "<h2>Modificări subtile în costurile AppleCare+</h2><p>Apple a operat recent o serie de ajustări tarifare pentru planurile AppleCare+ destinate calculatoarelor Mac. Deși compania a redus prețurile pentru anumite planuri pe termen fix, majoritatea utilizatorilor care optează pentru abonamente lunare sau anuale vor observa o ușoară creștere a costurilor. Această mișcare face parte dintr-o strategie de aliniere a prețurilor între modelele mai vechi și cele lansate recent.</p><h2>Cât costă în plus protecția pentru Mac?</h2><p>Pentru planurile care au suferit scumpiri, creșterea este de 0,50 dolari pe lună sau 5 dolari pe an. Deși pare o sumă modică, aceasta se adaugă la costul total de întreținere a unui dispozitiv Apple pe termen lung. Este important de menționat că prețurile pentru produsele din generația curentă, cum ar fi noile modele MacBook Pro cu cip M6 sau Studio Display, rămân neschimbate pentru moment.</p><h2>Ce trebuie să știe utilizatorii din România</h2><p>Dacă ai deja un abonament AppleCare+ activ, nu trebuie să te îngrijorezi imediat. Apple a confirmat că va oferi o notificare scrisă cu 60 de zile înainte de orice modificare a prețului pentru planurile existente. Aceasta înseamnă că vei continua să plătești tariful actual până când vei primi comunicarea oficială. Taxele pentru daune accidentale, precum cele de 99 sau 299 dolari pentru reparații, rămân neschimbate, ceea ce reprezintă o veste bună pentru cei care se temeau de o scumpire a serviciilor de reparații.</p><h2>Strategia Apple privind planurile pe termen fix</h2><p>Apple se îndepărtează tot mai mult de planurile pe termen fix, preferând abonamentele care se reînnoiesc automat lunar sau anual. Acestea din urmă oferă o flexibilitate mai mare, dar și o predictibilitate mai scăzută a costurilor pe termen lung. În România, unde costul de achiziție al unui Mac este deja ridicat, orice ajustare a prețurilor pentru serviciile de suport trebuie analizată cu atenție înainte de a decide dacă extinderea garanției merită investiția.</p>",
+    "body_en": "<h2>Apple Adjusts AppleCare+ Pricing Structure</h2><p>Apple has quietly updated the pricing for several AppleCare+ plans for Mac. While some fixed-term plans saw price decreases, the majority of active subscription plans—both monthly and annual—have seen a slight increase. This move is primarily aimed at aligning the cost of protection for older Mac models with the pricing structure currently applied to the latest hardware releases.</p><h2>Understanding the Price Hike</h2><p>For the affected plans, the price has increased by $0.50 per month or $5 per year. While these increments seem minor, they reflect Apple's ongoing effort to standardize service costs across its ecosystem. Notably, current-generation products, including the M6 iMac and the latest M5-series MacBook Pro models, remain unaffected by these changes, keeping their existing service pricing intact.</p><h2>Impact on Existing Subscribers</h2><p>If you are currently subscribed to an AppleCare+ plan, you are not immediately impacted. Apple's policy mandates a 60-day written notice before any price adjustment is applied to an existing plan. This ensures that customers have ample time to evaluate whether the service remains cost-effective for their specific hardware. Furthermore, the service fees for accidental damage, which are critical for most users, have not changed.</p><h2>The Shift Toward Subscription Models</h2><p>Apple is clearly prioritizing subscription-based AppleCare+ plans over traditional fixed-term options. By moving away from one-time payments, the company ensures a recurring revenue stream while providing users with continuous coverage for the life of their device. For professional users who rely on their Macs for daily tasks, the value of AppleCare+ remains high, despite these marginal cost increases. It is recommended to check your specific device's coverage status in the Apple Support app to see if your plan is subject to these updates.</p>",
+    "highlights_ro": [
+      "Apple a crescut prețurile pentru abonamentele lunare și anuale AppleCare+ pe anumite modele Mac.",
+      "Majorările sunt de 0.50 USD/lună sau 5 USD/an, aliniind costurile pentru modelele mai vechi la noile standarde.",
+      "Utilizatorii existenți beneficiază de o perioadă de grație de 60 de zile înainte de orice modificare a tarifului."
+    ],
+    "highlights_en": [
+      "Apple has increased monthly and annual AppleCare+ subscription prices for select Mac models.",
+      "The increase amounts to $0.50 per month or $5 per year to standardize pricing across older and newer hardware.",
+      "Current subscribers are protected by a 60-day notice period before any price changes take effect."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-04T21:48:28+00:00",
+    "source_names": [
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-04-applecare-plus-price-increase-mac_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-04-whatsapp-security-warning-iphone",
     "slug_ro": "whatsapp-avertisment-securitate-iphone",
     "url": "https://9to5mac.com/2026/12/04/whatsapp-is-urging-iphone-users-to-update-ios-amid-ongoing-security-threats/",
