@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Post-Black Friday Apple Deals: What Is Still Worth Buying</title>
+    <link>https://cioc.online/en/posts/2026-12-05-post-black-friday-apple-deals/</link>
+    <guid>https://cioc.online/en/posts/2026-12-05-post-black-friday-apple-deals/</guid>
+    <description>Black Friday is over, but Apple deals persist. We analyze the discounts on AirPods Max 2 (RED) and M5/M6 MacBook models.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-05-post-black-friday-apple-deals_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>How to stop hidden Windows 11 processes eating your RAM</title>
     <link>https://cioc.online/en/posts/2026-12-05-how-to-optimize-windows-11-ram/</link>
     <guid>https://cioc.online/en/posts/2026-12-05-how-to-optimize-windows-11-ram/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-04-apple-jon-prosser-lawsuit-delay/</guid>
     <description>Jon Prosser is pushing for a one-year delay in Apple&#x27;s trade secrets lawsuit regarding iOS 26 leaks. Here is the latest on the legal battle.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-04-apple-jon-prosser-lawsuit-delay_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>GitHub Commit History Exposes Massive Espionage Campaign</title>
-    <link>https://cioc.online/en/posts/2026-12-04-github-shadowcloud-espionage-campaign/</link>
-    <guid>https://cioc.online/en/posts/2026-12-04-github-shadowcloud-espionage-campaign/</guid>
-    <description>A major cyber espionage campaign dubbed ShadowCloud used GitHub for C2. Over 80,000 malicious commands were found in commit history.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-04-github-shadowcloud-espionage-campaign_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

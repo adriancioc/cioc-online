@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-05-post-black-friday-apple-deals/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T16:33:39+00:00</news:publication_date>
+      <news:title>Post-Black Friday Apple Deals: What Is Still Worth Buying</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-05-post-black-friday-apple-deals/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T16:33:39+00:00</news:publication_date>
+      <news:title>Reduceri Apple post-Black Friday: Ce merită atenția ta acum</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-05-how-to-optimize-windows-11-ram/</loc>
     <news:news>
       <news:publication>
@@ -1187,72 +1209,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T18:25:11+00:00</news:publication_date>
       <news:title>iOS 27.2: Apple introduce marcaje invizibile SynthID pentru poze</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-gemini-api-mid-conversation-updates/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:00:00+00:00</news:publication_date>
-      <news:title>Google Introduces Mid-Conversation Updates for Gemini API</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-gemini-api-mid-conversation-updates/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T18:00:00+00:00</news:publication_date>
-      <news:title>Google lansează instrucțiuni dinamice pentru Gemini API</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-ai-attacks-mfa-vulnerabilities/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T17:45:35+00:00</news:publication_date>
-      <news:title>AI Attacks Hit 100+ Firms: Is Your MFA Still Secure?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-ai-attacks-mfa-vulnerabilities/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T17:45:35+00:00</news:publication_date>
-      <news:title>Atacuri AI asupra a 100+ firme: Siguranța ta online este în pericol</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-google-updates-pixel-camera-gemini-translate/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T17:25:02+00:00</news:publication_date>
-      <news:title>Google Updates Pixel Camera, Translate, and Gemini</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-google-updates-pixel-camera-gemini-translate/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T17:25:02+00:00</news:publication_date>
-      <news:title>Google actualizează Pixel Camera, Translate și Gemini</news:title>
     </news:news>
   </url>
 </urlset>
