@@ -68,6 +68,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-04-ios-27-3-new-features-overview/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T18:36:59+00:00</news:publication_date>
+      <news:title>iOS 27.3: Everything You Need to Know About the New Update</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-04-ios-27-3-new-features-overview/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T18:36:59+00:00</news:publication_date>
+      <news:title>iOS 27.3: Ce aduce nou update-ul major pentru iPhone</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-04-over-400000-iphone-duo-apps/</loc>
     <news:news>
       <news:publication>
@@ -1187,138 +1209,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T07:20:37+00:00</news:publication_date>
       <news:title>Pixel 11 primește funcția de securitate care bloca GrapheneOS</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-boe-starts-oled-ipad-air-production/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T01:01:02+00:00</news:publication_date>
-      <news:title>BOE starts OLED iPad Air panel production without Apple approval</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-boe-starts-oled-ipad-air-production/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T01:01:02+00:00</news:publication_date>
-      <news:title>BOE începe producția de panouri OLED pentru iPad Air fără Apple</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-best-emag-deals-december-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T00:00:00+00:00</news:publication_date>
-      <news:title>Top eMAG Deals: What to Buy in December 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-best-emag-deals-december-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T00:00:00+00:00</news:publication_date>
-      <news:title>Top Oferte eMAG: Ce merită să cumperi în decembrie 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-02-android-17-december-update-features/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T23:31:02+00:00</news:publication_date>
-      <news:title>Android 17 December Update: New Pixel 11 Features and Security</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-02-android-17-december-update-features/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T23:31:02+00:00</news:publication_date>
-      <news:title>Android 17: Noutăți majore pentru Pixel 11 și securitate sporită</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-02-proton-mail-local-search-ios/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T23:24:14+00:00</news:publication_date>
-      <news:title>Proton Mail adds local encrypted email search to iOS</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-02-proton-mail-local-search-ios/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T23:24:14+00:00</news:publication_date>
-      <news:title>Proton Mail aduce căutarea locală în emailuri pe iOS</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-02-ios-27-2-selfie-age-verification/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T21:03:38+00:00</news:publication_date>
-      <news:title>iOS 27.2 Introduces Selfie Age Verification: How It Works</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-02-ios-27-2-selfie-age-verification/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T21:03:38+00:00</news:publication_date>
-      <news:title>iOS 27.2 aduce verificarea vârstei prin selfie: Ce trebuie să știi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-02-iphone-duo-repair-parts-shortage/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T20:59:51+00:00</news:publication_date>
-      <news:title>Apple Stores Face Repair Parts Shortage for iPhone Duo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-02-iphone-duo-repair-parts-shortage/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02T20:59:51+00:00</news:publication_date>
-      <news:title>Criza de piese pentru ecranul iPhone Duo in magazinele Apple</news:title>
     </news:news>
   </url>
 </urlset>

@@ -110,6 +110,40 @@
     ]
   },
   {
+    "slug": "2026-12-04-ios-27-3-new-features-overview",
+    "slug_ro": "ios-27-3-functii-noi-iphone",
+    "url": "https://9to5mac.com/2026/12/04/ios-27-3-new-features-release-date-more/",
+    "category": "APLICAȚII",
+    "virality_score": 9,
+    "focus_keyword_ro": "iOS 27.3 noutati",
+    "focus_keyword_en": "iOS 27.3 features",
+    "title_ro": "iOS 27.3: Ce aduce nou update-ul major pentru iPhone",
+    "title_en": "iOS 27.3: Everything You Need to Know About the New Update",
+    "summary": "Discover the latest features in iOS 27.3, including the redesigned Health app, Siri AI improvements, and new capabilities for iPhone Duo users.",
+    "summary_ro": "Află totul despre iOS 27.3: aplicația Health redesenată, funcții AI pentru Siri și optimizări pentru iPhone Duo. Vezi când primești update-ul.",
+    "summary_en": "Discover the latest features in iOS 27.3, including the redesigned Health app, Siri AI improvements, and new capabilities for iPhone Duo users.",
+    "body_ro": "<h2>iOS 27.3: O actualizare axată pe sănătate și AI</h2><p>Apple a început testele finale pentru iOS 27.3, o actualizare care promite să schimbe modul în care interacționăm cu iPhone-ul nostru. Deși ne aflăm în plin proces de beta testing, noile funcții încep să prindă contur, punând accent pe sănătate, productivitate și o mai bună integrare a inteligenței artificiale.</p><h2>Aplicația Health: Redesenare și noi insight-uri</h2><p>Cea mai vizibilă schimbare din iOS 27.3 este aplicația Health. Apple a decis să simplifice experiența utilizatorului prin împărțirea acesteia în trei secțiuni clare: Insights, Longevity și Browse. Mai mult, Apple Intelligence joacă acum un rol central, adaptând interfața în funcție de datele colectate de la Apple Watch și iPhone.</p><p>Secțiunea Longevity introduce un indicator de „vârstă biologică” (Health Age), care compară metricile tale actuale cu media pentru categoria ta de vârstă. Pentru utilizatorii de Apple Watch Series 12 și Ultra 4, scorul de „Readiness” este acum mult mai ușor de accesat direct din ecranul principal.</p><h2>Funcții noi pentru iPhone Duo</h2><p>Utilizatorii de iPhone Duo primesc atenție sporită în acest update. Reachability a fost optimizat pentru a facilita utilizarea cu o singură mână, permițând glisarea interfeței spre stânga sau dreapta pe ecranul extern. De asemenea, a fost introdusă o formă de deblocare facială bazată pe camera frontală, utilă pentru acces rapid, deși nu înlocuiește Face ID pentru plăți securizate.</p><h2>Siri devine mai inteligentă</h2><p>Siri primește un upgrade semnificativ în iOS 27.3. Inteligența artificială este acum integrată mult mai profund în ecosistemul Apple. Poți cere acum asistentului vocal să găsească locații vizitate recent sau să arhiveze fișiere vechi din aplicații precum Mail, Files, Notes sau Photos. Această schimbare transformă Siri dintr-un simplu asistent într-un instrument real de organizare a datelor personale.</p><h2>Disponibilitate</h2><p>Ne așteptăm ca iOS 27.3 să fie lansat oficial pentru toți utilizatorii în prima jumătate a lunii decembrie. Update-ul va fi disponibil gratuit pentru toate modelele compatibile, iar recomandarea noastră este să faceți un backup complet înainte de instalare.</p>",
+    "body_en": "<h2>iOS 27.3: A Major Update for iPhone</h2><p>Apple is currently finalizing the development of iOS 27.3, with the third beta already in the hands of developers. This update brings significant improvements to the user experience, focusing on health tracking, AI-driven productivity, and specific enhancements for the iPhone Duo lineup.</p><h2>Redesigned Health App and Longevity</h2><p>The Health app is getting a major overhaul in iOS 27.3. The new interface is split into three distinct tabs: Insights, Longevity, and Browse. The app now uses Apple Intelligence to dynamically adapt to your health data. The new Longevity tab is particularly interesting, offering a 'Health Age' feature that tracks your metrics against your actual age, providing a clearer picture of your wellness.</p><h2>iPhone Duo Enhancements</h2><p>For those using the iPhone Duo, iOS 27.3 introduces several quality-of-life improvements. Reachability support makes one-handed use much easier on the wider outer display. Additionally, a new face unlock feature—using the front-facing camera—allows for quicker access to the device, although it is limited to unlocking and does not support Apple Pay or password autofill.</p><h2>Siri AI Integration</h2><p>Siri is becoming significantly more capable. Apple has expanded Siri's reach across almost all native apps, including Calendar, Files, Finder, Journal, Mail, Maps, Messages, Music, Notes, Photos, and Reminders. Users can now perform complex tasks like finding specific locations visited last week or archiving files that haven't been touched in over a year, making Siri a much more powerful productivity tool.</p><h2>Release Timeline</h2><p>Based on Apple's historical release patterns for December software updates, we expect iOS 27.3 to be available to the general public during the first half of December. As always, we recommend backing up your device before updating to ensure a smooth transition to the latest software version.</p>",
+    "highlights_ro": [
+      "Apple lansează iOS 27.3 cu o aplicație Health complet redesenată și funcții avansate de AI pentru Siri.",
+      "Update-ul va fi disponibil gratuit pentru toți utilizatorii de iPhone compatibile în luna decembrie.",
+      "Cea mai utilă noutate este integrarea Apple Intelligence care adaptează interfața în funcție de datele tale."
+    ],
+    "highlights_en": [
+      "Apple is rolling out iOS 27.3 with a redesigned Health app and expanded Siri AI capabilities.",
+      "The update is expected to launch for all compatible iPhone models within the first half of December.",
+      "Key highlights include better health tracking metrics and new productivity features for foldable iPhone Duo devices."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-04T18:36:59+00:00",
+    "source_names": [
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-04-ios-27-3-new-features-overview_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-04-over-400000-iphone-duo-apps",
     "slug_ro": "peste-400000-aplicatii-iphone-duo",
     "url": "https://www.gsmarena.com/a_fifth_of_all_ios_apps_are_now_optimized_for_the_iphone_duo-news-75772.php",
