@@ -310,6 +310,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-04-roblox-youtube-malware-campaign/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T14:15:23+00:00</news:publication_date>
+      <news:title>Warning: Over 800 YouTube Videos Spreading Dangerous Malware</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-04-roblox-youtube-malware-campaign/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04T14:15:23+00:00</news:publication_date>
+      <news:title>Atenție: Peste 800 de clipuri YouTube distribuie malware periculos</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-04-airpods-pro-vs-sony-xm5-review/</loc>
     <news:news>
       <news:publication>

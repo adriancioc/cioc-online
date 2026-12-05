@@ -509,6 +509,44 @@
     ]
   },
   {
+    "slug": "2026-12-04-roblox-youtube-malware-campaign",
+    "slug_ro": "malware-roblox-youtube-atac",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "malware Roblox YouTube",
+    "focus_keyword_en": "Roblox YouTube malware",
+    "title_ro": "Atenție: Peste 800 de clipuri YouTube distribuie malware periculos",
+    "title_en": "Warning: Over 800 YouTube Videos Spreading Dangerous Malware",
+    "summary": "A massive malware campaign targets Roblox users via malicious Chrome extensions. Learn how to stay safe and protect your accounts.",
+    "summary_ro": "O campanie masivă de malware vizează utilizatorii Roblox prin extensii Chrome malițioase. Află cum să te protejezi și ce date sunt în pericol.",
+    "summary_en": "A massive malware campaign targets Roblox users via malicious Chrome extensions. Learn how to stay safe and protect your accounts.",
+    "body_ro": "<h2>O amenințare majoră pentru utilizatorii de PC</h2><p>O campanie cibernetică de amploare a fost descoperită recent, vizând utilizatorii platformei Roblox prin intermediul a peste 800 de clipuri video pe YouTube. Această tactică, deși nu este nouă, a atins un nivel de sofisticare alarmant, reușind să acumuleze peste 3 milioane de vizualizări și să compromită numeroase conturi.</p><h2>Cum funcționează atacul</h2><p>Atacatorii au creat o rețea de 253 de canale YouTube, multe dintre acestea fiind conturi compromise care anterior postau conținut legitim. Clipuri video care promiteau instrumente pentru gestionarea mai multor conturi Roblox, adăugarea de shadere sau copierea de obiecte virtuale conțineau link-uri către site-uri malițioase în descriere sau în comentariile fixate.</p><p>Utilizatorii erau instruiți să instaleze o extensie de Chrome prin activarea modului de dezvoltator (Developer Mode). Odată instalată, extensia acționa ca un infostealer, colectând:</p><ul><li>Cookie-uri de sesiune pentru conturi de social media și mesagerie.</li><li>Date introduse în formulare web, inclusiv parole și detalii de carduri bancare.</li><li>Informații din conturi de servicii AI precum ChatGPT, Claude și Gemini.</li><li>Fraze de recuperare pentru portofele de criptomonede.</li></ul><h2>Impactul și riscurile pentru utilizatori</h2><p>Cercetătorii de la Check Point au analizat zeci de mostre și au descoperit că unele extensii pot executa comenzi direct pe browserul victimei, primite de la un server de comandă și control (C2). Mai mult, a fost identificată o variantă de malware pentru Windows care încearcă să colecteze date din mai multe browsere, nu doar din Chrome, folosind tactica ClickFix pentru a păcăli utilizatorul să instaleze componente suplimentare.</p><h2>Cum să rămâi în siguranță</h2><p>Cea mai importantă regulă de securitate rămâne vigilența. Nu descărcați niciodată software, extensii sau instrumente de tip 'hack' sau 'crack' din link-uri găsite în descrierile clipurilor de pe YouTube sau în comentarii. Extensiile pentru browser trebuie instalate exclusiv din surse oficiale, cum este Chrome Web Store, după o verificare prealabilă a dezvoltatorului.</p><p>Dacă ai instalat recent astfel de extensii, elimină-le imediat din browser, schimbă-ți parolele pentru conturile critice și activează autentificarea cu doi factori (2FA) peste tot unde este posibil. Securitatea ta digitală depinde de atenția la detalii și de evitarea scurtăturilor oferite de surse dubioase.</p>",
+    "body_en": "<h2>A Major Threat to PC Users</h2><p>A large-scale cyber campaign has recently been uncovered, targeting Roblox platform users through over 800 YouTube videos. This tactic, while not entirely new, has reached an alarming level of sophistication, successfully accumulating over 3 million views and compromising numerous accounts.</p><h2>How the Attack Works</h2><p>Attackers created a network of 253 YouTube channels, many of which were compromised accounts that previously hosted legitimate content. Videos promising tools for managing multiple Roblox accounts, adding shaders, or copying virtual items contained links to malicious sites in the description or pinned comments.</p><p>Users were instructed to install a Chrome extension by enabling Developer Mode. Once installed, the extension acted as an infostealer, collecting:</p><ul><li>Session cookies for social media and messaging accounts.</li><li>Data entered into web forms, including passwords and bank card details.</li><li>Information from AI service accounts such as ChatGPT, Claude, and Gemini.</li><li>Recovery phrases for cryptocurrency wallets.</li></ul><h2>Impact and Risks for Users</h2><p>Researchers at Check Point analyzed dozens of samples and discovered that some extensions could execute commands directly on the victim's browser, received from a command-and-control (C2) server. Furthermore, a Windows malware variant was identified that attempts to collect data from multiple browsers, not just Chrome, using the ClickFix tactic to trick the user into installing additional components.</p><h2>How to Stay Safe</h2><p>The most important security rule remains vigilance. Never download software, extensions, or 'hack' or 'crack' tools from links found in YouTube video descriptions or comments. Browser extensions should be installed exclusively from official sources, such as the Chrome Web Store, after verifying the developer.</p><p>If you have recently installed such extensions, remove them from your browser immediately, change your passwords for critical accounts, and enable two-factor authentication (2FA) wherever possible. Your digital security depends on attention to detail and avoiding shortcuts offered by dubious sources.</p>",
+    "highlights_ro": [
+      "Hackeri folosesc 820 de clipuri YouTube pentru a păcăli utilizatorii să instaleze extensii Chrome malițioase.",
+      "Malware-ul fură cookie-uri, parole, date de card și accesează conturi de AI precum ChatGPT sau Gemini.",
+      "Nu instala niciodată extensii din surse externe; folosește doar Chrome Web Store și evită tool-urile de tip 'hack' pentru jocuri."
+    ],
+    "highlights_en": [
+      "Hackers are using 820 YouTube videos to trick users into installing malicious Chrome extensions.",
+      "The malware steals session cookies, passwords, card details, and accesses AI service accounts.",
+      "Never install extensions from outside the official Chrome Web Store or use unofficial game tools."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-04T14:15:23+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-04-roblox-youtube-malware-campaign_1.jpg",
+      "assets/images/2026-12-04-roblox-youtube-malware-campaign_2.jpg",
+      "assets/images/2026-12-04-roblox-youtube-malware-campaign_3.jpg",
+      "assets/images/2026-12-04-roblox-youtube-malware-campaign_4.jpg",
+      "assets/images/2026-12-04-roblox-youtube-malware-campaign_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-04-airpods-pro-vs-sony-xm5-review",
     "slug_ro": "airpods-pro-vs-sony-xm5-romania",
     "url": "https://cioc.online/evergreen/vs-airpods-pro-vs-sony-wf",

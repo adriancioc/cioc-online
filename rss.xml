@@ -103,6 +103,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-04-samsung-galaxy-s27-prices-and-leaks_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Warning: Over 800 YouTube Videos Spreading Dangerous Malware</title>
+    <link>https://cioc.online/en/posts/2026-12-04-roblox-youtube-malware-campaign/</link>
+    <guid>https://cioc.online/en/posts/2026-12-04-roblox-youtube-malware-campaign/</guid>
+    <description>A massive malware campaign targets Roblox users via malicious Chrome extensions. Learn how to stay safe and protect your accounts.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-04-roblox-youtube-malware-campaign_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>AirPods Pro vs Sony XM5: The 2026 Audio Showdown</title>
     <link>https://cioc.online/en/posts/2026-12-04-airpods-pro-vs-sony-xm5-review/</link>
     <guid>https://cioc.online/en/posts/2026-12-04-airpods-pro-vs-sony-xm5-review/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-03-apple-ios-27-3-beta-updates/</guid>
     <description>Apple releases iOS 27.3 beta 3, updates Apple Music Replay, and expands Siri AI partnerships. Here is the latest from the Apple ecosystem.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-03-apple-ios-27-3-beta-updates_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Samsung Galaxy S27 Ultra: Privacy Display 2.0 and Zoom Leaks</title>
-    <link>https://cioc.online/en/posts/2026-12-03-samsung-galaxy-s27-privacy-display/</link>
-    <guid>https://cioc.online/en/posts/2026-12-03-samsung-galaxy-s27-privacy-display/</guid>
-    <description>Samsung&#x27;s Galaxy S27 Ultra will feature an upgraded Privacy Display 2.0, while the S27 Pro model gets left behind with older tech.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-03-samsung-galaxy-s27-privacy-display_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
