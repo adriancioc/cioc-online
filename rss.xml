@@ -12,6 +12,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-05-android-18-beta-1-details_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Windows 11 Drops Support for Legacy USB and FireWire Drivers</title>
+    <link>https://cioc.online/en/posts/2026-12-05-windows-11-drops-legacy-usb-support/</link>
+    <guid>https://cioc.online/en/posts/2026-12-05-windows-11-drops-legacy-usb-support/</guid>
+    <description>Microsoft is removing legacy USB, Bluetooth, and FireWire drivers from Windows 11 to improve security. See how this affects your hardware.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-05-windows-11-drops-legacy-usb-support_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Dangerous UltraMob Spyware Found on Apple App Store</title>
     <link>https://cioc.online/en/posts/2026-12-05-ultramob-spyware-app-store-breach/</link>
     <guid>https://cioc.online/en/posts/2026-12-05-ultramob-spyware-app-store-breach/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-04-gemini-4-neon-google-search/</guid>
     <description>Google has integrated Gemini 4 Neon into Google Search AI Mode. Learn how to access this powerful model for your complex search queries today.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-04-gemini-4-neon-google-search_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Itel Nano Pro: A Card-Sized Feature Phone with USB-C</title>
-    <link>https://cioc.online/en/posts/2026-12-04-itel-nano-pro-card-phone/</link>
-    <guid>https://cioc.online/en/posts/2026-12-04-itel-nano-pro-card-phone/</guid>
-    <description>Itel introduces the Nano Pro, a compact, card-sized feature phone with a metal frame and USB-C charging. Check out the specs.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-04-itel-nano-pro-card-phone_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
