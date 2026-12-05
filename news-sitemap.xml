@@ -156,25 +156,25 @@
     </news:news>
   </url>
   <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-ios-27-3-new-features-overview/</loc>
+    <loc>https://cioc.online/en/posts/2026-12-04-ios-27-3-features-overview/</loc>
     <news:news>
       <news:publication>
         <news:name>DC — Daniel Cioc</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-04T18:36:59+00:00</news:publication_date>
-      <news:title>iOS 27.3: Everything You Need to Know About the New Update</news:title>
+      <news:title>iOS 27.3: New Features and Apple Fitness+ Updates</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://cioc.online/posts/2026-12-04-ios-27-3-new-features-overview/</loc>
+    <loc>https://cioc.online/posts/2026-12-04-ios-27-3-features-overview/</loc>
     <news:news>
       <news:publication>
         <news:name>DC — Daniel Cioc</news:name>
         <news:language>ro</news:language>
       </news:publication>
       <news:publication_date>2026-12-04T18:36:59+00:00</news:publication_date>
-      <news:title>iOS 27.3: Ce aduce nou update-ul major pentru iPhone</news:title>
+      <news:title>iOS 27.3: Ce aduce nou pentru iPhone și Apple Fitness+</news:title>
     </news:news>
   </url>
   <url>
@@ -1209,204 +1209,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T13:30:03.273474+00:00</news:publication_date>
       <news:title>Apple Music vs Spotify în România: Ce să alegi în 2025?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-tech-giants-urge-post-quantum-encryption/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T10:28:30+00:00</news:publication_date>
-      <news:title>Tech Giants Urge Urgent Upgrade to Post-Quantum Cryptography</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-tech-giants-urge-post-quantum-encryption/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T10:28:30+00:00</news:publication_date>
-      <news:title>OpenAI, Apple și Google cer urgent trecerea la cripografia post-cuantică</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-apple-accessibility-features-parents/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T10:23:52.477663+00:00</news:publication_date>
-      <news:title>How Apple Tech Empowers Parents with Disabilities</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-apple-accessibility-features-parents/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T10:23:52.477663+00:00</news:publication_date>
-      <news:title>Apple și tehnologia care ajută părinții cu dizabilități</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-windows-11-autodesk-sync-bug/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T10:20:08+00:00</news:publication_date>
-      <news:title>Windows 11 November Updates Break Autodesk Cloud Sync</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-windows-11-autodesk-sync-bug/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T10:20:08+00:00</news:publication_date>
-      <news:title>Bug critic în Windows 11 24H2: Fișierele Autodesk pot fi corupte</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-what-is-post-quantum-cryptography/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T10:04:29+00:00</news:publication_date>
-      <news:title>What is Post-Quantum Cryptography and Why It Matters</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-what-is-post-quantum-cryptography/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T10:04:29+00:00</news:publication_date>
-      <news:title>Ce este criptografia post-cuantica și de ce este urgentă?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-critical-web-vulnerabilities-alert/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T09:33:45+00:00</news:publication_date>
-      <news:title>Critical Security Alert: VBulletin, WP Rocket, and RubyGems</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-critical-web-vulnerabilities-alert/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T09:33:45+00:00</news:publication_date>
-      <news:title>Alertă de securitate: VBulletin, WP Rocket și RubyGems sub atac</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-samsung-art-store-vienna-museum/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T08:00:00+00:00</news:publication_date>
-      <news:title>Samsung brings Vienna museum masterpieces to Art TVs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-samsung-art-store-vienna-museum/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T08:00:00+00:00</news:publication_date>
-      <news:title>Samsung aduce capodoperele din Viena pe televizoarele Art TV</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-samsung-the-first-look-2027/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T08:00:00+00:00</news:publication_date>
-      <news:title>Samsung Announces The First Look 2027: The Future of DX</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-samsung-the-first-look-2027/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T08:00:00+00:00</news:publication_date>
-      <news:title>Samsung anunță The First Look 2027: Viitorul tehnologiei DX</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-master-chatgpt-gemini-productivity/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T07:30:03.730535+00:00</news:publication_date>
-      <news:title>3 Essential Tips for ChatGPT and Gemini Productivity</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-master-chatgpt-gemini-productivity/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T07:30:03.730535+00:00</news:publication_date>
-      <news:title>3 Trucuri esențiale în ChatGPT și Gemini pentru productivitate maximă</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-pixel-11-gains-mte-support-grapheneos/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T07:20:37+00:00</news:publication_date>
-      <news:title>Pixel 11 gains the security feature that held back GrapheneOS</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-pixel-11-gains-mte-support-grapheneos/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T07:20:37+00:00</news:publication_date>
-      <news:title>Pixel 11 primește funcția de securitate care bloca GrapheneOS</news:title>
     </news:news>
   </url>
 </urlset>
