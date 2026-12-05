@@ -46,25 +46,25 @@
     </news:news>
   </url>
   <url>
-    <loc>https://cioc.online/en/posts/2026-12-05-android-18-beta-1-details/</loc>
+    <loc>https://cioc.online/en/posts/2026-12-05-android-18-beta-1-released/</loc>
     <news:news>
       <news:publication>
         <news:name>DC — Daniel Cioc</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-05T12:07:02+00:00</news:publication_date>
-      <news:title>Android 18 Beta 1 Released: Everything You Need to Know</news:title>
+      <news:title>Android 18 Beta 1 Released: What Pixel Users Need to Know</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://cioc.online/posts/2026-12-05-android-18-beta-1-details/</loc>
+    <loc>https://cioc.online/posts/2026-12-05-android-18-beta-1-released/</loc>
     <news:news>
       <news:publication>
         <news:name>DC — Daniel Cioc</news:name>
         <news:language>ro</news:language>
       </news:publication>
       <news:publication_date>2026-12-05T12:07:02+00:00</news:publication_date>
-      <news:title>Android 18 Beta 1 este aici: Ce aduce nou și cum îl instalezi</news:title>
+      <news:title>Android 18 Beta 1 este aici: Ce aduce nou pentru utilizatorii Pixel</news:title>
     </news:news>
   </url>
   <url>
@@ -1253,182 +1253,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T17:25:02+00:00</news:publication_date>
       <news:title>Google actualizează Pixel Camera, Translate și Gemini</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-iphone-duo-repair-shortage/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T15:21:42+00:00</news:publication_date>
-      <news:title>iPhone Duo Repair Crisis: Apple Facing Spare Parts Shortage</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-iphone-duo-repair-shortage/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T15:21:42+00:00</news:publication_date>
-      <news:title>iPhone Duo: Apple se confruntă cu o penurie de ecrane de schimb</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-the-morning-show-season-5-final/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T15:19:12+00:00</news:publication_date>
-      <news:title>The Morning Show Season 5: Apple Announces Series Finale</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-the-morning-show-season-5-final/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T15:19:12+00:00</news:publication_date>
-      <news:title>The Morning Show Sezonul 5: Apple anunță finalul serialului</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-gemini-android-pdf-bug/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T15:11:29+00:00</news:publication_date>
-      <news:title>Google Gemini Android App Bug Prevents PDF Attachments</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-gemini-android-pdf-bug/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T15:11:29+00:00</news:publication_date>
-      <news:title>Bug in aplicatia Gemini pentru Android: PDF-urile nu se incarca</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-apple-announces-2026-iphone-app-of/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T14:48:57+00:00</news:publication_date>
-      <news:title>Apple Announces 2026 iPhone App of the Year</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-apple-announces-2026-iphone-app-of/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T14:48:57+00:00</news:publication_date>
-      <news:title>Apple a anunțat aplicația anului 2026 pentru iPhone</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-iphone-duo-repair-shortages/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T14:41:02+00:00</news:publication_date>
-      <news:title>iPhone Duo Facing Screen Shortages and Repair Delays</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-iphone-duo-repair-shortages/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T14:41:02+00:00</news:publication_date>
-      <news:title>iPhone Duo: Probleme grave cu ecranul și stocuri limitate de piese</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-apple-music-vs-spotify-2026-comparison/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T14:13:24.022431+00:00</news:publication_date>
-      <news:title>Apple Music vs Spotify in 2026: Which One Should You Choose?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-apple-music-vs-spotify-2026-comparison/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T14:13:24.022431+00:00</news:publication_date>
-      <news:title>Apple Music vs Spotify în 2026: Ce alegi în România?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-openai-intuit-nightfalcon-security/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T14:00:00+00:00</news:publication_date>
-      <news:title>OpenAI and Intuit Launch NightFalcon AI Security Tool</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-openai-intuit-nightfalcon-security/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T14:00:00+00:00</news:publication_date>
-      <news:title>NightFalcon: OpenAI și Intuit automatizează securitatea AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-apple-app-store-awards-2026-winners/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T13:59:23+00:00</news:publication_date>
-      <news:title>Apple Reveals the 2026 App Store Awards Winners</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-apple-app-store-awards-2026-winners/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T13:59:23+00:00</news:publication_date>
-      <news:title>Apple a anunțat câștigătorii App Store Awards 2026</news:title>
     </news:news>
   </url>
 </urlset>
