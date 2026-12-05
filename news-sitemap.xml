@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-05-how-to-optimize-windows-11-ram/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T13:30:03.330641+00:00</news:publication_date>
+      <news:title>How to stop hidden Windows 11 processes eating your RAM</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-05-how-to-optimize-windows-11-ram/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T13:30:03.330641+00:00</news:publication_date>
+      <news:title>Cum oprești procesele ascunse din Windows 11 care îți mănâncă RAM-ul</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-05-elon-musk-asml-dependency/</loc>
     <news:news>
       <news:publication>
@@ -1407,28 +1429,6 @@
       </news:publication>
       <news:publication_date>2026-12-03T13:59:23+00:00</news:publication_date>
       <news:title>Apple a anunțat câștigătorii App Store Awards 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-apple-music-vs-spotify-romania-en/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T13:30:03.273474+00:00</news:publication_date>
-      <news:title>Apple Music vs Spotify in Romania: Which to Choose?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-apple-music-vs-spotify-romania-en/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T13:30:03.273474+00:00</news:publication_date>
-      <news:title>Apple Music vs Spotify în România: Ce să alegi în 2025?</news:title>
     </news:news>
   </url>
 </urlset>

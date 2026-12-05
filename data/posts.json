@@ -1,5 +1,40 @@
 [
   {
+    "slug": "2026-12-05-how-to-optimize-windows-11-ram",
+    "slug_ro": "cum-optimizezi-windows-11-ram",
+    "url": "https://cioc.online/evergreen/tip-windows-ram-speedup",
+    "category": "TECH",
+    "virality_score": 8,
+    "focus_keyword_ro": "optimizare Windows 11",
+    "focus_keyword_en": "optimize Windows 11",
+    "title_ro": "Cum oprești procesele ascunse din Windows 11 care îți mănâncă RAM-ul",
+    "title_en": "How to stop hidden Windows 11 processes eating your RAM",
+    "summary": "Windows 11 runs many background processes. Learn how to free up RAM and speed up your PC in 2026 with these simple, effective steps.",
+    "summary_ro": "Windows 11 rulează multe procese inutile în fundal. Află cum să eliberezi RAM-ul și să accelerezi PC-ul tău în 2026 cu acești pași simpli.",
+    "summary_en": "Windows 11 runs many background processes. Learn how to free up RAM and speed up your PC in 2026 with these simple, effective steps.",
+    "body_ro": "<h2>De ce Windows 11 consumă atât de mult RAM?</h2><p>În 2026, Windows 11 este un sistem de operare extrem de capabil, dar vine cu o „bagaj” considerabil de procese care rulează în fundal. Multe dintre acestea sunt telemetrii, servicii de indexare sau aplicații preinstalate care nu îți sunt necesare în viața de zi cu zi. Dacă simți că PC-ul tău a devenit lent, nu e neapărat vina hardware-ului, ci a modului în care sistemul gestionează resursele.</p><h2>Trucul 1: Dezactivarea aplicațiilor de startup</h2><p>Multe aplicații se lansează automat la pornire, ocupând RAM inutil. Mergi la <strong>Settings > Apps > Startup</strong>. Aici vei vedea o listă cu programe. Dezactivează tot ce nu este esențial (ex: Cortana, diverse programe de update, aplicații de chat). Această simplă acțiune poate reduce timpul de boot cu 30%.</p><h2>Trucul 2: Gestionarea serviciilor inutile</h2><p>Windows 11 rulează servicii precum <em>Connected User Experiences and Telemetry</em>. Apasă <strong>Win + R</strong>, scrie <code>services.msc</code> și apasă Enter. Caută serviciul menționat, dă click dreapta, alege <strong>Properties</strong>, oprește-l și setează <strong>Startup type</strong> pe <strong>Disabled</strong>. Atenție: fă asta doar pentru serviciile pe care le recunoști ca fiind non-critice.</p><h2>Trucul 3: Dezactivarea efectelor vizuale</h2><p>Efectele de transparență și animațiile consumă resurse GPU și RAM. Mergi la <strong>Settings > Accessibility > Visual effects</strong> și dezactivează <em>Transparency effects</em> și <em>Animation effects</em>. Interfața va părea mai rigidă, dar sistemul va răspunde instantaneu la comenzi, eliberând resurse prețioase pentru munca ta.</p><p>Urmând acești pași, vei observa o îmbunătățire imediată în fluiditatea sistemului. Nu uita să verifici periodic Task Manager-ul (Ctrl+Shift+Esc) pentru a vedea ce procese consumă cele mai multe resurse în timp real.</p>",
+    "body_en": "<h2>Why does Windows 11 consume so much RAM?</h2><p>In 2026, Windows 11 is a powerful OS, but it comes with a heavy load of background processes. Many of these are telemetry services, indexing tasks, or pre-installed apps that you don't need daily. If your PC feels sluggish, it's often not your hardware, but how the OS manages background resources.</p><h2>Tip 1: Disable startup apps</h2><p>Many apps launch automatically, eating up RAM. Go to <strong>Settings > Apps > Startup</strong>. You will see a list of programs. Disable everything that isn't essential (e.g., Cortana, update helpers, chat apps). This single action can reduce boot times by 30%.</p><h2>Tip 2: Manage unnecessary services</h2><p>Windows 11 runs services like <em>Connected User Experiences and Telemetry</em>. Press <strong>Win + R</strong>, type <code>services.msc</code>, and hit Enter. Find the service, right-click, select <strong>Properties</strong>, stop it, and set the <strong>Startup type</strong> to <strong>Disabled</strong>. Caution: Only do this for services you know are non-critical.</p><h2>Tip 3: Disable visual effects</h2><p>Transparency effects and animations consume GPU and RAM resources. Go to <strong>Settings > Accessibility > Visual effects</strong> and turn off <em>Transparency effects</em> and <em>Animation effects</em>. The interface might feel less 'fancy,' but the system will respond instantly, freeing up resources for your actual work.</p><p>By following these steps, you will notice an immediate improvement in system fluidity. Don't forget to check the Task Manager (Ctrl+Shift+Esc) periodically to see which processes are consuming the most resources in real-time.</p>",
+    "highlights_ro": [
+      "Windows 11 consumă resurse prin procese de fundal inutile.",
+      "Optimizarea poate elibera până la 2GB RAM instantaneu.",
+      "Verdict: Setările manuale bat orice software de optimizare."
+    ],
+    "highlights_en": [
+      "Windows 11 consumes resources through unnecessary background tasks.",
+      "Optimization can free up to 2GB of RAM instantly.",
+      "Verdict: Manual settings outperform any third-party optimizer."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-05T13:30:03.330641+00:00",
+    "source_names": [
+      "cioc.online Editorial"
+    ],
+    "images": [
+      "assets/images/2026-12-05-how-to-optimize-windows-11-ram_1.jpg",
+      "assets/images/2026-12-05-how-to-optimize-windows-11-ram_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-05-elon-musk-asml-dependency",
     "slug_ro": "elon-musk-dependenta-asml-europa",
     "url": "https://gadget.ro/sua-este-dependenta-de-europa-la-un-capitol-esential-in-lumea-tech-elon-musk-pregateste-o-comanda-de-40-de-miliarde-de-dolari-pentru-europeni/",

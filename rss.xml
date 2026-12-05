@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>How to stop hidden Windows 11 processes eating your RAM</title>
+    <link>https://cioc.online/en/posts/2026-12-05-how-to-optimize-windows-11-ram/</link>
+    <guid>https://cioc.online/en/posts/2026-12-05-how-to-optimize-windows-11-ram/</guid>
+    <description>Windows 11 runs many background processes. Learn how to free up RAM and speed up your PC in 2026 with these simple, effective steps.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-05-how-to-optimize-windows-11-ram_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Elon Musk and the US Dependency on European ASML Tech</title>
     <link>https://cioc.online/en/posts/2026-12-05-elon-musk-asml-dependency/</link>
     <guid>https://cioc.online/en/posts/2026-12-05-elon-musk-asml-dependency/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-04-github-shadowcloud-espionage-campaign/</guid>
     <description>A major cyber espionage campaign dubbed ShadowCloud used GitHub for C2. Over 80,000 malicious commands were found in commit history.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-04-github-shadowcloud-espionage-campaign_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Googlebook update adds Caps Lock remapping</title>
-    <link>https://cioc.online/en/posts/2026-12-04-googlebook-update-caps-lock-remap/</link>
-    <guid>https://cioc.online/en/posts/2026-12-04-googlebook-update-caps-lock-remap/</guid>
-    <description>The latest Googlebook update finally allows users to remap the Quick Insert key to Caps Lock and adds new productivity features. Read more.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-04-googlebook-update-caps-lock-remap_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
