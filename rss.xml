@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>China Tests First Space-Based Weapon: A Modern Sputnik Moment</title>
+    <link>https://cioc.online/en/posts/2026-12-05-china-tests-space-weapon/</link>
+    <guid>https://cioc.online/en/posts/2026-12-05-china-tests-space-weapon/</guid>
+    <description>China has conducted the first-ever space-based missile intercept test. Here is what this means for global security and the new space arms race.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-05-china-tests-space-weapon_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>OpenAI and Anthropic Expose Critical Internet Cryptography Flaws</title>
     <link>https://cioc.online/en/posts/2026-12-05-openai-anthropic-cryptography-weaknesses/</link>
     <guid>https://cioc.online/en/posts/2026-12-05-openai-anthropic-cryptography-weaknesses/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-04-sonos-iphone-widgets-update/</guid>
     <description>Sonos introduces new home screen and lock screen widgets for iOS, allowing quick playback control without opening the app.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-04-sonos-iphone-widgets-update_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>OpenAI brings ChatGPT to California public administration</title>
-    <link>https://cioc.online/en/posts/2026-12-04-openai-california-government-partnership/</link>
-    <guid>https://cioc.online/en/posts/2026-12-04-openai-california-government-partnership/</guid>
-    <description>OpenAI partners with California to provide state and local government employees with ChatGPT Enterprise access to boost administrative efficiency.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-04-openai-california-government-partnership_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

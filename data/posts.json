@@ -1,5 +1,43 @@
 [
   {
+    "slug": "2026-12-05-china-tests-space-weapon",
+    "slug_ro": "china-test-arma-spatiu",
+    "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "arma spatiala China",
+    "focus_keyword_en": "China space weapon test",
+    "title_ro": "China a testat prima armă spațială: Un moment Sputnik modern",
+    "title_en": "China Tests First Space-Based Weapon: A Modern Sputnik Moment",
+    "summary": "China has conducted the first-ever space-based missile intercept test. Here is what this means for global security and the new space arms race.",
+    "summary_ro": "China a realizat primul test cu o armă bazată în spațiu, interceptând o rachetă. Ce înseamnă acest moment pentru securitatea globală și cursa spațială.",
+    "summary_en": "China has conducted the first-ever space-based missile intercept test. Here is what this means for global security and the new space arms race.",
+    "body_ro": "<h2>O premieră militară îngrijorătoare</h2><p>Într-o mișcare ce a luat prin surprindere oficialii americani, China a efectuat primul test cunoscut din istorie cu o armă bazată în spațiu. Satelitul Shiyan-33 a reușit să intercepteze o rachetă lansată de la sol în timpul zborului, demonstrând o capacitate de apărare și atac pe care nicio altă națiune nu a confirmat-o public până acum.</p><h2>Ce știm despre testul Shiyan-33</h2><p>Adm. Samuel Paparo, comandantul Comandamentului SUA din Pacific, a confirmat că testul a fost unul „fără precedent”. Deși oficialii americani monitorizau dezvoltările Chinei, viteza cu care Beijingul a trecut la faza de testare a fost neașteptată. Satelitul Shiyan-33, de dimensiunea unui SUV, a fost echipat cu propulsoare manevrabile, permițându-i să execute manevre complexe în orbita joasă a Pământului.</p><h2>Implicații pentru securitatea globală</h2><p>Experții compară acest eveniment cu lansarea Sputnik, considerându-l un punct de cotitură în istoria militară. Capacitatea de a intercepta rachete din spațiu nu este doar un instrument defensiv. Aceeași tehnologie poate fi redirecționată pentru a ataca sateliți critici sau chiar ținte de pe suprafața Pământului, transformând orbita într-un câmp de luptă activ.</p><ul><li><strong>Tehnologie duală:</strong> Aceiași sateliți pot fi folosiți pentru apărare sau pentru bombardament orbital.</li><li><strong>Cursa înarmării:</strong> Programul american Golden Dome se află acum în poziție reactivă, încercând să recupereze decalajul tehnologic.</li><li><strong>Transparență redusă:</strong> China continuă să declare oficial că susține utilizarea pașnică a spațiului, în ciuda dovezilor tehnice contrare.</li></ul><p>Această evoluție forțează marile puteri să își reevalueze strategiile de apărare. Dacă până acum spațiul era văzut ca un domeniu de supraveghere și comunicații, testul Chinei demonstrează că acesta a devenit, oficial, o nouă frontieră a războiului modern.</p>",
+    "body_en": "<h2>A Troubling Military Milestone</h2><p>In a move that stunned US officials, China has conducted the first known test of a space-based weapon. The satellite, Shiyan-33, successfully intercepted a ground-launched missile in mid-flight, demonstrating a capability that no other nation has publicly confirmed to date.</p><h2>Details of the Shiyan-33 Test</h2><p>Adm. Samuel Paparo, commander of US Pacific Command, confirmed the test was unprecedented. While US officials were tracking China's rapid orbital buildup, the speed at which Beijing moved to live-fire testing was unexpected. The SUV-sized Shiyan-33 satellite is equipped with gimbaled thrusters, allowing it to perform highly complex maneuvers in low-Earth orbit.</p><h2>Global Security Implications</h2><p>Experts are comparing this event to the launch of Sputnik, marking a turning point in military history. The ability to intercept missiles from space is not merely a defensive tool. The same technology could be repurposed to target critical satellites or even strike targets on Earth's surface, effectively turning orbit into an active battlefield.</p><ul><li><strong>Dual-use technology:</strong> These satellites can be used for defense or orbital bombardment.</li><li><strong>Arms race:</strong> The US Golden Dome program is now in a reactive position, struggling to close the technological gap.</li><li><strong>Diplomatic friction:</strong> China continues to claim it supports the peaceful use of space, despite technical evidence to the contrary.</li></ul><p>This development forces global powers to reevaluate their defense strategies. If space was previously viewed as a domain for surveillance and communication, China's test proves it has officially become the new frontier of modern warfare.</p>",
+    "highlights_ro": [
+      "China a testat cu succes un interceptor spațial, o premieră mondială.",
+      "Tehnologia ar putea fi folosită pentru atacuri orbitale sau distrugerea sateliților.",
+      "SUA recunosc că Beijingul a devansat programul lor de apărare Golden Dome."
+    ],
+    "highlights_en": [
+      "China successfully tested a space-based interceptor, a world first.",
+      "The technology could be used for orbital strikes or satellite destruction.",
+      "US officials admit Beijing has outpaced the domestic Golden Dome program."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-05T20:24:32+00:00",
+    "source_names": [
+      "Ars Technica"
+    ],
+    "images": [
+      "assets/images/2026-12-05-china-tests-space-weapon_1.jpg",
+      "assets/images/2026-12-05-china-tests-space-weapon_2.jpg",
+      "assets/images/2026-12-05-china-tests-space-weapon_3.jpg",
+      "assets/images/2026-12-05-china-tests-space-weapon_4.jpg",
+      "assets/images/2026-12-05-china-tests-space-weapon_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-05-openai-anthropic-cryptography-weaknesses",
     "slug_ro": "openai-anthropic-vulnerabilitati-criptografie",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
