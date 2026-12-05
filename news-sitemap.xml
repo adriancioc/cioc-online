@@ -134,6 +134,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-05-motorola-razr-flex-27-wide-foldable/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T13:05:35+00:00</news:publication_date>
+      <news:title>Motorola Razr Flex 27: The Company&#x27;s First Wide Foldable</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-05-motorola-razr-flex-27-wide-foldable/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T13:05:35+00:00</news:publication_date>
+      <news:title>Motorola Razr Flex 27: Primul pliabil wide al companiei</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-05-elon-musk-asml-dependency/</loc>
     <news:news>
       <news:publication>
