@@ -61,6 +61,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-05-android-18-beta-1-released_1.jpg" medium="image" />
   </item>
   <item>
+    <title>vivo X500 Pro Max: Can it beat a $5,000 camera?</title>
+    <link>https://cioc.online/en/posts/2026-12-05-vivo-x500-pro-max-camera-test/</link>
+    <guid>https://cioc.online/en/posts/2026-12-05-vivo-x500-pro-max-camera-test/</guid>
+    <description>We tested the vivo X500 Pro Max with its ZEISS telephoto extender against a full-frame camera. The results are surprising.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-05-vivo-x500-pro-max-camera-test_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Windows 11 Drops Support for Legacy USB and FireWire Drivers</title>
     <link>https://cioc.online/en/posts/2026-12-05-windows-11-drops-legacy-usb-support/</link>
     <guid>https://cioc.online/en/posts/2026-12-05-windows-11-drops-legacy-usb-support/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-04-airpods-5-amazon-deal-analysis/</guid>
     <description>Apple&#x27;s AirPods 5 hit an all-time low of $99 on Amazon US. We analyze the deal and whether it&#x27;s worth the hassle for international buyers.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-04-airpods-5-amazon-deal-analysis_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>iOS 27.3: New iPhone Duo features and critical security patch</title>
-    <link>https://cioc.online/en/posts/2026-12-04-ios-27-3-security-update-whatsapp/</link>
-    <guid>https://cioc.online/en/posts/2026-12-04-ios-27-3-security-update-whatsapp/</guid>
-    <description>iOS 27.3 is here with a new &#x27;Close to Lock&#x27; setting for iPhone Duo and a critical security update for WhatsApp users. Update your device now.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-04-ios-27-3-security-update-whatsapp_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
