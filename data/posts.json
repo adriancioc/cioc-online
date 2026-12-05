@@ -39,6 +39,42 @@
     ]
   },
   {
+    "slug": "2026-12-05-whatsapp-eu-group-interoperability",
+    "slug_ro": "whatsapp-grupuri-interoperabile-ue",
+    "url": "https://www.gsmarena.com/whatsapp_third_party_group_chats_europe-news-75793.php",
+    "category": "APLICAȚII",
+    "virality_score": 9,
+    "focus_keyword_ro": "WhatsApp interoperabilitate grupuri UE",
+    "focus_keyword_en": "WhatsApp EU group interoperability",
+    "title_ro": "WhatsApp introduce grupuri interoperabile în UE: Ce trebuie să știi",
+    "title_en": "WhatsApp Launches Third-Party Group Chats in the EU",
+    "summary": "WhatsApp now supports third-party group chats in the EU under DMA rules. Learn how interoperability with apps like Balsio works for users.",
+    "summary_ro": "WhatsApp permite acum grupuri cu utilizatori din alte aplicații în UE. Află cum funcționează interoperabilitatea sub DMA și ce limitări există.",
+    "summary_en": "WhatsApp now supports third-party group chats in the EU under DMA rules. Learn how interoperability with apps like Balsio works for users.",
+    "body_ro": "<h2>O nouă eră pentru WhatsApp în Europa</h2><p>Meta a făcut un pas important în conformitatea cu Digital Markets Act (DMA), lansând suportul pentru <strong>grupuri interoperabile</strong> pe WhatsApp în Uniunea Europeană. Această schimbare permite utilizatorilor să comunice în grupuri mixte, indiferent dacă folosesc WhatsApp sau o aplicație terță compatibilă, fără a fi nevoie de conturi suplimentare.</p><h2>Cum funcționează interoperabilitatea</h2><p>Partenerul inițial pentru această lansare este <strong>Balsio</strong> (cunoscut anterior sub numele de BirdyChat). Utilizatorii pot partaja text, fotografii, fișiere și mesaje vocale în cadrul acestor grupuri. Pentru a beneficia de această funcție, ambele părți trebuie să aibă activată opțiunea de „chat-uri terțe” din setările aplicațiilor respective.</p><p>Este important de menționat că această funcționalitate este strict opțională. Utilizatorii au control total asupra cine îi poate adăuga în grupuri și pot bloca sau raporta utilizatorii din alte aplicații exact ca pe contactele obișnuite de WhatsApp.</p><h2>Limitări și detalii tehnice</h2><p>Deși este un progres major, funcția vine cu câteva limitări notabile:</p><ul><li><strong>Limită de participanți:</strong> Grupurile mixte pot avea maximum 20 de persoane.</li><li><strong>Disponibilitate:</strong> Funcția este disponibilă pe Android și iOS, dar nu este suportată momentan pe versiunile desktop sau web.</li><li><strong>Funcționalitate:</strong> Nu există suport pentru API-uri avansate sau funcții de tip MCP în acest stadiu.</li></ul><p>Conform datelor furnizate de Balsio, interesul pentru interoperabilitate este real, nu doar o bifă birocratică. Aproximativ unul din trei mesaje trimise prin Balsio ajunge la utilizatori WhatsApp, demonstrând că utilizatorii europeni încep să adopte aceste noi metode de comunicare deschisă.</p><h2>Verdictul Cioc Online</h2><p>Această mișcare marchează un moment de cotitură pentru ecosistemele închise. Deși integrarea este limitată momentan la Balsio, deschiderea WhatsApp către alte platforme forțată de reglementările UE va forța în timp și alți jucători să adopte standarde comune. Rămâne de văzut cât de rapid se vor extinde și alte aplicații de mesagerie în acest sistem.</p>",
+    "body_en": "<h2>WhatsApp Opens Up Group Chats in Europe</h2><p>Meta has officially introduced <strong>third-party group chat support</strong> for WhatsApp users within the European Union. This development marks a significant milestone in the company's compliance with the EU's Digital Markets Act (DMA), aiming to foster a more open messaging ecosystem.</p><h2>The Balsio Integration</h2><p>The first service to support this interoperability is <strong>Balsio</strong> (formerly BirdyChat). Users of both platforms can now engage in group conversations, sharing text, media, and voice messages without needing to create accounts on the other service. The feature requires both the WhatsApp user and the Balsio user to enable third-party chat settings.</p><p>Meta emphasizes that the same core privacy and security principles applied to one-on-one chats are present here. Users retain the ability to block and report participants from third-party apps just as they would with standard WhatsApp contacts.</p><h2>Key Limitations</h2><p>While this is a major regulatory win, the implementation has specific constraints:</p><ul><li><strong>Capacity:</strong> Mixed-platform group chats are capped at 20 participants.</li><li><strong>Platform Support:</strong> The feature is currently limited to mobile apps (Android and iOS) and is not available on WhatsApp Web or Desktop.</li><li><strong>Advanced Features:</strong> There is no current support for API or MCP functionality within these interoperable groups.</li></ul><p>The European Commission has praised the move, noting that it provides users with greater freedom to choose their preferred messaging service without losing connectivity with their existing contacts. Balsio reports that roughly one-third of its messages are already being sent to WhatsApp users, signaling genuine demand for this cross-platform functionality.</p><h2>Cioc Online Perspective</h2><p>The shift toward interoperability is a necessary evolution for the tech landscape in Europe. By breaking down the walls of the \"walled garden,\" the EU is pushing for a future where users are not trapped by the platform their contacts happen to use. While the current implementation is limited to a single partner, it sets a precedent that will likely force other major messaging apps to follow suit in the coming years.</p>",
+    "highlights_ro": [
+      "Meta a lansat oficial suportul pentru grupuri interoperabile pe WhatsApp în Uniunea Europeană.",
+      "Funcția este disponibilă inițial prin aplicația Balsio, cu o limită de 20 de participanți.",
+      "Interoperabilitatea este opțională și poate fi activată sau dezactivată oricând din setări."
+    ],
+    "highlights_en": [
+      "Meta has officially rolled out third-party group chat support for WhatsApp in the EU.",
+      "The feature is currently supported via the Balsio app with a 20-participant limit.",
+      "Interoperability is strictly optional and can be toggled on or off in settings."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-05T15:07:02+00:00",
+    "source_names": [
+      "GSMArena",
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-05-whatsapp-eu-group-interoperability_1.jpg",
+      "assets/images/2026-12-05-whatsapp-eu-group-interoperability_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-05-how-to-optimize-windows-11-ram",
     "slug_ro": "cum-optimizezi-windows-11-ram",
     "url": "https://cioc.online/evergreen/tip-windows-ram-speedup",
