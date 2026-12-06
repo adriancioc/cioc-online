@@ -1191,6 +1191,40 @@
     ]
   },
   {
+    "slug": "2026-12-04-google-health-5-14-update",
+    "slug_ro": "google-health-update-functii-noi",
+    "url": "https://9to5google.com/2026/12/04/google-health-5-14-update-search-today/",
+    "category": "APLICAȚII",
+    "virality_score": 6,
+    "focus_keyword_ro": "Google Health update",
+    "focus_keyword_en": "Google Health 5.14 features",
+    "title_ro": "Google Health 5.14: Dashboard personalizat și funcție de căutare",
+    "title_en": "Google Health 5.14: New Search and Dashboard Customization",
+    "summary": "Google Health 5.14 rolls out with a customizable Today dashboard, new search functionality, and improved sleep tracking insights for Android and iOS.",
+    "summary_ro": "Google Health 5.14 aduce un dashboard 'Today' editabil, funcție de căutare rapidă și îmbunătățiri pentru monitorizarea somnului. Află ce s-a schimbat.",
+    "summary_en": "Google Health 5.14 rolls out with a customizable Today dashboard, new search functionality, and improved sleep tracking insights for Android and iOS.",
+    "body_ro": "<h2>Google Health 5.14: Ce aduce nou acest update</h2><p>Google a lansat versiunea 5.14 a aplicației Google Health, aducând îmbunătățiri mult așteptate pentru utilizatorii care își monitorizează constant datele biometrice. Această actualizare se concentrează pe eficiență, oferind un control mai mare asupra modului în care informațiile sunt afișate în tab-ul principal.</p><h2>Dashboard 'Today' personalizabil</h2><p>Cea mai vizibilă schimbare este dashboard-ul din tab-ul 'Today'. Utilizatorii pot acum să reordoneze elementele prin drag-and-drop, facilitând accesul rapid la datele care contează cel mai mult pentru ei. Această flexibilitate elimină nevoia de a naviga prin meniuri complexe pentru a vedea informații esențiale precum ritmul cardiac sau greutatea.</p><h2>Funcție de căutare integrată</h2><p>O altă noutate majoră este funcția de căutare. Deși nu permite interogări complexe, aceasta permite utilizatorilor să introducă termeni precum 'greutate', 'temperatură corporală' sau 'ritm cardiac' pentru a fi direcționați instantaneu către secțiunea corespunzătoare din aplicație. Este o soluție simplă care rezolvă una dintre cele mai frecvente critici aduse interfeței anterioare.</p><h2>Îmbunătățiri pentru somn și călătorii</h2><p>Google a lucrat și la partea de analiză a somnului, introducând grafice mai clare și insight-uri personalizate. Mai mult, Google Health Coach nu se va mai opri din funcționare atunci când utilizatorul călătorește într-o regiune unde serviciul nu a fost inițial aprobat, oferind o continuitate mult mai bună pentru cei care se deplasează frecvent.</p><h2>Verdictul Cioc Online</h2><p>Update-ul 5.14 transformă Google Health dintr-o aplicație rigidă într-un instrument mult mai adaptabil nevoilor zilnice. Deși nu aduce funcții revoluționare de diagnostic, micile ajustări de UX fac experiența de utilizare mult mai fluidă. Recomandăm actualizarea imediată din Google Play Store sau Apple App Store pentru a beneficia de aceste optimizări.</p>",
+    "body_en": "<h2>Google Health 5.14: A Focus on Usability</h2><p>The latest update for Google Health, version 5.14, is now rolling out to both Android and iOS devices. Google is addressing long-standing user feedback by refining the dashboard experience and adding navigation tools that make the app feel much more responsive to daily needs.</p><h2>Customizing the 'Today' Dashboard</h2><p>The core of this update is the 'Today' tab. Users can now utilize drag-and-drop functionality to rearrange their dashboard. This allows for a personalized view where the most important health metrics are always front and center. Whether you are tracking heart rate, steps, or body temperature, the layout is now entirely up to you.</p><h2>Search Functionality</h2><p>Perhaps the most requested feature, the new search bar, is finally here. By typing in specific metrics like 'weight' or 'resting heart rate,' the app will immediately guide you to the relevant section. This eliminates the need to dig through multiple sub-menus, significantly improving the speed at which you can log or view data.</p><h2>Sleep Insights and Global Access</h2><p>Beyond the interface, Google has enhanced the sleep tracking capabilities with clearer charts and more personalized insights. Additionally, the Google Health Coach is now more resilient; it will continue to function even when traveling to regions where the service might not have been fully approved previously, ensuring consistent health tracking regardless of your location.</p><h2>Final Thoughts</h2><p>Google Health 5.14 is a quality-of-life update that makes the platform much more usable. While it doesn't add new medical sensors or AI diagnostics, the focus on UX and navigation is a welcome change for power users. We suggest updating your app via the official app stores to take advantage of these improvements.</p>",
+    "highlights_ro": [
+      "Google Health 5.14 introduce un dashboard 'Today' complet personalizabil prin drag-and-drop.",
+      "Disponibil acum pe Android și iOS, update-ul include o funcție de căutare pentru metrici specifice.",
+      "Aplicația oferă acum insight-uri mai detaliate pentru somn și funcționare continuă în roaming."
+    ],
+    "highlights_en": [
+      "Google Health 5.14 introduces a drag-and-drop customizable Today dashboard.",
+      "A new search function allows users to quickly jump to specific health metrics.",
+      "Improved sleep tracking and roaming support for Health Coach are now live."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-04T21:40:00+00:00",
+    "source_names": [
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-04-google-health-5-14-update_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-04-t-mobile-pixel-update-rollout",
     "slug_ro": "update-pixel-intarziat-t-mobile",
     "url": "https://www.androidauthority.com/t-mobile-pixel-november-december-update-rollout-3743139/",
