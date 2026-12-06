@@ -47,6 +47,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-06-samsung-galaxy-a18-5g-leak_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Monash IVF Data Breach: What You Need to Know</title>
+    <link>https://cioc.online/en/posts/2026-12-06-monash-ivf-data-breach-analysis/</link>
+    <guid>https://cioc.online/en/posts/2026-12-06-monash-ivf-data-breach-analysis/</guid>
+    <description>Monash IVF confirms a major data breach involving sensitive patient fertility information. Read our analysis of the security incident.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-06-monash-ivf-data-breach-analysis_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Holiday Tech Deals: Apple and Samsung Discounts Persist</title>
     <link>https://cioc.online/en/posts/2026-12-06-apple-samsung-holiday-deals-recap/</link>
     <guid>https://cioc.online/en/posts/2026-12-06-apple-samsung-holiday-deals-recap/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-05-whatsapp-third-party-group-chats-eu/</guid>
     <description>WhatsApp now supports group chats with third-party apps like Balsio in the EU, following DMA regulations. Here is how it works.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-05-whatsapp-third-party-group-chats-eu_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Massive Fake App Store Scam Targets Mobile Users</title>
-    <link>https://cioc.online/en/posts/2026-12-05-fake-app-store-casino-scam/</link>
-    <guid>https://cioc.online/en/posts/2026-12-05-fake-app-store-casino-scam/</guid>
-    <description>A global campaign is using fake Google Play and App Store pages to push casino scams. Learn how to identify and avoid these dangerous PWA threats.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-05-fake-app-store-casino-scam_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
