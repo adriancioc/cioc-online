@@ -46,6 +46,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-06-apple-samsung-holiday-deals-recap/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T15:01:00+00:00</news:publication_date>
+      <news:title>Holiday Tech Deals: Apple and Samsung Discounts Persist</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-06-apple-samsung-holiday-deals-recap/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T15:01:00+00:00</news:publication_date>
+      <news:title>Reducerile de Black Friday continuă: Apple și Samsung la preț redus</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-06-gemini-4-neon-success-and-risks/</loc>
     <news:news>
       <news:publication>
@@ -1055,94 +1077,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T18:36:59+00:00</news:publication_date>
       <news:title>iOS 27.3: Ce aduce nou pentru iPhone și Apple Fitness+</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-over-400000-iphone-duo-apps/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T17:54:02+00:00</news:publication_date>
-      <news:title>Over 400,000 Apps Now Optimized for iPhone Duo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-over-400000-iphone-duo-apps/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T17:54:02+00:00</news:publication_date>
-      <news:title>Peste 400.000 de aplicații sunt acum optimizate pentru iPhone Duo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-apple-airpods-5-us-deal-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T17:53:03+00:00</news:publication_date>
-      <news:title>Apple AirPods 5 US Deal: Is It Worth It?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-apple-airpods-5-us-deal-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T17:53:03+00:00</news:publication_date>
-      <news:title>AirPods 5 la reducere în SUA: Merită atenția ta?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-apple-airpods-max-2-red-deals/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T17:36:00+00:00</news:publication_date>
-      <news:title>Apple Deals: AirPods Max 2 (RED) and AirPods 5 Discounts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-apple-airpods-max-2-red-deals/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T17:36:00+00:00</news:publication_date>
-      <news:title>Reduceri Apple: AirPods Max 2 (RED) și AirPods 5 la preț redus</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-cyber-week-tech-deals-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T16:54:05+00:00</news:publication_date>
-      <news:title>Cyber Week Tech Deals: Are They Worth the Hype?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-cyber-week-tech-deals-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T16:54:05+00:00</news:publication_date>
-      <news:title>Analiza ofertelor Cyber Week: Merită să cumperi din SUA?</news:title>
     </news:news>
   </url>
 </urlset>
