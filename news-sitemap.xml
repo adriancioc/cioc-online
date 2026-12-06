@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-06-google-antigravity-reaches-5-million-users/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T01:32:16+00:00</news:publication_date>
+      <news:title>Google Antigravity Hits 5 Million Weekly Active Users</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-06-google-antigravity-reaches-5-million-users/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T01:32:16+00:00</news:publication_date>
+      <news:title>Google Antigravity atinge 5 milioane de utilizatori activi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-05-china-tests-space-weapon/</loc>
     <news:news>
       <news:publication>

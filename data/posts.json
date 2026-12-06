@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-06-google-antigravity-reaches-5-million-users",
+    "slug_ro": "google-antigravity-5-milioane-utilizatori",
+    "url": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Google Antigravity",
+    "focus_keyword_en": "Google Antigravity",
+    "title_ro": "Google Antigravity atinge 5 milioane de utilizatori activi",
+    "title_en": "Google Antigravity Hits 5 Million Weekly Active Users",
+    "summary": "Google Antigravity reaches 5 million weekly active users. Learn about the latest Gemini quota reset and remote agent improvements.",
+    "summary_ro": "Google Antigravity a ajuns la 5 milioane de utilizatori săptămânali. Află ce noutăți aduce update-ul și cum a fost resetată cota Gemini.",
+    "summary_en": "Google Antigravity reaches 5 million weekly active users. Learn about the latest Gemini quota reset and remote agent improvements.",
+    "body_ro": "<h2>O creștere accelerată pentru ecosistemul AI Google</h2><p>Google a anunțat recent că platforma sa Antigravity a depășit pragul de 5 milioane de utilizatori activi săptămânal. Această bornă vine la scurt timp după lansarea familiei Gemini 4 Neon, consolidând poziția Google în cursa pentru supremația inteligenței artificiale. Utilizatorii au raportat o creștere de peste 60% a activității zilnice, semn că integrarea AI-ului în fluxurile de lucru devine o normalitate.</p><h2>Resetarea cotelor și îmbunătățirea agenților</h2><p>O veste excelentă pentru utilizatorii power-user este resetarea completă a cotelor Gemini. Această măsură permite accesul nerestricționat la resursele de calcul după perioadele de limitare impuse anterior. Mai mult, Google a introdus îmbunătățiri semnificative pentru agenții remote, care acum oferă capabilități extinse, similare cu cele ale agenților locali, facilitând automatizarea sarcinilor complexe direct din browser.</p><h2>Funcționalități noi și design</h2><p>Pe lângă optimizările de performanță, interfața Antigravity a primit o actualizare utilă: un câmp de „Căutare setări” plasat strategic în colțul stânga-sus. Această modificare elimină nevoia de a naviga prin meniuri stufoase pentru a ajusta preferințele. De asemenea, a fost introdusă o temă de iarnă, care poate fi dezactivată rapid prin opțiunea „Hide snow” din colțul dreapta-sus, pentru cei care preferă un aspect minimalist.</p><h2>Impactul pentru utilizatorii din România</h2><p>Deși serviciile Gemini și Antigravity sunt disponibile global, utilizatorii din România pot resimți diferențe de latență și disponibilitate a funcțiilor avansate în funcție de abonamentul Google AI Ultra. Având în vedere dublarea numărului de abonați plătiți, este clar că Google mizează pe monetizarea acestor unelte. Rămâne de văzut dacă aceste facilități vor fi suficiente pentru a menține avansul în fața competiției directe de la OpenAI.</p>",
+    "body_en": "<h2>A New Milestone for Google AI</h2><p>Google has officially announced that its Antigravity platform has reached 5 million weekly active users. This milestone follows the successful launch of the Gemini 4 Neon family in October. With daily active users up by more than 60% and a significant increase in Google AI Ultra paid subscriptions, the platform is clearly gaining traction among power users and developers alike.</p><h2>Gemini Quota Reset and Remote Agent Upgrades</h2><p>To celebrate the growth, Google has reset the Gemini quota for all users, providing a fresh start for those who hit their usage limits. Perhaps more importantly, a significant update has been deployed to enhance remote agents. These agents are now much more capable, offering functionality parity with local agents, which streamlines complex workflows and remote automation tasks significantly.</p><h2>Interface Tweaks and Seasonal Updates</h2><p>Usability has also been a focus in this latest update. A new \"Search settings\" field has been added to the top-left corner of the Antigravity app, allowing users to quickly find specific configurations without digging through nested menus. Additionally, a seasonal winter theme has been rolled out. For those who prefer a clean, distraction-free environment, the theme can be easily toggled off via the \"Hide snow\" button in the top-right corner.</p><h2>The Competitive Landscape</h2><p>As Gemini app usage hits all-time highs, Google is clearly doubling down on its AI-first strategy. The integration of more capable remote agents suggests that the company is aiming to make Antigravity a central hub for productivity. Whether these updates will be enough to maintain momentum against competitors remains to be seen, but the current growth metrics indicate that users are finding significant value in the evolving Google AI ecosystem.</p>",
+    "highlights_ro": [
+      "Google Antigravity a atins pragul de 5 milioane de utilizatori activi săptămânal.",
+      "Compania a resetat cota Gemini pentru toți utilizatorii și a îmbunătățit agenții remote.",
+      "Interfața a primit funcții noi de căutare și o temă de iarnă opțională."
+    ],
+    "highlights_en": [
+      "Google Antigravity has surpassed 5 million weekly active users.",
+      "The company reset Gemini quotas for all users and upgraded remote agents.",
+      "New search settings and a winter theme have been added to the interface."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-06T01:32:16+00:00",
+    "source_names": [
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-06-google-antigravity-reaches-5-million-users_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-05-china-tests-space-weapon",
     "slug_ro": "china-test-arma-spatiu",
     "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
