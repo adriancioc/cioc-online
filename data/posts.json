@@ -138,6 +138,40 @@
     ]
   },
   {
+    "slug": "2026-12-05-streamlined-app-iphone-widgets",
+    "slug_ro": "aplicatia-streamlined-widgeturi-iphone",
+    "url": "https://9to5mac.com/2026/12/05/indie-app-spotlight-streamlined-adds-the-missing-widgets-youd-like-to-see-on-iphone/",
+    "category": "APLICAȚII",
+    "virality_score": 6,
+    "focus_keyword_ro": "Streamlined widgeturi iPhone",
+    "focus_keyword_en": "Streamlined iPhone widgets",
+    "title_ro": "Streamlined: Widgeturile de care Apple a uitat pe iPhone",
+    "title_en": "Streamlined: The iPhone Widgets Apple Should Have Built",
+    "summary": "Meet Streamlined, an indie app bringing high-density, customizable widgets to your iPhone home screen.",
+    "summary_ro": "Descopera Streamlined, noua aplicatie pentru iPhone care aduce widgeturi dense si personalizabile, lipsa din iOS-ul standard.",
+    "summary_en": "Meet Streamlined, an indie app bringing high-density, customizable widgets to your iPhone home screen.",
+    "body_ro": "<h2>Widgeturile Apple sunt prea aerisite?</h2><p>Daca folosesti un iPhone, probabil ai observat ca widgeturile oficiale Apple arata bine, dar sunt adesea ineficiente cand vine vorba de densitatea informatiei. Ocupa mult spatiu pe ecran fara a oferi neaparat datele de care ai nevoie dintr-o privire. Aici intervine <strong>Streamlined</strong>, o aplicatie indie care isi propune sa rezolve exact aceasta problema.</p><h2>Functionalitate peste design</h2><p>Dezvoltata de Franco, Streamlined a pornit ca un proiect de invatare dupa WWDC23 si a evoluat intr-o unealta solida pentru utilizatorii de iOS. Ideea din spatele aplicatiei este simpla: widgeturi pe care utilizatorii si-ar fi dorit sa le vada incluse nativ in sistemul de operare Apple. Aplicatia se integreaza direct cu datele din <strong>Calendar, Reminders si Health</strong>.</p><ul><li><strong>Activity:</strong> Sapte optiuni diferite pentru a vizualiza pasii, caloriile si distanta parcursa.</li><li><strong>Calendar:</strong> Vizualizare clara a evenimentelor zilnice si a suprapunerilor.</li><li><strong>Clock:</strong> Widgeturi pentru multiple fusuri orare intr-un format compact.</li><li><strong>Modular:</strong> Permite combinarea mai multor tipuri de date intr-un singur widget pentru a economisi spatiu.</li></ul><h2>Disponibilitate si pret</h2><p>Un aspect care ne place la Streamlined este modelul de business. In loc sa opteze pentru abonamente lunare obositoare, dezvoltatorul a ales o <strong>achizitie unica de 4.99 USD</strong> (aproximativ 25 RON, in functie de cursul valutar si taxele aplicabile in App Store). Aplicatia nu contine reclame, nu colecteaza date si nu are achizitii in-app ascunse. Este disponibila pentru iPhone, iPad si Apple Watch care ruleaza versiuni recente de iOS.</p><h2>Verdictul cioc.online</h2><p>Daca esti un utilizator care isi doreste un ecran principal mai eficient si te-ai saturat de widgeturile Apple care consuma spatiu inutil, Streamlined este o investitie mica pentru un plus de productivitate. Este genul de aplicatie indie care demonstreaza ca uneori simplitatea si functionalitatea bat designul minimalist impus de gigantii tech.</p>",
+    "body_en": "<h2>Are Apple's widgets too sparse?</h2><p>If you are an iPhone user, you have likely noticed that Apple's official widgets look great but are often inefficient regarding information density. They take up significant screen real estate without providing the specific data you need at a glance. This is where <strong>Streamlined</strong>, an indie app, aims to fix the gap.</p><h2>Functionality over aesthetics</h2><p>Developed by Franco, Streamlined started as a learning project following WWDC23 and has evolved into a robust tool for iOS users. The core philosophy is simple: widgets that users wish were included natively in Apple's OS. The app taps directly into data from <strong>Calendar, Reminders, and Health</strong>.</p><ul><li><strong>Activity:</strong> Seven different options to showcase steps, calories, and walking distance.</li><li><strong>Calendar:</strong> Clear view of daily events and overlaps.</li><li><strong>Clock:</strong> Multiple timezones in one compact widget.</li><li><strong>Modular:</strong> Combine multiple data points into one widget to save space.</li></ul><h2>Pricing and availability</h2><p>One aspect we appreciate about Streamlined is its business model. Instead of opting for annoying monthly subscriptions, the developer chose a <strong>one-time purchase of $4.99</strong>. The app contains no ads, no tracking, and no hidden in-app purchases. It is available for iPhone, iPad, and Apple Watch running recent versions of iOS.</p><h2>The cioc.online verdict</h2><p>If you are a user who wants a more efficient home screen and are tired of Apple's widgets wasting space, Streamlined is a small investment for a boost in productivity. It is the kind of indie app that proves functionality often beats the minimalist design imposed by tech giants.</p>",
+    "highlights_ro": [
+      "Streamlined aduce widgeturi de inalta densitate pentru Calendar, Sanatate si Ceas pe iPhone.",
+      "Aplicatia costa 4.99 USD (aprox. 25 RON) ca achizitie unica, fara abonamente sau reclame.",
+      "O solutie excelenta pentru cei care vor informatii mai multe pe ecranul principal."
+    ],
+    "highlights_en": [
+      "Streamlined offers dense, system-like widgets for Calendar, Health, and Clock.",
+      "Priced at a one-time $4.99 purchase with no ads or subscriptions.",
+      "A perfect tool for power users looking to maximize home screen information."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-05T20:30:00+00:00",
+    "source_names": [
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-05-streamlined-app-iphone-widgets_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-05-china-tests-space-weapon",
     "slug_ro": "china-test-arma-spatiu",
     "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
