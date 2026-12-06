@@ -46,6 +46,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-06-samsung-galaxy-s27-leaked-prices/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T17:33:59+00:00</news:publication_date>
+      <news:title>Samsung Galaxy S27: Leaked European Prices and Specs</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-06-samsung-galaxy-s27-leaked-prices/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T17:33:59+00:00</news:publication_date>
+      <news:title>Samsung Galaxy S27: Prețuri și specificații zvonite pentru Europa</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-06-android-18-beta-1-release/</loc>
     <news:news>
       <news:publication>
