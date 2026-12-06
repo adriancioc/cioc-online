@@ -904,6 +904,42 @@
     ]
   },
   {
+    "slug": "2026-12-05-critical-veeam-vulnerabilities-exploited",
+    "slug_ro": "vulnerabilitati-critice-veeam-exploatate",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "vulnerabilitati Veeam",
+    "focus_keyword_en": "Veeam vulnerabilities",
+    "title_ro": "Atenție: Vulnerabilități critice Veeam exploatate activ în atacuri",
+    "title_en": "Critical Veeam Vulnerabilities Under Active Exploitation",
+    "summary": "Critical security flaws in Veeam Service Provider Console are being exploited. Update to version 9.3.0.35057 immediately to secure your infrastructure.",
+    "summary_ro": "Vulnerabilități critice în Veeam Service Provider Console sunt exploatate activ. Află cum să-ți protejezi serverele și ce trebuie să verifici urgent.",
+    "summary_en": "Critical security flaws in Veeam Service Provider Console are being exploited. Update to version 9.3.0.35057 immediately to secure your infrastructure.",
+    "body_ro": "<h2>Amenințare majoră pentru infrastructura IT</h2><p>O alertă recentă emisă de Centrul Canadian pentru Securitate Cibernetică trage un semnal de alarmă pentru administratorii de sistem din întreaga lume, inclusiv din România. Două vulnerabilități de securitate, considerate critice, care afectează Veeam Service Provider Console, sunt în prezent exploatate activ de grupări cibernetice.</p><p>Vulnerabilitatea principală, identificată sub codul CVE-2026-58072, are un scor CVSS de 9.0, ceea ce indică un risc extrem de ridicat. Aceasta permite atacatorilor să scrie fișiere arbitrare pe serverul de management, oferindu-le practic control total asupra infrastructurii afectate.</p><h2>De ce este periculos pentru companii</h2><p>Veeam este un standard în industria de backup și recuperare a datelor. Atunci când consola de management este compromisă, atacatorii pot accesa nu doar datele curente, ci și backup-urile critice, putând șterge sau cripta totul pentru a forța un atac de tip ransomware. Exploatarea activă înseamnă că hackerii scanează deja rețelele pentru a identifica serverele neactualizate.</p><h2>Ce trebuie să faci imediat</h2><p>Veeam a publicat patch-urile necesare încă din luna august a anului 2026. Dacă nu ai aplicat deja actualizarea la versiunea 9.3.0.35057, trebuie să faci acest lucru imediat. Nu amâna acest proces, deoarece fereastra de oportunitate pentru atacatori este deschisă.</p><ul><li>Verifică versiunea curentă a consolei Veeam Service Provider.</li><li>Aplică patch-ul 9.3.0.35057 fără întârziere.</li><li>Analizează log-urile serverului pentru activități neobișnuite de scriere fișiere.</li><li>Izolează consola de management de accesul public la internet, dacă nu este absolut necesar.</li></ul><p>Securitatea datelor nu este opțională. În contextul actual, unde atacurile asupra infrastructurii de backup devin tot mai frecvente, menținerea sistemelor la zi este singura metodă eficientă de prevenție. Ignorarea acestor alerte poate duce la pierderi iremediabile de date pentru afacerea ta.</p>",
+    "body_en": "<h2>A Major Threat to IT Infrastructure</h2><p>A recent warning from the Canadian Centre for Cyber Security has alerted system administrators worldwide to a critical security situation. Two vulnerabilities affecting the Veeam Service Provider Console are currently being exploited in the wild, posing a severe risk to data integrity and server security.</p><p>The primary flaw, tracked as CVE-2026-58072, carries a CVSS score of 9.0. This vulnerability allows for arbitrary file writes on the management server, effectively granting attackers full control over the affected infrastructure. Given the nature of Veeam's software, this is a high-stakes scenario for any enterprise.</p><h2>Why This Matters for Your Security</h2><p>Veeam is a cornerstone of enterprise backup and disaster recovery. When the management console is compromised, attackers gain access to the keys to the kingdom. They can manipulate backup repositories, delete recovery points, or exfiltrate sensitive data before deploying ransomware. The fact that these vulnerabilities are being actively exploited means that unpatched servers are prime targets for immediate compromise.</p><h2>Actionable Steps for Administrators</h2><p>Veeam addressed these vulnerabilities with a patch released in August 2026. If your environment is still running an older version, you are at significant risk. The fix is included in version 9.3.0.35057.</p><ul><li>Verify your current Veeam Service Provider Console version.</li><li>Deploy the 9.3.0.35057 update immediately.</li><li>Review server logs for unauthorized file write attempts or suspicious activity.</li><li>Restrict access to the management console to authorized IP addresses only.</li></ul><p>Data security is a continuous process, not a one-time setup. As threat actors increasingly target backup infrastructure to maximize the impact of their attacks, patching is your first and most important line of defense. Do not wait for an incident to occur before securing your backup environment.</p>",
+    "highlights_ro": [
+      "Două vulnerabilități critice în Veeam Service Provider Console sunt exploatate activ de hackeri.",
+      "Patch-urile au fost lansate în august 2026; actualizarea la versiunea 9.3.0.35057 este obligatorie.",
+      "Dacă folosești Veeam, verifică log-urile de acces imediat pentru a exclude compromiterea serverului."
+    ],
+    "highlights_en": [
+      "Two critical vulnerabilities in Veeam Service Provider Console are under active exploitation.",
+      "Patches were released in August 2026; updating to version 9.3.0.35057 is mandatory.",
+      "Immediate log analysis is recommended for all organizations using Veeam management consoles."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-05T11:04:59+00:00",
+    "source_names": [
+      "The Hacker News"
+    ],
+    "images": [
+      "assets/images/2026-12-05-critical-veeam-vulnerabilities-exploited_1.jpg",
+      "assets/images/2026-12-05-critical-veeam-vulnerabilities-exploited_2.jpg",
+      "assets/images/2026-12-05-critical-veeam-vulnerabilities-exploited_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-05-vivo-x500-pro-max-camera-test",
     "slug_ro": "vivo-x500-pro-max-vs-camera",
     "url": "https://www.androidauthority.com/vivo-x500-pro-max-vs-sony-full-frame-camera-3741291/",

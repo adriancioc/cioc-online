@@ -180,6 +180,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-05-android-18-beta-1-released_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Critical Veeam Vulnerabilities Under Active Exploitation</title>
+    <link>https://cioc.online/en/posts/2026-12-05-critical-veeam-vulnerabilities-exploited/</link>
+    <guid>https://cioc.online/en/posts/2026-12-05-critical-veeam-vulnerabilities-exploited/</guid>
+    <description>Critical security flaws in Veeam Service Provider Console are being exploited. Update to version 9.3.0.35057 immediately to secure your infrastructure.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-05-critical-veeam-vulnerabilities-exploited_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>vivo X500 Pro Max: Can it beat a $5,000 camera?</title>
     <link>https://cioc.online/en/posts/2026-12-05-vivo-x500-pro-max-camera-test/</link>
     <guid>https://cioc.online/en/posts/2026-12-05-vivo-x500-pro-max-camera-test/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-05-huawei-pura-100-pro-max-leaks/</guid>
     <description>New leaks suggest the Huawei Pura 100 Pro Max will feature a dual periscope camera system with 10x optical zoom. Check out the latest flagship rumors.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-05-huawei-pura-100-pro-max-leaks_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Chamberlain MyQ: New Terms Allow AI Training on Your Video Data</title>
-    <link>https://cioc.online/en/posts/2026-12-04-chamberlain-myq-privacy-ai-terms/</link>
-    <guid>https://cioc.online/en/posts/2026-12-04-chamberlain-myq-privacy-ai-terms/</guid>
-    <description>Chamberlain is updating its ToS to claim perpetual rights to your video data for AI training. Here is what you need to know about your smart home privacy.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-04-chamberlain-myq-privacy-ai-terms_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
