@@ -194,6 +194,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-04-applecare-plus-price-increase-mac_1.jpg" medium="image" />
   </item>
   <item>
+    <title>T-Mobile Pixel users finally receive software updates</title>
+    <link>https://cioc.online/en/posts/2026-12-04-t-mobile-pixel-update-rollout/</link>
+    <guid>https://cioc.online/en/posts/2026-12-04-t-mobile-pixel-update-rollout/</guid>
+    <description>After a month-long delay, T-Mobile Pixel users are finally getting their November and December security updates. Here is what you need to know.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-04-t-mobile-pixel-update-rollout_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>WhatsApp Urges iPhone Users: Update iOS Now for Security</title>
     <link>https://cioc.online/en/posts/2026-12-04-whatsapp-urgent-iphone-security-update/</link>
     <guid>https://cioc.online/en/posts/2026-12-04-whatsapp-urgent-iphone-security-update/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-04-android-18-beta-youtube-auto/</guid>
     <description>Google rolls out Android 18 Beta 1 for Pixel devices and brings official YouTube support to Android Auto. Check out the latest features and updates.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-04-android-18-beta-youtube-auto_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Critical JetBrains TeamCity Flaw: Update Immediately</title>
-    <link>https://cioc.online/en/posts/2026-12-04-critical-jetbrains-teamcity-flaw/</link>
-    <guid>https://cioc.online/en/posts/2026-12-04-critical-jetbrains-teamcity-flaw/</guid>
-    <description>A critical authentication bypass vulnerability in JetBrains TeamCity is being actively exploited. Update your build agents now to stay secure.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-04-critical-jetbrains-teamcity-flaw_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

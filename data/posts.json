@@ -983,6 +983,40 @@
     ]
   },
   {
+    "slug": "2026-12-04-t-mobile-pixel-update-rollout",
+    "slug_ro": "update-pixel-intarziat-t-mobile",
+    "url": "https://www.androidauthority.com/t-mobile-pixel-november-december-update-rollout-3743139/",
+    "category": "SECURITATE",
+    "virality_score": 7,
+    "focus_keyword_ro": "update Google Pixel",
+    "focus_keyword_en": "Google Pixel update",
+    "title_ro": "Utilizatorii Pixel pe T-Mobile primesc în sfârșit update-urile",
+    "title_en": "T-Mobile Pixel users finally receive software updates",
+    "summary": "After a month-long delay, T-Mobile Pixel users are finally getting their November and December security updates. Here is what you need to know.",
+    "summary_ro": "După o lună de așteptare, utilizatorii Pixel din rețeaua T-Mobile primesc update-urile de noiembrie și decembrie. Află ce noutăți aduce pachetul.",
+    "summary_en": "After a month-long delay, T-Mobile Pixel users are finally getting their November and December security updates. Here is what you need to know.",
+    "body_ro": "<h2>Update-ul mult așteptat pentru utilizatorii Pixel</h2><p>După săptămâni de incertitudine și frustrare, utilizatorii de telefoane Google Pixel care folosesc rețeaua T-Mobile au primit în sfârșit undă verde pentru actualizările software. Această situație a fost una dintre cele mai discutate probleme în comunitățile tech în ultima lună, având în vedere că mulți utilizatori erau blocați pe patch-ul de securitate din luna octombrie.</p><p>Problema nu a afectat doar clienții principali T-Mobile, ci și pe cei ai operatorilor virtuali care utilizează infrastructura acestora, precum Mint Mobile sau Tello. Lipsa unei explicații oficiale din partea operatorului a alimentat speculațiile, însă rapoartele recente de pe platformele sociale confirmă că procesul de distribuție a început în forță.</p><h2>Ce conține noul pachet software</h2><p>Ceea ce este cu adevărat interesant este modul în care Google a livrat aceste actualizări. Mulți utilizatori raportează că primesc simultan pachetele de securitate pentru lunile noiembrie și decembrie, sărind practic peste etapa intermediară. Această abordare este esențială pentru menținerea securității dispozitivelor, mai ales că patch-urile de securitate sunt vitale pentru protecția împotriva vulnerabilităților descoperite recent.</p><p>Pe lângă securitate, update-ul aduce și o serie de funcționalități noi anunțate în cadrul Pixel Drop-ului de noiembrie. Printre acestea se numără:</p><ul><li>Widget-uri bazate pe Gemini pentru o interacțiune mai inteligentă cu asistentul AI.</li><li>Pixel Solver, un instrument nou pentru productivitate.</li><li>Family Hub, pentru o mai bună gestionare a dispozitivelor în familie.</li><li>Stiluri noi de pictograme personalizabile pentru interfața Android.</li></ul><h2>Realitatea din spatele funcțiilor noi</h2><p>Deși update-ul a sosit, este important de menționat că nu toate funcțiile promise sunt disponibile imediat pentru toată lumea. De exemplu, funcția mult așteptată 'Create My Widget' este lansată în etape, în funcție de regiune și limbă. Chiar și utilizatorii care au instalat cu succes pachetul pe noile modele Pixel 10 Pro au confirmat că această funcție nu a apărut imediat pe dispozitivele lor.</p><p>Dacă ești utilizator Pixel într-o rețea care a avut întârzieri, îți recomandăm să verifici manual disponibilitatea actualizării din meniul <strong>Setări > Sistem > Actualizări software</strong>. Chiar dacă procesul de lansare este acum activ, propagarea acestuia către toate dispozitivele poate dura câteva zile. Este un memento util despre cât de importantă este colaborarea dintre producători și operatori pentru o experiență software fluidă.</p>",
+    "body_en": "<h2>The long-awaited update for Pixel users</h2><p>After weeks of uncertainty and frustration, Google Pixel users on the T-Mobile network are finally receiving their software updates. This situation has been a major talking point in tech communities over the last month, as many users were stuck on the October security patch with no clear timeline for a fix.</p><p>The issue affected not only primary T-Mobile customers but also those on T-Mobile flankers like Mint Mobile and Tello. The lack of an official explanation from the carrier fueled speculation, but recent reports from social platforms confirm that the rollout is now in full swing.</p><h2>What the new software package includes</h2><p>What is particularly interesting is how Google is delivering these updates. Many users are reporting that they are receiving both the November and December security patches simultaneously, effectively skipping the intermediate stage. This approach is critical for maintaining device security, as these patches are vital for protecting against recently discovered vulnerabilities.</p><p>Beyond security, the update brings a series of new features announced in the November Pixel Drop. These include:</p><ul><li>Gemini-powered widgets for more intelligent interaction with the AI assistant.</li><li>Pixel Solver, a new tool for productivity.</li><li>Family Hub, for better device management within the family.</li><li>New custom icon styles for the Android interface.</li></ul><h2>The reality behind the new features</h2><p>While the update has arrived, it is important to note that not all promised features are immediately available to everyone. For example, the highly anticipated 'Create My Widget' feature is being released in phases, depending on region and language. Even users who have successfully installed the package on the new Pixel 10 Pro models have confirmed that this feature did not appear immediately on their devices.</p><p>If you are a Pixel user on a network that experienced delays, we recommend checking for the update manually in <strong>Settings > System > Software updates</strong>. Even though the rollout is now active, it may take a few days to reach all devices. It is a useful reminder of how important the collaboration between manufacturers and carriers is for a seamless software experience.</p>",
+    "highlights_ro": [
+      "Utilizatorii Pixel din rețeaua T-Mobile au primit în sfârșit update-urile software după o lună de întârziere.",
+      "Pachetul include patch-urile de securitate din noiembrie și decembrie, plus funcții noi precum Gemini-powered widgets.",
+      "Unele funcții avansate, precum 'Create My Widget', continuă să fie lansate gradual, indiferent de update-ul de sistem."
+    ],
+    "highlights_en": [
+      "T-Mobile Pixel users are finally receiving long-overdue software updates after a month of delays.",
+      "The rollout includes both November and December security patches and new Pixel Drop features.",
+      "Some advanced features like 'Create My Widget' are still rolling out in phases globally."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-04T21:21:28+00:00",
+    "source_names": [
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-04-t-mobile-pixel-update-rollout_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-04-whatsapp-urgent-iphone-security-update",
     "slug_ro": "whatsapp-avertisment-securitate-iphone",
     "url": "https://9to5mac.com/2026/12/04/whatsapp-is-urging-iphone-users-to-update-ios-amid-ongoing-security-threats/",
