@@ -258,29 +258,29 @@
     ]
   },
   {
-    "slug": "2026-12-05-macos-27-3-privacy-overhaul",
-    "slug_ro": "macos-27-3-schimbare-major-confidentialitate",
+    "slug": "2026-12-05-macos-27-3-major-privacy-overhaul",
+    "slug_ro": "macos-27-3-schimbare-majora-confidentialitate",
     "url": "https://9to5mac.com/2026/12/05/security-bite-podcast-macs-biggest-privacy-change-in-years-explained/",
     "category": "SECURITATE",
     "virality_score": 8,
-    "focus_keyword_ro": "macOS 27.3 securitate",
-    "focus_keyword_en": "macOS 27.3 privacy",
-    "title_ro": "macOS 27.3 aduce cea mai mare schimbare de confidențialitate pe Mac",
-    "title_en": "macOS 27.3 brings major privacy changes to Mac",
-    "summary": "Apple is overhauling Full Disk Access in macOS 27.3. Learn how you can limit app access to specific folders for better security and privacy.",
-    "summary_ro": "Apple schimbă modul în care aplicațiile accesează fișierele în macOS 27.3. Află cum vei putea limita accesul la foldere specifice pentru mai multă siguranță.",
-    "summary_en": "Apple is overhauling Full Disk Access in macOS 27.3. Learn how you can limit app access to specific folders for better security and privacy.",
-    "body_ro": "<h2>O nouă eră pentru confidențialitatea pe Mac</h2><p>Apple a anunțat o actualizare majoră pentru macOS 27.3, aflată în prezent în faza de testare beta, care promite să schimbe radical modul în care gestionăm permisiunile aplicațiilor. Până acum, funcția Full Disk Access era de tipul „totul sau nimic”, oferind aplicațiilor acces neîngrădit la întregul sistem de fișiere al computerului tău. Această abordare, deși utilă pentru anumite utilitare, a devenit un risc de securitate major în contextul actual.</p><h2>Control granular asupra datelor tale</h2><p>Noua versiune macOS 27.3 introduce o schimbare mult așteptată: posibilitatea de a limita aplicațiile la foldere specifice. În loc să oferi acces total, vei putea decide exact ce documente sau directoare poate vedea o aplicație. Această modificare este esențială pentru a preveni colectarea excesivă de date de către agenții AI moderni, care pot scana rapid întregul hard disk dacă primesc permisiuni extinse.</p><h2>Indicatorul albastru: mereu informat</h2><p>Pe lângă restricțiile de acces, Apple introduce un indicator permanent de culoare albastră în bara de meniu ori de câte ori o aplicație accesează date sensibile sau folosește permisiuni avansate. Această notificare vizuală constantă asigură că utilizatorul știe în orice moment ce se întâmplă în fundal, eliminând surprizele neplăcute.</p><h2>De ce este necesară această schimbare?</h2><p>Presiunea a venit din partea noilor tehnologii AI, precum agenții inteligenți care pot accesa fișiere locale pentru a „învăța” comportamentul utilizatorului. Fără aceste limitări, confidențialitatea ta ar fi fost expusă constant. Apple încearcă astfel să creeze un ecosistem mai sigur, unde utilizatorul păstrează controlul total asupra informațiilor sale, indiferent de cât de avansată devine aplicația instalată.</p><h2>Verdictul cioc.online</h2><p>Această actualizare este un pas necesar pentru securitatea utilizatorilor de Mac. Deși va necesita o perioadă de adaptare pentru aplicațiile vechi care se bazau pe acces total, beneficiile pentru confidențialitate sunt incontestabile. Recomandăm tuturor utilizatorilor să verifice setările de securitate imediat ce actualizarea va fi disponibilă public.</p>",
-    "body_en": "<h2>A new standard for Mac privacy</h2><p>Apple has unveiled a significant update in the macOS 27.3 beta that fundamentally changes how we manage app permissions. For years, the Full Disk Access feature has been an all-or-nothing proposition, granting apps unrestricted access to your entire file system. This approach is finally being overhauled to align with modern security standards.</p><h2>Granular control is finally here</h2><p>The core of the update is the ability to restrict apps to specific folders. Instead of handing over the keys to your entire Mac, you will soon be able to define exactly which directories an app can access. This is a critical development, especially as AI agents become more prevalent and capable of scanning local files for data processing.</p><h2>The blue indicator</h2><p>Alongside the folder restrictions, Apple is introducing a permanent blue menu bar indicator. This visual cue will alert you whenever an app is utilizing advanced access permissions. It is a simple yet effective way to maintain transparency and ensure you are aware of what your software is doing at any given moment.</p><h2>Why this matters now</h2><p>The rise of AI agents has pushed Apple to act. These tools often require access to local data to function effectively, but without proper sandboxing, they represent a significant privacy risk. By forcing apps to request access to specific locations, Apple is effectively mitigating the risk of unauthorized data scraping.</p><h2>The cioc.online verdict</h2><p>This update is a massive win for Mac users. While it may cause some friction with legacy software, the trade-off for significantly improved privacy is well worth it. We expect this to become the new benchmark for desktop operating system security in the coming years.</p>",
+    "focus_keyword_ro": "macOS 27.3 confidențialitate",
+    "focus_keyword_en": "macOS 27.3 privacy update",
+    "title_ro": "macOS 27.3 aduce cea mai importantă schimbare de confidențialitate",
+    "title_en": "macOS 27.3 Brings Major Privacy Overhaul to Mac",
+    "summary": "Apple is overhauling Full Disk Access in macOS 27.3, allowing users to restrict app access to specific folders instead of the entire drive.",
+    "summary_ro": "Apple schimbă modul în care aplicațiile accesează fișierele în macOS 27.3. Află cum vei putea limita accesul la foldere specifice.",
+    "summary_en": "Apple is overhauling Full Disk Access in macOS 27.3, allowing users to restrict app access to specific folders instead of the entire drive.",
+    "body_ro": "<h2>Control total asupra datelor tale în macOS 27.3</h2><p>Apple face un pas decisiv pentru securitatea utilizatorilor de Mac. În versiunea beta a macOS 27.3, compania introduce o modificare mult așteptată a funcției Full Disk Access. Până acum, dacă o aplicație avea nevoie de acces la fișiere, trebuia să îi oferi permisiuni totale asupra întregului sistem de stocare. Această practică, deși utilă pentru anumite utilitare, a devenit un risc major de securitate.</p><h2>Limitarea accesului la foldere specifice</h2><p>Noua abordare permite utilizatorilor să restricționeze aplicațiile doar la folderele necesare. Dacă ai nevoie ca o aplicație de editare să acceseze doar folderul Imagini, nu va mai fi necesar să îi oferi cheile întregului sistem. Această schimbare vine ca un răspuns direct la evoluția agenților AI, care pot scana rapid întregul disc pentru a colecta date fără ca utilizatorul să realizeze amploarea accesului.</p><h2>Indicatorul albastru permanent</h2><p>Pe lângă controlul granular, macOS 27.3 introduce un indicator vizual permanent în bara de meniu atunci când o aplicație accesează fișierele tale. Această notificare albastră îți oferă transparență totală în timp real. Este o măsură de protecție care devine esențială într-o lume în care aplicațiile devin tot mai invazive.</p><h2>De ce contează pentru utilizatorii din România</h2><p>Utilizatorii din România și din întreaga Uniune Europeană beneficiază indirect de aceste măsuri prin alinierea la standardele de confidențialitate impuse de reglementările DMA. Deși Apple nu a anunțat o dată oficială pentru lansarea versiunii finale, testele beta confirmă că direcția este una de protecție sporită a vieții private. Este recomandat să testezi aceste setări imediat ce update-ul va fi disponibil public pentru a te asigura că nicio aplicație nu îți accesează datele fără acordul tău explicit.</p>",
+    "body_en": "<h2>A New Era for Mac Privacy</h2><p>Apple is taking a significant step forward in user security with the latest macOS 27.3 beta. For years, the Full Disk Access permission has been an all-or-nothing proposition, forcing users to grant apps complete control over their entire file system. This is finally changing, marking one of the most significant privacy updates in the platform's history.</p><h2>Granular Control is Here</h2><p>The new update allows users to limit applications to specific folders. If an app only needs access to your Documents or Pictures, you can now restrict it to exactly that. This shift is largely driven by the rise of AI agents, such as Meta’s Muse, which are capable of scanning entire drives to ingest data. By limiting access, Apple is effectively neutralizing the ability for these agents to scrape sensitive personal information without explicit permission.</p><h2>Real-Time Transparency</h2><p>In addition to folder-level permissions, macOS 27.3 introduces a permanent blue indicator in the menu bar that activates whenever an app is accessing your files. This provides immediate visual feedback, ensuring you are never in the dark about what your software is doing in the background. It is a simple yet powerful deterrent against unauthorized data collection.</p><h2>What This Means for Global Users</h2><p>For users in Europe and beyond, this update is a welcome alignment with modern privacy expectations. As software becomes more autonomous, the need for human-centric controls has never been higher. While the update is currently in beta, it sets a new standard for desktop security. We recommend all users review their app permissions as soon as the stable release rolls out to ensure their data remains strictly under their own control.</p>",
     "highlights_ro": [
-      "Apple introduce limitări granulare pentru Full Disk Access în macOS 27.3.",
-      "Utilizatorii vor putea restricționa aplicațiile la foldere specifice în loc de tot sistemul.",
-      "O schimbare necesară pentru a bloca accesul neautorizat al agenților AI la datele personale."
+      "Apple introduce în macOS 27.3 un control granular pentru accesul la fișiere.",
+      "Nu mai este nevoie să oferi acces total la întregul disc pentru aplicații.",
+      "O schimbare necesară pentru a bloca agenții AI care pot scana datele personale."
     ],
     "highlights_en": [
-      "Apple introduces granular control for Full Disk Access in macOS 27.3.",
-      "Users can now restrict apps to specific folders instead of the entire drive.",
-      "A direct response to the privacy risks posed by modern AI agents."
+      "macOS 27.3 beta introduces granular folder-level permissions.",
+      "Users can finally limit app access instead of granting full disk control.",
+      "The change is a direct response to privacy risks posed by modern AI agents."
     ],
     "story_type": "general_tech",
     "published_at": "2026-12-05T18:00:48+00:00",
@@ -288,7 +288,7 @@
       "9to5Mac"
     ],
     "images": [
-      "assets/images/2026-12-05-macos-27-3-privacy-overhaul_1.jpg"
+      "assets/images/2026-12-05-macos-27-3-major-privacy-overhaul_1.jpg"
     ]
   },
   {
