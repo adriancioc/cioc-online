@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-06-samsung-uk-cashback-not-global/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T09:06:02+00:00</news:publication_date>
+      <news:title>Samsung UK Cashback Deals: Why They Don&#x27;t Apply Globally</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-06-samsung-uk-cashback-not-global/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T09:06:02+00:00</news:publication_date>
+      <news:title>Promotii Samsung in UK: De ce nu ne ajuta in Romania</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-06-google-antigravity-reaches-5-million-users/</loc>
     <news:news>
       <news:publication>
@@ -1209,94 +1231,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T10:50:25+00:00</news:publication_date>
       <news:title>Atenție: Vulnerabilități critice Veeam sunt exploatate activ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-google-chrome-distrust-p256-certs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T09:56:39+00:00</news:publication_date>
-      <news:title>Google Chrome to block P-256 certificates by 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-google-chrome-distrust-p256-certs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T09:56:39+00:00</news:publication_date>
-      <news:title>Google Chrome va bloca site-uri importante din 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-critical-acronis-backup-vulnerability/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T07:37:14+00:00</news:publication_date>
-      <news:title>Critical Acronis Backup Flaw: Update Immediately</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-critical-acronis-backup-vulnerability/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T07:37:14+00:00</news:publication_date>
-      <news:title>Vulnerabilitate critică în Acronis Backup: Update obligatoriu</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-critical-zimbra-vulnerability-security/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T07:26:58+00:00</news:publication_date>
-      <news:title>Critical Zimbra Flaw Keeps Hackers Inside After Password Reset</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-critical-zimbra-vulnerability-security/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T07:26:58+00:00</news:publication_date>
-      <news:title>Vulnerabilitate critică Zimbra: Hackerii păstrează accesul la mail</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-samsung-galaxy-s27-leaks-specs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T06:51:48+00:00</news:publication_date>
-      <news:title>Samsung Galaxy S27: Specs, Pricing and Launch Rumors</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-samsung-galaxy-s27-leaks-specs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T06:51:48+00:00</news:publication_date>
-      <news:title>Samsung Galaxy S27: Specificații, Prețuri și Data Lansării</news:title>
     </news:news>
   </url>
 </urlset>
