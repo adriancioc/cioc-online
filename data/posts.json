@@ -650,6 +650,41 @@
     ]
   },
   {
+    "slug": "2026-12-05-fake-app-store-casino-scam",
+    "slug_ro": "escrocherie-casino-fake-app-store",
+    "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "escrocherie casino fake app store",
+    "focus_keyword_en": "fake app store casino scam",
+    "title_ro": "Atenție la noua escrocherie: Pagini false de App Store și Play Store",
+    "title_en": "Massive Fake App Store Scam Targets Mobile Users",
+    "summary": "A global campaign is using fake Google Play and App Store pages to push casino scams. Learn how to identify and avoid these dangerous PWA threats.",
+    "summary_ro": "O campanie masivă de tip FameBait folosește pagini false de Google Play și App Store pentru a promova cazinouri online. Află cum să te protejezi.",
+    "summary_en": "A global campaign is using fake Google Play and App Store pages to push casino scams. Learn how to identify and avoid these dangerous PWA threats.",
+    "body_ro": "<h2>O capcană digitală de proporții</h2><p>O nouă campanie de securitate, botezată de experți drept <strong>FameBait</strong>, a scos la iveală o rețea globală de peste 36.000 de pagini web care imită perfect interfețele Google Play și Apple App Store. Această operațiune vizează utilizatorii de smartphone-uri, păcălindu-i să instaleze aplicații de cazinou care nu au nicio legătură cu magazinele oficiale.</p><p>Escrocii folosesc imagini generate cu AI ale unor celebrități precum MrBeast sau Jake Paul, promițând bonusuri de bun venit de sute de dolari. În realitate, totul este o farsă menită să atragă victimele către platforme de jocuri de noroc nereglementate, unde retragerea câștigurilor este blocată până la efectuarea unor depuneri suplimentare.</p><h2>De ce este această metodă atât de periculoasă?</h2><p>Spre deosebire de atacurile clasice care implicau descărcarea unor fișiere APK suspecte (pe care sistemele de securitate Android le detectau imediat), această nouă metodă utilizează <strong>Progressive Web Apps (PWA)</strong>. Acestea sunt, în esență, site-uri web care se comportă ca niște aplicații native, având iconițe pe ecranul principal și capacitatea de a trimite notificări push.</p><p>Deoarece nu există un fișier executabil de scanat, multe soluții de securitate nu reușesc să blocheze instalarea. Odată ce utilizatorul acceptă notificările, escrocii pot trimite alerte constante cu „bonusuri” sau „jackpot-uri”, chiar și atunci când browserul este închis, redirecționând victima către site-uri malițioase.</p><h2>Cum te poți proteja eficient</h2><p>Dacă ai instalat din greșeală o astfel de aplicație, primul pas este să elimini iconița de pe ecranul principal. Ulterior, accesează setările browserului tău (Site settings > Notifications) și revocă permisiunile pentru site-urile suspecte. Iată câteva reguli de aur pentru a evita astfel de situații:</p><ul><li><strong>Instalează aplicații doar din surse oficiale:</strong> Google Play Store și Apple App Store sunt singurele locuri sigure.</li><li><strong>Ignoră reclamele cu celebrități:</strong> Nicio vedetă nu lansează cazinouri online prin reclame pe rețelele sociale.</li><li><strong>Verifică URL-ul:</strong> Paginile false nu vor avea niciodată adresele oficiale (play.google.com sau apps.apple.com).</li></ul><p>Această campanie demonstrează cât de ușor este să fii păcălit dacă nu ești atent la detaliile tehnice. Siguranța ta digitală depinde de vigilența ta, nu de sistemele automate de protecție, care pot fi uneori ocolite prin tehnici ingenioase de inginerie socială.</p>",
+    "body_en": "<h2>A New Wave of Digital Deception</h2><p>A massive security campaign known as <strong>FameBait</strong> has exposed a global network of over 36,000 fake web pages designed to mimic the Google Play Store and Apple App Store. This operation targets mobile users by tricking them into installing casino applications that have no connection to official app marketplaces.</p><p>The scammers utilize AI-generated images of celebrities like MrBeast or Jake Paul, promising significant welcome bonuses. In reality, these are fraudulent schemes designed to lure victims into unlicensed offshore casinos, where withdrawals are blocked until victims deposit more money.</p><h2>Why This Method is Particularly Dangerous</h2><p>Unlike traditional attacks that involved downloading suspicious APK files—which Android security tools would typically flag—this new method leverages <strong>Progressive Web Apps (PWA)</strong>. These are essentially websites that function like native apps, complete with home-screen icons and the ability to send push notifications.</p><p>Because there is no executable file to scan, many security solutions fail to block the installation. Once a user grants notification permissions, the scammers can send constant alerts about \"bonuses\" or \"jackpots,\" even when the browser is closed, effectively turning the user's device into a gateway for further scams.</p><h2>How to Protect Your Device</h2><p>If you have accidentally installed such an app, the first step is to delete the icon from your home screen. Next, go to your browser's settings (Site settings > Notifications) and revoke permissions for any suspicious websites. Follow these essential security practices:</p><ul><li><strong>Stick to Official Stores:</strong> Only download apps from the Google Play Store or the Apple App Store.</li><li><strong>Be Skeptical of Celebrity Ads:</strong> No celebrity is launching \"exclusive\" online casinos via social media ads.</li><li><strong>Check the URL:</strong> Fake pages will never match the official domains of Google or Apple.</li></ul><p>This campaign highlights how easily users can be deceived when they don't pay attention to technical details. Your digital safety relies on your vigilance, as even robust security systems can be bypassed by clever social engineering tactics.</p>",
+    "highlights_ro": [
+      "Peste 36.000 de pagini web imită magazinele oficiale de aplicații pentru a promova cazinouri online frauduloase.",
+      "Escrocii folosesc tehnologia PWA (Progressive Web App) pentru a evita scanările de securitate și a trimite notificări push.",
+      "Nu instala niciodată aplicații din reclame; șterge imediat orice iconiță suspectă din meniul telefonului."
+    ],
+    "highlights_en": [
+      "Over 36,000 fake web pages are impersonating official app stores to promote fraudulent online casinos.",
+      "Attackers use PWA technology to bypass security scans and send persistent push notifications.",
+      "Only install apps from official stores and remove any suspicious home-screen icons immediately."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-05T14:10:19+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-05-fake-app-store-casino-scam_1.jpg",
+      "assets/images/2026-12-05-fake-app-store-casino-scam_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-05-apple-red-products-and-iphone-2027",
     "slug_ro": "noutati-apple-red-si-zvonuri-iphone",
     "url": "https://www.macrumors.com/2026/12/05/top-stories-five-new-red-apple-products/",
