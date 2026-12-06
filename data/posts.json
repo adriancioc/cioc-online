@@ -1259,6 +1259,44 @@
     ]
   },
   {
+    "slug": "2026-12-04-review-bmx-solidsafe-duo-power-bank",
+    "slug_ro": "review-bmx-solidsafe-duo-power-bank",
+    "url": "https://www.macrumors.com/review/bmx-solidsafe-duo-power-bank/",
+    "category": "GADGETURI",
+    "virality_score": 6,
+    "focus_keyword_ro": "BMX SolidSafe Duo review",
+    "focus_keyword_en": "BMX SolidSafe Duo review",
+    "title_ro": "Review BMX SolidSafe Duo: Bateria externă pentru iPhone Duo",
+    "title_en": "BMX SolidSafe Duo Review: A Power Bank for iPhone Duo",
+    "summary": "We tested the BMX SolidSafe Duo, a slim magnetic power bank with an LCD screen and integrated stand designed for the iPhone Duo. Is it worth it?",
+    "summary_ro": "Am testat BMX SolidSafe Duo, o baterie magnetică subțire cu ecran LCD și suport integrat, creată special pentru noul iPhone Duo. Merită investiția?",
+    "summary_en": "We tested the BMX SolidSafe Duo, a slim magnetic power bank with an LCD screen and integrated stand designed for the iPhone Duo. Is it worth it?",
+    "body_ro": "<h2>Design și construcție pentru iPhone Duo</h2><p>Noul format al lui iPhone Duo a creat o provocare pentru producătorii de accesorii, dar BMX (Better Mobile Xperience) a lansat rapid SolidSafe Duo. Această baterie magnetică de 5.000 mAh se remarcă prin profilul subțire și tehnologia semi-solid-state, care promite o siguranță sporită. Cu dimensiuni de 77mm x 88mm și o grosime de 11mm, aceasta se potrivește perfect pe spatele telefonului fără a bloca ansamblul camerei.</p><h2>Performanță și încărcare</h2><p>În testele noastre, capacitatea de 5.000 mAh oferă un boost de aproximativ 50-60% pentru iPhone Duo. Este important de menționat că, din cauza pierderilor de energie prin transfer, nu vei obține o încărcare completă. Încărcarea prin fir este mai eficientă decât cea wireless, însă am observat că vitezele de 20W (prin fir) sau 15W (wireless) sunt atinse doar pentru scurt timp, scăzând rapid pentru a gestiona căldura generată.</p><h2>Funcții extra: Ecran și suport</h2><p>Un punct forte este ecranul LCD color, care oferă informații în timp real despre nivelul bateriei și puterea de intrare/ieșire. De asemenea, inelul rotativ la 360 de grade funcționează ca un suport excelent pentru telefon, oferind flexibilitate în orientarea dispozitivului. Cablul USB-C integrat în șnur este o soluție ingenioasă pentru a nu uita niciodată cablul de încărcare acasă.</p><h2>Verdictul nostru</h2><p>BMX SolidSafe Duo nu este o baterie care să înlocuiască o sursă de alimentare fixă, ci mai degrabă un companion pentru zilele lungi în care ai nevoie de un plus de energie. Deși se încălzește destul de tare în timpul utilizării, construcția din aluminiu CNC și utilitatea ecranului o fac o opțiune solidă pentru utilizatorii de iPhone Duo care apreciază designul compact.</p>",
+    "body_en": "<h2>Design and Build</h2><p>The unique form factor of the iPhone Duo has challenged accessory makers, but BMX (Better Mobile Xperience) has delivered with the SolidSafe Duo. This 5,000 mAh magnetic power bank uses semi-solid-state battery technology, offering a thinner profile and improved safety. Measuring 77mm by 88mm and just 11mm thick, it snaps onto the MagSafe ring without obstructing the camera plateau.</p><h2>Charging Performance</h2><p>In our testing, the 5,000 mAh capacity provides a roughly 50-60% boost to the iPhone Duo. Due to energy transfer losses, a full charge isn't possible. While the bank is rated for 20W wired and 15W wireless output, these speeds are only sustained for a few minutes before the device throttles power to manage heat. It is best viewed as a top-up solution rather than a primary power source.</p><h2>Standout Features</h2><p>The integrated TFT LCD display is a highlight, providing glanceable data on remaining charge and wattage. Additionally, the 360-degree hinged ring serves as a versatile stand for the phone, allowing for multiple viewing angles. The inclusion of a short USB-C to USB-C cable that doubles as a lanyard is a thoughtful design choice for portability.</p><h2>Final Thoughts</h2><p>The BMX SolidSafe Duo is a well-engineered accessory that prioritizes portability and utility. While it does get warm during operation, the CNC-machined aluminum shell and the clever stand mechanism make it a strong contender for iPhone Duo users who need a reliable, compact power boost on the go.</p>",
+    "highlights_ro": [
+      "BMX SolidSafe Duo este o baterie magnetică de 5.000 mAh cu tehnologie semi-solid-state și ecran LCD.",
+      "Prețul este de aproximativ 60 EUR (aprox. 300 RON), disponibilă în principal pe piețele externe.",
+      "Verdict: Un accesoriu elegant și util pentru urgențe, dar cu viteze de încărcare ce scad rapid din cauza căldurii."
+    ],
+    "highlights_en": [
+      "The BMX SolidSafe Duo is a 5,000 mAh magnetic power bank featuring semi-solid-state tech and an LCD display.",
+      "Priced around 60 EUR, it is a niche accessory designed specifically for the iPhone Duo form factor.",
+      "Verdict: A stylish and functional emergency power solution, though thermal throttling limits peak charging speeds."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-04T20:58:30+00:00",
+    "source_names": [
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-04-review-bmx-solidsafe-duo-power-bank_1.jpg",
+      "assets/images/2026-12-04-review-bmx-solidsafe-duo-power-bank_2.jpg",
+      "assets/images/2026-12-04-review-bmx-solidsafe-duo-power-bank_3.jpg",
+      "assets/images/2026-12-04-review-bmx-solidsafe-duo-power-bank_4.jpg",
+      "assets/images/2026-12-04-review-bmx-solidsafe-duo-power-bank_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-04-whatsapp-urgent-iphone-security-update",
     "slug_ro": "whatsapp-avertisment-securitate-iphone",
     "url": "https://9to5mac.com/2026/12/04/whatsapp-is-urging-iphone-users-to-update-ios-amid-ongoing-security-threats/",
