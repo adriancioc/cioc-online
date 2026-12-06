@@ -106,6 +106,42 @@
     ]
   },
   {
+    "slug": "2026-12-06-tacit-silent-speech-headphones",
+    "slug_ro": "casti-tacit-citesc-buzele",
+    "url": "https://zonait.ro/tacit-casti-pot-citi-pe-buze/",
+    "category": "GADGETURI",
+    "virality_score": 5,
+    "focus_keyword_ro": "casti Tacit",
+    "focus_keyword_en": "Tacit headphones",
+    "title_ro": "Tacit: Căștile care îți citesc buzele și înlocuiesc tastatura",
+    "title_en": "Tacit Headphones: Reading Lips to Replace Keyboards",
+    "summary": "Tacit is developing headphones that use radio sensors to convert silent speech into text. Here is how this AI-powered tech aims to replace keyboards.",
+    "summary_ro": "Căștile Tacit folosesc senzori radio pentru a converti vorbirea silențioasă în text. Află cum funcționează și de ce investitorii pariază pe ele.",
+    "summary_en": "Tacit is developing headphones that use radio sensors to convert silent speech into text. Here is how this AI-powered tech aims to replace keyboards.",
+    "body_ro": "<h2>Viitorul dictării silențioase</h2><p>Startup-ul Tacit din San Francisco propune o schimbare radicală în modul în care interacționăm cu dispozitivele noastre. Căștile lor, dotate cu senzori radio avansați, promit să transforme vorbirea silențioasă – acea mișcare a buzelor și a limbii pe care o facem când „gândim cu voce tare” – în text scris sau comenzi pentru computer. Această tehnologie ar putea elimina complet nevoia de tastatură în anumite scenarii de lucru.</p><h2>Cum funcționează tehnologia Tacit</h2><p>În spatele acestui concept se află o echipă de neurocercetători de la Stanford. Senzorii integrați în pernițele căștilor emit unde radio de energie redusă. Acestea captează variațiile subtile provocate de mișcările maxilarului, limbii și buzelor. Modelele de inteligență artificială antrenate pe aceste date traduc apoi mișcările în cuvinte. Avantajul major este funcționarea în medii extrem de zgomotoase, unde microfoanele tradiționale eșuează.</p><h2>Disponibilitate și provocări</h2><p>Deși proiectul a atras investiții de peste 93 de milioane de dolari, realitatea pentru utilizatorii din Europa este mai puțin optimistă. Tacit a deschis precomenzile la un preț de 499 USD, însă livrările sunt restricționate exclusiv pentru America de Nord în toamna anului viitor. Mai mult, eficiența algoritmilor de recunoaștere a limbii române, comparativ cu engleza, rămâne o necunoscută majoră.</p><h2>Verdictul Cioc Online</h2><p>Tacit reprezintă un pas interesant către interfețele creier-calculator și accesibilitate. Totuși, până când tehnologia nu va fi testată pe scară largă și adaptată pentru piețele internaționale, rămâne un gadget de nișă pentru entuziaștii tech. Vom urmări cu interes dacă acest sistem va reuși cu adevărat să înlocuiască tastatura sau dacă va rămâne doar un experiment fascinant în laboratoarele din Silicon Valley.</p>",
+    "body_en": "<h2>The Future of Silent Dictation</h2><p>San Francisco-based startup Tacit is aiming to revolutionize human-computer interaction. Their upcoming headphones use advanced radio sensors to detect silent speech—the subtle movements of your lips, tongue, and jaw—and convert those movements into text or commands. This technology could potentially render traditional keyboards obsolete for many professional users.</p><h2>The Tech Behind the Silence</h2><p>Founded by Stanford neuroscientists, Tacit’s hardware utilizes low-energy radio waves embedded in the headphone earcups. These waves track the physical movements associated with speech, even when no sound is produced. Proprietary AI models then interpret these signals, learning individual patterns over time to improve accuracy. The system is designed to work in noisy environments where traditional voice recognition fails.</p><h2>Market Reality and Availability</h2><p>Despite securing over $93 million in funding, the product faces significant hurdles. With a price tag of $499, the device is positioned as a premium tool. More importantly, Tacit has confirmed that initial shipments are restricted to North American customers starting next fall. International availability and language support remain major question marks for global users.</p><h2>The Cioc Online Perspective</h2><p>Tacit is a fascinating leap forward in accessibility and interface design. While the concept of silent dictation is compelling, the practical application in real-world scenarios has yet to be proven. We are keeping a close eye on this development, as it represents a significant shift in how we might interact with our devices in the coming years.</p>",
+    "highlights_ro": [
+      "Tacit dezvoltă căști care detectează mișcările buzelor și limbii pentru a tasta silențios prin AI.",
+      "Prețul de lansare este de 499 USD, cu livrări inițiale limitate strict la America de Nord.",
+      "O inovație fascinantă pentru accesibilitate, dar utilitatea practică în limba română rămâne incertă."
+    ],
+    "highlights_en": [
+      "Tacit uses radio sensors to detect lip and tongue movements for silent dictation.",
+      "The headphones are priced at $499, with initial shipments limited to North America.",
+      "A bold attempt to redefine human-computer interaction through advanced AI."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-06T08:00:00+00:00",
+    "source_names": [
+      "Zona IT"
+    ],
+    "images": [
+      "assets/images/2026-12-06-tacit-silent-speech-headphones_1.jpg",
+      "assets/images/2026-12-06-tacit-silent-speech-headphones_2.jpg",
+      "assets/images/2026-12-06-tacit-silent-speech-headphones_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-06-google-antigravity-hits-5-million-users",
     "slug_ro": "google-antigravity-5-milioane-utilizatori",
     "url": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
