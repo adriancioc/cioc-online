@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-06-best-pixel-11-cases/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T10:00:22+00:00</news:publication_date>
+      <news:title>Best Pixel 11 Cases: Bellroy Leather Review</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-06-best-pixel-11-cases/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T10:00:22+00:00</news:publication_date>
+      <news:title>Cele mai bune huse pentru seria Google Pixel 11: Alegerea premium</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-06-samsung-uk-cashback-deals/</loc>
     <news:news>
       <news:publication>
