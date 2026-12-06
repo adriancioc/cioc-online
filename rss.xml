@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Samsung Galaxy A18 5G: What to Expect from the Budget Phone</title>
+    <link>https://cioc.online/en/posts/2026-12-06-samsung-galaxy-a18-5g-launch-details/</link>
+    <guid>https://cioc.online/en/posts/2026-12-06-samsung-galaxy-a18-5g-launch-details/</guid>
+    <description>Samsung is preparing the launch of the Galaxy A18 5G. Here are the expected colors, chipset rumors, and release timeline for the new budget device.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-06-samsung-galaxy-a18-5g-launch-details_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>iPad Mini 8 vs Samsung Galaxy Tab S11: 2026 Tablet Showdown</title>
     <link>https://cioc.online/en/posts/2026-12-06-ipad-mini-8-vs-galaxy-tab/</link>
     <guid>https://cioc.online/en/posts/2026-12-06-ipad-mini-8-vs-galaxy-tab/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-05-vivo-x500-pro-max-camera-test/</guid>
     <description>We tested the vivo X500 Pro Max with its ZEISS telephoto extender against a full-frame camera. The results are surprising.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-05-vivo-x500-pro-max-camera-test_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Windows 11 Drops Support for Legacy USB and FireWire Drivers</title>
-    <link>https://cioc.online/en/posts/2026-12-05-windows-11-drops-legacy-usb-support/</link>
-    <guid>https://cioc.online/en/posts/2026-12-05-windows-11-drops-legacy-usb-support/</guid>
-    <description>Microsoft is removing legacy USB, Bluetooth, and FireWire drivers from Windows 11 to improve security. See how this affects your hardware.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-05-windows-11-drops-legacy-usb-support_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

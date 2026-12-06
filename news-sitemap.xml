@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-06-samsung-galaxy-a18-5g-launch-details/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T15:16:03+00:00</news:publication_date>
+      <news:title>Samsung Galaxy A18 5G: What to Expect from the Budget Phone</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-06-samsung-galaxy-a18-5g-launch-details/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T15:16:03+00:00</news:publication_date>
+      <news:title>Samsung Galaxy A18 5G: Ce știm despre noul telefon de buget</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-06-ipad-mini-8-vs-galaxy-tab/</loc>
     <news:news>
       <news:publication>
@@ -1077,204 +1099,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T16:54:05+00:00</news:publication_date>
       <news:title>Analiza ofertelor Cyber Week: Merită să cumperi din SUA?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-global-space-industry-updates/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T16:16:49+00:00</news:publication_date>
-      <news:title>Space Industry Update: Geopolitics and Amazon&#x27;s Launch Plans</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-global-space-industry-updates/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T16:16:49+00:00</news:publication_date>
-      <news:title>Industria spațială: Geopolitică, rachete și planurile Amazon</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-tecno-concept-phone-200mp-lens/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T16:08:46+00:00</news:publication_date>
-      <news:title>Tecno&#x27;s New Concept: 200MP Sensor with Rotating Lenses</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-tecno-concept-phone-200mp-lens/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T16:08:46+00:00</news:publication_date>
-      <news:title>Tecno inovează: Telefon cu senzor de 200MP și obiective rotative</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-sonos-iphone-widgets-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T16:00:12+00:00</news:publication_date>
-      <news:title>Sonos adds iPhone home screen widgets for faster control</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-sonos-iphone-widgets-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T16:00:12+00:00</news:publication_date>
-      <news:title>Sonos aduce widget-uri pe ecranul principal al iPhone-ului</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-openai-california-government-partnership/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T16:00:00+00:00</news:publication_date>
-      <news:title>OpenAI brings ChatGPT to California public administration</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-openai-california-government-partnership/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T16:00:00+00:00</news:publication_date>
-      <news:title>OpenAI aduce ChatGPT în administrația publică din California</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-airpods-5-amazon-deal-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:26:24+00:00</news:publication_date>
-      <news:title>AirPods 5 Drop to $99: Is the Amazon Deal Worth It?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-airpods-5-amazon-deal-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:26:24+00:00</news:publication_date>
-      <news:title>AirPods 5 la reducere pe Amazon: Merită efortul de import?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-ios-27-3-security-update-whatsapp/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:10:23+00:00</news:publication_date>
-      <news:title>iOS 27.3: New iPhone Duo features and critical security patch</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-ios-27-3-security-update-whatsapp/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T15:10:23+00:00</news:publication_date>
-      <news:title>iOS 27.3: Funcții noi pentru iPhone Duo și alertă de securitate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-samsung-galaxy-s27-leaked-pricing/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:45:00+00:00</news:publication_date>
-      <news:title>Samsung Galaxy S27 Leaks: Higher Prices and a New Pro Model</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-samsung-galaxy-s27-leaked-pricing/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:45:00+00:00</news:publication_date>
-      <news:title>Samsung Galaxy S27: Prețuri mai mari și un nou model Pro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-samsung-galaxy-s27-prices-and-leaks/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:29:42+00:00</news:publication_date>
-      <news:title>Samsung Galaxy S27: Prices, Specs, and Compromises</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-samsung-galaxy-s27-prices-and-leaks/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:29:42+00:00</news:publication_date>
-      <news:title>Samsung Galaxy S27: Prețuri, specificații și compromisuri</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-roblox-youtube-malware-campaign/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:15:23+00:00</news:publication_date>
-      <news:title>Warning: Over 800 YouTube Videos Spreading Dangerous Malware</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-roblox-youtube-malware-campaign/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T14:15:23+00:00</news:publication_date>
-      <news:title>Atenție: Peste 800 de clipuri YouTube distribuie malware periculos</news:title>
     </news:news>
   </url>
 </urlset>
