@@ -156,6 +156,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-05-fbi-warns-autonomous-ai-attacks/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T17:28:53+00:00</news:publication_date>
+      <news:title>FBI Warns: Hackers Are Using Autonomous AI for Cyber Attacks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-05-fbi-warns-autonomous-ai-attacks/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T17:28:53+00:00</news:publication_date>
+      <news:title>FBI avertizează: Hackeri folosesc AI autonom pentru atacuri cibernetice</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-05-apple-holiday-deals-analysis/</loc>
     <news:news>
       <news:publication>

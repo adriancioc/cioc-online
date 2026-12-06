@@ -54,6 +54,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-05-macos-27-3-privacy-overhaul_1.jpg" medium="image" />
   </item>
   <item>
+    <title>FBI Warns: Hackers Are Using Autonomous AI for Cyber Attacks</title>
+    <link>https://cioc.online/en/posts/2026-12-05-fbi-warns-autonomous-ai-attacks/</link>
+    <guid>https://cioc.online/en/posts/2026-12-05-fbi-warns-autonomous-ai-attacks/</guid>
+    <description>The FBI warns that hackers are leveraging autonomous AI frameworks to target critical infrastructure and government organizations globally.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-05-fbi-warns-autonomous-ai-attacks_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple Holiday Deals: A Reality Check for Global Buyers</title>
     <link>https://cioc.online/en/posts/2026-12-05-apple-holiday-deals-analysis/</link>
     <guid>https://cioc.online/en/posts/2026-12-05-apple-holiday-deals-analysis/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-04-critical-jetbrains-teamcity-flaw/</guid>
     <description>A critical authentication bypass vulnerability in JetBrains TeamCity is being actively exploited. Update your build agents now to stay secure.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-04-critical-jetbrains-teamcity-flaw_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>iOS 27.3: New Features and Apple Fitness+ Updates</title>
-    <link>https://cioc.online/en/posts/2026-12-04-ios-27-3-features-overview/</link>
-    <guid>https://cioc.online/en/posts/2026-12-04-ios-27-3-features-overview/</guid>
-    <description>Apple is rolling out iOS 27.3. Discover the redesigned Health app, new iPhone Duo features, and expanded Siri AI capabilities.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-04-ios-27-3-features-overview_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
