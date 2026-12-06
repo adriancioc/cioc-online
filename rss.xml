@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Apple developing mycelium cases to replace TechWoven</title>
+    <link>https://cioc.online/en/posts/2026-12-06-apple-developing-mycelium-cases/</link>
+    <guid>https://cioc.online/en/posts/2026-12-06-apple-developing-mycelium-cases/</guid>
+    <description>Apple is reportedly testing mycelium-based materials to replace its current TechWoven iPhone cases for a more premium, sustainable feel.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-06-apple-developing-mycelium-cases_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Samsung Galaxy A18 5G: What to Expect from the Budget Phone</title>
     <link>https://cioc.online/en/posts/2026-12-06-samsung-galaxy-a18-5g-launch-details/</link>
     <guid>https://cioc.online/en/posts/2026-12-06-samsung-galaxy-a18-5g-launch-details/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-05-motorola-razr-flex-27-wide-foldable/</guid>
     <description>Motorola enters the wide foldable market with the Razr Flex 27. Featuring a compact design, dedicated AI button, and a CES 2027 launch.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-05-motorola-razr-flex-27-wide-foldable_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Elon Musk and the US Dependency on European ASML Tech</title>
-    <link>https://cioc.online/en/posts/2026-12-05-elon-musk-asml-dependency/</link>
-    <guid>https://cioc.online/en/posts/2026-12-05-elon-musk-asml-dependency/</guid>
-    <description>Elon Musk&#x27;s Terafab eyes 100 EUV machines from ASML. Why the entire global chip industry relies on one Dutch company.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-05-elon-musk-asml-dependency_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
