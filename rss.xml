@@ -26,6 +26,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-05-samsung-galaxy-deals-analysis_1.jpg" medium="image" />
   </item>
   <item>
+    <title>macOS 27.3 brings major privacy changes to Mac</title>
+    <link>https://cioc.online/en/posts/2026-12-05-macos-27-3-privacy-overhaul/</link>
+    <guid>https://cioc.online/en/posts/2026-12-05-macos-27-3-privacy-overhaul/</guid>
+    <description>Apple is overhauling Full Disk Access in macOS 27.3. Learn how you can limit app access to specific folders for better security and privacy.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-05-macos-27-3-privacy-overhaul_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple Holiday Deals: A Reality Check for Global Buyers</title>
     <link>https://cioc.online/en/posts/2026-12-05-apple-holiday-deals-analysis/</link>
     <guid>https://cioc.online/en/posts/2026-12-05-apple-holiday-deals-analysis/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-04-cyber-week-tech-deals-analysis/</guid>
     <description>We analyze the latest Cyber Week deals on Samsung and Apple gear. Are these US-exclusive discounts actually worth it for international buyers?</description>
     <media:content url="https://cioc.online/assets/images/2026-12-04-cyber-week-tech-deals-analysis_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Space Industry Update: Geopolitics and Amazon&#x27;s Launch Plans</title>
-    <link>https://cioc.online/en/posts/2026-12-04-global-space-industry-updates/</link>
-    <guid>https://cioc.online/en/posts/2026-12-04-global-space-industry-updates/</guid>
-    <description>We analyze the latest in the space industry: Russia-Iran missile cooperation, Amazon&#x27;s launch strategy, and new spaceports in Canada.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-04-global-space-industry-updates_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

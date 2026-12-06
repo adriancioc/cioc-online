@@ -68,6 +68,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-05-macos-27-3-privacy-overhaul/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T18:00:48+00:00</news:publication_date>
+      <news:title>macOS 27.3 brings major privacy changes to Mac</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-05-macos-27-3-privacy-overhaul/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T18:00:48+00:00</news:publication_date>
+      <news:title>macOS 27.3 aduce cea mai mare schimbare de confidențialitate pe Mac</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-05-apple-holiday-deals-analysis/</loc>
     <news:news>
       <news:publication>
@@ -1099,160 +1121,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T06:51:48+00:00</news:publication_date>
       <news:title>Samsung Galaxy S27: Specificații, Prețuri și Data Lansării</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-iphone-duo-apps-and-repairs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T02:03:43+00:00</news:publication_date>
-      <news:title>iPhone Duo: 400k Apps Ready, But Screen Repairs Are Failing</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-iphone-duo-apps-and-repairs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T02:03:43+00:00</news:publication_date>
-      <news:title>iPhone Duo: 400.000 de aplicații optimizate, dar probleme de ecran</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-doordash-rotterdam-data-breach/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T01:08:48+00:00</news:publication_date>
-      <news:title>DoorDash and Port of Rotterdam hit by major data breaches</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-doordash-rotterdam-data-breach/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T01:08:48+00:00</news:publication_date>
-      <news:title>Val de atacuri cibernetice: DoorDash și Portul Rotterdam compromise</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-tesla-spacex-merger-trillion-dollar-bet/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T00:06:25+00:00</news:publication_date>
-      <news:title>Tesla-SpaceX Merger: The 3.7 Trillion Dollar Bet</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-tesla-spacex-merger-trillion-dollar-bet/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T00:06:25+00:00</news:publication_date>
-      <news:title>Fuziunea Tesla-SpaceX: Miza de 3.7 trilioane de dolari</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-openai-codex-productivity-breakthrough/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T00:00:00+00:00</news:publication_date>
-      <news:title>How OpenAI Codex Cut 3 Months of Work to 2 Days</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-openai-codex-productivity-breakthrough/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T00:00:00+00:00</news:publication_date>
-      <news:title>Cum a redus OpenAI Codex 3 luni de muncă la doar 2 zile</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-best-tvs-under-5000-ron-december/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T00:00:00+00:00</news:publication_date>
-      <news:title>Best TVs Under 5000 RON: Top Picks for December 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-best-tvs-under-5000-ron-december/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T00:00:00+00:00</news:publication_date>
-      <news:title>Top 10 Televizoare sub 5000 lei: Ce alegi în decembrie 2026?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-apple-ios-27-3-beta-updates/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T21:57:00+00:00</news:publication_date>
-      <news:title>Apple Updates: iOS 27.3 Beta 3 and Music Replay</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-apple-ios-27-3-beta-updates/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T21:57:00+00:00</news:publication_date>
-      <news:title>Noutăți Apple: iOS 27.3 beta 3 și Apple Music Replay</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-03-samsung-galaxy-s27-privacy-display/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T21:03:02+00:00</news:publication_date>
-      <news:title>Samsung Galaxy S27 Ultra: Privacy Display 2.0 and Zoom Leaks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-03-samsung-galaxy-s27-privacy-display/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03T21:03:02+00:00</news:publication_date>
-      <news:title>Samsung Galaxy S27 Ultra: Ecran Privacy 2.0 și zoom avansat</news:title>
     </news:news>
   </url>
 </urlset>
