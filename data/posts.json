@@ -1,5 +1,44 @@
 [
   {
+    "slug": "2026-12-06-android-18-beta-1-release",
+    "slug_ro": "android-18-beta-1-lansat",
+    "url": "https://gadget.ro/google-a-lansat-deja-android-18-beta-1-ce-telefoane-il-primesc-si-ce-noutati-aduce-viitoarea-iteratie-a-sistemului-de-operare/",
+    "category": "APLICAȚII",
+    "virality_score": 9,
+    "focus_keyword_ro": "Android 18 Beta 1",
+    "focus_keyword_en": "Android 18 Beta 1",
+    "title_ro": "Android 18 Beta 1 este aici: Ce aduce nou și când se lansează",
+    "title_en": "Android 18 Beta 1 Released: What's New and Release Timeline",
+    "summary": "Google surprises with early Android 18 Beta 1 release. Discover new features, compatible devices, and the new 2027 update schedule.",
+    "summary_ro": "Google a lansat surprinzător Android 18 Beta 1. Află noutățile, telefoanele compatibile și noul calendar de actualizări pentru 2027.",
+    "summary_en": "Google surprises with early Android 18 Beta 1 release. Discover new features, compatible devices, and the new 2027 update schedule.",
+    "body_ro": "<h2>O surpriză majoră de la Google</h2><p>Google a surprins întreaga comunitate tech prin lansarea Android 18 Beta 1 chiar la începutul lunii decembrie 2026. Această mișcare marchează o schimbare radicală în strategia companiei, care a decis să accelereze ritmul de dezvoltare. Dacă în anii precedenți testele începeau abia în februarie, acum dezvoltatorii și utilizatorii entuziaști pot testa viitoarea iterație a sistemului de operare cu mult timp înainte.</p><h2>Ce aduce nou Android 18 Beta 1</h2><p>Deși suntem abia la prima versiune Beta, codul sursă și primele teste dezvăluie direcția clară a Google. Accentul cade pe optimizarea API-ului 38, dar există și funcții vizibile pe care utilizatorii le-au cerut insistent. Printre cele mai importante noutăți se numără posibilitatea de a adăuga scurtături către orice aplicație direct pe ecranul de blocare, dar și implementarea insignelor numerice pentru notificări, similare cu cele de pe iOS.</p><h2>Calendarul de lansare și disponibilitate</h2><p>Google a anunțat un nou model de distribuție: actualizări Beta livrate la fiecare două săptămâni, în loc de ritmul lunar obișnuit. Această abordare permite o rafinare mai rapidă a sistemului. Etapa de stabilitate a platformei este programată pentru februarie 2027, urmând ca versiunea finală să ajungă pe dispozitivele utilizatorilor în primăvara anului 2027.</p><p>Android 18 Beta 1 este disponibil pentru dispozitivele din seria Pixel 7 și modelele ulterioare. Este important de menționat că seria Pixel 6a a fost oficial exclusă din programul de testare pentru această versiune majoră. Utilizatorii se pot înscrie în programul oficial Android Beta pentru a primi actualizarea prin OTA.</p><h2>Verdictul Cioc Online</h2><p>Android 18, cunoscut intern sub numele de cod „Daifuku”, promite să fie una dintre cele mai stabile și rafinate versiuni de până acum. Faptul că Google a mutat calendarul cu două luni mai devreme oferă dezvoltatorilor un avantaj major în optimizarea aplicațiilor. Rămâne de văzut cum se vor comporta aceste build-uri frecvente pe dispozitivele de zi cu zi, dar direcția este una extrem de promițătoare pentru ecosistemul Android.</p>",
+    "body_en": "<h2>A Major Surprise from Google</h2><p>Google has surprised the tech community by releasing Android 18 Beta 1 in early December 2026. This move marks a radical shift in the company's strategy, as they have decided to accelerate the development pace. While in previous years testing started in February, developers and enthusiasts can now test the next iteration of the OS much earlier.</p><h2>What's New in Android 18 Beta 1</h2><p>Although this is only the first Beta version, the source code and early tests reveal Google's clear direction. The focus is on optimizing API level 38, but there are also visible features that users have been requesting for years. Key additions include the ability to add shortcuts for any app directly to the lock screen and the implementation of numeric notification badges, similar to those found on iOS.</p><h2>Release Timeline and Availability</h2><p>Google has announced a new distribution model: Beta updates delivered every two weeks instead of the usual monthly cadence. This approach allows for faster system refinement. Platform stability is scheduled for February 2027, with the final stable version expected to reach users in the spring of 2027.</p><p>Android 18 Beta 1 is available for devices from the Pixel 7 series and newer. It is important to note that the Pixel 6a has been officially dropped from the testing program for this major release. Users can enroll in the official Android Beta program to receive the update via OTA.</p><h2>Cioc Online Verdict</h2><p>Android 18, internally codenamed \"Daifuku,\" promises to be one of the most stable and refined versions to date. The fact that Google moved the schedule two months earlier gives developers a major advantage in optimizing their apps. It remains to be seen how these frequent builds perform on daily devices, but the direction is extremely promising for the Android ecosystem.</p>",
+    "highlights_ro": [
+      "Google a lansat Android 18 Beta 1 cu două luni mai devreme decât de obicei.",
+      "Disponibil pentru Pixel 7 și modele mai noi, cu update-uri la fiecare două săptămâni.",
+      "Aducem funcții cerute precum scurtături pe ecranul de blocare și insigne numerice."
+    ],
+    "highlights_en": [
+      "Google launched Android 18 Beta 1 two months earlier than usual.",
+      "Available for Pixel 7 and newer, with biweekly updates.",
+      "Includes long-awaited lock screen shortcuts and notification badges."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-06T15:27:09+00:00",
+    "source_names": [
+      "Gadget.ro",
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-06-android-18-beta-1-release_1.jpg",
+      "assets/images/2026-12-06-android-18-beta-1-release_2.jpg",
+      "assets/images/2026-12-06-android-18-beta-1-release_3.jpg",
+      "assets/images/2026-12-06-android-18-beta-1-release_4.jpg",
+      "assets/images/2026-12-06-android-18-beta-1-release_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-06-apple-developing-mycelium-cases",
     "slug_ro": "apple-pregateste-huse-din-ciuperci",
     "url": "https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone/",
