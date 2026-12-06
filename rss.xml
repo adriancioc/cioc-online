@@ -12,6 +12,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-06-google-antigravity-reaches-5-million-users_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Mixpanel Security Breach: What You Need to Know</title>
+    <link>https://cioc.online/en/posts/2026-12-05-mixpanel-security-breach-data-exposure/</link>
+    <guid>https://cioc.online/en/posts/2026-12-05-mixpanel-security-breach-data-exposure/</guid>
+    <description>Analytics platform Mixpanel has disclosed a new security breach. Learn how the incident happened and what steps you should take to protect your data.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-05-mixpanel-security-breach-data-exposure_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>China Tests First Space-Based Weapon: A Modern Sputnik Moment</title>
     <link>https://cioc.online/en/posts/2026-12-05-china-tests-space-weapon/</link>
     <guid>https://cioc.online/en/posts/2026-12-05-china-tests-space-weapon/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-04-apple-airpods-5-us-deal-analysis/</guid>
     <description>Apple AirPods 5 are on sale for $99 in the US. We analyze the features and why international buyers should be cautious with these deals.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-04-apple-airpods-5-us-deal-analysis_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple Deals: AirPods Max 2 (RED) and AirPods 5 Discounts</title>
-    <link>https://cioc.online/en/posts/2026-12-04-apple-airpods-max-2-red-deals/</link>
-    <guid>https://cioc.online/en/posts/2026-12-04-apple-airpods-max-2-red-deals/</guid>
-    <description>Apple&#x27;s new Silver (RED) AirPods Max 2 and AirPods 5 are now on sale on Amazon. Check out the latest pricing and availability details.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-04-apple-airpods-max-2-red-deals_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
