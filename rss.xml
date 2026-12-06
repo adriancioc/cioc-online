@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>iPad Mini 8 vs Samsung Galaxy Tab S11: 2026 Tablet Showdown</title>
+    <link>https://cioc.online/en/posts/2026-12-06-ipad-mini-8-vs-galaxy-tab/</link>
+    <guid>https://cioc.online/en/posts/2026-12-06-ipad-mini-8-vs-galaxy-tab/</guid>
+    <description>We compare the iPad Mini 8 and Samsung Galaxy Tab S11 to help you decide which compact tablet is the best fit for your 2026 workflow.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-06-ipad-mini-8-vs-galaxy-tab_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Steam Cancels Next Fest: Indie Developers Facing Insolvency</title>
     <link>https://cioc.online/en/posts/2026-12-06-steam-cancels-next-fest-indie-crisis/</link>
     <guid>https://cioc.online/en/posts/2026-12-06-steam-cancels-next-fest-indie-crisis/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-05-windows-11-drops-legacy-usb-support/</guid>
     <description>Microsoft is removing legacy USB, Bluetooth, and FireWire drivers from Windows 11 to improve security. See how this affects your hardware.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-05-windows-11-drops-legacy-usb-support_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Dangerous UltraMob Spyware Found on Apple App Store</title>
-    <link>https://cioc.online/en/posts/2026-12-05-ultramob-spyware-app-store-breach/</link>
-    <guid>https://cioc.online/en/posts/2026-12-05-ultramob-spyware-app-store-breach/</guid>
-    <description>A spyware app named UltraMob remained on the App Store for six months. Learn how it operated and what this means for iOS security.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-05-ultramob-spyware-app-store-breach_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

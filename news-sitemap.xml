@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-06-ipad-mini-8-vs-galaxy-tab/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T13:30:04.064940+00:00</news:publication_date>
+      <news:title>iPad Mini 8 vs Samsung Galaxy Tab S11: 2026 Tablet Showdown</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-06-ipad-mini-8-vs-galaxy-tab/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T13:30:04.064940+00:00</news:publication_date>
+      <news:title>iPad Mini 8 vs Samsung Galaxy Tab S11: Duelul tabletelor în 2026</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-06-steam-cancels-next-fest-indie-crisis/</loc>
     <news:news>
       <news:publication>
@@ -1253,28 +1275,6 @@
       </news:publication>
       <news:publication_date>2026-12-04T14:15:23+00:00</news:publication_date>
       <news:title>Atenție: Peste 800 de clipuri YouTube distribuie malware periculos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-airpods-pro-vs-sony-xm5-review/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T13:30:04.759574+00:00</news:publication_date>
-      <news:title>AirPods Pro vs Sony XM5: The 2026 Audio Showdown</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-airpods-pro-vs-sony-xm5-review/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T13:30:04.759574+00:00</news:publication_date>
-      <news:title>AirPods Pro vs Sony XM5: Ce alegi pentru zgomot și apeluri în 2026?</news:title>
     </news:news>
   </url>
 </urlset>
