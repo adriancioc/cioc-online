@@ -112,6 +112,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-05-youtube-cuts-ai-music-payouts/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T18:51:03+00:00</news:publication_date>
+      <news:title>YouTube demonetizes fully AI-generated music tracks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-05-youtube-cuts-ai-music-payouts/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T18:51:03+00:00</news:publication_date>
+      <news:title>YouTube taie plățile pentru piesele generate integral de AI</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-05-samsung-galaxy-deals-analysis/</loc>
     <news:news>
       <news:publication>
