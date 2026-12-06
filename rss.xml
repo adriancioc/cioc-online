@@ -61,6 +61,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-05-apple-holiday-deals-analysis_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Apple Wallet ID Expansion: What You Need to Know</title>
+    <link>https://cioc.online/en/posts/2026-12-05-apple-wallet-id-expansion-us/</link>
+    <guid>https://cioc.online/en/posts/2026-12-05-apple-wallet-id-expansion-us/</guid>
+    <description>Apple Wallet is expanding its digital ID support to more US states. Here is the latest on functionality, privacy, and why global adoption is slow.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-05-apple-wallet-id-expansion-us_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>iPhone Duo Ecosystem Hits 400,000 Optimized Apps</title>
     <link>https://cioc.online/en/posts/2026-12-05-best-iphone-duo-apps-optimized/</link>
     <guid>https://cioc.online/en/posts/2026-12-05-best-iphone-duo-apps-optimized/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-04-ios-27-3-features-overview/</guid>
     <description>Apple is rolling out iOS 27.3. Discover the redesigned Health app, new iPhone Duo features, and expanded Siri AI capabilities.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-04-ios-27-3-features-overview_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Over 400,000 Apps Now Optimized for iPhone Duo</title>
-    <link>https://cioc.online/en/posts/2026-12-04-over-400000-iphone-duo-apps/</link>
-    <guid>https://cioc.online/en/posts/2026-12-04-over-400000-iphone-duo-apps/</guid>
-    <description>Apple reports 400,000 apps are now optimized for iPhone Duo. Discover which major apps are still missing support for the foldable device.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-04-over-400000-iphone-duo-apps_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

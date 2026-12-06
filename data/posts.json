@@ -293,6 +293,40 @@
     ]
   },
   {
+    "slug": "2026-12-05-apple-wallet-id-expansion-us",
+    "slug_ro": "apple-wallet-id-sua-extindere",
+    "url": "https://www.macrumors.com/2026/12/05/apple-wallet-ids-coming-to-these-states/",
+    "category": "APLICAȚII",
+    "virality_score": 5,
+    "focus_keyword_ro": "Apple Wallet ID",
+    "focus_keyword_en": "Apple Wallet ID",
+    "title_ro": "Apple Wallet ID: Extinderea permiselor digitale în SUA",
+    "title_en": "Apple Wallet ID Expansion: What You Need to Know",
+    "summary": "Apple Wallet is expanding its digital ID support to more US states. Here is the latest on functionality, privacy, and why global adoption is slow.",
+    "summary_ro": "Află care sunt ultimele noutăți despre integrarea permiselor de conducere în Apple Wallet și de ce funcția rămâne limitată la SUA.",
+    "summary_en": "Apple Wallet is expanding its digital ID support to more US states. Here is the latest on functionality, privacy, and why global adoption is slow.",
+    "body_ro": "<h2>Evoluția permiselor digitale în Apple Wallet</h2><p>Apple continuă să extindă funcționalitatea Apple Wallet pentru a include documente de identitate și permise de conducere digitale. Recent, statul Connecticut a anunțat că va permite cetățenilor să își adauge actele de identitate direct în aplicația de pe iPhone și Apple Watch, cu un obiectiv stabilit pentru anul 2027. Această mișcare face parte dintr-un efort mai amplu al companiei din Cupertino de a digitaliza portofelul utilizatorilor.</p><h2>Disponibilitate și limitări geografice</h2><p>În prezent, 17 state americane, alături de Puerto Rico, oferă deja suport pentru această funcție. Deși integrarea este impresionantă din punct de vedere tehnic, utilizatorii trebuie să înțeleagă că acceptarea acestor documente rămâne extrem de limitată. Acestea pot fi utilizate în principal la punctele de control TSA din aeroporturile americane și în câteva aplicații selectate, însă nu reprezintă un substitut universal pentru actul fizic.</p><h2>De ce nu avem Apple Wallet ID în România?</h2><p>Pentru utilizatorii din România, Apple Wallet ID rămâne o funcție indisponibilă. Sistemul necesită o colaborare strânsă între Apple și autoritățile guvernamentale locale pentru a verifica autenticitatea documentelor în timp real. În Uniunea Europeană, discuțiile se concentrează pe portofelul digital european (EUDI Wallet), care va fi reglementat prin norme diferite de cele ale Apple. Până la o standardizare europeană, posesorii de iPhone din România vor trebui să se bazeze în continuare pe documentele fizice sau pe aplicațiile oficiale ale statului român.</p><h2>Securitate și confidențialitate</h2><p>Un aspect crucial al implementării Apple este confidențialitatea. Atunci când un utilizator prezintă ID-ul digital, acesta nu trebuie să predea telefonul. Procesul se realizează prin simpla apropiere a dispozitivului de un cititor compatibil, iar informațiile sunt eliberate doar după autentificarea prin Face ID sau Touch ID. Totuși, este important de reținut că Apple Wallet ID nu este acceptat de organele de poliție pentru controale rutiere, ceea ce înseamnă că posesia documentului fizic rămâne obligatorie prin lege.</p>",
+    "body_en": "<h2>The State of Apple Wallet IDs</h2><p>Apple's push to replace physical wallets with the Apple Wallet app continues, with Connecticut becoming the latest state to commit to supporting digital driver's licenses and state IDs. While the goal is to have this live by 2027, the rollout highlights the slow pace of government-level digital transformation.</p><h2>Where Can You Use It?</h2><p>Currently, 17 U.S. states and Puerto Rico support Apple Wallet IDs. The primary use case remains domestic travel through TSA checkpoints at over 250 airports. However, acceptance at retail businesses and by law enforcement is still minimal. Users are still legally required to carry physical identification for traffic stops, as digital versions are not yet universally recognized by police departments.</p><h2>Privacy and Technical Implementation</h2><p>Apple has prioritized privacy in this implementation. Users do not need to hand over their devices to present their IDs. Instead, they tap their iPhone or Apple Watch on a reader, and information is only released after biometric authentication via Face ID or Touch ID. This ensures that only the necessary information is shared, rather than the entire document.</p><h2>The Global Perspective</h2><p>For users outside of the United States, Apple Wallet ID is not currently a reality. The infrastructure required involves complex agreements between Apple and local government agencies. In Europe, the focus is currently shifting toward the EU Digital Identity Wallet, which aims to provide a unified standard across member states. Until such frameworks are fully integrated with mobile platforms, digital IDs will remain a fragmented, region-specific feature.</p>",
+    "highlights_ro": [
+      "Connecticut devine cel mai nou stat american care adoptă permisele digitale în Apple Wallet.",
+      "Funcția este disponibilă în 17 state din SUA, dar nu există planuri pentru România sau UE.",
+      "Apple Wallet ID oferă securitate sporită, dar nu înlocuiește încă actul fizic la poliție."
+    ],
+    "highlights_en": [
+      "Connecticut is the latest state to plan Apple Wallet ID integration by 2027.",
+      "The feature is currently live in 17 US states, primarily for TSA airport checkpoints.",
+      "Digital IDs remain a US-centric feature with no immediate plans for EU-wide rollout."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-05T16:20:00+00:00",
+    "source_names": [
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-05-apple-wallet-id-expansion-us_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-05-best-iphone-duo-apps-optimized",
     "slug_ro": "cele-mai-bune-aplicatii-iphone-duo",
     "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
