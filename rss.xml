@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Gemini Voice Switching Bug on Android Auto</title>
+    <link>https://cioc.online/en/posts/2026-12-07-gemini-android-auto-voice-bug/</link>
+    <guid>https://cioc.online/en/posts/2026-12-07-gemini-android-auto-voice-bug/</guid>
+    <description>Android Auto users are reporting that Google Gemini keeps switching voices randomly. Here is what we know about the ongoing issue.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-07-gemini-android-auto-voice-bug_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple Releases iPadOS 27.3 and watchOS 27.3 RC Updates</title>
     <link>https://cioc.online/en/posts/2026-12-07-apple-releases-ipados-watchos-27-3/</link>
     <guid>https://cioc.online/en/posts/2026-12-07-apple-releases-ipados-watchos-27-3/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-06-samsung-galaxy-s27-leaked-prices/</guid>
     <description>Check out the latest leaked pricing for the upcoming Samsung Galaxy S27 series in Europe and the new Pro model details.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-06-samsung-galaxy-s27-leaked-prices_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Vought Rising: Prime Video Drops Official Trailer at CCXP</title>
-    <link>https://cioc.online/en/posts/2026-12-06-vought-rising-trailer-prime-video/</link>
-    <guid>https://cioc.online/en/posts/2026-12-06-vought-rising-trailer-prime-video/</guid>
-    <description>Prime Video unveiled the official trailer for Vought Rising at CCXP Brazil. Get the latest on the The Boys prequel release date and plot details.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-06-vought-rising-trailer-prime-video_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

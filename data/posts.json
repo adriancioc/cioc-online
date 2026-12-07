@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-07-gemini-android-auto-voice-bug",
+    "slug_ro": "bug-gemini-android-auto-voce",
+    "url": "https://www.androidauthority.com/gemini-voice-switching-on-android-auto-3743621/",
+    "category": "APLICAȚII",
+    "virality_score": 7,
+    "focus_keyword_ro": "Gemini Android Auto",
+    "focus_keyword_en": "Gemini Android Auto bug",
+    "title_ro": "Bug Gemini în Android Auto: Asistentul își schimbă vocea singur",
+    "title_en": "Gemini Voice Switching Bug on Android Auto",
+    "summary": "Android Auto users are reporting that Google Gemini keeps switching voices randomly. Here is what we know about the ongoing issue.",
+    "summary_ro": "Utilizatorii raportează probleme cu Gemini în Android Auto. Asistentul își schimbă vocea aleatoriu în timpul navigării sau mesajelor.",
+    "summary_en": "Android Auto users are reporting that Google Gemini keeps switching voices randomly. Here is what we know about the ongoing issue.",
+    "body_ro": "<h2>Probleme de identitate pentru Gemini în mașină</h2><p>Experiența de utilizare a asistentului Google Gemini în mașină a devenit subiect de discuție aprinsă pe forumurile de specialitate. Mulți șoferi care utilizează Android Auto au observat că asistentul AI suferă de o criză de identitate, schimbându-și vocea în mod neașteptat în timpul utilizării.</p><p>Gemini oferă utilizatorilor posibilitatea de a alege între mai multe modele vocale, precum Capella, Orbit sau Ursa. În mod normal, odată setată o preferință, asistentul ar trebui să o păstreze constant. Totuși, realitatea din teren este diferită.</p><h2>Ce raportează șoferii</h2><p>Conform rapoartelor recente, Gemini trece de la o voce masculină la una feminină fără nicio intervenție din partea utilizatorului. Situațiile sunt variate și frustrante:</p><ul><li>Schimbarea vocii în timpul citirii mesajelor text primite.</li><li>Diferențe de ton în timpul instrucțiunilor de navigație în Google Maps.</li><li>Situații în care o voce confirmă trimiterea unui mesaj, dar o altă voce citește răspunsul primit.</li></ul><p>Această inconsistență nu este doar o problemă estetică, ci una care afectează încrederea în asistentul digital. Utilizatorii au încercat metode clasice de depanare, precum ștergerea cache-ului aplicației sau reconectarea dispozitivului, însă niciuna nu a oferit o rezolvare permanentă.</p><h2>Impactul pentru utilizatorii din România</h2><p>Deși Gemini este disponibil oficial în România, integrarea sa în Android Auto continuă să fie un proces în desfășurare. Problemele de acest tip pot fi legate de serverele Google care procesează cererile vocale sau de o eroare în versiunea curentă a aplicației Android Auto. Pentru șoferii români, acest bug poate fi și mai deranjant, având în vedere că modelele vocale sunt optimizate diferit pentru limba română față de engleză.</p><p>Până în prezent, Google nu a emis un punct de vedere oficial. Este recomandat să verificați actualizările din Google Play Store pentru aplicația Android Auto și pentru Google App, deoarece o soluție ar putea veni printr-un patch silențios. Rămâne de văzut dacă această problemă este una de software sau o limitare a modului în care Gemini gestionează contextul conversațional în timp ce conduceți.</p>",
+    "body_en": "<h2>Gemini's Identity Crisis on the Road</h2><p>The Google Gemini experience on Android Auto is currently facing scrutiny as users report a persistent and annoying bug. The AI assistant seems to be struggling to maintain a consistent voice, switching between different models unexpectedly during navigation or messaging tasks.</p><p>Gemini allows users to select from a variety of distinct voice profiles, such as Capella, Orbit, Ursa, Glow, and Flare. Once a user makes a selection, the expectation is that the assistant will stick to that choice. However, reports across Reddit and other forums suggest that Gemini is ignoring these settings.</p><h2>Common User Complaints</h2><p>The issue appears to be widespread, affecting various aspects of the Android Auto experience. Users have documented several scenarios where the voice changes mid-task:</p><ul><li>Switching from a male to a female voice when reading incoming text messages.</li><li>Voice shifts occurring during Google Maps navigation instructions.</li><li>Discrepancies where one voice initiates a text command, while another voice reads back the reply.</li></ul><p>Some users have even reported that the assistant changes accents, which adds another layer of confusion to the interaction. Standard troubleshooting methods, including clearing the application cache and disconnecting the phone from the vehicle, have proven ineffective for most.</p><h2>What to Expect Next</h2><p>This behavior is likely tied to how Gemini processes voice data on the server side or a bug within the latest Android Auto integration. Since this is an AI-driven service, these inconsistencies are often resolved via backend updates rather than traditional app patches. However, keeping your Android Auto and Google apps updated is the best course of action for now.</p><p>As of this writing, Google has not provided an official comment on the matter. We are monitoring the situation closely and will update our findings as more information becomes available. If you have experienced this voice-switching phenomenon, it is worth checking your Google Assistant settings to ensure your voice preference is still correctly selected, even if the system is currently overriding it.</p>",
+    "highlights_ro": [
+      "Utilizatorii Android Auto raportează că Gemini își schimbă vocea aleatoriu în timpul utilizării.",
+      "Problema persistă chiar și după ștergerea cache-ului sau reconectarea telefonului.",
+      "Google nu a oferit încă o soluție oficială pentru acest comportament erratic al AI-ului."
+    ],
+    "highlights_en": [
+      "Android Auto users report Gemini randomly switching between different voice models.",
+      "Troubleshooting steps like clearing cache have failed to resolve the erratic behavior.",
+      "Google has not yet provided an official fix for this AI assistant glitch."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-07T18:54:38+00:00",
+    "source_names": [
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-07-gemini-android-auto-voice-bug_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-07-apple-releases-ipados-watchos-27-3",
     "slug_ro": "apple-lanseaza-ipados-watchos-27-3",
     "url": "https://9to5mac.com/2026/12/07/apple-releases-ipados-27-3-rc-plus-watchos-27-3-and-more/",
