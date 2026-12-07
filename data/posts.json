@@ -71,6 +71,43 @@
     ]
   },
   {
+    "slug": "2026-12-07-google-launches-ai-video-tools",
+    "slug_ro": "google-lanseaza-unelte-ai-video",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Google AI video",
+    "focus_keyword_en": "Google AI video tools",
+    "title_ro": "Google transformă clipurile tale în videoclipuri profesionale cu AI",
+    "title_en": "Google turns your raw clips into professional videos using AI",
+    "summary": "Google introduces new AI video editing features in Pomelli and Google Photos. Create polished promotional content without manual editing.",
+    "summary_ro": "Google introduce funcții noi de editare video prin AI în Pomelli și Google Photos. Află cum poți crea clipuri promoționale fără efort.",
+    "summary_en": "Google introduces new AI video editing features in Pomelli and Google Photos. Create polished promotional content without manual editing.",
+    "body_ro": "<h2>Revoluția editării video prin inteligență artificială</h2><p>Google continuă să integreze inteligența artificială în fluxul nostru zilnic de lucru. Cele mai recente actualizări din Google Labs și Google Photos promit să elimine nevoia de abilități avansate de editare, transformând clipurile brute în materiale video gata de publicat pe rețelele sociale.</p><h2>Pomelli: Marketing pentru afaceri mici</h2><p>Instrumentul experimental Pomelli a primit trei noi formate video. Acesta este conceput special pentru proprietarii de mici afaceri care au nevoie de conținut vizual rapid. Tot ce trebuie să faci este să încarci fotografiile și clipurile video, iar AI-ul se ocupă de restul. Este o soluție ideală pentru cafenele, magazine online sau branduri locale care vor să atragă atenția pe Instagram sau TikTok fără a angaja un editor video.</p><h2>Google Photos: Editare automată pentru oricine</h2><p>Pe lângă Pomelli, Google Photos a introdus o funcție de „video maker” în tab-ul „Create”. Aceasta analizează automat materialele din biblioteca ta și creează un montaj coerent. Nu mai este nevoie să trimiți manual clipurile, să cauți muzică sau să sincronizezi cadrele pe ritmul melodiei. Google face toată munca grea, oferindu-ți un rezultat final „lustruit”.</p><h2>Disponibilitate și limitări</h2><p>Deși aceste funcții sunt extrem de promițătoare, trebuie să fim realiști. Momentan, Pomelli este disponibil doar în limba engleză și în regiuni selectate. De asemenea, rezultatele pot varia în funcție de calitatea materialelor sursă. Totuși, pentru utilizatorul obișnuit din România, integrarea în Google Photos este cea mai relevantă, fiind deja disponibilă pe majoritatea dispozitivelor Android și iOS. Rămâne de văzut cât de repede va extinde Google suportul pentru limba română în uneltele sale de marketing AI.</p>",
+    "body_en": "<h2>The AI Video Editing Revolution</h2><p>Google is doubling down on AI integration to simplify our daily content creation workflow. The latest updates from Google Labs and Google Photos aim to remove the barrier of entry for video editing, turning raw footage into polished, shareable content in seconds.</p><h2>Pomelli: AI Marketing for Small Businesses</h2><p>The experimental tool Pomelli has received three new video formats. It is specifically designed for small business owners who need high-quality visual assets quickly. By uploading photos and video clips, the AI generates promotional videos automatically. This is a game-changer for local cafes, skincare lines, or any disruptor looking to capture attention on social media without hiring a professional editor.</p><h2>Google Photos: Automated Highlight Reels</h2><p>Beyond Pomelli, Google Photos has introduced a new 'video maker' feature in the 'Create' tab. It analyzes your library and builds a cohesive highlight reel automatically. Forget about manual trimming or syncing cuts to the beat; Google handles the heavy lifting, providing a polished final product that looks like it took hours to edit.</p><h2>Availability and Real-World Use</h2><p>While these features are incredibly promising, they come with caveats. Pomelli is currently available in English and limited to specific regions. Results can vary depending on the quality of the source material. However, for the average user, the integration into Google Photos is the most significant update, as it is already rolling out to Android and iOS devices globally. We are eager to see how these tools evolve to support more languages and complex creative requirements.</p>",
+    "highlights_ro": [
+      "Google a lansat noi funcții AI în Pomelli pentru afaceri și în Google Photos pentru utilizatorii de rând.",
+      "Serviciile sunt disponibile gratuit, dar momentan limitate la limba engleză și anumite regiuni.",
+      "O soluție rapidă pentru conținut social media, deși necesită rafinare pentru editări complexe."
+    ],
+    "highlights_en": [
+      "Google launched new AI features in Pomelli for businesses and Google Photos for everyday users.",
+      "Services are free to use, currently limited to English and specific regions.",
+      "A fast solution for social media content, though complex edits still require human touch."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-07T18:00:00+00:00",
+    "source_names": [
+      "Google The Keyword"
+    ],
+    "images": [
+      "assets/images/2026-12-07-google-launches-ai-video-tools_1.jpg",
+      "assets/images/2026-12-07-google-launches-ai-video-tools_2.jpg",
+      "assets/images/2026-12-07-google-launches-ai-video-tools_3.jpg",
+      "assets/images/2026-12-07-google-launches-ai-video-tools_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-07-apple-watch-instant-iphone-unlock",
     "slug_ro": "deblocare-iphone-apple-watch-instant",
     "url": "https://9to5mac.com/2026/12/07/iphone-duo-apple-watch-unlock-more-iphones/",
