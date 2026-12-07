@@ -992,6 +992,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-05-cooling-case-galaxy-z-fold-8/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T12:00:13+00:00</news:publication_date>
+      <news:title>This Galaxy Z Fold 8 case actually helps with thermal management</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-05-cooling-case-galaxy-z-fold-8/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05T12:00:13+00:00</news:publication_date>
+      <news:title>Această husă pentru Galaxy Z Fold 8 promite să răcească telefonul</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-05-critical-veeam-vulnerabilities-exploited/</loc>
     <news:news>
       <news:publication>

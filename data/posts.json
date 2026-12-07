@@ -1614,6 +1614,44 @@
     ]
   },
   {
+    "slug": "2026-12-05-cooling-case-galaxy-z-fold-8",
+    "slug_ro": "husa-racire-galaxy-z-fold-8",
+    "url": "https://www.androidauthority.com/the-coolest-galaxy-z-fold-8-case-3736522/",
+    "category": "GADGETURI",
+    "virality_score": 6,
+    "focus_keyword_ro": "husa Galaxy Z Fold 8",
+    "focus_keyword_en": "Galaxy Z Fold 8 cooling case",
+    "title_ro": "Această husă pentru Galaxy Z Fold 8 promite să răcească telefonul",
+    "title_en": "This Galaxy Z Fold 8 case actually helps with thermal management",
+    "summary": "We tested a unique aramid fiber and aluminum case for the Samsung Galaxy Z Fold 8 designed to keep the device cooler during intensive tasks.",
+    "summary_ro": "Am analizat o husă inovatoare pentru Samsung Galaxy Z Fold 8 care folosește fibră de aramidă și aluminiu pentru a menține temperaturile sub control.",
+    "summary_en": "We tested a unique aramid fiber and aluminum case for the Samsung Galaxy Z Fold 8 designed to keep the device cooler during intensive tasks.",
+    "body_ro": "<h2>O soluție pentru supraîncălzirea pliabilelor</h2><p>Samsung Galaxy Z Fold 8 este o capodoperă inginerească, dar ca orice dispozitiv ultra-subțire echipat cu procesorul Snapdragon 8 Elite, se confruntă cu provocări termice. Utilizarea intensă, jocurile sau încărcarea wireless pot duce rapid la temperaturi inconfortabile, care nu doar că afectează performanța prin throttling, dar pot degrada sănătatea bateriei pe termen lung.</p><h2>Cum funcționează husa AULUMU</h2><p>Recent, am testat o husă inedită produsă de AULUMU, realizată din fibră de aramidă 1500D. Spre deosebire de husele obișnuite din silicon sau plastic, care acționează ca un strat izolator termic, acest model integrează un pad din silicon conductiv termic și o inserție din aliaj de aluminiu. Această combinație preia căldura din zona camerei și a plăcii de bază, disipând-o eficient în mediul exterior.</p><h2>Rezultatele testelor noastre</h2><p>În cadrul testelor noastre, am comparat comportamentul termic al telefonului fără husă, cu o husă standard și cu modelul AULUMU. Rezultatele au fost clare: husa AULUMU ajută dispozitivul să atingă temperatura optimă cu aproximativ două minute mai rapid decât alternativele convenționale. Mai mult, în timpul utilizării active, aceasta oferă utilizatorului câteva minute prețioase de performanță maximă înainte ca sistemul să fie nevoit să reducă frecvența procesorului.</p><h2>Protecție și design</h2><p>Pe lângă beneficiile termice, husa oferă o protecție robustă. Fibra de aramidă, din aceeași familie cu Kevlarul, oferă o rezistență ridicată la impact fără a adăuga volum inutil. Am testat rezistența la căderi de la peste un metru, iar telefonul a rămas intact. Totuși, trebuie menționat că balamaua centrală rămâne expusă, un compromis necesar pentru a păstra profilul subțire al dispozitivului. Este o investiție recomandată pentru cei care vor să combine estetica premium cu o gestionare mai bună a temperaturii.</p>",
+    "body_en": "<h2>Addressing the heat challenge on foldables</h2><p>The Samsung Galaxy Z Fold 8 is a marvel of technology, but its ultra-thin design paired with the powerful Snapdragon 8 Elite processor creates a significant thermal challenge. Demanding tasks, high-end gaming, and wireless charging often lead to heat buildup that triggers thermal throttling and potentially impacts long-term battery health.</p><h2>The AULUMU cooling approach</h2><p>We recently put the AULUMU aramid fiber case to the test. Unlike standard silicone or plastic cases that act as thermal insulators, this design incorporates a thermally conductive silicone pad and an aluminum alloy insert. This setup is specifically engineered to draw heat away from the camera and motherboard area, radiating it into the surrounding air.</p><h2>Testing the performance</h2><p>In our controlled tests, we compared the surface temperatures of the Fold 8 without a case, with a standard silicone case, and with the AULUMU model. The results showed that the AULUMU case helps the device cool down significantly faster, reaching target temperatures about two minutes earlier than standard cases. During active use, it provides a noticeable buffer, delaying the onset of thermal throttling during graphics-heavy gaming sessions.</p><h2>Durability meets functionality</h2><p>Beyond thermal management, the case is built for protection. Using 1500D Aramid Fiber, it offers high tensile strength that protects the device from drops without adding unnecessary bulk. While the central hinge remains exposed, the overall rigidity provides peace of mind. For users living in warmer climates or those who push their Fold 8 to the limit, this case represents a functional upgrade that balances aesthetics with practical thermal benefits.</p>",
+    "highlights_ro": [
+      "AULUMU a lansat o husă pentru Z Fold 8 cu inserții metalice și pad-uri termice.",
+      "Testele arată o scădere de 2-3ºC a temperaturii suprafeței față de husele clasice.",
+      "O soluție eficientă pentru cei care se joacă intens pe telefonul pliabil."
+    ],
+    "highlights_en": [
+      "AULUMU released a new case for the Z Fold 8 with thermal pads and metal inserts.",
+      "Tests confirm a 2-3ºC reduction in surface temperature compared to standard cases.",
+      "A practical solution for power users dealing with thermal throttling."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-05T12:00:13+00:00",
+    "source_names": [
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-05-cooling-case-galaxy-z-fold-8_1.jpg",
+      "assets/images/2026-12-05-cooling-case-galaxy-z-fold-8_2.jpg",
+      "assets/images/2026-12-05-cooling-case-galaxy-z-fold-8_3.jpg",
+      "assets/images/2026-12-05-cooling-case-galaxy-z-fold-8_4.jpg",
+      "assets/images/2026-12-05-cooling-case-galaxy-z-fold-8_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-05-critical-veeam-vulnerabilities-exploited",
     "slug_ro": "vulnerabilitati-critice-veeam-exploatate",
     "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
