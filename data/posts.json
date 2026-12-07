@@ -106,6 +106,40 @@
     ]
   },
   {
+    "slug": "2026-12-06-anything-ai-startup-shuts-down",
+    "slug_ro": "startup-ul-anything-se-inchide",
+    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "category": "AI",
+    "virality_score": 6,
+    "focus_keyword_ro": "Anything AI startup inchidere",
+    "focus_keyword_en": "Anything AI startup shutdown",
+    "title_ro": "Startup-ul AI Anything se închide după o evaluare de 100 milioane USD",
+    "title_en": "AI Startup Anything Shuts Down After $100M Valuation",
+    "summary": "Vibe-coding platform Anything is shutting down its AI app builder. Here is what users need to know about data migration and the future of their projects.",
+    "summary_ro": "Platforma de vibe-coding Anything își închide serviciile de creare aplicații AI. Ce se întâmplă cu datele utilizatorilor și unde se pot migra proiectele.",
+    "summary_en": "Vibe-coding platform Anything is shutting down its AI app builder. Here is what users need to know about data migration and the future of their projects.",
+    "body_ro": "<h2>Un eșec neașteptat în lumea AI</h2><p>Industria AI continuă să fie un teren volatil, iar cel mai recent exemplu vine din partea startup-ului Anything. Compania, care a atras atenția prin conceptul de <strong>vibe-coding</strong> — permiterea creării de aplicații prin descrieri simple în limba engleză — a anunțat că își închide platforma de construcție a aplicațiilor. Această decizie vine la doar un an după ce startup-ul a obținut o evaluare impresionantă de 100 de milioane de dolari.</p><h2>Ce trebuie să știe utilizatorii</h2><p>Notificarea oficială a fost trimisă utilizatorilor în weekend, iar pașii pentru retragerea de pe platformă sunt deja stabiliți. Editorul de aplicații va fi dezactivat pe 11 decembrie, iar serviciile de hosting vor fi oprite pe 4 ianuarie 2027. Aceasta înseamnă că toate aplicațiile găzduite pe platformă vor deveni offline la începutul anului viitor.</p><p>Compania a oferit o fereastră de grație pentru utilizatori: până pe 4 martie 2027, aceștia își pot exporta codul, bazele de date și alte active sub formă de fișiere ZIP. Anything recomandă migrarea proiectelor către platforma rivală <strong>Replit</strong>, care rămâne unul dintre jucătorii principali în acest segment.</p><h2>Contextul unei piețe aglomerate</h2><p>Anything nu este singurul jucător care se confruntă cu dificultăți. Recent, startup-ul indian Rocket a anunțat, de asemenea, închiderea operațiunilor după eșecul unei runde de finanțare. Această consolidare a pieței sugerează că, deși entuziasmul pentru AI este mare, sustenabilitatea financiară a startup-urilor de tip „vibe-coding” rămâne o provocare majoră.</p><p>Interesant este că Anything a investit masiv în branding, cheltuind 2 milioane de dolari doar pentru achiziția domeniului Anything.com. De asemenea, compania a avut un parcurs tumultuos, incluzând conflicte publice cu Apple privind eliminarea aplicației lor din App Store. Chiar și divizia lor secundară, Skydive, lansată în august pentru agenți AI, va fi închisă în aceeași perioadă.</p><h2>Concluzia cioc.online</h2><p>Închiderea Anything este un memento dur pentru toți cei care se bazează pe platforme de tip „no-code” sau „vibe-coding” pentru proiecte critice. Dependența de infrastructura unor startup-uri care nu au demonstrat încă profitabilitate pe termen lung poate duce la pierderea muncii depuse. Recomandăm utilizatorilor să prioritizeze soluțiile care permit exportul complet și controlul asupra codului sursă, evitând platformele de tip „walled garden” în dezvoltarea de aplicații comerciale.</p>",
+    "body_en": "<h2>A Sudden Pivot in the AI Landscape</h2><p>The AI startup ecosystem continues to show signs of volatility as Anything, a San Francisco-based company known for its <strong>vibe-coding</strong> platform, announced it is shutting down its AI-powered app builder. This move comes just over a year after the startup secured a significant $100 million valuation.</p><h2>Shutdown Timeline and User Migration</h2><p>The company informed its user base over the weekend that it is taking the platform in a new direction. The app editor will be disabled on December 11, and hosting services will cease on January 4, 2027, effectively taking all hosted apps offline. Users have been given until March 4, 2027, to export their code, databases, and assets via a ZIP file.</p><p>Anything is actively recommending that its users migrate their workflows to <strong>Replit</strong>, a direct competitor in the vibe-coding space. This transition highlights the ongoing consolidation in the AI market, where platforms are struggling to balance rapid growth with long-term financial viability.</p><h2>The Challenges of Vibe-Coding</h2><p>The shutdown follows a series of challenges for the startup, including a public dispute with Apple over App Store policies and a massive $2 million expenditure on the Anything.com domain. Additionally, the company's expansion into AI agents via its Skydive platform is also being wound down, with data deletion scheduled for April 2027.</p><p>Anything is not alone in these struggles. The recent closure of the Indian startup Rocket suggests that the vibe-coding market is becoming increasingly crowded and difficult to monetize. While some competitors like Replit and Emergent are pivoting toward advertising to generate revenue, Anything has opted to exit the app-building space entirely.</p><h2>The Cioc.online Verdict</h2><p>The closure of Anything serves as a stark warning for developers and businesses relying on early-stage AI platforms. When building with proprietary tools, the risk of platform shutdown is a critical factor. We advise developers to ensure that their chosen platforms provide robust export capabilities and to avoid building critical infrastructure on services that have not yet established a clear, sustainable revenue model. Always maintain full control over your source code to avoid being caught in a platform's sudden pivot.</p>",
+    "highlights_ro": [
+      "Anything, platforma de vibe-coding, își închide serviciile de creare aplicații AI începând cu 4 ianuarie 2027.",
+      "Utilizatorii au termen până pe 4 martie 2027 să își exporte datele, fiind recomandați către platforma rivală Replit.",
+      "Deși evaluată la 100 milioane USD anul trecut, compania a decis schimbarea direcției fără a oferi detalii financiare."
+    ],
+    "highlights_en": [
+      "Anything, the vibe-coding startup, is shutting down its AI app builder services effective January 4, 2027.",
+      "Users have until March 4, 2027, to export their projects, with migration to Replit recommended.",
+      "Despite a $100 million valuation last year, the company is pivoting away from its AI app builder product."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-06T21:42:49+00:00",
+    "source_names": [
+      "TechCrunch"
+    ],
+    "images": [
+      "assets/images/2026-12-06-anything-ai-startup-shuts-down_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-06-us-tech-deals-analysis-december",
     "slug_ro": "analiza-oferte-tech-sua-decembrie",
     "url": "https://www.gsmarena.com/deals_galaxy_z_fold8_on_sale_and_ipad_mini_2026_moto_and_google_foldables_discounted-news-75778.php",

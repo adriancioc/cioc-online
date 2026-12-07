@@ -26,6 +26,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-07-tiktok-settlement-funds-misused_1.jpg" medium="image" />
   </item>
   <item>
+    <title>AI Startup Anything Shuts Down After $100M Valuation</title>
+    <link>https://cioc.online/en/posts/2026-12-06-anything-ai-startup-shuts-down/</link>
+    <guid>https://cioc.online/en/posts/2026-12-06-anything-ai-startup-shuts-down/</guid>
+    <description>Vibe-coding platform Anything is shutting down its AI app builder. Here is what users need to know about data migration and the future of their projects.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-06-anything-ai-startup-shuts-down_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>US Tech Deals Analysis: Are They Worth It?</title>
     <link>https://cioc.online/en/posts/2026-12-06-us-tech-deals-analysis-december/</link>
     <guid>https://cioc.online/en/posts/2026-12-06-us-tech-deals-analysis-december/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-05-openai-anthropic-cryptography-weaknesses/</guid>
     <description>OpenAI and Anthropic discovered fundamental mathematical weaknesses in internet encryption. Here is what it means for global digital security.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-05-openai-anthropic-cryptography-weaknesses_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>YouTube demonetizes fully AI-generated music tracks</title>
-    <link>https://cioc.online/en/posts/2026-12-05-youtube-cuts-ai-music-payouts/</link>
-    <guid>https://cioc.online/en/posts/2026-12-05-youtube-cuts-ai-music-payouts/</guid>
-    <description>YouTube is excluding fully AI-generated music from subscription revenue payouts to protect human artists. Here is what you need to know.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-05-youtube-cuts-ai-music-payouts_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
