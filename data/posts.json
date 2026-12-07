@@ -1,5 +1,41 @@
 [
   {
+    "slug": "2026-12-07-apple-releases-ipados-watchos-27-3",
+    "slug_ro": "apple-lanseaza-ipados-watchos-27-3",
+    "url": "https://9to5mac.com/2026/12/07/apple-releases-ipados-27-3-rc-plus-watchos-27-3-and-more/",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "iPadOS 27.3 RC",
+    "focus_keyword_en": "iPadOS 27.3 RC",
+    "title_ro": "Apple lansează iPadOS 27.3 și watchOS 27.3 RC: Ce aduc nou",
+    "title_en": "Apple Releases iPadOS 27.3 and watchOS 27.3 RC Updates",
+    "summary": "Apple has released the RC versions of iPadOS 27.3 and watchOS 27.3. Discover new AI features for Apple Watch Ultra 4 and Series 12.",
+    "summary_ro": "Apple a lansat versiunile RC pentru iPadOS 27.3 și watchOS 27.3. Află ce funcții noi de AI primesc posesorii de Apple Watch Ultra 4 și Series 12.",
+    "summary_en": "Apple has released the RC versions of iPadOS 27.3 and watchOS 27.3. Discover new AI features for Apple Watch Ultra 4 and Series 12.",
+    "body_ro": "<h2>Actualizări importante de la Apple: Versiunile RC sunt aici</h2><p>Apple a făcut un pas decisiv către lansarea oficială a noii suite de actualizări software, publicând versiunile Release Candidate (RC) pentru iPadOS 27.3, watchOS 27.3, visionOS 27.3 și tvOS 27.3. Aceste versiuni reprezintă, în mod normal, build-urile finale care vor ajunge pe dispozitivele tuturor utilizatorilor, cu condiția să nu fie descoperite bug-uri critice în ultimele zile de testare.</p><h2>Funcții noi pentru Apple Watch</h2><p>Cea mai interesantă noutate din acest ciclu de actualizări vizează posesorii de <strong>Apple Watch Series 12</strong> și <strong>Apple Watch Ultra 4</strong>. Apple introduce două funcții bazate pe inteligență artificială, denumite generic „Audio Intelligence”:</p><ul><li><strong>Live Rewind:</strong> Permite utilizatorilor să apese de două ori pe Digital Crown pentru a obține o transcriere text a ultimelor 15 secunde din conversația curentă.</li><li><strong>Siri Recap:</strong> O funcție care sintetizează conversațiile purtate pe parcursul zilei în note rezumative, facilitând organizarea informațiilor importante.</li></ul><h2>Ce trebuie să știi despre disponibilitate</h2><p>Deși Apple nu a oferit detalii specifice despre schimbările majore în tvOS sau visionOS 27.3, ne așteptăm ca aceste actualizări să aducă îmbunătățiri de stabilitate și securitate. Pentru utilizatorii din România, aceste update-uri vor fi disponibile gratuit prin meniul de setări al dispozitivelor, imediat ce Apple va da startul lansării globale, cel mai probabil în cursul săptămânii viitoare.</p><p>Este recomandat ca, înainte de instalare, să aveți o copie de rezervă a datelor și suficient spațiu de stocare. Versiunile RC sunt destinate în acest moment dezvoltatorilor și celor înscriși în programul de testare, dar publicul larg va primi aceleași îmbunătățiri în doar câteva zile.</p><h2>Verdictul Cioc Online</h2><p>Apple continuă să integreze inteligența artificială în dispozitivele purtabile, transformând ceasul dintr-un simplu monitor de fitness într-un asistent personal capabil să proceseze limbajul natural. Rămâne de văzut cât de precisă va fi transcrierea în limba română pentru funcția Live Rewind, un aspect pe care îl vom testa imediat ce versiunea finală va fi instalată pe unitățile noastre de test.</p>",
+    "body_en": "<h2>Apple Pushes Final Software Candidates</h2><p>Apple is nearing the public rollout of its latest software updates, having released the Release Candidate (RC) builds for iPadOS 27.3, watchOS 27.3, visionOS 27.3, and tvOS 27.3. These versions are typically the final iterations before the general public release, assuming no major bugs are identified by beta testers in the coming days.</p><h2>New AI Features for Apple Watch</h2><p>The most significant additions in this update cycle are focused on the <strong>Apple Watch Series 12</strong> and <strong>Apple Watch Ultra 4</strong>. Apple is introducing two new features under the 'Audio Intelligence' umbrella:</p><ul><li><strong>Live Rewind:</strong> Users can double-press the Digital Crown to instantly generate a transcript of the last 15 seconds of audio.</li><li><strong>Siri Recap:</strong> This feature processes daily conversations to provide users with organized summary notes.</li></ul><h2>What to Expect Next</h2><p>While details regarding tvOS and visionOS 27.3 remain sparse, these updates generally focus on system stability and performance enhancements. For users worldwide, these updates will be available as free over-the-air downloads through the Settings app on each respective device. Apple typically follows a one-week timeline from RC to public launch, suggesting a rollout by mid-December.</p><p>As always, it is advisable to ensure your devices are backed up before installing major software updates. While these RCs are currently available to registered developers, the public version will be identical unless critical issues are discovered.</p><h2>Cioc Online Perspective</h2><p>Apple's move to integrate more AI capabilities into the Apple Watch ecosystem is a clear signal that the company is prioritizing on-device intelligence for its wearables. The ability to transcribe and summarize audio locally is a major productivity boost, though the effectiveness of these features in non-English languages remains a key point of interest for international users.</p>",
+    "highlights_ro": [
+      "Apple a lansat versiunile Release Candidate (RC) pentru iPadOS 27.3, watchOS 27.3, visionOS 27.3 și tvOS 27.3.",
+      "Utilizatorii de Apple Watch Ultra 4 și Series 12 primesc funcții noi de AI: Live Rewind și Siri Recap.",
+      "Lansarea publică a acestor actualizări este așteptată în cursul săptămânii viitoare pentru toți utilizatorii."
+    ],
+    "highlights_en": [
+      "Apple has shipped Release Candidate (RC) builds for iPadOS 27.3, watchOS 27.3, visionOS 27.3, and tvOS 27.3.",
+      "New AI-powered Audio Intelligence features are coming to Apple Watch Series 12 and Ultra 4.",
+      "Public release for all users is expected within the next week."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-07T18:20:27+00:00",
+    "source_names": [
+      "9to5Mac",
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-07-apple-releases-ipados-watchos-27-3_1.jpg",
+      "assets/images/2026-12-07-apple-releases-ipados-watchos-27-3_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-07-apple-watch-instant-iphone-unlock",
     "slug_ro": "deblocare-iphone-apple-watch-instant",
     "url": "https://9to5mac.com/2026/12/07/iphone-duo-apple-watch-unlock-more-iphones/",

@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-07-apple-releases-ipados-watchos-27-3/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:20:27+00:00</news:publication_date>
+      <news:title>Apple Releases iPadOS 27.3 and watchOS 27.3 RC Updates</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-07-apple-releases-ipados-watchos-27-3/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:20:27+00:00</news:publication_date>
+      <news:title>Apple lansează iPadOS 27.3 și watchOS 27.3 RC: Ce aduc nou</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-07-apple-watch-instant-iphone-unlock/</loc>
     <news:news>
       <news:publication>
@@ -923,138 +945,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T20:33:04+00:00</news:publication_date>
       <news:title>Fortnite Infinite: Noua eră a jocului aduce schimbări radicale</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-05-streamlined-app-iphone-widgets/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T20:30:00+00:00</news:publication_date>
-      <news:title>Streamlined: The iPhone Widgets Apple Should Have Built</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-05-streamlined-app-iphone-widgets/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T20:30:00+00:00</news:publication_date>
-      <news:title>Streamlined: Widgeturile de care Apple a uitat pe iPhone</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-05-china-tests-space-weapon/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T20:24:32+00:00</news:publication_date>
-      <news:title>China Tests First Space-Based Weapon: A Modern Sputnik Moment</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-05-china-tests-space-weapon/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T20:24:32+00:00</news:publication_date>
-      <news:title>China a testat prima armă spațială: Un moment Sputnik modern</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-05-openai-anthropic-cryptography-weaknesses/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T19:49:32+00:00</news:publication_date>
-      <news:title>OpenAI and Anthropic Expose Critical Internet Cryptography Flaws</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-05-openai-anthropic-cryptography-weaknesses/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T19:49:32+00:00</news:publication_date>
-      <news:title>OpenAI și Anthropic: Vulnerabilități critice în securitatea internetului</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-05-apple-early-2027-product-roadmap-leak/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T18:53:27+00:00</news:publication_date>
-      <news:title>Apple Prepares Big 2027 Wave: iPhone Air 2 and AirPods Pro 4</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-05-apple-early-2027-product-roadmap-leak/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T18:53:27+00:00</news:publication_date>
-      <news:title>Apple pregătește lansări majore: iPhone Air 2 și AirPods Pro 4</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-05-youtube-cuts-ai-music-payouts/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T18:51:03+00:00</news:publication_date>
-      <news:title>YouTube demonetizes fully AI-generated music tracks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-05-youtube-cuts-ai-music-payouts/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T18:51:03+00:00</news:publication_date>
-      <news:title>YouTube taie plățile pentru piesele generate integral de AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-05-samsung-galaxy-deals-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T18:07:02+00:00</news:publication_date>
-      <news:title>Samsung Galaxy Deals: Analyzing the US and UK Market</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-05-samsung-galaxy-deals-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T18:07:02+00:00</news:publication_date>
-      <news:title>Reduceri Samsung Galaxy: Oferte masive în UK și SUA</news:title>
     </news:news>
   </url>
 </urlset>

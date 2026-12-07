@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Apple Releases iPadOS 27.3 and watchOS 27.3 RC Updates</title>
+    <link>https://cioc.online/en/posts/2026-12-07-apple-releases-ipados-watchos-27-3/</link>
+    <guid>https://cioc.online/en/posts/2026-12-07-apple-releases-ipados-watchos-27-3/</guid>
+    <description>Apple has released the RC versions of iPadOS 27.3 and watchOS 27.3. Discover new AI features for Apple Watch Ultra 4 and Series 12.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-07-apple-releases-ipados-watchos-27-3_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple Tests Instant Apple Watch Unlock for Face ID iPhones</title>
     <link>https://cioc.online/en/posts/2026-12-07-apple-watch-instant-iphone-unlock/</link>
     <guid>https://cioc.online/en/posts/2026-12-07-apple-watch-instant-iphone-unlock/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-06-samsung-galaxy-a18-5g-leak/</guid>
     <description>Samsung is preparing to launch the Galaxy A18 5G. Here is what we know about its color options, potential chipset, and expected release date.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-06-samsung-galaxy-a18-5g-leak_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Monash IVF Data Breach: What You Need to Know</title>
-    <link>https://cioc.online/en/posts/2026-12-06-monash-ivf-data-breach-analysis/</link>
-    <guid>https://cioc.online/en/posts/2026-12-06-monash-ivf-data-breach-analysis/</guid>
-    <description>Monash IVF confirms a major data breach involving sensitive patient fertility information. Read our analysis of the security incident.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-06-monash-ivf-data-breach-analysis_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
