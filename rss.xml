@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>TeamViewer Issues Urgent Security Patch for Critical Flaw</title>
+    <link>https://cioc.online/en/posts/2026-12-07-teamviewer-urgent-security-patch-rce/</link>
+    <guid>https://cioc.online/en/posts/2026-12-07-teamviewer-urgent-security-patch-rce/</guid>
+    <description>TeamViewer warns users to patch a maximum severity remote code execution flaw immediately. Here is what you need to do to stay protected.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-07-teamviewer-urgent-security-patch-rce_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Google Blocks Sensitive Android Features During Suspicious Calls</title>
     <link>https://cioc.online/en/posts/2026-12-07-google-blocks-android-features-during-scam/</link>
     <guid>https://cioc.online/en/posts/2026-12-07-google-blocks-android-features-during-scam/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-06-steam-cancels-next-fest-indie-crisis/</guid>
     <description>Valve&#x27;s sudden cancellation of the February Steam Next Fest has left indie developers scrambling to survive. Read the impact on the gaming industry.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-06-steam-cancels-next-fest-indie-crisis_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Best Pixel 11 Cases: Bellroy Leather Review</title>
-    <link>https://cioc.online/en/posts/2026-12-06-best-pixel-11-cases/</link>
-    <guid>https://cioc.online/en/posts/2026-12-06-best-pixel-11-cases/</guid>
-    <description>Looking for the best protection for your Pixel 11? We review Bellroy&#x27;s leather cases for design, fit, and daily usability.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-06-best-pixel-11-cases_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

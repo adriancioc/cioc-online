@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-07-teamviewer-urgent-security-patch-rce/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T12:21:42+00:00</news:publication_date>
+      <news:title>TeamViewer Issues Urgent Security Patch for Critical Flaw</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-07-teamviewer-urgent-security-patch-rce/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T12:21:42+00:00</news:publication_date>
+      <news:title>Alertă TeamViewer: Actualizează urgent aplicația pentru securitate</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-07-google-blocks-android-features-during-scam/</loc>
     <news:news>
       <news:publication>
