@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-07-tesla-spacex-merger-failed/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:56:09+00:00</news:publication_date>
+      <news:title>Tesla-SpaceX Merger Fails: Why Musk&#x27;s Grand Plan Collapsed</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-07-tesla-spacex-merger-failed/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:56:09+00:00</news:publication_date>
+      <news:title>Fuziunea Tesla-SpaceX a picat: De ce planul lui Musk a eșuat</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-07-gemini-android-auto-voice-bug/</loc>
     <news:news>
       <news:publication>
