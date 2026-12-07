@@ -108,6 +108,40 @@
     ]
   },
   {
+    "slug": "2026-12-07-android-auto-redesign-features",
+    "slug_ro": "android-auto-redesign-functii-noi",
+    "url": "https://9to5google.com/2026/12/07/android-auto-redesign-release-date-nears-preview/",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "Android Auto redesign",
+    "focus_keyword_en": "Android Auto redesign",
+    "title_ro": "Android Auto primește un redesign major: widget-uri și funcții noi",
+    "title_en": "Android Auto Redesign: Widgets and New Features Incoming",
+    "summary": "Google is finalizing a major Android Auto redesign. Get the details on new widgets, quick settings, and the long-awaited light theme support.",
+    "summary_ro": "Google pregătește o actualizare majoră pentru Android Auto. Află ce aduce nou redesign-ul, de la widget-uri la modul light, și când ar putea fi lansat.",
+    "summary_en": "Google is finalizing a major Android Auto redesign. Get the details on new widgets, quick settings, and the long-awaited light theme support.",
+    "body_ro": "<h2>O nouă interfață pentru mașina ta</h2><p>Google lucrează intens la un redesign pentru Android Auto, iar cele mai recente versiuni ale aplicației confirmă că lansarea este aproape. După luni de așteptare, utilizatorii vor primi în sfârșit o interfață mai flexibilă, adaptată pentru ecranele moderne ale autoturismelor.</p><h2>Ce aduce nou acest update</h2><p>Cea mai importantă schimbare este introducerea widget-urilor. Utilizatorii vor putea adăuga până la șase widget-uri pe ecranul principal, oferind acces rapid la informații precum vremea, calendarul sau controlul media. Totuși, există o limită: nu poți depăși șase elemente, iar unele widget-uri mai mari, cum ar fi „At a Glance”, ar putea fi restricționate pe ecrane mai mici.</p><p>Pe lângă widget-uri, Google introduce un meniu de setări rapide și, în sfârșit, un mod „Light Theme”. Această funcție, cerută de ani de zile, va permite interfeței să se adapteze mai bine la lumina zilei, putând fi activată manual sau automat în funcție de setările telefonului.</p><h2>Disponibilitate și lansare</h2><p>Deși Google nu a oferit o dată oficială, gradul de finisare al noilor funcții din versiunea 18.3 a aplicației sugerează că lansarea ar putea avea loc în primele săptămâni ale anului 2026, posibil în jurul evenimentului CES. Este important de menționat că, în acest moment, funcțiile sunt ascunse în cod și nu sunt active pentru publicul larg.</p><h2>Verdictul Cioc Online</h2><p>Redesign-ul Android Auto este exact ceea ce aveam nevoie pentru a moderniza experiența la volan. Deși limitarea la șase widget-uri poate părea restrictivă pentru unii, aceasta asigură o interfață curată și sigură în timpul condusului. Rămâne de văzut cât de bine va fi optimizată această interfață pentru ecranele verticale sau ultra-late prezente pe mașinile noi din România.</p>",
+    "body_en": "<h2>A fresh look for your dashboard</h2><p>Google’s long-awaited Android Auto redesign is finally nearing its public release. Recent app updates have revealed that the company is putting the finishing touches on a massive UI overhaul that brings much-needed customization to the driving experience.</p><h2>Key features of the update</h2><p>The standout addition is widget support. Drivers will be able to pin up to six widgets to their dashboard, allowing for quick access to weather, media controls, and more. While there is no restriction on which widgets you can use, the system imposes a hard cap of six, and some larger widgets may not fit on all display configurations.</p><p>Furthermore, the update introduces a long-requested light theme. This feature has been in development for years and will finally allow the interface to switch between light and dark modes, either automatically or via a new manual toggle in the quick settings menu.</p><h2>When can you expect it?</h2><p>While Google has not provided an official rollout schedule, the level of polish in the latest app versions suggests a release is imminent. Industry experts speculate that more information could be shared during CES in early 2026. As of now, these features remain hidden behind the scenes and are not yet available to the general public.</p><h2>The Cioc Online take</h2><p>This redesign is a significant step forward for Android Auto. By introducing a modular widget system, Google is finally catching up to the needs of modern vehicle infotainment systems. The focus on safety while maintaining functionality is clear, and we expect this update to be a welcome change for millions of Android users globally.</p>",
+    "highlights_ro": [
+      "Google finalizează un redesign major pentru Android Auto, aducând suport pentru widget-uri și setări rapide.",
+      "Funcția va fi disponibilă gratuit printr-un update de aplicație, probabil la începutul anului 2026.",
+      "Interfața devine mult mai personalizabilă, dar cu o limită strictă de 6 widget-uri pe ecran."
+    ],
+    "highlights_en": [
+      "Google is finalizing a major Android Auto redesign featuring widgets and quick settings.",
+      "The update is expected to roll out in early 2026, likely following a CES announcement.",
+      "The interface supports up to six custom widgets, offering better personalization for drivers."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-07T15:20:00+00:00",
+    "source_names": [
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-07-android-auto-redesign-features_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-07-apple-watch-instant-iphone-unlock",
     "slug_ro": "deblocare-iphone-apple-watch-instant",
     "url": "https://9to5mac.com/2026/12/07/iphone-duo-apple-watch-unlock-more-iphones/",
