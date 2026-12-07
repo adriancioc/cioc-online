@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-07-oneplus-pad-go-2r-launch-specs/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T10:59:02+00:00</news:publication_date>
+      <news:title>OnePlus Pad Go 2r Officially Announced: 12.6-inch Screen &amp; 11,000mAh</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-07-oneplus-pad-go-2r-launch-specs/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T10:59:02+00:00</news:publication_date>
+      <news:title>OnePlus Pad Go 2r lansat oficial: Ecran 2.4K și baterie 11.000 mAh</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-07-samsung-galaxy-a18-5g-leak-snapdragon/</loc>
     <news:news>
       <news:publication>
