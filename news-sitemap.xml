@@ -24,6 +24,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-06-us-tech-deals-analysis-december/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T21:39:02+00:00</news:publication_date>
+      <news:title>US Tech Deals Analysis: Are They Worth It?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-06-us-tech-deals-analysis-december/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T21:39:02+00:00</news:publication_date>
+      <news:title>Analiza ofertelor tech din SUA: Merită atenția ta?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-06-apple-developing-ai-agent-app-store/</loc>
     <news:news>
       <news:publication>
