@@ -26,6 +26,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-07-google-launches-ai-video-tools_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Xbox Now Supports Google and Apple Account Sign-ins</title>
+    <link>https://cioc.online/en/posts/2026-12-07-xbox-google-apple-login/</link>
+    <guid>https://cioc.online/en/posts/2026-12-07-xbox-google-apple-login/</guid>
+    <description>Microsoft is removing the mandatory Microsoft account requirement for new Xbox profiles, allowing Google and Apple sign-ins instead.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-07-xbox-google-apple-login_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Android Auto Redesign: Widgets and New Features Incoming</title>
     <link>https://cioc.online/en/posts/2026-12-07-android-auto-redesign-features/</link>
     <guid>https://cioc.online/en/posts/2026-12-07-android-auto-redesign-features/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-06-vought-rising-trailer-prime-video/</guid>
     <description>Prime Video unveiled the official trailer for Vought Rising at CCXP Brazil. Get the latest on the The Boys prequel release date and plot details.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-06-vought-rising-trailer-prime-video_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Pangram CEO Admits AI Detection Tools Are Not Infallible</title>
-    <link>https://cioc.online/en/posts/2026-12-06-pangram-ceo-admits-ai-detection-limitations/</link>
-    <guid>https://cioc.online/en/posts/2026-12-06-pangram-ceo-admits-ai-detection-limitations/</guid>
-    <description>Pangram CEO Max Spero admits AI detection tools can be unreliable. Discover the challenges of &#x27;mixed text&#x27; and the risks of relying on AI detectors.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-06-pangram-ceo-admits-ai-detection-limitations_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
