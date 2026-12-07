@@ -200,6 +200,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-06-jensen-huang-nvidia-senate-hearing-ai/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T21:03:40+00:00</news:publication_date>
+      <news:title>Nvidia CEO Jensen Huang Faces US Senate Over AI Chip Smuggling</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-06-jensen-huang-nvidia-senate-hearing-ai/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T21:03:40+00:00</news:publication_date>
+      <news:title>Jensen Huang la audieri în Senatul SUA: Cipurile Nvidia și China</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-06-liberty-mutual-data-breach-exposed/</loc>
     <news:news>
       <news:publication>

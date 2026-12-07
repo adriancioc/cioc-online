@@ -68,6 +68,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-06-us-tech-deals-analysis-december_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Nvidia CEO Jensen Huang Faces US Senate Over AI Chip Smuggling</title>
+    <link>https://cioc.online/en/posts/2026-12-06-jensen-huang-nvidia-senate-hearing-ai/</link>
+    <guid>https://cioc.online/en/posts/2026-12-06-jensen-huang-nvidia-senate-hearing-ai/</guid>
+    <description>Nvidia CEO Jensen Huang faced intense Senate questioning over AI chip leaks to China, as SNL lampooned the high-stakes testimony. Details on cioc.online.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-06-jensen-huang-nvidia-senate-hearing-ai_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Liberty Mutual Data Breach: Customer Records and Home Photos Leaked</title>
     <link>https://cioc.online/en/posts/2026-12-06-liberty-mutual-data-breach-exposed/</link>
     <guid>https://cioc.online/en/posts/2026-12-06-liberty-mutual-data-breach-exposed/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-05-palantir-pioneer-works-backlash/</guid>
     <description>Pioneer Works apologizes after hosting a Palantir holiday party, causing artist boycotts and resignations in Brooklyn.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-05-palantir-pioneer-works-backlash_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Mixpanel Security Breach: What You Need to Know</title>
-    <link>https://cioc.online/en/posts/2026-12-05-mixpanel-security-breach-data-exposure/</link>
-    <guid>https://cioc.online/en/posts/2026-12-05-mixpanel-security-breach-data-exposure/</guid>
-    <description>Analytics platform Mixpanel has disclosed a new security breach. Learn how the incident happened and what steps you should take to protect your data.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-05-mixpanel-security-breach-data-exposure_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
