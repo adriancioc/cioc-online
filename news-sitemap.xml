@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-07-samsung-galaxy-a18-5g-leak-snapdragon/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T10:49:07+00:00</news:publication_date>
+      <news:title>Samsung Galaxy A18 5G Leak: Snapdragon Switch and Specs Revealed</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-07-samsung-galaxy-a18-5g-leak-snapdragon/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T10:49:07+00:00</news:publication_date>
+      <news:title>Samsung Galaxy A18 5G pe Snapdragon: Specificații și Preț în România</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-07-review-brother-mfc-j5010dw-mfc-j5117dw/</loc>
     <news:news>
       <news:publication>
