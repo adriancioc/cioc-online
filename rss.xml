@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Apple Tests Instant Apple Watch Unlock for Face ID iPhones</title>
+    <link>https://cioc.online/en/posts/2026-12-07-apple-watch-instant-iphone-unlock/</link>
+    <guid>https://cioc.online/en/posts/2026-12-07-apple-watch-instant-iphone-unlock/</guid>
+    <description>Apple is testing instant Apple Watch unlock functionality for Face ID iPhones, removing the delay caused by face detection checks.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-07-apple-watch-instant-iphone-unlock_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>How to Extend MacBook Battery Life Without Paid Apps</title>
     <link>https://cioc.online/en/posts/2026-12-07-extend-macbook-battery-life-free/</link>
     <guid>https://cioc.online/en/posts/2026-12-07-extend-macbook-battery-life-free/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-06-apple-samsung-holiday-deals-recap/</guid>
     <description>Black Friday is over, but holiday deals on Apple Watch Series 12 and Samsung Galaxy Z Fold 8 are still live. Here is the latest on current tech pricing.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-06-apple-samsung-holiday-deals-recap_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple Watch SE 3 vs Series 12: Which to Buy?</title>
-    <link>https://cioc.online/en/posts/2026-12-06-apple-watch-se-3-vs-series/</link>
-    <guid>https://cioc.online/en/posts/2026-12-06-apple-watch-se-3-vs-series/</guid>
-    <description>Comparing the Apple Watch SE 3 and Series 12. We break down health features, battery life, and value to help you pick the right watch this holiday.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-06-apple-watch-se-3-vs-series_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
