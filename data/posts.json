@@ -68,6 +68,44 @@
     ]
   },
   {
+    "slug": "2026-12-06-liberty-mutual-data-breach-exposed",
+    "slug_ro": "breasa-securitate-liberty-mutual-date-expuse",
+    "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+    "category": "SECURITATE",
+    "virality_score": 8,
+    "focus_keyword_ro": "breasa securitate Liberty Mutual",
+    "focus_keyword_en": "Liberty Mutual data breach",
+    "title_ro": "Breșă majoră la Liberty Mutual: Date și fotografii ale caselor expuse",
+    "title_en": "Liberty Mutual Data Breach: Customer Records and Home Photos Leaked",
+    "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor. Over 165,000 records and 257,000 home photos have been compromised.",
+    "summary_ro": "Liberty Mutual investighează o breșă de securitate prin intermediul unui furnizor terț. Peste 165.000 de dosare și 257.000 de fotografii au fost compromise.",
+    "summary_en": "Liberty Mutual is investigating a data breach involving a third-party vendor. Over 165,000 records and 257,000 home photos have been compromised.",
+    "body_ro": "<h2>O nouă breșă de securitate zguduie industria asigurărilor</h2><p>Liberty Mutual, unul dintre cei mai mari asigurători din Statele Unite, se află în centrul unui scandal de securitate cibernetică după ce un grup de hackeri, cunoscut sub numele de Redwire, a susținut că a obținut acces la datele sensibile ale clienților. Incidentul a ieșit la iveală după ce clienții companiei au început să primească e-mailuri de la atacatori, prin care erau informați că informațiile lor personale au fost publicate pe dark web.</p><h2>Ce date au fost compromise?</h2><p>Conform informațiilor furnizate de hackeri, baza de date compromisă conține peste 165.000 de dosare de asigurare și aproximativ 257.000 de fotografii ale locuințelor clienților. Aceste imagini includ detalii din interiorul și exteriorul proprietăților, capturate în timpul procesului de evaluare a daunelor prin intermediul aplicației mobile a asigurătorului. Atacatorii susțin că au publicat în total 47 GB de date furate.</p><h2>Originea incidentului: Un furnizor terț</h2><p>Liberty Mutual a confirmat pentru BleepingComputer că investighează un incident de securitate care implică un furnizor terț. Această entitate externă era responsabilă pentru procesarea fotografiilor încărcate de utilizatori în aplicația mobilă pentru soluționarea daunelor. Compania a precizat că breșa este limitată la acest serviciu specific și că fotografiile trimise prin alte canale, precum e-mailul sau mesajele text, nu au fost afectate.</p><p>În urma descoperirii, Liberty Mutual a suspendat imediat accesul furnizorului respectiv la sistemele sale. Deși compania nu a oferit detalii despre identitatea terțului sau despre numărul exact de clienți afectați, incidentul subliniază riscurile majore pe care le implică integrarea serviciilor externe în infrastructura digitală a companiilor mari.</p><h2>Cine este grupul Redwire?</h2><p>Redwire este un grup nou de extorcare care folosește tactici agresive pentru a forța companiile să plătească răscumpărări. Aceștia nu se limitează doar la asigurători, fiind implicați recent și în atacuri asupra unor organizații medicale, unde au susținut că au sustras milioane de înregistrări sensibile, inclusiv date despre sănătatea mintală și genetică. Strategia lor implică publicarea dovezilor pe un site dedicat de pe dark web pentru a pune presiune pe victime.</p><p>Acest incident servește drept avertisment pentru utilizatorii din întreaga lume: securitatea datelor tale nu depinde doar de compania cu care ai contract, ci și de toți partenerii și furnizorii pe care aceștia îi utilizează. Este recomandat să fii vigilent în privința e-mailurilor nesolicitate și să monitorizezi activitatea conturilor tale dacă ai utilizat recent servicii de asigurări prin aplicații mobile.</p>",
+    "body_en": "<h2>Major Security Breach Hits Liberty Mutual</h2><p>Liberty Mutual, one of the largest property and casualty insurers in the United States, is currently investigating a significant data breach. A new data extortion group known as Redwire claims to have stolen and leaked the personal information of thousands of customers. The incident came to light after customers began receiving emails from the threat actors, detailing that their sensitive information had been published on the dark web.</p><h2>The Scope of the Compromise</h2><p>According to the hackers, the stolen data includes over 165,000 insurance project records and 257,000 photographs of customers' homes. These images reportedly include both interior and exterior shots, taken during the insurer's home-scan process for claims. The group claims to have published a total of 47 GB of data stolen from the company.</p><h2>Third-Party Vendor Vulnerability</h2><p>Liberty Mutual confirmed to BleepingComputer that they are investigating a security incident involving a third-party vendor. This vendor was responsible for processing photos submitted by users through the company's mobile app for homeowners' insurance claims. The insurer stated that the incident is limited to customers who used this specific third-party service, while photos shared through other channels remain secure.</p><p>Upon learning of the breach, Liberty Mutual suspended access to the third-party vendor's services within its mobile application. While the company has not yet identified the vendor or confirmed the exact number of affected individuals, the incident highlights the critical risks associated with third-party integrations in modern enterprise software.</p><h2>The Rise of Redwire</h2><p>Redwire is an emerging data-theft extortion gang that threatens to release stolen data publicly unless organizations meet their ransom demands. The group has recently targeted various sectors, including healthcare, claiming to have stolen millions of records related to sensitive medical research. Their tactics involve directing victims to a dark web site where they publish stolen data to exert pressure on the affected organizations.</p><p>This breach serves as a stark reminder of the importance of supply chain security. Even when a primary company maintains high security standards, their reliance on third-party vendors can create vulnerabilities that expose sensitive customer data. Users are advised to remain cautious of unsolicited emails and to monitor their accounts for any suspicious activity following this incident.</p>",
+    "highlights_ro": [
+      "Un grup de hackeri numit Redwire a expus datele a 165.000 de clienți Liberty Mutual.",
+      "Incidentul a vizat un furnizor terț folosit pentru încărcarea fotografiilor în aplicația de asigurări.",
+      "Compania a suspendat accesul furnizorului și investighează amploarea scurgerii de informații."
+    ],
+    "highlights_en": [
+      "A hacker group named Redwire leaked data from 165,000 Liberty Mutual customers.",
+      "The breach originated from a third-party vendor used for mobile app photo submissions.",
+      "Liberty Mutual has suspended the vendor and is actively investigating the incident."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-06T21:01:30+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-06-liberty-mutual-data-breach-exposed_1.jpg",
+      "assets/images/2026-12-06-liberty-mutual-data-breach-exposed_2.jpg",
+      "assets/images/2026-12-06-liberty-mutual-data-breach-exposed_3.jpg",
+      "assets/images/2026-12-06-liberty-mutual-data-breach-exposed_4.jpg",
+      "assets/images/2026-12-06-liberty-mutual-data-breach-exposed_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-06-apple-developing-ai-agent-app-store",
     "slug_ro": "apple-pregateste-app-store-pentru-agenti",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",

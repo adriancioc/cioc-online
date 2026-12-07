@@ -46,6 +46,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-06-liberty-mutual-data-breach-exposed/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T21:01:30+00:00</news:publication_date>
+      <news:title>Liberty Mutual Data Breach: Customer Records and Home Photos Leaked</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-06-liberty-mutual-data-breach-exposed/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06T21:01:30+00:00</news:publication_date>
+      <news:title>Breșă majoră la Liberty Mutual: Date și fotografii ale caselor expuse</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-06-apple-developing-ai-agent-app-store/</loc>
     <news:news>
       <news:publication>
