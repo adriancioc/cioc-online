@@ -211,6 +211,43 @@
     ]
   },
   {
+    "slug": "2026-12-07-doordash-breach-274-million-emails",
+    "slug_ro": "doordash-breach-274-milioane-emailuri",
+    "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "DoorDash breach date",
+    "focus_keyword_en": "DoorDash data breach",
+    "title_ro": "Breach masiv la DoorDash: 274 milioane de emailuri expuse",
+    "title_en": "DoorDash Breach: 274 Million Email Addresses Exposed",
+    "summary": "DoorDash suffers a massive data breach exposing 274 million email addresses. Learn what data was compromised and how to protect yourself.",
+    "summary_ro": "Platforma DoorDash a suferit o breșă de securitate majoră. 274 de milioane de adrese de email au fost expuse. Află ce date au fost compromise.",
+    "summary_en": "DoorDash suffers a massive data breach exposing 274 million email addresses. Learn what data was compromised and how to protect yourself.",
+    "body_ro": "<h2>O breșă de securitate fără precedent pentru DoorDash</h2><p>Platforma de livrări DoorDash se află în centrul unui scandal de securitate cibernetică după ce un grup de ransomware, autointitulat 'The Cabal', a revendicat un atac asupra sistemelor sale. Conform serviciului de monitorizare Have I Been Pwned (HIBP), nu mai puțin de 274 de milioane de adrese de email unice au fost compromise în urma acestei breșe.</p><p>Deși DoorDash a confirmat incidentul, compania a refuzat să ofere cifre exacte privind numărul utilizatorilor afectați, o atitudine care a stârnit critici din partea experților în securitate. HIBP a verificat datele și a confirmat autenticitatea acestora, subliniind că o mare parte dintre adresele de email nu figurau în breșe anterioare, ceea ce crește riscul pentru utilizatori.</p><h2>Ce date au fost expuse și ce a rămas protejat</h2><p>Vestea bună, dacă putem numi așa ceva în acest context, este că informațiile critice de plată nu au fost accesate. Atacatorii au reușit să extragă:</p><ul><li>Numele complete ale utilizatorilor</li><li>Adresele de email</li><li>Numerele de telefon</li><li>Adresele de livrare și locațiile de drop-off</li></ul><p><strong>Parolele, informațiile cardurilor bancare și datele de identificare guvernamentale au rămas în siguranță</strong>, conform declarațiilor oficiale și analizelor preliminare. Totuși, expunerea adreselor de livrare corelate cu numerele de telefon reprezintă un risc major pentru atacuri de tip phishing sau inginerie socială.</p><h2>Cine este grupul 'The Cabal'?</h2><p>Grupul 'The Cabal' este o entitate nouă în peisajul amenințărilor cibernetice, care a revendicat deja atacuri asupra unor organizații din SUA, Japonia și Canada. Aceștia susțin că acțiunile lor sunt o formă de 'retribuție' împotriva companiilor care gestionează neglijent datele private ale utilizatorilor. Modul lor de operare este unul radical: refuză orice negociere și publică datele furate pentru a demonstra eșecul instituțional al companiilor.</p><h2>Ce trebuie să faci acum</h2><p>Dacă ai cont pe DoorDash, este esențial să fii precaut. Chiar dacă nu ai fost notificat direct, presupune că datele tale sunt în baza de date a atacatorilor. Fii extrem de atent la orice email sau SMS care pare să vină de la DoorDash sau de la servicii de livrare. Nu accesa link-uri suspecte și nu oferi informații suplimentare dacă ești contactat telefonic. Această breșă servește drept un memento dureros că securitatea datelor noastre depinde de infrastructura companiilor pe care le folosim zilnic.</p>",
+    "body_en": "<h2>A massive security breach hits DoorDash</h2><p>The food delivery giant DoorDash is facing a major security crisis after a ransomware group known as 'The Cabal' claimed responsibility for a significant system breach. According to the breach notification service Have I Been Pwned (HIBP), approximately 274 million unique email addresses have been exposed as a result of this incident.</p><p>While DoorDash confirmed the breach occurred, the company has been notably silent regarding the exact number of affected users, drawing criticism from security experts. HIBP has verified the authenticity of the leaked data, noting that a significant portion of these email addresses had not appeared in previous leaks, which significantly increases the risk profile for those affected.</p><h2>What data was exposed and what remains safe</h2><p>The silver lining in this incident is that critical financial information was not accessed. The attackers managed to exfiltrate:</p><ul><li>Full user names</li><li>Email addresses</li><li>Phone numbers</li><li>Delivery addresses and drop-off locations</li></ul><p><strong>Passwords, payment card information, and government-issued identification numbers were not exposed</strong>, according to initial reports. However, the combination of delivery addresses and phone numbers creates a high risk for targeted phishing and social engineering attacks.</p><h2>The rise of 'The Cabal'</h2><p>The group behind the attack, 'The Cabal', is a new player in the ransomware landscape, having already claimed responsibility for attacks on organizations in the US, Japan, and Canada. They frame their activities as a form of 'retribution' against companies that mishandle private user data. Their modus operandi is strictly non-negotiable, as they aim to expose institutional failures regarding user privacy.</p><h2>Steps to protect yourself</h2><p>If you are a DoorDash user, you should assume your data may be part of this leak. Be hyper-vigilant regarding any emails or SMS messages that appear to be from DoorDash or other delivery services. Do not click on suspicious links and avoid sharing personal information if contacted unexpectedly. This breach is a stark reminder that our personal data security is only as strong as the infrastructure of the companies we trust with our information.</p>",
+    "highlights_ro": [
+      "Un atac cibernetic asupra DoorDash a dus la expunerea a 274 de milioane de adrese de email unice.",
+      "Deși parolele și datele bancare sunt în siguranță, numele, adresele de livrare și numerele de telefon au fost compromise.",
+      "Utilizatorii ar trebui să fie extrem de vigilenți la tentativele de phishing, deoarece datele sunt deja confirmate ca fiind autentice."
+    ],
+    "highlights_en": [
+      "A cyberattack on DoorDash has exposed 274 million unique email addresses.",
+      "While passwords and payment info are safe, names, delivery addresses, and phone numbers were compromised.",
+      "Users are urged to be vigilant against phishing attempts as the data has been verified as authentic."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-07T14:51:42+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-07-doordash-breach-274-million-emails_1.jpg",
+      "assets/images/2026-12-07-doordash-breach-274-million-emails_2.jpg",
+      "assets/images/2026-12-07-doordash-breach-274-million-emails_3.jpg",
+      "assets/images/2026-12-07-doordash-breach-274-million-emails_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-07-apple-watch-instant-iphone-unlock",
     "slug_ro": "deblocare-iphone-apple-watch-instant",
     "url": "https://9to5mac.com/2026/12/07/iphone-duo-apple-watch-unlock-more-iphones/",
