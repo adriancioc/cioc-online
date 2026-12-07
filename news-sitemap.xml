@@ -222,6 +222,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-07-cohere-transcribe-2-nano-launch/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T14:00:00+00:00</news:publication_date>
+      <news:title>Cohere Launches Transcribe 2 and Nano Model for On-Device AI</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-07-cohere-transcribe-2-nano-launch/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T14:00:00+00:00</news:publication_date>
+      <news:title>Cohere lansează Transcribe 2: AI pentru transcriere pe dispozitive</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-07-extend-macbook-battery-life-free/</loc>
     <news:news>
       <news:publication>
