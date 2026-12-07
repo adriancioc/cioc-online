@@ -24,6 +24,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-07-oneplus-12r-gets-android-17-ahead/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T14:31:26+00:00</news:publication_date>
+      <news:title>OnePlus 12R receives stable Android 17 and ColorOS 17 early</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-07-oneplus-12r-gets-android-17-ahead/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T14:31:26+00:00</news:publication_date>
+      <news:title>OnePlus 12R primește Android 17 și ColorOS 17 în avans față de termen</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-07-extend-macbook-battery-life-free/</loc>
     <news:news>
       <news:publication>
@@ -1033,72 +1055,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T18:07:02+00:00</news:publication_date>
       <news:title>Reduceri Samsung Galaxy: Oferte masive în UK și SUA</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-05-macos-27-3-major-privacy-overhaul/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T18:00:48+00:00</news:publication_date>
-      <news:title>macOS 27.3 Brings Major Privacy Overhaul to Mac</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-05-macos-27-3-major-privacy-overhaul/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T18:00:48+00:00</news:publication_date>
-      <news:title>macOS 27.3 aduce cea mai importantă schimbare de confidențialitate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-05-fbi-warns-autonomous-ai-attacks/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T17:28:53+00:00</news:publication_date>
-      <news:title>FBI Warns: Hackers Are Using Autonomous AI for Cyber Attacks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-05-fbi-warns-autonomous-ai-attacks/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T17:28:53+00:00</news:publication_date>
-      <news:title>FBI avertizează: Hackeri folosesc AI autonom pentru atacuri cibernetice</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-05-apple-holiday-deals-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T16:33:39+00:00</news:publication_date>
-      <news:title>Apple Holiday Deals: A Reality Check for Global Buyers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-05-apple-holiday-deals-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T16:33:39+00:00</news:publication_date>
-      <news:title>Reducerile Apple de decembrie: Ce merită și ce este doar marketing</news:title>
     </news:news>
   </url>
 </urlset>
