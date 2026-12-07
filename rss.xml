@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>vivo S70: First Official Look at the New Series</title>
+    <link>https://cioc.online/en/posts/2026-12-07-vivo-s70-official-look/</link>
+    <guid>https://cioc.online/en/posts/2026-12-07-vivo-s70-official-look/</guid>
+    <description>vivo has officially revealed the design of the S70 series. Check out the hardware specs, including the Snapdragon 8s Gen 4 and 7000mAh battery.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-07-vivo-s70-official-look_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Top eMAG Tech Deals: December 2026 Selection</title>
     <link>https://cioc.online/en/posts/2026-12-07-top-emag-deals-december-2026/</link>
     <guid>https://cioc.online/en/posts/2026-12-07-top-emag-deals-december-2026/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-05-china-tests-space-weapon/</guid>
     <description>China has conducted the first-ever space-based missile intercept test. Here is what this means for global security and the new space arms race.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-05-china-tests-space-weapon_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>OpenAI and Anthropic Expose Critical Internet Cryptography Flaws</title>
-    <link>https://cioc.online/en/posts/2026-12-05-openai-anthropic-cryptography-weaknesses/</link>
-    <guid>https://cioc.online/en/posts/2026-12-05-openai-anthropic-cryptography-weaknesses/</guid>
-    <description>OpenAI and Anthropic discovered fundamental mathematical weaknesses in internet encryption. Here is what it means for global digital security.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-05-openai-anthropic-cryptography-weaknesses_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
