@@ -244,6 +244,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-07-critical-teamviewer-vulnerability-cvss-10/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T12:56:26+00:00</news:publication_date>
+      <news:title>Critical TeamViewer Flaw: Update to Version 10.0 Severity Now</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-07-critical-teamviewer-vulnerability-cvss-10/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T12:56:26+00:00</news:publication_date>
+      <news:title>TeamViewer: Vulnerabilitate critică de nota 10.0. Actualizează acum!</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-07-teamviewer-urgent-security-patch-rce/</loc>
     <news:news>
       <news:publication>

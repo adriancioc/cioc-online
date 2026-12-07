@@ -391,6 +391,42 @@
     ]
   },
   {
+    "slug": "2026-12-07-critical-teamviewer-vulnerability-cvss-10",
+    "slug_ro": "vulnerabilitate-critica-teamviewer-cvss-10",
+    "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+    "category": "SECURITATE",
+    "virality_score": 10,
+    "focus_keyword_ro": "TeamViewer vulnerabilitate",
+    "focus_keyword_en": "TeamViewer critical vulnerability",
+    "title_ro": "TeamViewer: Vulnerabilitate critică de nota 10.0. Actualizează acum!",
+    "title_en": "Critical TeamViewer Flaw: Update to Version 10.0 Severity Now",
+    "summary": "TeamViewer has released an urgent security update for a critical CVSS 10.0 vulnerability. Learn how to secure your devices immediately.",
+    "summary_ro": "TeamViewer a lansat un update de urgență pentru o vulnerabilitate critică CVSS 10.0. Află cum să te protejezi și de ce trebuie să faci update imediat.",
+    "summary_en": "TeamViewer has released an urgent security update for a critical CVSS 10.0 vulnerability. Learn how to secure your devices immediately.",
+    "body_ro": "<h2>Pericol major pentru utilizatorii TeamViewer</h2><p>Dacă folosești TeamViewer pentru suport tehnic sau acces la distanță, trebuie să acționezi imediat. O vulnerabilitate de securitate extrem de gravă, catalogată cu scorul maxim de 10.0 pe scara CVSS, a fost identificată în software-ul de control remote. Această breșă permite unui atacator să execute cod malițios pe dispozitivele afectate prin intermediul rețelei, fără a avea nevoie de permisiuni avansate.</p><h2>Ce trebuie să știi despre CVE-2026-125690</h2><p>Vulnerabilitatea, identificată sub codul CVE-2026-125690, reprezintă un risc critic pentru orice sistem care are TeamViewer instalat. Spre deosebire de alte bug-uri care necesită interacțiunea utilizatorului, această problemă poate fi exploatată direct prin rețea. Impactul este total: atacatorul poate prelua controlul complet asupra dispozitivului, poate accesa date sensibile sau poate instala malware suplimentar.</p><p>Echipa de securitate TeamViewer a confirmat existența problemei și a lansat deja patch-uri de securitate pentru toate platformele suportate, inclusiv Windows, macOS și Linux. Este esențial să înțelegem că, în contextul muncii remote, astfel de instrumente sunt ținte principale pentru atacatorii cibernetici.</p><h2>Cum să te protejezi imediat</h2><p>Nu amâna acest update. Pentru a te asigura că ești protejat, urmează acești pași simpli:</p><ul><li>Deschide aplicația TeamViewer pe dispozitivul tău.</li><li>Mergi la secțiunea de setări și verifică existența unei versiuni noi.</li><li>Instalează actualizarea imediat și repornește aplicația dacă este necesar.</li><li>Dacă administrezi o flotă de calculatoare, asigură-te că politica de update automat este activă.</li></ul><p><strong>Verdictul Cioc.online:</strong> Nu există scuze pentru a amâna acest update. Un scor CVSS de 10.0 înseamnă că fereastra de oportunitate pentru atacatori este deschisă. Verifică acum versiunea instalată și asigură-te că rulezi cea mai recentă iterație. Securitatea digitală nu este opțională, iar în acest caz, ignorarea update-ului poate duce la compromiterea totală a sistemului tău.</p>",
+    "body_en": "<h2>Major Security Alert for TeamViewer Users</h2><p>If you use TeamViewer for remote access or technical support, you need to act immediately. A severe security vulnerability, rated with the maximum CVSS score of 10.0, has been identified in the software. This flaw allows an attacker to execute malicious code on affected devices over a network, posing a critical risk to systems worldwide.</p><h2>Understanding CVE-2026-125690</h2><p>The vulnerability, tracked as CVE-2026-125690, is a high-severity issue that could allow unauthorized remote code execution. Unlike minor bugs, this flaw provides attackers with a direct path to compromise systems without requiring complex user interaction. Given the widespread use of TeamViewer in corporate and personal environments, this is a top-tier security threat.</p><p>TeamViewer has released security updates for all supported platforms, including Windows, macOS, and Linux. Because remote access tools are prime targets for cybercriminals, maintaining the latest version is the most effective defense against such exploits.</p><h2>How to Secure Your Devices</h2><p>Do not delay this update. To ensure your devices are protected, follow these steps:</p><ul><li>Launch the TeamViewer application on your computer.</li><li>Navigate to the settings menu and check for available updates.</li><li>Install the latest patch immediately and restart the application.</li><li>If you manage multiple devices, verify that your automatic update policies are correctly configured.</li></ul><p><strong>Cioc.online Verdict:</strong> A CVSS score of 10.0 is the highest possible severity rating. There is no room for hesitation here. Check your installed version now and ensure you are running the latest release. Digital security is not optional, and ignoring this update could leave your system wide open to exploitation.</p>",
+    "highlights_ro": [
+      "O vulnerabilitate critică (CVE-2026-125690) permite execuția de cod la distanță.",
+      "Update-ul este disponibil pentru toate platformele suportate; instalarea este obligatorie.",
+      "Cioc.online recomandă actualizarea imediată a aplicației pentru a evita compromiterea dispozitivelor."
+    ],
+    "highlights_en": [
+      "A critical vulnerability (CVE-2026-125690) allows remote code execution.",
+      "Updates are available for all supported platforms; immediate installation is required.",
+      "Cioc.online advises updating your software now to prevent unauthorized system access."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-07T12:56:26+00:00",
+    "source_names": [
+      "The Hacker News"
+    ],
+    "images": [
+      "assets/images/2026-12-07-critical-teamviewer-vulnerability-cvss-10_1.jpg",
+      "assets/images/2026-12-07-critical-teamviewer-vulnerability-cvss-10_2.jpg",
+      "assets/images/2026-12-07-critical-teamviewer-vulnerability-cvss-10_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-07-teamviewer-urgent-security-patch-rce",
     "slug_ro": "alerta-teamviewer-actualizare-urgenta-securitate",
     "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",

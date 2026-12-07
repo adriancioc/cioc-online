@@ -82,6 +82,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-07-extend-macbook-battery-life-free_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Critical TeamViewer Flaw: Update to Version 10.0 Severity Now</title>
+    <link>https://cioc.online/en/posts/2026-12-07-critical-teamviewer-vulnerability-cvss-10/</link>
+    <guid>https://cioc.online/en/posts/2026-12-07-critical-teamviewer-vulnerability-cvss-10/</guid>
+    <description>TeamViewer has released an urgent security update for a critical CVSS 10.0 vulnerability. Learn how to secure your devices immediately.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-07-critical-teamviewer-vulnerability-cvss-10_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>TeamViewer Issues Urgent Security Patch for Critical Flaw</title>
     <link>https://cioc.online/en/posts/2026-12-07-teamviewer-urgent-security-patch-rce/</link>
     <guid>https://cioc.online/en/posts/2026-12-07-teamviewer-urgent-security-patch-rce/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-06-apple-developing-ai-agent-app-store/</guid>
     <description>Apple is working on a new App Store section for AI agents. Will this legacy approach help them catch up in the AI race? Read our analysis.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-06-apple-developing-ai-agent-app-store_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>JIMMY Matrix M9 Pro Review: Smart Water Purifier &amp; Soda Maker</title>
-    <link>https://cioc.online/en/posts/2026-12-06-jimmy-matrix-m9-pro-review-water/</link>
-    <guid>https://cioc.online/en/posts/2026-12-06-jimmy-matrix-m9-pro-review-water/</guid>
-    <description>Comprehensive review of the JIMMY Matrix M9 Pro water purifier with Matrix S9 soda module. Reverse osmosis, UV sterilisation, and sparkling water.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-06-jimmy-matrix-m9-pro-review-water_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
