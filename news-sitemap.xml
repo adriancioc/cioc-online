@@ -24,25 +24,25 @@
     </news:news>
   </url>
   <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-apple-not-rebuilding-ios/</loc>
+    <loc>https://cioc.online/en/posts/2026-12-07-apple-no-ios-rebuild/</loc>
     <news:news>
       <news:publication>
         <news:name>DC — Daniel Cioc</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2026-12-07T01:20:18+00:00</news:publication_date>
-      <news:title>Apple Will Not Fundamentally Rebuild iOS</news:title>
+      <news:title>Apple Rejects Fundamental iOS Rebuild for AI</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://cioc.online/posts/2026-12-07-apple-not-rebuilding-ios/</loc>
+    <loc>https://cioc.online/posts/2026-12-07-apple-no-ios-rebuild/</loc>
     <news:news>
       <news:publication>
         <news:name>DC — Daniel Cioc</news:name>
         <news:language>ro</news:language>
       </news:publication>
       <news:publication_date>2026-12-07T01:20:18+00:00</news:publication_date>
-      <news:title>Apple nu va reconstrui iOS: Ce înseamnă pentru viitorul Siri</news:title>
+      <news:title>Apple refuză reconstrucția iOS: Ce înseamnă pentru viitorul AI</news:title>
     </news:news>
   </url>
   <url>
@@ -1121,50 +1121,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T08:00:00+00:00</news:publication_date>
       <news:title>Windows 11 elimină suportul pentru periferice USB și FireWire vechi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-05-ultramob-spyware-app-store-breach/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T05:55:22+00:00</news:publication_date>
-      <news:title>Dangerous UltraMob Spyware Found on Apple App Store</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-05-ultramob-spyware-app-store-breach/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T05:55:22+00:00</news:publication_date>
-      <news:title>Spyware periculos pe App Store: UltraMob a spionat utilizatori</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-05-critical-pingidm-azure-vulnerabilities/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T05:51:09+00:00</news:publication_date>
-      <news:title>Critical Vulnerabilities Found in PingIDM and Azure API Management</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-05-critical-pingidm-azure-vulnerabilities/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T05:51:09+00:00</news:publication_date>
-      <news:title>Atenție: Vulnerabilități critice în PingIDM și Azure API Management</news:title>
     </news:news>
   </url>
 </urlset>
