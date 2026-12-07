@@ -24,6 +24,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-07-critical-microsoft-azure-exchange-vulnerabilities/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T09:34:17+00:00</news:publication_date>
+      <news:title>Critical Security Alert: Microsoft Azure and Exchange Exploits</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-07-critical-microsoft-azure-exchange-vulnerabilities/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T09:34:17+00:00</news:publication_date>
+      <news:title>Alertă de securitate: Vulnerabilități critice Microsoft Azure și Exchange</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-07-vivo-s70-official-look/</loc>
     <news:news>
       <news:publication>

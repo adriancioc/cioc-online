@@ -12,6 +12,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-07-review-brother-mfc-j5010dw-mfc-j5117dw_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Critical Security Alert: Microsoft Azure and Exchange Exploits</title>
+    <link>https://cioc.online/en/posts/2026-12-07-critical-microsoft-azure-exchange-vulnerabilities/</link>
+    <guid>https://cioc.online/en/posts/2026-12-07-critical-microsoft-azure-exchange-vulnerabilities/</guid>
+    <description>CISA warns of actively exploited vulnerabilities in Microsoft Azure and Exchange. Learn how to secure your infrastructure against these critical threats.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-07-critical-microsoft-azure-exchange-vulnerabilities_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>vivo S70: First Official Look at the New Series</title>
     <link>https://cioc.online/en/posts/2026-12-07-vivo-s70-official-look/</link>
     <guid>https://cioc.online/en/posts/2026-12-07-vivo-s70-official-look/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-05-fortnite-infinite-gameplay-changes/</guid>
     <description>Epic Games launches Fortnite Infinite. Learn how to carry over your winning loadout and explore the new limited-time first-person mode.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-05-fortnite-infinite-gameplay-changes_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Streamlined: The iPhone Widgets Apple Should Have Built</title>
-    <link>https://cioc.online/en/posts/2026-12-05-streamlined-app-iphone-widgets/</link>
-    <guid>https://cioc.online/en/posts/2026-12-05-streamlined-app-iphone-widgets/</guid>
-    <description>Meet Streamlined, an indie app bringing high-density, customizable widgets to your iPhone home screen.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-05-streamlined-app-iphone-widgets_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

@@ -38,6 +38,45 @@
     ]
   },
   {
+    "slug": "2026-12-07-critical-microsoft-azure-exchange-vulnerabilities",
+    "slug_ro": "alerta-securitate-microsoft-azure-exchange",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "vulnerabilitate Microsoft Azure",
+    "focus_keyword_en": "Microsoft Azure vulnerability",
+    "title_ro": "Alertă de securitate: Vulnerabilități critice Microsoft Azure și Exchange",
+    "title_en": "Critical Security Alert: Microsoft Azure and Exchange Exploits",
+    "summary": "CISA warns of actively exploited vulnerabilities in Microsoft Azure and Exchange. Learn how to secure your infrastructure against these critical threats.",
+    "summary_ro": "CISA avertizează asupra unor vulnerabilități critice în Microsoft Azure și Exchange, exploatate activ de hackeri. Află cum să îți protejezi infrastructura.",
+    "summary_en": "CISA warns of actively exploited vulnerabilities in Microsoft Azure and Exchange. Learn how to secure your infrastructure against these critical threats.",
+    "body_ro": "<h2>Amenințări cibernetice majore pentru infrastructura Microsoft</h2><p>Securitatea infrastructurii cloud și on-premises a fost pusă sub semnul întrebării în ultimele zile, după ce agenția americană CISA a emis avertismente urgente privind exploatarea activă a unor vulnerabilități critice în serviciile Microsoft. Atacatorii vizează în mod direct Azure API Management și Exchange Server, punând în pericol date sensibile și credențiale de acces.</p><h2>Vulnerabilitatea din Azure API Management (CVE-2026-139934)</h2><p>Problema identificată în Azure API Management (APIM) permite atacatorilor să trimită cereri special concepute pentru a obține acces neautorizat la operațiuni administrative. Această breșă a fost deja utilizată pentru a sustrage secrete stocate în <strong>Named Values</strong>, chei de subscripție și token-uri de autentificare. Companii din sectorul energetic, precum Equinor, au fost deja ținte ale acestor atacuri.</p><p>Microsoft a implementat măsuri de mitigare, însă responsabilitatea revine administratorilor de sistem. Este crucial să:</p><ul><li>Rotiți imediat toate credențialele și secretele stocate în APIM.</li><li>Actualizați secretele din Azure Key Vault referențiate de APIM.</li><li>Investigați log-urile pentru orice activitate neobișnuită apărută în ultimele săptămâni.</li></ul><h2>Zero-day în Exchange Server: Riscuri pentru utilizatorii OWA</h2><p>Pe lângă problemele din cloud, un nou zero-day (CVE-2026-145693) afectează Exchange Server Subscription Edition. Această vulnerabilitate de tip spoofing permite executarea de cod JavaScript arbitrar în browserul utilizatorilor Outlook Web Access (OWA) prin simpla deschidere a unui e-mail malițios.</p><p>Deși Microsoft a introdus <strong>Exchange Emergency Mitigation Service (EEMS)</strong> pentru a bloca automat atacurile pe serverele cu rol de Mailbox, administratorii care operează în medii izolate (air-gapped) trebuie să aplice manual instrumentele de mitigare EOMT. Versiunile mai vechi, precum Exchange 2016 sau 2019, nu mai primesc patch-uri, ceea ce le face extrem de vulnerabile în fața acestor atacuri.</p><h2>Ce trebuie să facă administratorii IT din România</h2><p>În contextul în care mii de servere Exchange sunt expuse online în Europa, riscul pentru companiile locale este ridicat. Nu ignorați notificările de tip <em>Service Health</em> primite de la Microsoft. Dacă ați observat activitate suspectă, izolarea imediată a instanțelor afectate și rotirea cheilor de acces sunt singurele metode eficiente de a preveni o breșă de date majoră.</p>",
+    "body_en": "<h2>Major Security Threats to Microsoft Infrastructure</h2><p>The security of both cloud and on-premises infrastructure has come under fire as CISA issued urgent warnings regarding the active exploitation of critical vulnerabilities in Microsoft services. Attackers are currently targeting Azure API Management and Exchange Server, putting sensitive data and access credentials at significant risk.</p><h2>The Azure API Management Flaw (CVE-2026-139934)</h2><p>The vulnerability identified in Azure API Management (APIM) allows attackers to send specially crafted requests to gain unauthorized administrative access. This flaw has already been used to steal secrets stored in <strong>Named Values</strong>, subscription keys, and authentication tokens. Energy sector companies have already been targeted by these sophisticated attacks.</p><p>While Microsoft has implemented mitigation measures, the burden of security remains on system administrators. It is critical to:</p><ul><li>Rotate all credentials and secrets stored in APIM immediately.</li><li>Update secrets stored in Azure Key Vault referenced by APIM.</li><li>Investigate logs for any unusual activity that occurred over the past few weeks.</li></ul><h2>Exchange Server Zero-Day: Risks for OWA Users</h2><p>In addition to cloud issues, a new zero-day (CVE-2026-145693) affects Exchange Server Subscription Edition. This spoofing vulnerability allows for arbitrary JavaScript execution in the browser context of Outlook Web Access (OWA) users simply by opening a malicious email. </p><p>Although Microsoft has introduced the <strong>Exchange Emergency Mitigation Service (EEMS)</strong> to automatically block attacks on servers with the Mailbox role, administrators operating in air-gapped environments must manually apply the EOMT mitigation tools. Older versions, such as Exchange 2016 or 2019, are no longer receiving security patches, making them highly susceptible to these ongoing attacks.</p><h2>Action Plan for IT Administrators</h2><p>With thousands of Exchange servers exposed online across Europe, the risk for local enterprises is substantial. Do not ignore <em>Service Health</em> notifications from Microsoft. If you have observed suspicious activity, immediate isolation of affected instances and the rotation of access keys are the only effective methods to prevent a major data breach.</p>",
+    "highlights_ro": [
+      "Două breșe critice în Azure API Management și Exchange Server sunt exploatate activ de atacatori.",
+      "Companiile trebuie să rotească imediat credențialele și să aplice mitigările furnizate de Microsoft.",
+      "Verifică log-urile de sistem pentru activități suspecte și actualizează serverele Exchange SE."
+    ],
+    "highlights_en": [
+      "Critical flaws in Azure API Management and Exchange Server are being actively exploited.",
+      "Organizations must rotate credentials and apply emergency mitigations immediately.",
+      "Microsoft's EEMS service provides automated protection for Exchange SE, but manual checks are required."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-07T09:34:17+00:00",
+    "source_names": [
+      "BleepingComputer",
+      "The Hacker News"
+    ],
+    "images": [
+      "assets/images/2026-12-07-critical-microsoft-azure-exchange-vulnerabilities_1.jpg",
+      "assets/images/2026-12-07-critical-microsoft-azure-exchange-vulnerabilities_2.jpg",
+      "assets/images/2026-12-07-critical-microsoft-azure-exchange-vulnerabilities_3.jpg",
+      "assets/images/2026-12-07-critical-microsoft-azure-exchange-vulnerabilities_4.jpg",
+      "assets/images/2026-12-07-critical-microsoft-azure-exchange-vulnerabilities_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-07-vivo-s70-official-look",
     "slug_ro": "vivo-s70-design-specificatii",
     "url": "https://www.gsmarena.com/heres_your_first_look_at_the_upcoming_vivo_s70_lineup-news-75795.php",
