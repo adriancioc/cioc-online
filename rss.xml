@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Apple Will Not Fundamentally Rebuild iOS</title>
+    <link>https://cioc.online/en/posts/2026-12-07-apple-not-rebuilding-ios/</link>
+    <guid>https://cioc.online/en/posts/2026-12-07-apple-not-rebuilding-ios/</guid>
+    <description>Craig Federighi pushes back on rebuilding iOS. Apple focuses on Siri as an AI agent instead of a complete software overhaul.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-07-apple-not-rebuilding-ios_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple is developing an App Store for AI agents</title>
     <link>https://cioc.online/en/posts/2026-12-06-apple-developing-ai-agent-app-store/</link>
     <guid>https://cioc.online/en/posts/2026-12-06-apple-developing-ai-agent-app-store/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-05-apple-holiday-deals-analysis/</guid>
     <description>We analyze the post-Black Friday Apple deals in the US. Are the discounts on MacBook and AirPods Max 2 worth the hassle for international buyers?</description>
     <media:content url="https://cioc.online/assets/images/2026-12-05-apple-holiday-deals-analysis_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple Wallet ID Expansion: What You Need to Know</title>
-    <link>https://cioc.online/en/posts/2026-12-05-apple-wallet-id-expansion-us/</link>
-    <guid>https://cioc.online/en/posts/2026-12-05-apple-wallet-id-expansion-us/</guid>
-    <description>Apple Wallet is expanding its digital ID support to more US states. Here is the latest on functionality, privacy, and why global adoption is slow.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-05-apple-wallet-id-expansion-us_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

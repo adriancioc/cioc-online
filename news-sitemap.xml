@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-07-apple-not-rebuilding-ios/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T01:20:18+00:00</news:publication_date>
+      <news:title>Apple Will Not Fundamentally Rebuild iOS</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-07-apple-not-rebuilding-ios/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T01:20:18+00:00</news:publication_date>
+      <news:title>Apple nu va reconstrui iOS: Ce înseamnă pentru viitorul Siri</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-06-apple-developing-ai-agent-app-store/</loc>
     <news:news>
       <news:publication>
@@ -967,226 +989,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T05:55:22+00:00</news:publication_date>
       <news:title>Spyware periculos pe App Store: UltraMob a spionat utilizatori</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-05-huawei-pura-100-pro-max-leaks/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T03:01:02+00:00</news:publication_date>
-      <news:title>Huawei Pura 100 Pro Max: Dual Periscope Cameras Rumored</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-05-huawei-pura-100-pro-max-leaks/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T03:01:02+00:00</news:publication_date>
-      <news:title>Huawei Pura 100 Pro Max: Două camere periscop și zoom avansat</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-chamberlain-myq-privacy-ai-terms/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T23:32:35+00:00</news:publication_date>
-      <news:title>Chamberlain MyQ: New Terms Allow AI Training on Your Video Data</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-chamberlain-myq-privacy-ai-terms/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T23:32:35+00:00</news:publication_date>
-      <news:title>Chamberlain MyQ: Termeni noi care îți pun intimitatea în pericol</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-yo-app-returns-with-encryption/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T22:22:13+00:00</news:publication_date>
-      <news:title>Yo is back: The minimalist messenger returns with encryption</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-yo-app-returns-with-encryption/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T22:22:13+00:00</news:publication_date>
-      <news:title>Yo revine: Aplicația minimalistă care a cucerit internetul în 2014</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-tsmc-100-billion-arizona-investment/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T22:07:35+00:00</news:publication_date>
-      <news:title>TSMC Announces $100B Expansion for Arizona Chip Factories</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-tsmc-100-billion-arizona-investment/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T22:07:35+00:00</news:publication_date>
-      <news:title>TSMC investește 100 miliarde USD în Arizona pentru noi cipuri</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-apple-tsmc-arizona-chip-expansion/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T21:50:32+00:00</news:publication_date>
-      <news:title>Apple and TSMC Expand Advanced Chip Production in Arizona</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-apple-tsmc-arizona-chip-expansion/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T21:50:32+00:00</news:publication_date>
-      <news:title>Apple și TSMC extind producția de cipuri avansate în SUA</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-android-18-beta-pixel-guide/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T21:50:00+00:00</news:publication_date>
-      <news:title>Android 18 Beta Is Here: What You Need to Know</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-android-18-beta-pixel-guide/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T21:50:00+00:00</news:publication_date>
-      <news:title>Android 18 Beta a sosit: Ce trebuie să știi înainte de instalare</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-applecare-plus-price-increase-mac/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T21:48:28+00:00</news:publication_date>
-      <news:title>Apple Increases AppleCare+ Prices for Several Mac Models</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-applecare-plus-price-increase-mac/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T21:48:28+00:00</news:publication_date>
-      <news:title>Apple a scumpit abonamentele AppleCare+ pentru Mac</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-google-health-5-14-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T21:40:00+00:00</news:publication_date>
-      <news:title>Google Health 5.14: New Search and Dashboard Customization</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-google-health-5-14-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T21:40:00+00:00</news:publication_date>
-      <news:title>Google Health 5.14: Dashboard personalizat și funcție de căutare</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-t-mobile-pixel-update-rollout/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T21:21:28+00:00</news:publication_date>
-      <news:title>T-Mobile Pixel users finally receive software updates</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-t-mobile-pixel-update-rollout/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T21:21:28+00:00</news:publication_date>
-      <news:title>Utilizatorii Pixel pe T-Mobile primesc în sfârșit update-urile</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-04-review-bmx-solidsafe-duo-power-bank/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T20:58:30+00:00</news:publication_date>
-      <news:title>BMX SolidSafe Duo Review: A Power Bank for iPhone Duo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-04-review-bmx-solidsafe-duo-power-bank/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04T20:58:30+00:00</news:publication_date>
-      <news:title>Review BMX SolidSafe Duo: Bateria externă pentru iPhone Duo</news:title>
     </news:news>
   </url>
 </urlset>
