@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-07-meta-muse-charm-launch-and-eu/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T20:42:43.644438+00:00</news:publication_date>
+      <news:title>Meta Launches Muse Charm AI Wearable and Expands Muse AI to EU</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-07-meta-muse-charm-launch-and-eu/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T20:42:43.644438+00:00</news:publication_date>
+      <news:title>Meta Muse Charm: Dispozitivul AI care vrea să înlocuiască telefonul</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-07-tesla-spacex-merger-failed/</loc>
     <news:news>
       <news:publication>
@@ -1099,50 +1121,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T22:46:47+00:00</news:publication_date>
       <news:title>Scandal la Pioneer Works: Petrecerea Palantir a provocat boicot</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-05-mixpanel-security-breach-data-exposure/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T20:33:30+00:00</news:publication_date>
-      <news:title>Mixpanel Security Breach: What You Need to Know</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-05-mixpanel-security-breach-data-exposure/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T20:33:30+00:00</news:publication_date>
-      <news:title>Breșă de securitate la Mixpanel: Ce trebuie să știi urgent</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-05-fortnite-infinite-gameplay-changes/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T20:33:04+00:00</news:publication_date>
-      <news:title>Fortnite Infinite: The New Era of Battle Royale</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-05-fortnite-infinite-gameplay-changes/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T20:33:04+00:00</news:publication_date>
-      <news:title>Fortnite Infinite: Noua eră a jocului aduce schimbări radicale</news:title>
     </news:news>
   </url>
 </urlset>
