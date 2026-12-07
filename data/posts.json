@@ -1614,6 +1614,40 @@
     ]
   },
   {
+    "slug": "2026-12-05-tiktok-algorithm-teen-insecurity-report",
+    "slug_ro": "tiktok-algoritm-periculos-adolescenti",
+    "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "TikTok algoritm periculos",
+    "focus_keyword_en": "TikTok algorithm risks",
+    "title_ro": "TikTok și algoritmul care exploatează insecuritățile adolescenților",
+    "title_en": "How TikTok's Algorithm Targets Teen Insecurities",
+    "summary": "A new report reveals how TikTok's algorithm pushes harmful 'looksmaxxing' and self-harm content to teen users, raising major safety concerns.",
+    "summary_ro": "Un nou raport arată cum algoritmul TikTok promovează conținut periculos despre 'looksmaxxing' și auto-vătămare către utilizatorii minori.",
+    "summary_en": "A new report reveals how TikTok's algorithm pushes harmful 'looksmaxxing' and self-harm content to teen users, raising major safety concerns.",
+    "body_ro": "<h2>Algoritmul TikTok sub lupă: Riscuri pentru adolescenți</h2><p>O investigație recentă realizată de Center for Countering Digital Harm (CCDH) a scos la iveală detalii alarmante despre modul în care algoritmul TikTok interacționează cu utilizatorii minori. Raportul, intitulat <strong>The Looks Trap</strong>, sugerează că platforma amplifică activ insecuritățile adolescenților, împingându-i într-o spirală de conținut dăunător.</p><p>Cercetătorii au creat conturi simulate pentru utilizatori de 13 ani în SUA, Marea Britanie și Irlanda. În mai puțin de opt minute de la activarea conturilor, fluxul de conținut a început să fie inundat de videoclipuri despre <strong>looksmaxxing</strong> — o subcultură online care promovează transformări fizice radicale, adesea prin metode nesigure sau chiar periculoase, cum ar fi dietele extreme sau utilizarea neautorizată a unor substanțe.</p><h2>De la estetică la auto-vătămare</h2><p>Ceea ce este cu adevărat îngrijorător este rapiditatea cu care algoritmul trece de la conținut despre fitness la materiale care încalcă politicile de siguranță ale platformei. Cercetătorii au observat că, odată ce un utilizator interacționează cu conținut despre aspectul fizic, algoritmul începe să recomande videoclipuri care glorifică tulburările alimentare și, în cazuri extreme, instrucțiuni sau mesaje legate de <strong>auto-vătămare și suicid</strong>.</p><p>Conform raportului, după doar o oră de utilizare, unul din patru videoclipuri recomandate încălca politicile de siguranță ale TikTok. Această rată de expunere este echivalentă cu un conținut periculos la fiecare 29 de secunde, o cifră care pune sub semnul întrebării eficiența sistemelor de moderare actuale.</p><h2>Ce spune TikTok și ce înseamnă pentru utilizatori</h2><p>TikTok a respins concluziile raportului, susținând că experimentul nu reflectă modul în care utilizatorii reali folosesc aplicația. Compania subliniază existența setărilor de siguranță predefinite pentru conturile de minori și posibilitatea părinților de a filtra cuvintele cheie. Totuși, datele colectate din comentariile utilizatorilor arată o realitate diferită: mii de adolescenți întreabă activ despre metode periculoase de a-și modifica aspectul fizic, confirmând impactul psihologic profund.</p><p>Pentru utilizatorii din România și Europa, acest raport servește drept un semnal de alarmă privind necesitatea unei supravegheri mai atente a conținutului consumat de minori. Deși reglementările precum <strong>Digital Services Act (DSA)</strong> impun platformelor obligații stricte de siguranță, eficiența acestora rămâne un subiect intens dezbătut în fața unor algoritmi care prioritizează timpul de retenție în detrimentul bunăstării utilizatorilor.</p>",
+    "body_en": "<h2>The Dark Side of the TikTok Algorithm</h2><p>A new investigation by the Center for Countering Digital Harm (CCDH) has exposed alarming details about how TikTok's algorithm interacts with minor users. The report, titled <strong>The Looks Trap</strong>, suggests that the platform actively amplifies teen insecurities, pushing them into a rabbit hole of harmful content.</p><p>Researchers created simulated accounts for 13-year-olds in the US, UK, and Ireland. Within just eight minutes of activity, the feeds were flooded with content related to <strong>looksmaxxing</strong>—an online subculture that encourages radical physical transformations, often through unsafe or dangerous methods, including extreme diets and unregulated substances.</p><h2>From Aesthetics to Self-Harm</h2><p>Most concerning is how quickly the algorithm pivots from fitness-related content to material that violates the platform's safety policies. Researchers found that once a user engages with body image content, the algorithm begins recommending videos that glorify eating disorders and, in extreme cases, instructions or messages related to <strong>self-harm and suicide</strong>.</p><p>According to the report, after just one hour of usage, one in four recommended videos violated TikTok's safety policies. This exposure rate is equivalent to one piece of harmful content every 29 seconds, casting serious doubt on the effectiveness of current moderation systems.</p><h2>TikTok's Response and the Broader Context</h2><p>TikTok has denied the report's findings, arguing that the experiment does not reflect how real users interact with the platform. The company highlights existing safety settings for minor accounts and parental controls that allow for keyword filtering. However, data from user comments reveals a different reality, with thousands of teens actively asking about dangerous methods to modify their appearance, confirming the deep psychological impact.</p><p>For users in Europe, this report serves as a wake-up call regarding the need for stricter oversight of content consumed by minors. While regulations like the <strong>Digital Services Act (DSA)</strong> impose strict safety obligations on platforms, their effectiveness remains a subject of intense debate as algorithms continue to prioritize retention over user well-being.</p>",
+    "highlights_ro": [
+      "Un raport CCDH arată că TikTok livrează conținut despre auto-vătămare și 'looksmaxxing' adolescenților în doar câteva minute.",
+      "Studiul a fost realizat pe conturi simulate de 13 ani, demonstrând vulnerabilități critice în sistemele de moderare.",
+      "TikTok neagă concluziile, susținând că experimentul nu reflectă utilizarea reală a platformei de către tineri."
+    ],
+    "highlights_en": [
+      "A CCDH report reveals TikTok pushes harmful self-harm and 'looksmaxxing' content to teen accounts within minutes.",
+      "Researchers simulated 13-year-old users, finding that 1 in 4 recommended videos violated safety policies.",
+      "TikTok denies the findings, claiming the study does not reflect typical user behavior on the platform."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-05T12:00:40+00:00",
+    "source_names": [
+      "Ars Technica"
+    ],
+    "images": [
+      "assets/images/2026-12-05-tiktok-algorithm-teen-insecurity-report_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-05-cooling-case-galaxy-z-fold-8",
     "slug_ro": "husa-racire-galaxy-z-fold-8",
     "url": "https://www.androidauthority.com/the-coolest-galaxy-z-fold-8-case-3736522/",
