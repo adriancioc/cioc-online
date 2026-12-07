@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-07-extend-macbook-battery-life-free/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T13:30:02.994987+00:00</news:publication_date>
+      <news:title>How to Extend MacBook Battery Life Without Paid Apps</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-07-extend-macbook-battery-life-free/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T13:30:02.994987+00:00</news:publication_date>
+      <news:title>Cum prelungești viața bateriei pe MacBook fără aplicații plătite</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-07-teamviewer-urgent-security-patch-rce/</loc>
     <news:news>
       <news:publication>
@@ -1187,50 +1209,6 @@
       </news:publication>
       <news:publication_date>2026-12-05T13:32:32+00:00</news:publication_date>
       <news:title>Tesla Cybercab ajunge în România: Tot ce trebuie să știi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-05-how-to-optimize-windows-11-ram/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T13:30:03.330641+00:00</news:publication_date>
-      <news:title>How to stop hidden Windows 11 processes eating your RAM</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-05-how-to-optimize-windows-11-ram/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T13:30:03.330641+00:00</news:publication_date>
-      <news:title>Cum oprești procesele ascunse din Windows 11 care îți mănâncă RAM-ul</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-05-motorola-razr-flex-27-wide-foldable/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T13:05:35+00:00</news:publication_date>
-      <news:title>Motorola Razr Flex 27: The Company&#x27;s First Wide Foldable</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-05-motorola-razr-flex-27-wide-foldable/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T13:05:35+00:00</news:publication_date>
-      <news:title>Motorola Razr Flex 27: Primul pliabil wide al companiei</news:title>
     </news:news>
   </url>
 </urlset>
