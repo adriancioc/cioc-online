@@ -19,6 +19,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-07-google-blocks-android-features-during-scam_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Pegasus Scandal: NSO Group Had Full Access to Intercepted Data</title>
+    <link>https://cioc.online/en/posts/2026-12-07-nso-group-access-pegasus-data-poland/</link>
+    <guid>https://cioc.online/en/posts/2026-12-07-nso-group-access-pegasus-data-poland/</guid>
+    <description>Polish Prime Minister Donald Tusk reveals NSO Group retained full access to data harvested using Pegasus spyware against political targets.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-07-nso-group-access-pegasus-data-poland_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Meta&#x27;s Muse AI Agent App Expands to the EU on iOS</title>
     <link>https://cioc.online/en/posts/2026-12-07-meta-muse-ai-agent-app-eu/</link>
     <guid>https://cioc.online/en/posts/2026-12-07-meta-muse-ai-agent-app-eu/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-06-gemini-4-neon-ai-security-threats/</guid>
     <description>Google&#x27;s Gemini 4 Neon is a hit, but Big Tech and the NSA are warning about underlying cryptographic weaknesses in the AI era.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-06-gemini-4-neon-ai-security-threats_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>iPad Mini 8 vs Samsung Galaxy Tab S11: 2026 Tablet Showdown</title>
-    <link>https://cioc.online/en/posts/2026-12-06-ipad-mini-8-vs-galaxy-tab/</link>
-    <guid>https://cioc.online/en/posts/2026-12-06-ipad-mini-8-vs-galaxy-tab/</guid>
-    <description>We compare the iPad Mini 8 and Samsung Galaxy Tab S11 to help you decide which compact tablet is the best fit for your 2026 workflow.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-06-ipad-mini-8-vs-galaxy-tab_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
