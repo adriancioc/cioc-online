@@ -1835,6 +1835,42 @@
     ]
   },
   {
+    "slug": "2026-12-05-critical-pingidm-azure-vulnerabilities",
+    "slug_ro": "vulnerabilitati-critice-pingidm-azure",
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "vulnerabilitati securitate PingIDM Azure",
+    "focus_keyword_en": "critical security vulnerabilities PingIDM Azure",
+    "title_ro": "Atenție: Vulnerabilități critice în PingIDM și Azure API Management",
+    "title_en": "Critical Vulnerabilities Found in PingIDM and Azure API Management",
+    "summary": "CISA warns of critical flaws in PingIDM and Azure API Management under active exploitation. Urgent patching is required to secure enterprise systems.",
+    "summary_ro": "CISA avertizează asupra unor vulnerabilități critice în PingIDM și Azure API Management. Află cum să te protejezi și de ce este urgent update-ul.",
+    "summary_en": "CISA warns of critical flaws in PingIDM and Azure API Management under active exploitation. Urgent patching is required to secure enterprise systems.",
+    "body_ro": "<h2>Amenințare majoră pentru infrastructura digitală</h2><p>Agenția americană pentru Securitate Cibernetică și Infrastructură (CISA) a emis un avertisment urgent cu privire la trei vulnerabilități critice care afectează soluțiile enterprise de gestionare a identității și management al API-urilor. Aceste breșe, incluse deja în catalogul Known Exploited Vulnerabilities (KEV), sunt exploatate activ în atacuri cibernetice reale, punând în pericol datele a numeroase organizații.</p><h2>Sistemele vizate și riscurile asociate</h2><p>Vulnerabilitățile vizează în principal platforma <strong>Ping Identity PingIDM</strong> (cunoscută anterior sub numele de ForgeRock Identity Management) și serviciul <strong>Microsoft Azure API Management</strong>. Cea mai severă dintre acestea, identificată sub codul CVE-2026-80325, a primit un scor CVSS de 9.3, ceea ce indică un nivel de periculozitate extrem. Atacatorii pot profita de aceste lacune pentru a obține acces neautorizat la sisteme, a manipula fluxuri de date sau a compromite conturile utilizatorilor.</p><h2>De ce este necesară intervenția imediată</h2><p>Companiile care utilizează aceste soluții trebuie să trateze situația cu prioritate maximă. Deși CISA a impus un termen limită pentru agențiile federale, recomandarea pentru sectorul privat este de a aplica patch-urile de securitate imediat ce acestea sunt disponibile. Întârzierile în actualizarea sistemelor expun organizațiile la riscul de exfiltrare a datelor sensibile și de întrerupere a serviciilor critice.</p><h2>Cum să te protejezi</h2><p>Primul pas este auditarea imediată a infrastructurii pentru a identifica dacă versiunile de PingIDM sau Azure API Management utilizate sunt vulnerabile. Administratorii IT trebuie să verifice portalurile oficiale ale furnizorilor pentru a descărca și instala cele mai recente actualizări de securitate. Nu ignorați aceste alerte, deoarece natura exploatării active înseamnă că atacatorii caută deja sisteme neprotejate pentru a lansa atacuri automatizate.</p>",
+    "body_en": "<h2>Major Security Threat to Enterprise Infrastructure</h2><p>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has issued an urgent warning regarding three critical vulnerabilities impacting enterprise identity and API management solutions. These flaws have been added to the Known Exploited Vulnerabilities (KEV) catalog, confirming that threat actors are actively leveraging them in real-world attacks.</p><h2>Targeted Systems and Severity</h2><p>The vulnerabilities primarily impact <strong>Ping Identity PingIDM</strong> (formerly ForgeRock Identity Management) and <strong>Microsoft Azure API Management</strong>. The most severe flaw, tracked as CVE-2026-80325, carries a CVSS score of 9.3, reflecting its critical nature. Exploitation of these flaws allows attackers to bypass authentication, manipulate API traffic, and potentially gain full control over identity management workflows.</p><h2>Why Immediate Action is Mandatory</h2><p>Organizations relying on these platforms must prioritize remediation. While CISA has set a strict deadline for federal agencies, the private sector is strongly advised to patch systems immediately. The fact that these vulnerabilities are already being exploited in the wild means that any delay significantly increases the risk of data exfiltration and service disruption.</p><h2>Recommended Mitigation Steps</h2><p>IT administrators should immediately audit their environments to determine if they are running vulnerable versions of PingIDM or Azure API Management. It is essential to monitor vendor security advisories and apply the latest patches as soon as they are released. Given the active exploitation status, automated scanning tools should be used to ensure no vulnerable instances remain exposed to the public internet.</p>",
+    "highlights_ro": [
+      "CISA a adăugat trei vulnerabilități critice la catalogul KEV, fiind deja exploatate activ de hackeri.",
+      "Sistemele afectate includ Ping Identity PingIDM și Microsoft Azure API Management.",
+      "Patch-urile trebuie aplicate imediat; riscul de compromitere a identității digitale este extrem de ridicat."
+    ],
+    "highlights_en": [
+      "CISA added three critical vulnerabilities to its KEV catalog due to active exploitation.",
+      "Affected products include Ping Identity PingIDM and Microsoft Azure API Management.",
+      "Immediate patching is mandatory to prevent unauthorized access and data breaches."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-05T05:51:09+00:00",
+    "source_names": [
+      "The Hacker News"
+    ],
+    "images": [
+      "assets/images/2026-12-05-critical-pingidm-azure-vulnerabilities_1.jpg",
+      "assets/images/2026-12-05-critical-pingidm-azure-vulnerabilities_2.jpg",
+      "assets/images/2026-12-05-critical-pingidm-azure-vulnerabilities_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-05-huawei-pura-100-pro-max-leaks",
     "slug_ro": "huawei-pura-100-pro-max-zvonuri",
     "url": "https://www.gsmarena.com/huaweis_wide_pura_flagship_said_to_feature_dual_periscope_cameras-news-75780.php",
