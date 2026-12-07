@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-07-top-emag-deals-december-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T02:00:00+00:00</news:publication_date>
+      <news:title>Top eMAG Tech Deals: December 2026 Selection</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-07-top-emag-deals-december-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T02:00:00+00:00</news:publication_date>
+      <news:title>Top Oferte eMAG: Gadgeturi de urmărit în decembrie 2026</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-07-apple-not-rebuilding-ios/</loc>
     <news:news>
       <news:publication>
