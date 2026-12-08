@@ -34,6 +34,40 @@
     ]
   },
   {
+    "slug": "2026-12-08-google-ends-support-pixel-6-pro",
+    "slug_ro": "google-opreste-suportul-pixel-6-pro",
+    "url": "https://zonait.ro/google-pixel-6-eol/",
+    "category": "TELEFOANE",
+    "virality_score": 8,
+    "focus_keyword_ro": "Google Pixel 6 actualizari",
+    "focus_keyword_en": "Google Pixel 6 end of support",
+    "title_ro": "Google a oprit suportul pentru Pixel 6 și Pixel 6 Pro",
+    "title_en": "Google Ends Software Support for Pixel 6 and 6 Pro",
+    "summary": "Google officially ends software updates for the Pixel 6 and Pixel 6 Pro. Learn what this means for device security and ongoing app compatibility.",
+    "summary_ro": "Google încheie oficial actualizările pentru seriile Pixel 6 și Pixel 6 Pro. Află ce înseamnă acest lucru pentru securitate și aplicații.",
+    "summary_en": "Google officially ends software updates for the Pixel 6 and Pixel 6 Pro. Learn what this means for device security and ongoing app compatibility.",
+    "body_ro": "<h2>Final de drum oficial pentru seria Google Pixel 6</h2><p>Lansată în toamna anului 2021, seria de smartphone-uri Pixel 6 a reprezentat un moment de cotitură important pentru gigantul american Google. A fost prima generație care a introdus procesorul propriu Tensor și a promis o perioadă extinsă de suport software de cinci ani, depășind standardul de trei ani oferit anterior pentru seria Pixel 5. Cu toate acestea, timpul a trecut, iar seria Pixel 6 a ajuns oficial la capătul duratei de viață garantate.</p><p>Google a oprit furnizarea de actualizări de sistem și patch-uri de securitate pentru Pixel 6 și Pixel 6 Pro. Ambele modele își încheie cariera software la versiunea Android 17 QPR1, după ce au primit ultima actualizare de securitate programată. Chiar dacă dispozitivele vor continua să funcționeze fără probleme imediate, lipsa patch-urilor periodice le expune treptat la vulnerabilități de securitate cibernetică.</p><h2>Ce se întâmplă cu modelul Pixel 6a</h2><p>Pentru că a fost lansat câteva luni mai târziu pe piață, modelul mai accesibil Pixel 6a beneficiază de o scurtă perioadă de grație. Acesta va mai primi actualizări lunare de securitate până la jumătatea anului viitor. Cu toate acestea, în ceea ce privește versiunea majoră a sistemului de operare, numărătoarea se oprește definitiv tot la Android 17, fără șanse de a mai primi versiuni superioare de Android de la Google.</p><p>Primele semne clare că seria Pixel 6 se apropie de sfârșitul ciclului de viață au apărut la jumătatea acestui an, când Google a exclus aceste modele din programul de testare beta Android 17 QPR2. Deși hardware-ul este încă suficient de performant pentru sarcinile de zi cu zi, politica de suport stabilită inițial de companie a fost respectată fără nicio prelungire extraordinară.</p><h2>Riscurile utilizării unui telefon fără suport software</h2><p>Chiar dacă comunitatea de dezvoltatori independenți oferă opțiunea instalării unor sisteme ROM personalizate, specialiștii în securitate recomandă precauție. Proiecte precum GrapheneOS au avertizat utilizatorii că, fără suportul oficial pentru drivere și firmware direct de la Google, securitatea dispozitivului este compromisă. În timp, telefoanele din seria Pixel 6 vor pierde compatibilitatea cu aplicațiile din Google Play și vor deveni mai vulnerabile la atacuri malware complexe.</p><h2>Politica actuală de suport la modelele mai noi</h2><p>Schimbarea majoră în politica de suport a companiei a survenit odată cu lansarea seriilor Pixel 8 și Pixel 9. Pentru aceste modele mai noi, Google garantează o perioadă record de șapte ani de actualizări de sistem de operare și patch-uri de securitate. Utilizatorii care folosesc un Pixel 8 sau un model lansat ulterior vor avea dispozitivele protejate și actualizate cel puțin până în anul 2030, o diferență substanțială față de garanția oferită în 2021.</p>",
+    "body_en": "<h2>End of the Line for the Google Pixel 6 Series</h2><p>Launched in late 2021, the Pixel 6 lineup marked a pivotal transition for Google. It introduced the custom-built Tensor processor and elevated software support to five years, up from the three-year promise on the Pixel 5 series. However, that promised timeline has now officially reached its conclusion for the original Tensor flagship devices.</p><p>Google has officially dropped software support for the Pixel 6 and Pixel 6 Pro. Both smartphones reach their final software station with Android 17 QPR1 after receiving their last scheduled security patch. While existing devices will remain fully operational for daily tasks, the absence of monthly security updates increases their exposure to newly discovered security vulnerabilities over time.</p><h2>The Timeline for the Budget Pixel 6a</h2><p>Due to its mid-year release, the more affordable Pixel 6a receives a brief extension. It will continue to receive monthly security fixes until mid-2027. However, on the major operating system front, its progression stops firmly alongside its bigger siblings at Android 17, with no future major Android OS upgrades planned by Google.</p><p>Indications of the end-of-life cycle appeared earlier this year when Google excluded the Pixel 6 family from the Android 17 QPR2 beta program. Despite the Tensor chip still delivering smooth day-to-day performance, Google is adhering strictly to its original hardware support schedule established during launch.</p><h2>Security Risks and Custom ROM Limitations</h2><p>While custom Android ROMs are a popular alternative for tech enthusiasts seeking extended life for older hardware, security developers advise caution. Even privacy-focused initiatives like GrapheneOS warn that without official vendor drivers and firmware maintenance from Google, core hardware security cannot be fully guaranteed. Over time, Pixel 6 devices will experience app incompatibility and heightened vulnerability to modern malware threats.</p><h2>Google Shift to 7-Year Update Commitments</h2><p>The pixel update landscape has improved significantly for recent generations. Starting with the Pixel 8 and Pixel 9 series, Google upgraded its policy to provide an impressive seven years of full OS upgrades and continuous security patches. Users holding a Pixel 8 or newer can expect official support and security protection until at least 2030, establishing a new standard for longevity in the Android ecosystem.</p>",
+    "highlights_ro": [
+      "Google a lansat ultima actualizare de securitate pentru Pixel 6 și Pixel 6 Pro, marcând finalul de suport oficial.",
+      "Versiunea Pixel 6a va mai primi doar câteva luni de patch-uri de securitate, însă versiunea maximă de OS rămâne Android 17.",
+      "Generațiile mai noi, începând cu seria Pixel 8, beneficiază în prezent de o politică extinsă la 7 ani de actualizări."
+    ],
+    "highlights_en": [
+      "Google has rolled out the final security patch for Pixel 6 and Pixel 6 Pro, officially ending software support.",
+      "The Pixel 6a will receive a few more months of security fixes, but its OS updates stop at Android 17.",
+      "Newer devices starting from Pixel 8 now feature Google's extended 7-year software update guarantee."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-08T12:03:46+00:00",
+    "source_names": [
+      "Zona IT"
+    ],
+    "images": [
+      "assets/images/2026-12-08-google-ends-support-pixel-6-pro_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-08-google-play-services-december-update",
     "slug_ro": "update-google-play-services-decembrie",
     "url": "https://www.androidauthority.com/google-play-services-december-update-3743920/",

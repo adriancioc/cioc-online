@@ -12,6 +12,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-08-apple-watch-siri-recap-privacy-probe_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Google Ends Software Support for Pixel 6 and 6 Pro</title>
+    <link>https://cioc.online/en/posts/2026-12-08-google-ends-support-pixel-6-pro/</link>
+    <guid>https://cioc.online/en/posts/2026-12-08-google-ends-support-pixel-6-pro/</guid>
+    <description>Google officially ends software updates for the Pixel 6 and Pixel 6 Pro. Learn what this means for device security and ongoing app compatibility.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-08-google-ends-support-pixel-6-pro_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Google Play Services December Update: New Features Explained</title>
     <link>https://cioc.online/en/posts/2026-12-08-google-play-services-december-update/</link>
     <guid>https://cioc.online/en/posts/2026-12-08-google-play-services-december-update/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-07-extend-macbook-battery-life-free/</guid>
     <description>Learn 3 native macOS settings in 2026 to maximize your MacBook battery health and daily runtime without spending extra money.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-07-extend-macbook-battery-life-free_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Critical TeamViewer Flaw: Update to Version 10.0 Severity Now</title>
-    <link>https://cioc.online/en/posts/2026-12-07-critical-teamviewer-vulnerability-cvss-10/</link>
-    <guid>https://cioc.online/en/posts/2026-12-07-critical-teamviewer-vulnerability-cvss-10/</guid>
-    <description>TeamViewer has released an urgent security update for a critical CVSS 10.0 vulnerability. Learn how to secure your devices immediately.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-07-critical-teamviewer-vulnerability-cvss-10_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
