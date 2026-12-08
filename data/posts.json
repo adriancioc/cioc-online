@@ -216,6 +216,43 @@
     ]
   },
   {
+    "slug": "2026-12-07-ios-27-3-features-iphone-duo",
+    "slug_ro": "ios-27-3-noutati-iphone-duo",
+    "url": "https://9to5mac.com/2026/12/07/ios-27-3-has-four-exciting-new-features-for-iphone-duo/",
+    "category": "TECH",
+    "virality_score": 9,
+    "focus_keyword_ro": "iOS 27.3 noutăți",
+    "focus_keyword_en": "iOS 27.3 features",
+    "title_ro": "iOS 27.3: Noutăți majore pentru iPhone Duo și funcții noi în Safari",
+    "title_en": "iOS 27.3: Major updates for iPhone Duo and Safari enhancements",
+    "summary": "Explore the new iOS 27.3 features, including exclusive iPhone Duo tools, Safari Adaptive Dark Mode, and AI chatbot support for HomeView.",
+    "summary_ro": "Află tot ce aduce nou iOS 27.3, de la funcții exclusive pentru iPhone Duo, până la Safari cu Adaptive Dark Mode și suport AI pentru HomeView.",
+    "summary_en": "Explore the new iOS 27.3 features, including exclusive iPhone Duo tools, Safari Adaptive Dark Mode, and AI chatbot support for HomeView.",
+    "body_ro": "<h2>iOS 27.3: Un update esențial pentru iPhone Duo</h2><p>Apple a lansat Release Candidate (RC) pentru iOS 27.3, o actualizare care se concentrează masiv pe optimizarea experienței utilizatorilor de iPhone Duo. Dincolo de bug-urile reparate, noul sistem de operare introduce funcționalități cerute de comunitate, care schimbă modul în care interacționăm cu dispozitivul pliabil.</p><h2>Funcții exclusive pentru iPhone Duo</h2><p>Cea mai notabilă schimbare este introducerea deblocării faciale pe ecranul exterior. Deși nu beneficiază de securitatea Face ID, această funcție permite accesul rapid la telefon folosind camera frontală. Pentru siguranță, Apple a impus o limită: dacă telefonul nu este deblocat timp de 45 de minute, sistemul revine automat la Touch ID sau codul PIN.</p><p>De asemenea, a fost adăugat modul „lock when closed”. Până acum, tranziția între ecrane putea fi deranjantă, dar acum poți seta telefonul să se blocheze automat în momentul în care îl pliezi. Tot pentru iPhone Duo, Safari primește acum „Vertical Tabs”, o funcție care maximizează spațiul de lucru și care va fi disponibilă și pe macOS 27.3.</p><h2>Adaptive Dark Mode și AI în HomeView</h2><p>iOS 27.3 aduce o schimbare mult așteptată în Safari: Adaptive Dark Mode. Această funcție forțează un aspect întunecat pentru site-urile care nu oferă nativ un mod dark, eliminând disconfortul vizual la navigarea pe timp de noapte. Sistemul este inteligent și poate fi activat selectiv din setările browserului.</p><p>O altă noutate majoră vizează ecosistemul HomeView. Odată cu actualizarea de software 27.3, Apple va permite integrarea chatbot-urilor AI terțe, precum ChatGPT și Claude. Această mișcare transformă HomeView dintr-un simplu hub de control într-un asistent conversațional mult mai capabil, aliniindu-se cu funcționalitățile deja prezente în CarPlay.</p><h2>Redesign-ul aplicației Health</h2><p>Aplicația Health revine în forță cu un design redesenat, incluzând tab-ul Insights pentru monitorizarea trendurilor de sănătate și funcția Longevity, care calculează „vârsta biologică” bazându-se pe datele colectate de Apple Watch. Aceste schimbări subliniază dorința Apple de a transforma iPhone-ul într-un centru de monitorizare medicală personală.</p>",
+    "body_en": "<h2>iOS 27.3: A major update for iPhone Duo</h2><p>Apple has released the Release Candidate (RC) for iOS 27.3, an update that focuses heavily on optimizing the experience for iPhone Duo users. Beyond standard bug fixes, the new OS introduces highly requested features that change how users interact with the foldable device.</p><h2>Exclusive features for iPhone Duo</h2><p>The most notable change is the introduction of face unlock on the outer display. While it lacks the security level of Face ID, it allows for quick access using the front camera. For security reasons, Apple has implemented a time-based limit: if the device remains locked for 45 minutes, the system reverts to requiring Touch ID or a passcode.</p><p>Additionally, a new 'lock when closed' setting has been added. Previously, transitioning between displays could be clunky, but users can now set the device to lock automatically upon folding. Furthermore, Safari on iPhone Duo now supports 'Vertical Tabs,' maximizing screen real estate—a feature also coming to macOS 27.3.</p><h2>Adaptive Dark Mode and AI in HomeView</h2><p>iOS 27.3 brings a long-awaited change to Safari: Adaptive Dark Mode. This feature forces a dark appearance on websites that do not natively support it, eliminating visual strain during nighttime browsing. The system is intelligent and can be toggled per-site within browser settings.</p><p>Another major update concerns the HomeView ecosystem. With the 27.3 software update, Apple will enable support for third-party AI chatbots, such as ChatGPT and Claude. This move transforms HomeView from a simple control hub into a more capable conversational assistant, aligning it with capabilities already found in CarPlay.</p><h2>Health App Redesign</h2><p>The Health app returns with a refreshed design, featuring an 'Insights' tab for health trend monitoring and a 'Longevity' section, which calculates 'Health Age' based on Apple Watch data. These updates underscore Apple's commitment to turning the iPhone into a comprehensive personal health monitoring center.</p>",
+    "highlights_ro": [
+      "Apple a lansat Release Candidate pentru iOS 27.3, aducând optimizări importante pentru iPhone Duo.",
+      "Include funcții noi precum deblocare facială, mod de blocare la pliere și Adaptive Dark Mode în Safari.",
+      "HomeView primește suport pentru chatbot-uri AI precum ChatGPT și Claude prin actualizarea de software."
+    ],
+    "highlights_en": [
+      "Apple released the iOS 27.3 Release Candidate with significant optimizations for iPhone Duo.",
+      "New features include face unlock, fold-to-lock, and Adaptive Dark Mode in Safari.",
+      "HomeView will support third-party AI chatbots like ChatGPT and Claude in the upcoming update."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-07T22:36:36+00:00",
+    "source_names": [
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-07-ios-27-3-features-iphone-duo_1.jpg",
+      "assets/images/2026-12-07-ios-27-3-features-iphone-duo_2.jpg",
+      "assets/images/2026-12-07-ios-27-3-features-iphone-duo_3.jpg",
+      "assets/images/2026-12-07-ios-27-3-features-iphone-duo_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-07-meta-muse-charm-launch-and-eu",
     "slug_ro": "meta-muse-charm-lansare-si-muse",
     "url": "https://9to5google.com/2026/12/03/metas-muse-charm-is-so-popular-its-reportedly-reviving-the-companys-smartphone-and-smartwatch-plans/",

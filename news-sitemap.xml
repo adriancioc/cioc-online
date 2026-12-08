@@ -134,6 +134,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-07-ios-27-3-features-iphone-duo/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T22:36:36+00:00</news:publication_date>
+      <news:title>iOS 27.3: Major updates for iPhone Duo and Safari enhancements</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-07-ios-27-3-features-iphone-duo/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T22:36:36+00:00</news:publication_date>
+      <news:title>iOS 27.3: Noutăți majore pentru iPhone Duo și funcții noi în Safari</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-07-meta-muse-charm-launch-and-eu/</loc>
     <news:news>
       <news:publication>
@@ -1231,28 +1253,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T13:30:04.064940+00:00</news:publication_date>
       <news:title>iPad Mini 8 vs Samsung Galaxy Tab S11: Duelul tabletelor în 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-06-steam-cancels-next-fest-indie-crisis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T12:15:42+00:00</news:publication_date>
-      <news:title>Steam Cancels Next Fest: Indie Developers Facing Insolvency</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-06-steam-cancels-next-fest-indie-crisis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T12:15:42+00:00</news:publication_date>
-      <news:title>Steam anulează Next Fest: Dezvoltatorii indie în pragul colapsului</news:title>
     </news:news>
   </url>
 </urlset>
