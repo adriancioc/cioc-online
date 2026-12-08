@@ -178,6 +178,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-07-fitbit-edge-december-update/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:00:00+00:00</news:publication_date>
+      <news:title>Fitbit Edge gets major December update with new features</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-07-fitbit-edge-december-update/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T18:00:00+00:00</news:publication_date>
+      <news:title>Fitbit Edge primește o actualizare majoră cu funcții noi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-07-google-launches-ai-video-tools/</loc>
     <news:news>
       <news:publication>
