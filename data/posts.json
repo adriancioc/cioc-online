@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-08-samsung-pay-launches-in-romania",
+    "slug_ro": "samsung-pay-disponibil-in-romania",
+    "url": "https://gadget.ro/samsung-pay-este-disponibil-in-romania-ce-device-uri-sunt-compatibile-si-care-este-prima-banca-cu-suport-oficial/",
+    "category": "TELEFOANE",
+    "virality_score": 10,
+    "focus_keyword_ro": "Samsung Pay România",
+    "focus_keyword_en": "Samsung Pay Romania",
+    "title_ro": "Samsung Pay a ajuns oficial în România: Tot ce trebuie să știi",
+    "title_en": "Samsung Pay Officially Launches in Romania: What to Know",
+    "summary": "Samsung Pay is now officially available in Romania via Samsung Wallet. Learn about the first banking partner and how to set up your device.",
+    "summary_ro": "Samsung Pay este activ oficial în România prin Samsung Wallet. Află care este prima bancă parteneră și cum poți activa plățile cu telefonul.",
+    "summary_en": "Samsung Pay is now officially available in Romania via Samsung Wallet. Learn about the first banking partner and how to set up your device.",
+    "body_ro": "<h2>Samsung Pay este în sfârșit aici</h2><p>După ani de așteptare, posesorii de dispozitive Samsung din România pot utiliza în sfârșit serviciul nativ de plată contactless, Samsung Pay. Această funcționalitate, integrată direct în ecosistemul Samsung Wallet, simplifică procesul de plată, eliminând necesitatea de a purta portofelul fizic la fiecare ieșire din casă.</p><h2>Prima bancă parteneră: BCR</h2><p>Lansarea oficială în România vine printr-un parteneriat strategic cu BCR. Clienții băncii pot acum să își înroleze cardurile direct în aplicația Samsung Wallet, beneficiind de securitatea oferită de platforma Samsung Knox. Integrarea este completă și cu ecosistemul George, oferind o experiență fluidă pentru toți utilizatorii care au deja un cont activ la această instituție bancară.</p><h2>Dispozitive compatibile și activare</h2><p>Pentru a utiliza Samsung Pay, ai nevoie de un smartphone sau un ceas inteligent Samsung compatibil. Deși serviciul a fost activat începând cu 7 decembrie 2026, procesul de implementare se desfășoară în valuri. Aceasta înseamnă că, dacă nu vezi încă butonul de adăugare a cardului în aplicație, este recomandat să verifici actualizările din magazinul de aplicații și să revii ulterior.</p><p>Configurarea este simplă și nu implică niciun cost suplimentar. Odată adăugat cardul, plățile se pot efectua prin simpla apropiere a telefonului de terminalul POS, folosind autentificarea biometrică pentru un plus de siguranță. Este un pas important pentru digitalizarea plăților în România, aliniind utilizatorii locali la standardele internaționale de utilizare a portofelelor digitale.</p><h2>Ce trebuie să reții</h2><p>Dacă ești client BCR și deții un dispozitiv Samsung, asigură-te că ai ultima versiune a aplicației Samsung Wallet instalată. În cazul în care opțiunea nu este încă vizibilă, nu te îngrijora; activarea este progresivă și va deveni disponibilă pentru toți utilizatorii eligibili în perioada imediat următoare. Această lansare marchează o schimbare majoră în modul în care interacționăm cu serviciile bancare zilnice, oferind o alternativă robustă și sigură pentru plățile rapide.</p>",
+    "body_en": "<h2>Samsung Pay arrives in Romania</h2><p>After a long wait, Samsung device users in Romania can finally use the company's native contactless payment service. Integrated directly into the Samsung Wallet ecosystem, this feature streamlines payments, removing the need to carry a physical wallet for daily transactions.</p><h2>First banking partner: BCR</h2><p>The official launch in Romania is marked by a strategic partnership with BCR. Bank customers can now enroll their cards directly into the Samsung Wallet app, leveraging the security provided by the Samsung Knox platform. The integration is fully compatible with the George ecosystem, offering a seamless experience for existing bank clients.</p><h2>Compatibility and activation</h2><p>To use Samsung Pay, you need a compatible Samsung smartphone or smartwatch. Although the service was activated starting December 7, 2026, the rollout is happening in waves. This means that if you do not see the card addition button in the app yet, it is recommended to check for updates in the app store and try again later.</p><p>Setup is straightforward and involves no additional fees. Once the card is added, payments can be made by simply tapping the phone against the POS terminal, using biometric authentication for added security. This is a significant step for the digitization of payments in Romania, aligning local users with international standards for digital wallet usage.</p><h2>Key takeaways</h2><p>If you are a BCR client and own a Samsung device, ensure you have the latest version of the Samsung Wallet app installed. If the option is not yet visible, do not worry; activation is progressive and will become available to all eligible users in the coming days. This launch marks a major shift in how we interact with daily banking services, offering a robust and secure alternative for quick payments.</p>",
+    "highlights_ro": [
+      "Samsung Pay a fost lansat oficial în România prin aplicația Samsung Wallet.",
+      "BCR este prima bancă din țară care oferă suport complet pentru acest serviciu de plată.",
+      "Activarea se face treptat pentru utilizatori; asigură-te că ai ultima versiune a aplicației instalată."
+    ],
+    "highlights_en": [
+      "Samsung Pay has officially launched in Romania through the Samsung Wallet app.",
+      "BCR is the first bank in the country to support the service.",
+      "Rollout is gradual; ensure your app is updated to the latest version."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-08T20:08:50+00:00",
+    "source_names": [
+      "Gadget.ro"
+    ],
+    "images": [
+      "assets/images/2026-12-08-samsung-pay-launches-in-romania_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-08-microsoft-releases-windows-10-security-update",
     "slug_ro": "microsoft-lanseaza-update-securitate-windows-10",
     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",

@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-08-samsung-pay-launches-in-romania/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T20:08:50+00:00</news:publication_date>
+      <news:title>Samsung Pay Officially Launches in Romania: What to Know</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-08-samsung-pay-launches-in-romania/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T20:08:50+00:00</news:publication_date>
+      <news:title>Samsung Pay a ajuns oficial în România: Tot ce trebuie să știi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-08-microsoft-releases-windows-10-security-update/</loc>
     <news:news>
       <news:publication>

@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Samsung Pay Officially Launches in Romania: What to Know</title>
+    <link>https://cioc.online/en/posts/2026-12-08-samsung-pay-launches-in-romania/</link>
+    <guid>https://cioc.online/en/posts/2026-12-08-samsung-pay-launches-in-romania/</guid>
+    <description>Samsung Pay is now officially available in Romania via Samsung Wallet. Learn about the first banking partner and how to set up your device.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-08-samsung-pay-launches-in-romania_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Microsoft releases KB5134642 security update for Windows 10</title>
     <link>https://cioc.online/en/posts/2026-12-08-microsoft-releases-windows-10-security-update/</link>
     <guid>https://cioc.online/en/posts/2026-12-08-microsoft-releases-windows-10-security-update/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-07-first-images-nasa-roman-telescope/</guid>
     <description>NASA has unveiled the first seven images from the Nancy Grace Roman Space Telescope, showcasing unprecedented wide-angle views of the cosmos.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-07-first-images-nasa-roman-telescope_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>iOS 27.3: Major updates for iPhone Duo and Safari enhancements</title>
-    <link>https://cioc.online/en/posts/2026-12-07-ios-27-3-features-iphone-duo/</link>
-    <guid>https://cioc.online/en/posts/2026-12-07-ios-27-3-features-iphone-duo/</guid>
-    <description>Explore the new iOS 27.3 features, including exclusive iPhone Duo tools, Safari Adaptive Dark Mode, and AI chatbot support for HomeView.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-07-ios-27-3-features-iphone-duo_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
