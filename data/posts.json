@@ -170,6 +170,42 @@
     ]
   },
   {
+    "slug": "2026-12-08-fortra-revokes-cobalt-strike-licenses",
+    "slug_ro": "fortra-anuleaza-licente-cobalt-strike",
+    "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+    "category": "SECURITATE",
+    "virality_score": 8,
+    "focus_keyword_ro": "Fortra Cobalt Strike atac cibernetic",
+    "focus_keyword_en": "Fortra Cobalt Strike cyberattack",
+    "title_ro": "Fortra anulează toate licențele Cobalt Strike după un atac AI",
+    "title_en": "Fortra Revokes All Cobalt Strike Licenses After AI Cyberattack",
+    "summary": "Fortra has revoked all Cobalt Strike license keys following a sophisticated cyberattack. Here is what security teams need to know.",
+    "summary_ro": "Fortra a revocat toate cheile de licență Cobalt Strike în urma unui atac cibernetic sofisticat. Află ce trebuie să facă echipele de securitate.",
+    "summary_en": "Fortra has revoked all Cobalt Strike license keys following a sophisticated cyberattack. Here is what security teams need to know.",
+    "body_ro": "<h2>O breșă de securitate fără precedent</h2><p>Compania Fortra a luat o decizie drastică în urma unui incident de securitate descris drept un „eveniment cibernetic condus de AI”. Toate cheile de licență pentru Cobalt Strike, unul dintre cele mai utilizate instrumente de testare a penetrării și securitate, au fost revocate, iar serverele de descărcare au fost scoase offline începând cu 30 noiembrie 2026.</p><h2>Ce s-a întâmplat cu adevărat?</h2><p>Deși Fortra a precizat că nu există dovezi privind compromiterea datelor clienților sau a pachetelor de descărcare, măsura a fost luată din precauție extremă. Compania a dezactivat serviciile externe pentru Cobalt Strike, Brand Protection și alte soluții de securitate a e-mailului pentru a izola incidentul și a permite investigațiilor să continue cu ajutorul unei firme externe de răspuns la incidente.</p><h2>Migrarea către versiunea 4.13.1</h2><p>Pentru a restabili operațiunile, Fortra lucrează intens la lansarea versiunii 4.13.1 a Cobalt Strike. Această iterație este esențială deoarece respinge automat licențele aferente versiunii 4.13, forțând astfel o actualizare completă a bazei de utilizatori. Clienții sunt sfătuiți să migreze către noua versiune cât mai curând posibil, deși instalațiile curente vor continua să funcționeze până la expirarea licențelor vechi.</p><h2>Contextul atacurilor AI</h2><p>Acest incident vine pe fondul unor avertismente repetate din partea CISA și FBI privind utilizarea cadrelor ofensive agentice (AOFs) de către atacatori. Instrumente precum ARTEX sau Cyber Strike AI sunt acum capabile să automatizeze atacurile la o viteză care depășește capacitatea de răspuns a multor echipe de securitate tradiționale. Organizații precum NCSC-UK și Google Threat Intelligence au confirmat deja o creștere alarmantă a atacurilor asistate de inteligența artificială în ultimele luni, forțând companiile de securitate să își regândească complet strategiile de apărare.</p>",
+    "body_en": "<h2>A Major Security Setback</h2><p>Fortra has taken the drastic step of revoking all Cobalt Strike license keys following what the company described as an \"AI-driven cybersecurity event.\" The company took its download servers offline on November 30, 2026, as part of a proactive measure to contain the breach and protect its ecosystem.</p><h2>The Scope of the Incident</h2><p>While Fortra stated that there is currently no evidence that customer data or the Cobalt Strike download packages themselves were compromised, the company has disabled external-facing services for Cobalt Strike, Brand Protection, and other email security solutions. An external incident response firm has been engaged to support the ongoing investigation.</p><h2>Moving to Version 4.13.1</h2><p>To recover from the incident, Fortra is pushing for a mandatory migration to Cobalt Strike 4.13.1. This new version is specifically designed to reject licenses associated with version 4.13, forcing users to update their infrastructure. While existing installations running 4.13 will continue to function until their current license expires, the company is urging all customers to transition to the new version by the end of the week.</p><h2>The Rise of AI-Powered Threats</h2><p>This disclosure comes on the heels of repeated warnings from CISA and the FBI regarding the use of agentic offensive frameworks (AOFs) by threat actors. Tools like ARTEX and various AI-integrated strike frameworks are now being used to automate attacks against both private and federal networks. With major entities like the NCSC-UK and Google Threat Intelligence reporting a surge in AI-enabled cyberattacks, this incident serves as a stark reminder that the speed of defensive response must now match the rapid automation of modern cyber threats.</p>",
+    "highlights_ro": [
+      "Fortra a suspendat serverele de descărcare și a anulat licențele Cobalt Strike după un atac cibernetic.",
+      "Compania lansează versiunea 4.13.1 pentru a contracara breșa și emite noi licențe pentru clienți.",
+      "Incidentul subliniază riscurile crescute ale atacurilor automatizate prin AI asupra infrastructurii IT."
+    ],
+    "highlights_en": [
+      "Fortra took download servers offline and revoked all Cobalt Strike licenses after a security breach.",
+      "The company is releasing version 4.13.1 to mitigate the threat and issuing new licenses to all customers.",
+      "The incident highlights the growing danger of AI-powered offensive frameworks in cyber warfare."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-08T07:36:09+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-08-fortra-revokes-cobalt-strike-licenses_1.jpg",
+      "assets/images/2026-12-08-fortra-revokes-cobalt-strike-licenses_2.jpg",
+      "assets/images/2026-12-08-fortra-revokes-cobalt-strike-licenses_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-08-youtube-on-android-auto-full-app",
     "slug_ro": "youtube-pe-android-auto-aplicatia-completa",
     "url": "https://www.androidauthority.com/youtube-android-auto-hands-on-early-look-3743772/",

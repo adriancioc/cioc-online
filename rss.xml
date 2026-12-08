@@ -40,6 +40,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-08-six-years-of-airpods-max_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Fortra Revokes All Cobalt Strike Licenses After AI Cyberattack</title>
+    <link>https://cioc.online/en/posts/2026-12-08-fortra-revokes-cobalt-strike-licenses/</link>
+    <guid>https://cioc.online/en/posts/2026-12-08-fortra-revokes-cobalt-strike-licenses/</guid>
+    <description>Fortra has revoked all Cobalt Strike license keys following a sophisticated cyberattack. Here is what security teams need to know.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-08-fortra-revokes-cobalt-strike-licenses_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>YouTube on Android Auto Hands-On: Full App, 4K, and PiP Support</title>
     <link>https://cioc.online/en/posts/2026-12-08-youtube-on-android-auto-full-app/</link>
     <guid>https://cioc.online/en/posts/2026-12-08-youtube-on-android-auto-full-app/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-07-google-photos-recap-2026-launch/</guid>
     <description>Google Photos Recap 2026 is rolling out globally. Learn how to access your year-end summary, edit your stories, and use new Gemini-powered features.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-07-google-photos-recap-2026-launch_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Cohere Launches Transcribe 2 and Nano Model for On-Device AI</title>
-    <link>https://cioc.online/en/posts/2026-12-07-cohere-transcribe-2-nano-launch/</link>
-    <guid>https://cioc.online/en/posts/2026-12-07-cohere-transcribe-2-nano-launch/</guid>
-    <description>Cohere releases Transcribe 2 with improved accuracy and a 450M parameter Nano model designed to run locally on consumer devices.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-07-cohere-transcribe-2-nano-launch_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

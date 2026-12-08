@@ -112,6 +112,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-08-fortra-revokes-cobalt-strike-licenses/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T07:36:09+00:00</news:publication_date>
+      <news:title>Fortra Revokes All Cobalt Strike Licenses After AI Cyberattack</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-08-fortra-revokes-cobalt-strike-licenses/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T07:36:09+00:00</news:publication_date>
+      <news:title>Fortra anulează toate licențele Cobalt Strike după un atac AI</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-08-youtube-on-android-auto-full-app/</loc>
     <news:news>
       <news:publication>
