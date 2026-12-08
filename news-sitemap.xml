@@ -46,6 +46,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-08-life360-launches-apple-watch-app-kids/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T14:00:00+00:00</news:publication_date>
+      <news:title>Life360 Launches Apple Watch App to Track Kids Without Smartphones</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-08-life360-launches-apple-watch-app-kids/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T14:00:00+00:00</news:publication_date>
+      <news:title>Life360 se lansează pe Apple Watch: Monitorizare fără smartphone</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-08-galaxy-s26-ultra-vs-iphone-18/</loc>
     <news:news>
       <news:publication>
