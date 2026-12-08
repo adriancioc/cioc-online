@@ -370,6 +370,42 @@
     ]
   },
   {
+    "slug": "2026-12-08-samsung-dynamic-island-one-ui-9",
+    "slug_ro": "samsung-aduce-dynamic-island-one-ui",
+    "url": "https://zonait.ro/samsung-dynamic-island-one-ui-9-5/",
+    "category": "TELEFOANE",
+    "virality_score": 9,
+    "focus_keyword_ro": "Samsung Dynamic Island",
+    "focus_keyword_en": "Samsung Dynamic Island",
+    "title_ro": "Samsung adoptă Dynamic Island în One UI 9.5: Ce trebuie să știi",
+    "title_en": "Samsung Brings Dynamic Island to One UI 9.5",
+    "summary": "Samsung is introducing an Apple-style Dynamic Island in One UI 9.5. Discover how the new interactive pill works and what it means for Galaxy users.",
+    "summary_ro": "Samsung introduce propria versiune de Dynamic Island în One UI 9.5. Află cum funcționează noua pilulă interactivă și ce impact are asupra utilizatorilor.",
+    "summary_en": "Samsung is introducing an Apple-style Dynamic Island in One UI 9.5. Discover how the new interactive pill works and what it means for Galaxy users.",
+    "body_ro": "<h2>Samsung împrumută ideea Dynamic Island pentru One UI 9.5</h2><p>Samsung pare să fi cedat în fața designului popularizat de Apple, integrând o versiune proprie de Dynamic Island în viitoarea interfață One UI 9.5. Descoperită recent în versiunea beta a sistemului de operare, această funcționalitate transformă modul în care utilizatorii interacționează cu notificările persistente pe telefoanele Galaxy.</p><p>Spre deosebire de sistemul actual de notificări live, care ocupă colțul stâng al ecranului, noua „pilulă” este centrată în jurul perforației camerei selfie. Aceasta se extinde dinamic pentru a oferi acces rapid la informații precum cronometre, player media sau alerte de sistem, oferind o experiență vizuală fluidă și intuitivă.</p><h2>Cum funcționează noua interfață</h2><p>Testele realizate de insideri pe versiuni beta ale software-ului arată că Samsung a pus accent pe gesturi. Utilizatorii pot comuta între mai multe notificări active printr-un swipe orizontal, similar cu un carusel. O simplă atingere a pilulei extinde widget-ul, permițând controlul direct al aplicațiilor fără a fi nevoie de deschiderea acestora.</p><ul><li><strong>Swipe orizontal:</strong> Navigare rapidă între notificările active.</li><li><strong>Atingere:</strong> Expandarea widget-ului pentru controale avansate.</li><li><strong>Swipe vertical:</strong> Comutare între cartonașele aplicațiilor deschise în modul extins.</li></ul><p>Această schimbare marchează o tranziție majoră în filosofia de design Samsung. Deși funcția este extrem de utilă pentru productivitate, fanii brandului sunt divizați. Unii apreciază utilitatea noii pilule, în timp ce alții consideră că Samsung își pierde identitatea vizuală, imitând un element de design care a devenit sinonim cu ecosistemul Apple.</p><h2>Ce urmează pentru utilizatorii Galaxy</h2><p>Deși codul sursă păstrează încă vechile componente ale sistemului de notificări, nu există în prezent o opțiune oficială pentru a reveni la stilul anterior. Se speculează că această funcție va fi piesa centrală a lansării seriei Galaxy S27, fiind optimizată pentru a oferi o integrare perfectă cu hardware-ul noilor flagship-uri.</p><p>Rămâne de văzut dacă Samsung va permite utilizatorilor să aleagă între stilul clasic și noua abordare Dynamic Island. Până atunci, entuziaștii care testează One UI 9.5 beta pot experimenta deja această schimbare, care promite să eficientizeze modul în care gestionăm alertele zilnice pe smartphone-urile noastre.</p>",
+    "body_en": "<h2>Samsung adopts the Dynamic Island concept for One UI 9.5</h2><p>Samsung appears to have embraced the design language popularized by Apple, integrating its own version of the Dynamic Island into the upcoming One UI 9.5 interface. Recently discovered in the beta version of the OS, this feature changes how users interact with persistent notifications on Galaxy devices.</p><p>Unlike the current Live Notifications system, which occupies the top-left corner of the screen, the new \"pill\" is centered around the selfie camera cutout. It expands dynamically to provide quick access to information such as timers, media players, or system alerts, offering a fluid and intuitive visual experience.</p><h2>How the new interface works</h2><p>Tests conducted by insiders on beta versions of the software show that Samsung has focused heavily on gestures. Users can switch between multiple active notifications with a horizontal swipe, similar to a carousel. A simple tap on the pill expands the widget, allowing direct control of apps without needing to open them fully.</p><ul><li><strong>Horizontal swipe:</strong> Quick navigation between active notifications.</li><li><strong>Tap:</strong> Expand the widget for advanced controls.</li><li><strong>Vertical swipe:</strong> Switch between app cards in the expanded mode.</li></ul><p>This change marks a major shift in Samsung's design philosophy. While the feature is highly useful for productivity, the brand's fanbase is divided. Some appreciate the utility of the new pill, while others feel that Samsung is losing its visual identity by imitating a design element that has become synonymous with the Apple ecosystem.</p><h2>What's next for Galaxy users</h2><p>Although the source code still retains the old notification system components, there is currently no official user-facing option to revert to the previous style. It is speculated that this feature will be the centerpiece of the Galaxy S27 series launch, optimized to provide seamless integration with the hardware of the new flagships.</p><p>It remains to be seen whether Samsung will allow users to choose between the classic style and the new Dynamic Island approach. Until then, enthusiasts testing the One UI 9.5 beta can already experience this change, which promises to streamline how we manage daily alerts on our smartphones.</p>",
+    "highlights_ro": [
+      "Samsung testează o funcție de tip Dynamic Island în codul One UI 9.5 beta.",
+      "Interfața permite gestionarea notificărilor persistente prin gesturi de swipe și expandare.",
+      "Funcția va debuta oficial pe seria Galaxy S27, înlocuind vechiul sistem de notificări live."
+    ],
+    "highlights_en": [
+      "Samsung is testing a Dynamic Island-style feature in the One UI 9.5 beta code.",
+      "The interface allows managing persistent notifications via swipe gestures and expansion.",
+      "The feature is expected to debut on the Galaxy S27 series, replacing the legacy notification system."
+    ],
+    "story_type": "rumor_leak",
+    "published_at": "2026-12-08T14:31:26+00:00",
+    "source_names": [
+      "Zona IT",
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-08-samsung-dynamic-island-one-ui-9_1.jpg",
+      "assets/images/2026-12-08-samsung-dynamic-island-one-ui-9_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-08-airpods-5-price-drop-analysis",
     "slug_ro": "reduceri-airpods-5-amazon-sua",
     "url": "https://www.macrumors.com/2026/12/08/airpods-5-wireless-price-drop/",

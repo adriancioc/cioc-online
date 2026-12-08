@@ -222,6 +222,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-08-samsung-dynamic-island-one-ui-9/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T14:31:26+00:00</news:publication_date>
+      <news:title>Samsung Brings Dynamic Island to One UI 9.5</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-08-samsung-dynamic-island-one-ui-9/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T14:31:26+00:00</news:publication_date>
+      <news:title>Samsung adoptă Dynamic Island în One UI 9.5: Ce trebuie să știi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-08-airpods-5-price-drop-analysis/</loc>
     <news:news>
       <news:publication>
