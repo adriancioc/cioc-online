@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-08-apple-watch-siri-recap-privacy-probe",
+    "slug_ro": "apple-watch-siri-recap-ancheta-privacitate",
+    "url": "https://www.macrumors.com/2026/12/08/apple-watch-siri-recap-live-rewind-privacy-review/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "Apple Watch Siri Recap",
+    "focus_keyword_en": "Apple Watch Siri Recap privacy",
+    "title_ro": "Apple Watch sub lupă: Funcțiile Siri Recap stârnesc anchete legale",
+    "title_en": "Apple Watch Siri Recap Features Under Legal Scrutiny",
+    "summary": "Apple's new Siri Recap and Live Rewind features on Apple Watch are being investigated for potential violations of audio recording and consent laws.",
+    "summary_ro": "Noile funcții Siri Recap și Live Rewind de pe Apple Watch sunt investigate pentru posibile încălcări ale legilor privind înregistrarea conversațiilor.",
+    "summary_en": "Apple's new Siri Recap and Live Rewind features on Apple Watch are being investigated for potential violations of audio recording and consent laws.",
+    "body_ro": "<h2>Probleme de confidențialitate pentru Apple Watch</h2><p>Noile funcții introduse de Apple pentru Apple Watch Series 12 și Ultra 4, denumite <strong>Siri Recap</strong> și <strong>Live Rewind</strong>, au intrat în vizorul autorităților americane. Mai mulți procurori generali din statele SUA au început să analizeze dacă aceste instrumente bazate pe inteligență artificială încalcă legile privind consimțământul și înregistrarea audio a persoanelor din jur.</p><h2>Cum funcționează Siri Recap</h2><p>Siri Recap este conceput să asculte conversațiile și să genereze un rezumat al acestora. Problema principală, semnalată atât de jurnaliști, cât și de utilizatori, este că funcția nu oferă niciun indicator vizual sau sonor pentru persoanele din proximitate că sunt înregistrate. În testele efectuate, funcția a captat fragmente din discuții purtate în cafenele sau chiar din alte camere, fără ca utilizatorul să interacționeze cu acele persoane.</p><h2>Riscuri legale și implicații</h2><p>Departamentul de Justiție din New Hampshire a confirmat că analizează implicațiile acestei tehnologii sub aspectul legalității captării audio fără știrea participanților. În multe state americane, legile privind consimțământul sunt extrem de stricte, impunând acordul tuturor părților implicate într-o conversație pentru ca înregistrarea să fie legală. Apple susține că Siri Recap nu transcrie conversații întregi, ci doar fragmente considerate importante, însă acest argument ar putea fi insuficient în fața instanțelor de judecată.</p><h2>Ce urmează pentru utilizatori</h2><p>Funcțiile sunt programate să fie lansate oficial odată cu watchOS 27.3. Acestea necesită un Apple Watch Series 12 sau Ultra 4, conectat la un iPhone 16 sau un model mai nou dotat cu Apple Intelligence. Deși Apple a implementat restricții de vârstă, investigațiile în curs ar putea forța compania să modifice modul în care Siri gestionează datele audio ambientale pentru a evita sancțiuni drastice.</p>",
+    "body_en": "<h2>Privacy Concerns for Apple Watch</h2><p>Apple's latest features for the Apple Watch Series 12 and Ultra 4, known as <strong>Siri Recap</strong> and <strong>Live Rewind</strong>, are facing intense scrutiny from U.S. authorities. At least one state Attorney General is actively reviewing whether these AI-driven features violate state laws regarding consent and the recording of private conversations.</p><h2>The Siri Recap Controversy</h2><p>Siri Recap is designed to listen to conversations and generate summaries. The core issue, highlighted by recent reports, is that the feature lacks any visual or auditory indicators to notify bystanders that they are being recorded. Testing has shown that the feature often captures ambient conversations in public spaces like cafes or even from adjacent rooms, without the user's intent or the consent of those being recorded.</p><h2>Legal Implications and Investigations</h2><p>The New Hampshire Department of Justice has confirmed it is reviewing the matter, focusing on the implications of technology that captures audio without knowledge or consent. In many U.S. jurisdictions, two-party or all-party consent laws make it illegal to record conversations without the permission of everyone involved. While Apple argues that Siri Recap does not transcribe entire conversations, the privacy shortcomings are significant enough to trigger formal legal inquiries.</p><h2>Future Outlook</h2><p>These features are expected to launch with watchOS 27.3, requiring an Apple Watch Series 12 or Ultra 4 paired with an iPhone 16 or later. While Apple has implemented age restrictions, the ongoing investigations could force the company to rethink how Siri processes ambient audio to comply with privacy regulations across different states.</p>",
+    "highlights_ro": [
+      "Autoritățile din SUA investighează funcțiile Siri Recap și Live Rewind de pe Apple Watch.",
+      "Tehnologia înregistrează conversații ambientale fără consimțământul celor din jur.",
+      "Apple riscă probleme legale majore din cauza legislației stricte privind înregistrarea audio."
+    ],
+    "highlights_en": [
+      "U.S. state officials are investigating Apple's new Siri Recap and Live Rewind features.",
+      "The AI records ambient conversations without the explicit consent of bystanders.",
+      "Apple faces legal challenges due to strict state-level wiretapping and privacy laws."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-08T12:06:20+00:00",
+    "source_names": [
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-08-apple-watch-siri-recap-privacy-probe_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-08-six-years-of-airpods-max",
     "slug_ro": "sase-ani-de-airpods-max",
     "url": "https://www.macrumors.com/2026/12/08/apple-announced-airpods-max-six-years-ago/",

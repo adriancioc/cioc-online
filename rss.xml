@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Apple Watch Siri Recap Features Under Legal Scrutiny</title>
+    <link>https://cioc.online/en/posts/2026-12-08-apple-watch-siri-recap-privacy-probe/</link>
+    <guid>https://cioc.online/en/posts/2026-12-08-apple-watch-siri-recap-privacy-probe/</guid>
+    <description>Apple&#x27;s new Siri Recap and Live Rewind features on Apple Watch are being investigated for potential violations of audio recording and consent laws.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-08-apple-watch-siri-recap-privacy-probe_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Six Years of AirPods Max: Apple&#x27;s Premium Audio Journey</title>
     <link>https://cioc.online/en/posts/2026-12-08-six-years-of-airpods-max/</link>
     <guid>https://cioc.online/en/posts/2026-12-08-six-years-of-airpods-max/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-07-google-blocks-android-features-during-scam/</guid>
     <description>New Android security feature blocks banking apps and APK installations while talking to unknown callers to prevent financial scams.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-07-google-blocks-android-features-during-scam_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Pegasus Scandal: NSO Group Had Full Access to Intercepted Data</title>
-    <link>https://cioc.online/en/posts/2026-12-07-nso-group-access-pegasus-data-poland/</link>
-    <guid>https://cioc.online/en/posts/2026-12-07-nso-group-access-pegasus-data-poland/</guid>
-    <description>Polish Prime Minister Donald Tusk reveals NSO Group retained full access to data harvested using Pegasus spyware against political targets.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-07-nso-group-access-pegasus-data-poland_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
