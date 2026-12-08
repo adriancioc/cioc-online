@@ -216,6 +216,45 @@
     ]
   },
   {
+    "slug": "2026-12-07-first-images-nasa-roman-telescope",
+    "slug_ro": "primele-imagini-telescop-nasa-roman",
+    "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+    "category": "TECH",
+    "virality_score": 8,
+    "focus_keyword_ro": "Telescopul Spațial Roman",
+    "focus_keyword_en": "NASA Roman Space Telescope",
+    "title_ro": "NASA a publicat primele imagini de la Telescopul Spațial Roman",
+    "title_en": "NASA Releases First Images From Roman Space Telescope",
+    "summary": "NASA has unveiled the first seven images from the Nancy Grace Roman Space Telescope, showcasing unprecedented wide-angle views of the cosmos.",
+    "summary_ro": "NASA a dezvăluit primele imagini capturate de Telescopul Spațial Nancy Grace Roman, oferind o perspectivă fără precedent asupra cosmosului.",
+    "summary_en": "NASA has unveiled the first seven images from the Nancy Grace Roman Space Telescope, showcasing unprecedented wide-angle views of the cosmos.",
+    "body_ro": "<h2>O nouă fereastră către univers</h2><p>NASA a marcat un moment istoric prin publicarea primelor șapte imagini capturate de Telescopul Spațial Nancy Grace Roman. Lansat în luna august, acest observator spațial de ultimă generație promite să revoluționeze modul în care înțelegem cosmosul, oferind o combinație unică între profunzimea detaliilor și un câmp vizual extrem de larg.</p><h2>Capabilități tehnice impresionante</h2><p>Telescopul Roman dispune de o oglindă primară de 2,4 metri, similară cu cea a telescopului Hubble, însă tehnologia sa optică îi permite să capteze regiuni vaste ale spațiului cu o eficiență remarcabilă. Conform oficialilor NASA, ceea ce telescopul Roman poate realiza într-o singură lună de observații ar fi necesitat un secol pentru predecesorul său, Hubble.</p><p>Printre primele imagini publicate se numără o captură de 10 gigapixeli a centrului Căii Lactee, o imagine de un miliard de pixeli a Complexului Nebuloasei Carina și o panoramă de înaltă rezoluție a galaxiei Fornax A. Aceste date sunt esențiale pentru cercetătorii care studiază energia întunecată și materia întunecată.</p><h2>Complementaritate cu James Webb</h2><p>Deși telescopul Roman este optimizat pentru spectrul infraroșu apropiat, acesta nu înlocuiește observatoarele existente. NASA subliniază că Roman va lucra în tandem cu telescopul James Webb și cu Hubble, fiecare având roluri specifice în cartografierea universului. În timp ce Hubble excelează în spectrul vizibil și ultraviolet, Roman va deschide noi orizonturi prin capacitatea sa de a scana cerul pentru a identifica peste 100.000 de noi exoplanete.</p><p>În prezent, telescopul se află în etapa finală a călătoriei sale către punctul Lagrange L2, situat la aproximativ 1,5 milioane de kilometri de Pământ. Operațiunile științifice de rutină sunt programate să înceapă la începutul lunii ianuarie 2026, marcând începutul unei noi ere în astrofizică.</p>",
+    "body_en": "<h2>A new era of cosmic observation</h2><p>NASA has reached a significant milestone by releasing the first seven images from the Nancy Grace Roman Space Telescope. Launched in August, this state-of-the-art observatory is designed to provide a unique combination of deep imaging and wide-angle viewing, promising to reshape our understanding of the universe.</p><h2>Unmatched technical capabilities</h2><p>Equipped with a 2.4-meter primary mirror, the Roman telescope matches the size of Hubble's optics but utilizes advanced technology to scan the cosmos with unprecedented efficiency. According to NASA officials, the Roman telescope can accomplish in one month what would take Hubble a century to complete.</p><p>The initial image batch includes a 10-gigapixel view of the Milky Way's center, a billion-pixel image of the Carina Nebula Complex, and a high-resolution panoramic view of the Fornax A galaxy. These images serve as a preview for the upcoming surveys that will investigate the mysteries of dark energy and dark matter.</p><h2>Complementing existing observatories</h2><p>The Roman telescope is specifically tuned to observe the universe in near-infrared, making it a powerful complement to the James Webb Space Telescope and Hubble. While Hubble continues to provide vital data in the visible and ultraviolet spectrums, Roman will focus on wide-field surveys, with the potential to discover over 100,000 new exoplanets.</p><p>The spacecraft is currently finalizing its journey to the Sun-Earth L2 Lagrange point, nearly a million miles from Earth. Full-scale science operations are expected to commence in early January 2026, marking the start of a transformative period for modern astronomy and cosmology.</p>",
+    "highlights_ro": [
+      "NASA a lansat primele șapte imagini capturate de noul Telescop Spațial Nancy Grace Roman.",
+      "Telescopul oferă un câmp vizual de 100 de ori mai mare decât Hubble, focalizându-se pe infraroșu apropiat.",
+      "Misiunea va studia materia întunecată, energia întunecată și exoplanetele începând din ianuarie 2026."
+    ],
+    "highlights_en": [
+      "NASA released the first seven images captured by the new Nancy Grace Roman Space Telescope.",
+      "The telescope features a field of view 100 times wider than Hubble, focusing on near-infrared.",
+      "Routine science operations are set to begin in early January 2026 to study dark matter and exoplanets."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-07T23:46:01+00:00",
+    "source_names": [
+      "The Verge",
+      "Ars Technica"
+    ],
+    "images": [
+      "assets/images/2026-12-07-first-images-nasa-roman-telescope_1.jpg",
+      "assets/images/2026-12-07-first-images-nasa-roman-telescope_2.jpg",
+      "assets/images/2026-12-07-first-images-nasa-roman-telescope_3.jpg",
+      "assets/images/2026-12-07-first-images-nasa-roman-telescope_4.jpg",
+      "assets/images/2026-12-07-first-images-nasa-roman-telescope_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-07-ios-27-3-features-iphone-duo",
     "slug_ro": "ios-27-3-noutati-iphone-duo",
     "url": "https://9to5mac.com/2026/12/07/ios-27-3-has-four-exciting-new-features-for-iphone-duo/",
