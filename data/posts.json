@@ -144,6 +144,41 @@
     ]
   },
   {
+    "slug": "2026-12-08-canva-launches-cora-ai-assistant",
+    "slug_ro": "canva-lanseaza-asistentul-ai-cora",
+    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Canva Cora AI",
+    "focus_keyword_en": "Canva Cora AI",
+    "title_ro": "Canva lansează Cora: Asistentul AI care vrea să revoluționeze designul",
+    "title_en": "Canva Launches Cora: The New AI Assistant for Design",
+    "summary": "Canva introduces Cora, a new AI assistant designed to streamline design workflows and reduce operational costs by 90%. Learn more about the update.",
+    "summary_ro": "Canva introduce Cora, un nou asistent AI capabil să creeze designuri complexe, reducând costurile operaționale cu 90%. Află ce aduce nou.",
+    "summary_en": "Canva introduces Cora, a new AI assistant designed to streamline design workflows and reduce operational costs by 90%. Learn more about the update.",
+    "body_ro": "<h2>O nouă eră pentru Canva</h2><p>Canva a anunțat oficial lansarea lui Cora, un asistent AI avansat conceput pentru a centraliza toate funcțiile de design ale platformei. Într-o perioadă marcată de restructurări interne și o competiție acerbă din partea giganților precum Adobe sau Figma, Canva mizează totul pe eficiența noului său motor AI.</p><h2>Ce aduce nou Cora?</h2><p>Spre deosebire de iterațiile anterioare, Cora nu este doar un simplu chatbot. Acesta este capabil să coordoneze sarcini complexe, de la crearea de postere și prezentări, până la generarea de grafice și pagini web. Canva susține că noua arhitectură permite o integrare mult mai fluidă între instrumentele platformei, oferind utilizatorilor un control mai precis asupra rezultatelor finale.</p><p>Un aspect crucial al acestei lansări este eficiența economică. Compania a declarat că a reușit să reducă costurile de generare a designurilor cu 90% față de modelele utilizate anterior. Această optimizare este vitală pentru sustenabilitatea platformei, având în vedere că peste 80 de milioane de utilizatori interacționează deja cu funcțiile AI ale Canva.</p><h2>Design inteligent și control sporit</h2><p>Danny Wu, șeful diviziei de produse AI din cadrul Canva, a explicat că scopul lui Cora este de a unifica experiențele fragmentate de până acum. Asistentul poate interpreta idei descrise în limbaj natural și le poate transpune în proiecte vizuale respectând ghidurile de design setate. Pentru a evita uniformizarea creațiilor, Canva a ales să plaseze asistentul AI într-o zonă laterală, lăsând utilizatorului libertatea de a alege șabloane și elemente grafice în mod proactiv.</p><h2>Disponibilitate și viitor</h2><p>Cora este deja în curs de implementare pentru toți utilizatorii, indiferent dacă aceștia folosesc planul gratuit sau unul dintre abonamentele plătite. Utilizatorii pot alege între diferite niveluri de model (Standard, Premium și Ultra), adaptându-și astfel resursele în funcție de complexitatea proiectului. În timp ce piața este invadată de soluții AI generale, Canva încearcă să demonstreze că un instrument specializat pe design poate oferi o valoare superioară pentru creatorii de conținut.</p>",
+    "body_en": "<h2>A New Chapter for Canva</h2><p>Canva has officially unveiled Cora, an advanced AI assistant designed to centralize the platform's design capabilities. In a landscape marked by internal restructuring and fierce competition from industry giants like Adobe and Figma, Canva is betting heavily on the efficiency of its new AI engine.</p><h2>What Does Cora Bring to the Table?</h2><p>Unlike previous iterations, Cora is not just a basic chatbot. It is capable of coordinating complex tasks, ranging from creating posters and presentations to generating charts and web pages. Canva claims that the new architecture allows for much smoother integration between the platform's tools, giving users more precise control over the final output.</p><p>A critical aspect of this launch is economic efficiency. The company stated that it has managed to reduce design generation costs by 90% compared to models used previously. This optimization is vital for the platform's sustainability, considering that over 80 million users are already interacting with Canva's AI features.</p><h2>Intelligent Design and Enhanced Control</h2><p>Danny Wu, head of AI products at Canva, explained that Cora's goal is to unify previously fragmented experiences. The assistant can interpret ideas described in natural language and translate them into visual projects while adhering to set design guidelines. To avoid generic-looking results, Canva has chosen to keep the AI assistant off to the side, allowing users to proactively choose templates and graphic elements.</p><h2>Availability and Future Outlook</h2><p>Cora is currently rolling out to all users, regardless of whether they are on the free plan or a paid subscription. Users can choose between different model tiers (Standard, Premium, and Ultra), adapting resources based on project complexity. While the market is flooded with general-purpose AI solutions, Canva is attempting to prove that a design-focused tool can offer superior value for content creators.</p>",
+    "highlights_ro": [
+      "Canva a lansat Cora, un asistent AI centralizat pentru crearea de grafică, prezentări și site-uri.",
+      "Tehnologia promite o reducere a costurilor de procesare cu 90% față de modelele anterioare.",
+      "Cora este disponibilă începând de săptămâna aceasta pentru utilizatorii planurilor gratuite și plătite."
+    ],
+    "highlights_en": [
+      "Canva has launched Cora, a centralized AI assistant for creating designs, presentations, and websites.",
+      "The new architecture promises a 90% reduction in AI processing costs compared to previous models.",
+      "Cora is rolling out this week to both free and paid plan users."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-08T18:00:00+00:00",
+    "source_names": [
+      "TechCrunch"
+    ],
+    "images": [
+      "assets/images/2026-12-08-canva-launches-cora-ai-assistant_1.jpg",
+      "assets/images/2026-12-08-canva-launches-cora-ai-assistant_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-08-google-gemini-notebook-comics-ai-redesign",
     "slug_ro": "google-gemini-notebook-comics-redesign",
     "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
