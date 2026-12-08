@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Microsoft releases KB5134642 security update for Windows 10</title>
+    <link>https://cioc.online/en/posts/2026-12-08-microsoft-releases-windows-10-security-update/</link>
+    <guid>https://cioc.online/en/posts/2026-12-08-microsoft-releases-windows-10-security-update/</guid>
+    <description>Microsoft has released the KB5134642 update for Windows 10, part of the December 2026 Patch Tuesday, fixing critical vulnerabilities and bugs.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-08-microsoft-releases-windows-10-security-update_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Google Gemini Notebook Can Now Turn Your Notes into Comics</title>
     <link>https://cioc.online/en/posts/2026-12-08-google-gemini-notebook-comics-ai-redesign/</link>
     <guid>https://cioc.online/en/posts/2026-12-08-google-gemini-notebook-comics-ai-redesign/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-07-apple-releases-ipados-watchos-27-3/</guid>
     <description>Apple has released the RC versions of iPadOS 27.3 and watchOS 27.3. Discover new AI features for Apple Watch Ultra 4 and Series 12.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-07-apple-releases-ipados-watchos-27-3_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Samsung Galaxy S27: Good News Regarding Potential Price Hikes</title>
-    <link>https://cioc.online/en/posts/2026-12-07-samsung-galaxy-s27-price-rumors/</link>
-    <guid>https://cioc.online/en/posts/2026-12-07-samsung-galaxy-s27-price-rumors/</guid>
-    <description>Latest rumors suggest Samsung might limit price increases for the Galaxy S27 series. Here is what to expect for the Pro and Ultra models.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-07-samsung-galaxy-s27-price-rumors_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

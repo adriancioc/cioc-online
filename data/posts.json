@@ -1,5 +1,42 @@
 [
   {
+    "slug": "2026-12-08-microsoft-releases-windows-10-security-update",
+    "slug_ro": "microsoft-lanseaza-update-securitate-windows-10",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+    "category": "SECURITATE",
+    "virality_score": 6,
+    "focus_keyword_ro": "update securitate windows 10",
+    "focus_keyword_en": "windows 10 security update",
+    "title_ro": "Microsoft lansează update-ul de securitate KB5134642 pentru Windows 10",
+    "title_en": "Microsoft releases KB5134642 security update for Windows 10",
+    "summary": "Microsoft has released the KB5134642 update for Windows 10, part of the December 2026 Patch Tuesday, fixing critical vulnerabilities and bugs.",
+    "summary_ro": "Microsoft a lansat update-ul KB5134642 pentru Windows 10, parte din Patch Tuesday decembrie 2026, adresând vulnerabilități critice și bug-uri.",
+    "summary_en": "Microsoft has released the KB5134642 update for Windows 10, part of the December 2026 Patch Tuesday, fixing critical vulnerabilities and bugs.",
+    "body_ro": "<h2>Update critic pentru utilizatorii de Windows 10</h2><p>Microsoft a lansat recent actualizarea KB5134642, un pachet de securitate extins destinat utilizatorilor care rulează Windows 10. Această lansare face parte din ciclul Patch Tuesday pentru luna decembrie 2026 și aduce remedieri esențiale pentru stabilitatea și siguranța sistemului de operare, care se află acum în etapa de suport extins.</p><h2>Ce aduce nou pachetul KB5134642</h2><p>Actualizarea aduce sistemul de operare la build-ul 19045.7940, respectiv 19044.7940 pentru versiunile Enterprise LTSC 2021. Deși Microsoft nu mai introduce funcționalități noi pentru Windows 10, accentul cade exclusiv pe securitate. Pachetul include corecții pentru 1.541 de vulnerabilități identificate în ecosistemul Microsoft, dintre care patru sunt clasificate drept zero-day, ceea ce înseamnă că au fost deja exploatate în mediul real.</p><h2>Corecții specifice și îmbunătățiri</h2><p>Pe lângă patch-urile generale de securitate, actualizarea adresează probleme punctuale raportate de utilizatori:</p><ul><li><strong>Secure Boot:</strong> A fost rezolvată o problemă care împiedica identificarea corectă a dispozitivelor cu informații incomplete despre producător.</li><li><strong>Imprimare:</strong> S-a remediat eroarea care cauza eșecul imprimării documentelor ce conțineau imagini cu dimensiuni zero, o problemă observată în special în Microsoft Word.</li><li><strong>PowerShell:</strong> S-a îmbunătățit securitatea pentru endpoint-urile de tip remote, limitând riscurile asociate cu execuția de comenzi în sesiuni partajate.</li></ul><p>Utilizatorii care fac parte din programul ESU (Extended Security Update) sau cei care utilizează versiuni Enterprise LTSC pot instala acest update manual prin intermediul Windows Update. Microsoft recomandă instalarea acestuia cât mai curând pentru a beneficia de protecția împotriva vulnerabilităților menționate.</p><h2>Impactul asupra sistemului</h2><p>Este important de reținut că, în urma modificărilor aduse securității PowerShell, anumite secvențe de comenzi pot returna erori de tipul \"Creation of nested pipelines is not supported\". Microsoft recomandă colectarea rezultatelor după fiecare comandă individuală pentru a evita acest comportament. Nu au fost raportate alte probleme majore cauzate de acest update, ceea ce indică o stabilitate ridicată pentru mediile de business care depind încă de Windows 10.</p>",
+    "body_en": "<h2>Critical security update for Windows 10 users</h2><p>Microsoft has released the KB5134642 update, an extended security patch for users still running Windows 10. This release is part of the December 2026 Patch Tuesday cycle and provides essential fixes for system stability and security as the operating system continues its extended support phase.</p><h2>What the KB5134642 package brings</h2><p>The update brings the OS to build 19045.7940, or 19044.7940 for Enterprise LTSC 2021 versions. While Microsoft is no longer introducing new features for Windows 10, the focus remains strictly on security. The package includes fixes for 1,541 vulnerabilities identified across the Microsoft ecosystem, including four zero-day flaws that have already been exploited in the wild.</p><h2>Specific fixes and improvements</h2><p>Beyond general security patching, the update addresses specific issues reported by users:</p><ul><li><strong>Secure Boot:</strong> Fixed an issue that prevented devices with incomplete manufacturer information from being correctly identified for updates.</li><li><strong>Printing:</strong> Resolved an error where printing failed for documents containing images with zero height or width, often seen when printing Word documents.</li><li><strong>PowerShell:</strong> Improved security for remote endpoints, specifically regarding constrained endpoints like JEA or WDAC.</li></ul><p>Users enrolled in the ESU (Extended Security Update) program or those using Enterprise LTSC versions can install this update manually via Windows Update. Microsoft recommends deploying this patch as soon as possible to mitigate the risks associated with the patched vulnerabilities.</p><h2>System impact and considerations</h2><p>It is important to note that due to enhanced PowerShell security, some command sequences might return errors stating that \"Creation of nested pipelines is not supported.\" Microsoft suggests collecting the output from the first command before running the next to avoid this. No other major issues have been reported with this update, suggesting high stability for businesses still relying on Windows 10.</p>",
+    "highlights_ro": [
+      "Microsoft a lansat update-ul KB5134642 pentru Windows 10.",
+      "Include patch-uri pentru 1.541 de vulnerabilități, inclusiv patru zero-day.",
+      "Update-ul este destinat utilizatorilor ESU și versiunilor Enterprise LTSC."
+    ],
+    "highlights_en": [
+      "Microsoft released the KB5134642 update for Windows 10.",
+      "It addresses 1,541 vulnerabilities, including four zero-day flaws.",
+      "The update is intended for ESU users and Enterprise LTSC versions."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-08T19:55:16+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-08-microsoft-releases-windows-10-security-update_1.jpg",
+      "assets/images/2026-12-08-microsoft-releases-windows-10-security-update_2.jpg",
+      "assets/images/2026-12-08-microsoft-releases-windows-10-security-update_3.jpg",
+      "assets/images/2026-12-08-microsoft-releases-windows-10-security-update_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-08-google-gemini-notebook-comics-ai-redesign",
     "slug_ro": "google-gemini-notebook-comics-redesign",
     "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",

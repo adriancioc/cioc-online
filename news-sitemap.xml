@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-08-microsoft-releases-windows-10-security-update/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T19:55:16+00:00</news:publication_date>
+      <news:title>Microsoft releases KB5134642 security update for Windows 10</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-08-microsoft-releases-windows-10-security-update/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T19:55:16+00:00</news:publication_date>
+      <news:title>Microsoft lansează update-ul de securitate KB5134642 pentru Windows 10</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-08-google-gemini-notebook-comics-ai-redesign/</loc>
     <news:news>
       <news:publication>
