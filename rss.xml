@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Realme 17 5G Reportedly Launching in 2027: Leaked Details</title>
+    <link>https://cioc.online/en/posts/2026-12-08-realme-17-5g-launch-leaks/</link>
+    <guid>https://cioc.online/en/posts/2026-12-08-realme-17-5g-launch-leaks/</guid>
+    <description>Leaks reveal that the standard Realme 17 5G is set for a January 2027 debut in India. Read the specs and details on the Realme 17 lineup on cioc.online.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-08-realme-17-5g-launch-leaks_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Sneaky Sasquatch Gets Festive Holiday Update on Apple Arcade</title>
     <link>https://cioc.online/en/posts/2026-12-08-sneaky-sasquatch-holiday-update-apple-arcade/</link>
     <guid>https://cioc.online/en/posts/2026-12-08-sneaky-sasquatch-holiday-update-apple-arcade/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-07-intel-confirms-hyper-threading-bug/</guid>
     <description>Intel acknowledges a hardware bug affecting Hyper-Threading on multiple processor generations without a direct microcode fix.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-07-intel-confirms-hyper-threading-bug_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>DoorDash Breach: 274 Million Email Addresses Exposed</title>
-    <link>https://cioc.online/en/posts/2026-12-07-doordash-breach-274-million-emails/</link>
-    <guid>https://cioc.online/en/posts/2026-12-07-doordash-breach-274-million-emails/</guid>
-    <description>DoorDash suffers a massive data breach exposing 274 million email addresses. Learn what data was compromised and how to protect yourself.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-07-doordash-breach-274-million-emails_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
