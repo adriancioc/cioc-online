@@ -963,6 +963,43 @@
     ]
   },
   {
+    "slug": "2026-12-07-google-photos-recap-2026-launch",
+    "slug_ro": "google-photos-recap-2026-lansat",
+    "url": "https://blog.google/products-and-platforms/products/photos/google-photos-recap-2026/",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "Google Photos Recap 2026",
+    "focus_keyword_en": "Google Photos Recap 2026",
+    "title_ro": "Google Photos Recap 2026: Cum să-ți vezi rezumatul anului",
+    "title_en": "Google Photos Recap 2026: How to View Your Year in Review",
+    "summary": "Google Photos Recap 2026 is rolling out globally. Learn how to access your year-end summary, edit your stories, and use new Gemini-powered features.",
+    "summary_ro": "Google Photos Recap 2026 este disponibil global. Află cum să accesezi rezumatul anului, să editezi clipurile și să folosești noile funcții Gemini.",
+    "summary_en": "Google Photos Recap 2026 is rolling out globally. Learn how to access your year-end summary, edit your stories, and use new Gemini-powered features.",
+    "body_ro": "<h2>Google Photos Recap 2026 este aici</h2><p>Google a început lansarea globală a funcției <strong>Google Photos Recap 2026</strong>, oferind utilizatorilor o modalitate automatizată de a retrăi cele mai importante momente ale anului. Această funcție, devenită deja o tradiție anuală, analizează miliardele de fotografii și clipuri video stocate pentru a crea o poveste vizuală personalizată.</p><h2>Ce aduce nou ediția din 2026</h2><p>Pe lângă colajele clasice, Google a introdus opțiuni avansate de editare. Utilizatorii pot acum să schimbe melodiile de fundal, să înlocuiască imaginile selectate automat sau să elimine anumite momente pe care nu doresc să le includă în retrospectivă. Mai mult, integrarea cu <strong>CapCut</strong> permite editări complexe pentru cei care vor un aspect mai dinamic pentru social media.</p><h2>Puterea AI-ului Gemini</h2><p>Pentru utilizatorii care au activat funcțiile <strong>Gemini</strong> în Google Photos, experiența devine și mai personală. AI-ul generează acum subtitrări contextuale și povești tematice inedite, cum ar fi sugestii despre „cariera” pe care ai fi putut-o avea pe baza activităților surprinse în fotografii. Aceste funcții adaugă un strat de interactivitate care depășește simpla succesiune de poze.</p><h2>Cum accesezi propriul Recap</h2><p>Pentru a vedea rezumatul tău, asigură-te că ai ultima versiune a aplicației Google Photos instalată pe Android sau iOS. Recap-ul ar trebui să apară automat în partea de sus a aplicației, în caruselul de <strong>Amintiri</strong> sau în tab-ul <strong>Colecții</strong>. Dacă nu îl vezi imediat, Google precizează că lansarea se face gradual în următoarele zile pentru toți utilizatorii la nivel mondial. Este momentul ideal să verifici ce statistici a extras aplicația despre anul tău, de la numărul de selfie-uri până la persoanele cu care ai petrecut cel mai mult timp.</p>",
+    "body_en": "<h2>Google Photos Recap 2026 Has Arrived</h2><p>Google has begun the global rollout of the <strong>Google Photos Recap 2026</strong>, providing users with an automated way to relive their favorite moments from the past year. This annual feature analyzes the vast library of photos and videos to curate a personalized visual story.</p><h2>What's New in the 2026 Edition</h2><p>Beyond the standard collages, Google has introduced enhanced editing controls. Users can now swap background music, replace automatically selected images, or remove specific moments they prefer not to include. Furthermore, the integration with <strong>CapCut</strong> allows for more dynamic edits for those looking to share their year on social media.</p><h2>The Power of Gemini AI</h2><p>For users with <strong>Gemini</strong> features enabled in Google Photos, the experience is even more personalized. The AI now generates contextual captions and playful thematic stories, such as suggestions about a potential career path based on your captured activities. These features add a layer of interactivity that goes beyond a simple slideshow.</p><h2>How to Access Your Recap</h2><p>To view your recap, ensure you have the latest version of the Google Photos app installed on Android or iOS. The recap should appear at the top of the app in the <strong>Memories</strong> carousel or the <strong>Collections</strong> tab. If it doesn't appear immediately, note that the rollout is happening gradually over the next few days. It is the perfect time to check what stats the app has gathered about your year, from selfie counts to the people you've snapped the most.</p>",
+    "highlights_ro": [
+      "Google a lansat oficial funcția Recap 2026 pentru toți utilizatorii globali.",
+      "Include statistici personalizate, integrare CapCut și funcții AI Gemini pentru povești tematice.",
+      "Rezumatul poate fi editat complet, permițând schimbarea melodiilor și eliminarea momentelor nedorite."
+    ],
+    "highlights_en": [
+      "Google has officially launched the 2026 Recap feature for global users.",
+      "Features include personalized stats, CapCut integration, and Gemini AI-powered thematic stories.",
+      "The recap is fully editable, allowing users to swap tracks and remove unwanted moments."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-07T14:00:00+00:00",
+    "source_names": [
+      "Google The Keyword",
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-07-google-photos-recap-2026-launch_1.jpg",
+      "assets/images/2026-12-07-google-photos-recap-2026-launch_2.jpg",
+      "assets/images/2026-12-07-google-photos-recap-2026-launch_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-07-cohere-transcribe-2-nano-launch",
     "slug_ro": "cohere-lanseaza-transcribe-2-nano",
     "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
