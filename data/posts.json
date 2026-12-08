@@ -1,5 +1,42 @@
 [
   {
+    "slug": "2026-12-08-google-gemini-notebook-comics-ai-redesign",
+    "slug_ro": "google-gemini-notebook-comics-redesign",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Gemini Notebook BD AI",
+    "focus_keyword_en": "Gemini Notebook comic generator",
+    "title_ro": "Google Gemini Notebook generează benzi desenate din notele tale",
+    "title_en": "Google Gemini Notebook Can Now Turn Your Notes into Comics",
+    "summary": "Google updates Gemini Notebook with a comic generator powered by Nano Banana 3 and a redesigned Neural Expressive UI for Android.",
+    "summary_ro": "Gemini Notebook primește un generator de benzi desenate prin Nano Banana 3 și o nouă interfață Neural Expressive pe Android.",
+    "summary_en": "Google updates Gemini Notebook with a comic generator powered by Nano Banana 3 and a redesigned Neural Expressive UI for Android.",
+    "body_ro": "<h2>O nouă dimensiune creativă pentru ideile tale</h2><p>Google continuă să extindă capabilitățile suitei sale de inteligență artificială, aducând o actualizare importantă pentru aplicația Gemini Notebook pe Android. Cea mai spectaculoasă noutate este posibilitatea de a transforma notele scurte, rezumatele sau schițele de idei în benzi desenate vizual impresionante. Această funcție este alimentată de cel mai recent model de generare de imagini dezvoltat de gigantul tech, denumit Nano Banana 3.</p><p>Funcția denumită <strong>Comic</strong> devine disponibilă direct în secțiunea Studio a aplicației, alăturându-se celorlalte formate de ieșire existente, precum clipurile video, hărțile mentale, prezentările de diapozitive și infograficele. Utilizatorii pot introduce textul de bază, iar AI-ul analizează conceptele cheie pentru a construi o poveste vizuală cadru cu cadru, simplificând explicarea unor noțiuni complexe sau crearea de conținut creativ.</p><h2>Interfață complet redesenată pe Android</h2><p>Pe lângă funcția de generare vizuală, Google a lansat și o redesenare masivă a aplicației Gemini Notebook pentru sistemul de operare Android, ajungând la versiunea 1.70.x. Noua interfață adoptă limbajul de design Neural Expressive, aliniind experiența vizuală cu cea din aplicația principală Gemini. Utilizatorii vor observa imediat pictograme unificate pentru căutare, cameră foto, microfon și opțiuni de distribuire, alături de meniuri de tip pop-up rotunjite elegant.</p><p>Schimbările vizuale includ și o optimizare importantă pentru ecranul principal. Butonul pentru crearea unui notebook nou a fost refăcut pentru a comunica mai clar acțiunea, iar tema întunecată a renunțat la nuanțele de gri în favoarea unui negru profund, optimizat pentru consum redus de energie pe ecranele moderne.</p><h2>Organizare mai eficientă și navigare facilă</h2><p>În interiorul unui notebook deschis, vechea bară inferioară verticală a fost înlocuită cu un sistem modern de tab-uri amplasate în partea superioară: Surse, Chat și Studio. Această rearanjare permite o trecere rapidă între documentele de bază și conversația cu inteligența artificială.</p><ul><li><strong>Tab-ul Chat modernizat:</strong> Căsuța de introducere a textului folosește acum exact același design ca aplicația Gemini, iar selecția surselor se face printr-un meniu glisant la baza ecranului, în loc de o fereastră pe tot ecranul.</li><li><strong>Format Portrait optimizat:</strong> Pe telefoanele mobile, modul de vizualizare al benzilor desenate permite o parcurgere lină, pagină cu pagină, ajustată perfect pentru ecranele verticale.</li><li><strong>Alimentat de Nano Banana 3:</strong> Noul model de imagine oferă o coerență vizuală sporită între cadrele benzii desenate generate.</li></ul><p>Această actualizare demonstrează strategia Google de a transforma Gemini Notebook dintr-un simplu organizator de note într-un studio complet de creație și analiză. Integrarea instrumentelor vizuale complexe simplifică fluxurile de lucru pentru studenți, creatori de conținut și profesioniști care doresc să vizualizeze rapid idei abstracte.</p>",
+    "body_en": "<h2>A New Creative Dimension for Your Notes</h2><p>Google is expanding the creative capabilities of its AI ecosystem with a major update to Gemini Notebook on Android. The standout addition is the ability to instantly turn raw notes, outlines, or conceptual summaries into stylized comics. This new output format is powered by Google's latest image generation model, Nano Banana 3, bringing visual storytelling directly to your workspace.</p><p>The new <strong>Comic</strong> generator is located under the Studio tab in Gemini Notebook, joining existing creation tools such as Video, Mind Map, Slide Deck, and Infographic formats. Users can select their source notes, and the AI translates core concepts into sequential visual panels, making it significantly easier to explain complex topics or brainstorm visual narratives.</p><h2>Neural Expressive Redesign on Android</h2><p>Alongside the creative comic feature, Google is rolling out a comprehensive UI redesign for the Gemini Notebook Android app with version 1.70.x. The update introduces the Neural Expressive design language, harmonizing the visual elements with the main Gemini application. Users will find shared iconography for search, camera input, voice recording, and sharing options, alongside smooth rounded context menus.</p><p>The home screen experience has been refined as well. The primary action button for creating a new notebook now features clearer visual cues, while the dark theme transitions from standard gray tones to a true OLED black, improving contrast and battery efficiency on modern screens.</p><h2>Streamlined Tabs and Mobile Scrolling</h2><p>Inside individual notebooks, the legacy tall bottom bar has been replaced by intuitive top tabs dividing content into Sources, Chat, and Studio. This structure declutters the workspace and speeds up navigation during research sessions.</p><ul><li><strong>Unified Chat Interface:</strong> The prompt input box in the Chat tab matches the main Gemini experience, with source selection moving to an accessible bottom sheet instead of a full-screen overlay.</li><li><strong>Smooth Page Scrolling:</strong> On mobile devices, comic generations support smooth portrait scrolling, allowing users to swipe through generated story panels page by page.</li><li><strong>Powered by Nano Banana 3:</strong> The underlying image model ensures artistic consistency across multiple comic panels generated from the same notebook notes.</li></ul><p>This update highlights Google's vision of turning Gemini Notebook from a passive note aggregation tool into a versatile AI studio. By integrating multi-modal creation capabilities directly into notebook workflows, Google continues to bridge the gap between note-taking and visual content production.</p>",
+    "highlights_ro": [
+      "Google adaugă opțiunea 'Comic' în Gemini Notebook pentru a converti textul în povești vizuale.",
+      "Funcția este alimentată de noul model de generare vizuală Nano Banana 3 pe versiunea Android 1.70.x.",
+      "Noul design Neural Expressive aduce un mod dark OLED profund și tab-uri optimizate."
+    ],
+    "highlights_en": [
+      "Google introduces a new 'Comic' generation feature inside Gemini Notebook to turn notes into visual stories.",
+      "Powered by the new Nano Banana 3 image model, rolling out in Android version 1.70.x.",
+      "The application receives a full Neural Expressive redesign featuring true OLED dark mode."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-08T17:00:00+00:00",
+    "source_names": [
+      "Google The Keyword",
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-08-google-gemini-notebook-comics-ai-redesign_1.jpg",
+      "assets/images/2026-12-08-google-gemini-notebook-comics-ai-redesign_2.jpg",
+      "assets/images/2026-12-08-google-gemini-notebook-comics-ai-redesign_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-08-google-launches-nano-banana-3-gemini",
     "slug_ro": "google-lansat-nano-banana-3-gemini",
     "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",

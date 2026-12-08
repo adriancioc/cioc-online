@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Google Gemini Notebook Can Now Turn Your Notes into Comics</title>
+    <link>https://cioc.online/en/posts/2026-12-08-google-gemini-notebook-comics-ai-redesign/</link>
+    <guid>https://cioc.online/en/posts/2026-12-08-google-gemini-notebook-comics-ai-redesign/</guid>
+    <description>Google updates Gemini Notebook with a comic generator powered by Nano Banana 3 and a redesigned Neural Expressive UI for Android.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-08-google-gemini-notebook-comics-ai-redesign_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Google Launches Nano Banana 3 AI Model in Gemini and Search</title>
     <link>https://cioc.online/en/posts/2026-12-08-google-launches-nano-banana-3-gemini/</link>
     <guid>https://cioc.online/en/posts/2026-12-08-google-launches-nano-banana-3-gemini/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-07-samsung-galaxy-s27-price-rumors/</guid>
     <description>Latest rumors suggest Samsung might limit price increases for the Galaxy S27 series. Here is what to expect for the Pro and Ultra models.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-07-samsung-galaxy-s27-price-rumors_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Fitbit Edge gets major December update with new features</title>
-    <link>https://cioc.online/en/posts/2026-12-07-fitbit-edge-december-update/</link>
-    <guid>https://cioc.online/en/posts/2026-12-07-fitbit-edge-december-update/</guid>
-    <description>Google rolls out a major software update for Fitbit Edge, bringing smarter workout controls, auto-bedtime mode, and general improvements.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-07-fitbit-edge-december-update_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
