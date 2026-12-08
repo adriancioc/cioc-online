@@ -228,6 +228,40 @@
     ]
   },
   {
+    "slug": "2026-12-08-apple-expands-self-service-repair",
+    "slug_ro": "apple-extinde-reparatii-diy-periferice",
+    "url": "https://9to5mac.com/2026/12/08/apple-expands-self-service-repair-to-mac-peripherals-touchscreen-macbook-pro-more/",
+    "category": "TECH",
+    "virality_score": 7,
+    "focus_keyword_ro": "Apple Self Service Repair",
+    "focus_keyword_en": "Apple Self Service Repair",
+    "title_ro": "Apple extinde programul de reparații DIY pentru periferice și Mac",
+    "title_en": "Apple Expands Self Service Repair to Peripherals and Mac",
+    "summary": "Apple adds Magic peripherals and new touchscreen MacBook Pro models to its Self Service Repair program. Here is what you can now repair yourself.",
+    "summary_ro": "Apple adaugă perifericele Magic și noile MacBook Pro cu ecran tactil în programul Self Service Repair. Află ce poți repara acum singur.",
+    "summary_en": "Apple adds Magic peripherals and new touchscreen MacBook Pro models to its Self Service Repair program. Here is what you can now repair yourself.",
+    "body_ro": "<h2>Apple face un pas important pentru dreptul la reparație</h2><p>Apple a anunțat o extindere semnificativă a programului său Self Service Repair, oferind acum utilizatorilor posibilitatea de a achiziționa piese și unelte oficiale pentru o gamă mai largă de dispozitive. Această mișcare vizează în special perifericele populare și noile modele de laptopuri lansate recent, marcând o schimbare de atitudine față de reparabilitatea accesoriilor.</p><h2>Ce periferice pot fi acum reparate</h2><p>Până în prezent, accesoriile Apple erau considerate produse de unică folosință din perspectiva reparațiilor. Noua secțiune dedicată accesoriilor permite acum utilizatorilor să cumpere baterii de schimb pentru Magic Keyboard, Magic Mouse și Magic Trackpad. Aceasta este o veste excelentă pentru cei care se confruntă cu degradarea bateriei după ani de utilizare intensă.</p><p>Pe lângă baterii, Apple pune la dispoziție și uneltele necesare pentru aceste operațiuni, cum ar fi rolele pentru activarea adezivului și kituri specifice de deschidere. Deși procesul poate părea intimidant, Apple oferă manuale tehnice detaliate care ghidează utilizatorul pas cu pas.</p><h2>MacBook Pro cu ecran tactil intră în program</h2><p>O altă noutate majoră este includerea noilor modele de MacBook Pro cu ecran PROLED XDR. Aceste dispozitive complexe pot fi acum reparate prin programul oficial, inclusiv în ceea ce privește înlocuirea ecranului. Costurile sunt pe măsură, având în vedere tehnologia avansată a panoului tactil.</p><p>Pentru modelul de 14 inchi, înlocuirea ecranului implică un cost considerabil, însă Apple oferă un credit de aproximativ 80 EUR pentru returnarea componentei defecte, reducând astfel prețul final. Această structură de prețuri reflectă complexitatea componentelor hardware de ultimă generație.</p><h2>Impactul asupra utilizatorilor</h2><p>Extinderea programului Self Service Repair nu este doar despre economisirea banilor, ci și despre prelungirea duratei de viață a dispozitivelor. Prin oferirea accesului la piese originale și documentație, Apple reduce dependența exclusivă de centrele de service autorizate. Rămâne de văzut dacă acest trend va continua și pentru alte categorii de produse, cum ar fi căștile AirPods, care au fost menționate scurt în listele inițiale înainte de a fi retrase.</p>",
+    "body_en": "<h2>Apple takes a major step for repairability</h2><p>Apple has announced a significant expansion of its Self Service Repair program, now offering users the ability to purchase official parts and tools for a wider range of devices. This move specifically targets popular peripherals and the latest laptops, marking a shift in the company's stance toward accessory repairability.</p><h2>Which peripherals are now repairable</h2><p>Until now, Apple accessories were largely considered disposable from a repair perspective. The new dedicated accessories section now allows users to purchase replacement batteries for the Magic Keyboard, Magic Mouse, and Magic Trackpad. This is great news for those dealing with battery degradation after years of heavy use.</p><p>Alongside the batteries, Apple is also selling the necessary tools for these jobs, such as adhesive activation rollers and specific repair tool kits. While the process might seem daunting, Apple provides detailed technical manuals that guide the user step-by-step through the repair process.</p><h2>Touchscreen MacBook Pro joins the program</h2><p>Another major addition is the inclusion of the new MacBook Pro models with PROLED XDR displays. These complex devices can now be repaired through the official program, including display replacements. The costs are significant, given the advanced technology of the touchscreen panel.</p><p>For the 14-inch model, replacing the display involves a substantial cost, but Apple offers a credit of approximately 80 EUR for returning the defective component, thus reducing the final price. This pricing structure reflects the complexity of these high-end hardware components.</p><h2>Impact on users</h2><p>The expansion of the Self Service Repair program is not just about saving money; it is about extending the lifespan of devices. By providing access to original parts and documentation, Apple reduces the exclusive dependence on authorized service centers. It remains to be seen if this trend will continue for other product categories, such as AirPods, which were briefly listed before being removed from the store.</p>",
+    "highlights_ro": [
+      "Apple a actualizat magazinul Self Service Repair cu piese pentru periferice și laptopuri noi.",
+      "Sunt incluse baterii pentru Magic Keyboard, Mouse și Trackpad, plus ecrane pentru noile MacBook Pro.",
+      "Reparația ecranului tactil pe noile modele costă aproximativ 879 EUR după returnarea piesei vechi."
+    ],
+    "highlights_en": [
+      "Apple updated its Self Service Repair store with parts for peripherals and new laptops.",
+      "New additions include batteries for Magic Keyboard, Mouse, and Trackpad, plus touchscreen MacBook Pro parts.",
+      "Display repair for the new 14-inch touchscreen model costs roughly 879 EUR after returning the old part."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-08T15:44:25+00:00",
+    "source_names": [
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-08-apple-expands-self-service-repair_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-08-life360-launches-apple-watch-app-kids",
     "slug_ro": "life360-lansare-apple-watch-copii",
     "url": "https://www.theverge.com/tech/1051859/life360-apple-watch-app-launch",

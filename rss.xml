@@ -47,6 +47,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-08-sneaky-sasquatch-holiday-update-apple-arcade_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Apple Expands Self Service Repair to Peripherals and Mac</title>
+    <link>https://cioc.online/en/posts/2026-12-08-apple-expands-self-service-repair/</link>
+    <guid>https://cioc.online/en/posts/2026-12-08-apple-expands-self-service-repair/</guid>
+    <description>Apple adds Magic peripherals and new touchscreen MacBook Pro models to its Self Service Repair program. Here is what you can now repair yourself.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-08-apple-expands-self-service-repair_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Life360 Launches Apple Watch App to Track Kids Without Smartphones</title>
     <link>https://cioc.online/en/posts/2026-12-08-life360-launches-apple-watch-app-kids/</link>
     <guid>https://cioc.online/en/posts/2026-12-08-life360-launches-apple-watch-app-kids/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-07-apple-releases-macos-27-3-rc/</guid>
     <description>Apple has rolled out macOS 27.3 RC to developers and public beta testers. Discover the key new features, privacy controls, and Safari updates.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-07-apple-releases-macos-27-3-rc_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple Releases iPadOS 27.3 and watchOS 27.3 RC Updates</title>
-    <link>https://cioc.online/en/posts/2026-12-07-apple-releases-ipados-watchos-27-3/</link>
-    <guid>https://cioc.online/en/posts/2026-12-07-apple-releases-ipados-watchos-27-3/</guid>
-    <description>Apple has released the RC versions of iPadOS 27.3 and watchOS 27.3. Discover new AI features for Apple Watch Ultra 4 and Series 12.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-07-apple-releases-ipados-watchos-27-3_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
