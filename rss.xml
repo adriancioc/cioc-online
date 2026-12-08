@@ -40,6 +40,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-08-six-years-of-airpods-max_1.jpg" medium="image" />
   </item>
   <item>
+    <title>HashiCorp halts updates following critical infrastructure cyberattack</title>
+    <link>https://cioc.online/en/posts/2026-12-08-hashicorp-security-alert-terraform-vault/</link>
+    <guid>https://cioc.online/en/posts/2026-12-08-hashicorp-security-alert-terraform-vault/</guid>
+    <description>HashiCorp has suspended automated updates for Terraform and Vault after a cyberattack compromised its internal automation accounts.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-08-hashicorp-security-alert-terraform-vault_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Fortra Revokes All Cobalt Strike Licenses After AI Cyberattack</title>
     <link>https://cioc.online/en/posts/2026-12-08-fortra-revokes-cobalt-strike-licenses/</link>
     <guid>https://cioc.online/en/posts/2026-12-08-fortra-revokes-cobalt-strike-licenses/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-07-oneplus-12r-gets-android-17-ahead/</guid>
     <description>OnePlus 12R is getting its stable Android 17 and ColorOS 17 update ahead of schedule. Discover the new features, performance upgrades, and global rollout.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-07-oneplus-12r-gets-android-17-ahead_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google Photos Recap 2026: How to View Your Year in Review</title>
-    <link>https://cioc.online/en/posts/2026-12-07-google-photos-recap-2026-launch/</link>
-    <guid>https://cioc.online/en/posts/2026-12-07-google-photos-recap-2026-launch/</guid>
-    <description>Google Photos Recap 2026 is rolling out globally. Learn how to access your year-end summary, edit your stories, and use new Gemini-powered features.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-07-google-photos-recap-2026-launch_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
