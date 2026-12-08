@@ -26,6 +26,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-07-gemini-android-auto-voice-bug_1.jpg" medium="image" />
   </item>
   <item>
+    <title>macOS Golden Gate 27.3 Release Candidate Now Available</title>
+    <link>https://cioc.online/en/posts/2026-12-07-macos-golden-gate-27-3-rc/</link>
+    <guid>https://cioc.online/en/posts/2026-12-07-macos-golden-gate-27-3-rc/</guid>
+    <description>Apple has seeded the macOS Golden Gate 27.3 release candidate to developers, featuring new Safari tools, upgraded Siri AI, and tighter security.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-07-macos-golden-gate-27-3-rc_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple Releases iPadOS 27.3 and watchOS 27.3 RC Updates</title>
     <link>https://cioc.online/en/posts/2026-12-07-apple-releases-ipados-watchos-27-3/</link>
     <guid>https://cioc.online/en/posts/2026-12-07-apple-releases-ipados-watchos-27-3/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-06-us-tech-deals-analysis-december/</guid>
     <description>We analyze the current US tech deals post-Black Friday. Find out if these foldable phone and tablet discounts are worth the hype.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-06-us-tech-deals-analysis-december_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Nvidia CEO Jensen Huang Faces US Senate Over AI Chip Smuggling</title>
-    <link>https://cioc.online/en/posts/2026-12-06-jensen-huang-nvidia-senate-hearing-ai/</link>
-    <guid>https://cioc.online/en/posts/2026-12-06-jensen-huang-nvidia-senate-hearing-ai/</guid>
-    <description>Nvidia CEO Jensen Huang faced intense Senate questioning over AI chip leaks to China, as SNL lampooned the high-stakes testimony. Details on cioc.online.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-06-jensen-huang-nvidia-senate-hearing-ai_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

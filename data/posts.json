@@ -106,6 +106,40 @@
     ]
   },
   {
+    "slug": "2026-12-07-macos-golden-gate-27-3-rc",
+    "slug_ro": "macos-golden-gate-27-3-rc",
+    "url": "https://www.macrumors.com/2026/12/07/macos-golden-gate-27-3-rc/",
+    "category": "TECH",
+    "virality_score": 8,
+    "focus_keyword_ro": "macOS Golden Gate 27.3",
+    "focus_keyword_en": "macOS Golden Gate 27.3",
+    "title_ro": "macOS Golden Gate 27.3 Release Candidate: Ce aduce nou Apple",
+    "title_en": "macOS Golden Gate 27.3 Release Candidate Now Available",
+    "summary": "Apple has seeded the macOS Golden Gate 27.3 release candidate to developers, featuring new Safari tools, upgraded Siri AI, and tighter security.",
+    "summary_ro": "Apple a lansat macOS Golden Gate 27.3 RC pentru dezvoltatori. Află ce noutăți aduce pentru Safari, Siri AI și securitatea Mac.",
+    "summary_en": "Apple has seeded the macOS Golden Gate 27.3 release candidate to developers, featuring new Safari tools, upgraded Siri AI, and tighter security.",
+    "body_ro": "<h2>Ce aduce nou macOS Golden Gate 27.3 RC</h2><p>Apple se pregătește de lansarea oficială a următoarei actualizări majore pentru computerele sale, oferind acum versiunea Release Candidate (RC) pentru dezvoltatori. Dacă nu apar bug-uri majore în ultima clipă, acest build va ajunge în scurt timp pe dispozitivele tuturor utilizatorilor din România și din întreaga lume. Actualizarea vine la doar o săptămână după cel de-al treilea beta și promite modificări importante pentru experiența de zi cu zi pe Mac.</p><br><h2>Noutăți majore în Safari și Siri AI</h2><p>Printre cele mai vizibile noutăți se numără introducerea filelor verticale (Vertical Tabs) și a unui mod întunecat adaptiv (Adaptive Dark Mode) pentru browserul Safari, funcții mult așteptate de cei care lucrează cu multe tab-uri deschise. În plus, Siri primește o versiune îmbunătățită de inteligență artificială, capabilă să ducă la bun sfârșit acțiuni complexe direct în aplicațiile native ale ecosistemului Apple.</p><br><h2>Live Activities și securitate sporită</h2><p>Utilizatorii de MacBook Pro cu ecran PROLED se pot bucura acum de Live Activities native, o funcționalitate utilă preluată din ecosistemul mobil. Pe partea de securitate, Apple a adăugat un patch important care împiedică instrumentele din linia de comandă să accepte certificate web compromise. De asemenea, sistemul introduce avertismente clare pentru aplicațiile bazate pe agenți AI, oferind un control fin asupra folderelor și datelor accesate.</p><br><h2>Disponibilitate și instalare pe Mac</h2><p>Actualizarea poate fi deja testată de cei înscriși în programul de dezvoltatori mergând în <strong>System Settings > General > Software Update</strong>. Pentru utilizatorii obișnuiți din România, lansarea finală va avea loc în curând, fără costuri suplimentare, respectând standardele de confidențialitate și reglementările UE în vigoare.</p>",
+    "body_en": "<h2>What is New in macOS Golden Gate 27.3 RC</h2><p>Apple has officially seeded the release candidate version of macOS Golden Gate 27.3 to developers, bringing the software one step closer to a public release. Arriving just a week after the third beta, this build represents the final iteration of the operating system unless critical bugs are discovered. Mac users around the globe can expect refined performance and new features geared toward productivity and security.</p><br><h2>Safari Upgrades and Smarter Siri AI</h2><p>Among the standout features in this release are Vertical Tabs and an Adaptive Dark Mode for Safari, designed to improve browsing organization and comfort. Furthermore, Siri receives a more capable AI integration, allowing the voice assistant to complete advanced tasks natively within Apple apps. These additions aim to streamline everyday workflows for power users and casual users alike.</p><br><h2>Live Activities and Expanded Security Measures</h2><p>Native Live Activities are now available on the latest PROLED MacBook Pro models, bringing glanceable updates directly to the desktop. On the security front, macOS 27.3 patches a vulnerability preventing command-line tools from accepting compromised web certificates. Apple is also giving users tighter control over data sharing, introducing explicit warnings for apps employing AI agents that request broad system access.</p><br><h2>Availability and How to Update</h2><p>Registered developers can download the update by navigating to System Settings, selecting General, and checking Software Update while opted into developer betas. A stable public release is expected to reach all eligible machines shortly, continuing Apple's focus on user privacy and system integrity.</p>",
+    "highlights_ro": [
+      "Apple a lansat versiunea Release Candidate (RC) pentru macOS Golden Gate 27.3, ultima treaptă înainte de lansarea publică.",
+      "Actualizarea este gratuită pentru toți utilizatorii compatibili din România și UE, fiind disponibilă prin System Settings.",
+      "Avem funcții noi pentru Safari, un Siri AI mult mai capabil și un control sporit asupra permisiunilor aplicațiilor."
+    ],
+    "highlights_en": [
+      "Apple has released the macOS Golden Gate 27.3 Release Candidate, representing the final build before the public rollout.",
+      "The software update is free for all compatible Mac users worldwide through the system settings menu.",
+      "Key additions include Vertical Tabs, Adaptive Dark Mode, smarter Siri AI, and enhanced app permission controls."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-07T18:25:22+00:00",
+    "source_names": [
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-07-macos-golden-gate-27-3-rc_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-07-apple-releases-ipados-watchos-27-3",
     "slug_ro": "apple-lanseaza-ipados-watchos-27-3",
     "url": "https://9to5mac.com/2026/12/07/apple-releases-ipados-27-3-rc-plus-watchos-27-3-and-more/",
