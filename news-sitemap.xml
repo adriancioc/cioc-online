@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-08-google-launches-nano-banana-3-gemini/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T17:00:00+00:00</news:publication_date>
+      <news:title>Google Launches Nano Banana 3 AI Model in Gemini and Search</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-08-google-launches-nano-banana-3-gemini/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T17:00:00+00:00</news:publication_date>
+      <news:title>Google a lansat Nano Banana 3: Noul AI de editare foto în Gemini</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-08-motorola-razr-flex-leaks-design-specs/</loc>
     <news:news>
       <news:publication>
@@ -1297,94 +1319,6 @@
       </news:publication>
       <news:publication_date>2026-12-06T19:11:59+00:00</news:publication_date>
       <news:title>Apple pregătește un App Store dedicat pentru agenți AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-06-jimmy-matrix-m9-pro-review-water/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:00:29+00:00</news:publication_date>
-      <news:title>JIMMY Matrix M9 Pro Review: Smart Water Purifier &amp; Soda Maker</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-06-jimmy-matrix-m9-pro-review-water/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T18:00:29+00:00</news:publication_date>
-      <news:title>Review JIMMY Matrix M9 Pro: Purificator de apă cu sifon integrat</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-06-airpods-deals-us-market/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T17:52:00+00:00</news:publication_date>
-      <news:title>AirPods Price Drops: Are They Worth the Hype?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-06-airpods-deals-us-market/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T17:52:00+00:00</news:publication_date>
-      <news:title>Reduceri masive la AirPods pe Amazon: Merită efortul?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-06-samsung-galaxy-s27-leaked-prices/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T17:33:59+00:00</news:publication_date>
-      <news:title>Samsung Galaxy S27: Leaked European Prices and Specs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-06-samsung-galaxy-s27-leaked-prices/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T17:33:59+00:00</news:publication_date>
-      <news:title>Samsung Galaxy S27: Prețuri și specificații zvonite pentru Europa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-06-vought-rising-trailer-prime-video/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T17:29:12+00:00</news:publication_date>
-      <news:title>Vought Rising: Prime Video Drops Official Trailer at CCXP</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-06-vought-rising-trailer-prime-video/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T17:29:12+00:00</news:publication_date>
-      <news:title>Vought Rising: Prime Video lansează trailerul prequel-ului The Boys</news:title>
     </news:news>
   </url>
 </urlset>

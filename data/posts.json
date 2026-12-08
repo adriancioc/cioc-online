@@ -1,5 +1,46 @@
 [
   {
+    "slug": "2026-12-08-google-launches-nano-banana-3-gemini",
+    "slug_ro": "google-lansat-nano-banana-3-gemini",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+    "category": "AI",
+    "virality_score": 9,
+    "focus_keyword_ro": "Google Nano Banana 3 Gemini",
+    "focus_keyword_en": "Google Nano Banana 3 Gemini",
+    "title_ro": "Google a lansat Nano Banana 3: Noul AI de editare foto în Gemini",
+    "title_en": "Google Launches Nano Banana 3 AI Model in Gemini and Search",
+    "summary": "Google unveils Nano Banana 3 for Gemini and Search. Discover new object layer editing, transparent backgrounds, and custom style prompts.",
+    "summary_ro": "Google lansează modelul AI Nano Banana 3 în Gemini și Search. Află ce aduce nou la editarea pe straturi, elemente vectoriale SVG și fundaluri transparente.",
+    "summary_en": "Google unveils Nano Banana 3 for Gemini and Search. Discover new object layer editing, transparent backgrounds, and custom style prompts.",
+    "body_ro": "<h2>Google lansează Nano Banana 3 pentru editare foto avansată</h2><p>Google a anunțat lansarea oficială a Nano Banana 3, cel mai nou și performant model AI al companiei dedicat generării și editării de imagini. Disponibil deja în aplicația Gemini și în Google Search, noul model aduce un nivel de precizie fără precedent pentru utilizatorii obișnuiți și profesioniști, rezolvând una dintre cele mai mari probleme ale generării foto prin inteligență artificială: modificarea accidentală a detaliilor nedorite.</p><h2>Editare pe straturi și izolare precisă a obiectelor</h2><p>Până acum, o simplă modificare a unui obiect dintr-o imagine generată cu AI risca să schimbe complet stilul, iluminarea sau fundalul întregii fotografii. Cu Nano Banana 3, Google introduce o tehnologie bazată pe segmentarea avansată a obiectelor. Utilizatorii pot selecta direct un element dintr-o poză prin atingere, schițare sau comandă text pentru a-i schimba culoarea, forma sau textura, fără a afecta restul compoziției.</p><p>De asemenea, modelul are capacitatea de a descompune imagini plate în straturi individuale separate: fundal, obiecte principale și text. Acest lucru permite mutarea sau eliminarea elementelor dintr-o fotografie în timp ce AI-ul reconstruiește automat suprafețele ascunse în spatele acestora. O altă funcție foarte așteptată este suportul nativ pentru fundaluri transparente, ideal pentru crearea de stickere, logo-uri sau materiale promoționale.</p><h2>Stiluri personalizate și export în format vectorial SVG</h2><p>O altă inovație adusă în aplicația Gemini este introducerea stilurilor personalizate. Utilizatorii pot încărca câteva imagini de referință sau își pot salva paletele de culori și fonturile preferate. Ulterior, aceste stiluri pot fi apelate rapid în orice proiect folosind mențiuni de tipul @nume_stil. De asemenea, Gemini oferă acum o galerie de șabloane predefinite create în colaborare cu diferiți artiști și designeri.</p><p>Pentru comunitatea de design, Nano Banana 3 introduce posibilitatea de a genera fișiere vectoriale scalabile (SVG) cu straturi editabile. Spre deosebire de fișierele de tip raster, grafica vectorială permite modificarea textului și aplicarea de efecte dinamice de umbră sau reflexie fără a fi necesară o nouă generare AI de la zero. Imagini generate au la bază rezoluții native 1K și 2K, având opțiunea de upscaling până la 4K.</p><h2>Disponibilitate și transparență prin SynthID</h2><p>Noul model Nano Banana 3 este lansat la nivel global și este accesibil gratuit sau prin abonamentele premium ale companiilor. Utilizatorii îl pot testa direct în aplicația mobilă și web Gemini, în Google Search, Notebook și Antigravity, iar abonații Google AI Pro și Ultra au acces extins în Google Docs, Slides și Drive. Toate imaginile generate sau modificate prin Nano Banana 3 conțin watermark-ul invizibil SynthID, dezvoltat de Google DeepMind pentru a garanta transparența conținutului creat de AI.</p>",
+    "body_en": "<h2>Google Announces Nano Banana 3 for Advanced Image Editing</h2><p>Google has officially launched Nano Banana 3, its newest and most capable AI model designed for image generation and granular image editing. Available immediately across the Gemini app and Google Search, this latest model introduces unprecedented precision for casual users and design professionals alike, addressing one of the biggest challenges in AI photography: unwanted side effects when editing specific visual elements.</p><h2>Object-Level Control and Layer Decomposition</h2><p>Previously, adjusting a small detail in an AI-generated image often resulted in unwanted alterations to the entire lighting, background, or aesthetic style. Nano Banana 3 solves this through advanced object segmentation. Users can now isolate specific items within a frame by tapping, sketching, or using precise text prompts. You can alter clothing colors, rewrite poster headlines, or replace props without disturbing the surrounding context.</p><p>Furthermore, Nano Banana 3 can break down flat composite images into separate functional layers: background, subjects, and typography. The model reconstructs hidden surface areas automatically, allowing creator tools to move, resize, or remove individual elements seamlessly. Native support for transparent backgrounds is also included, making sticker creation, logo rendering, and asset composition effortless.</p><h2>Custom Style Presets and Scalable Vector Output</h2><p>Within the redesigned Gemini app interface, Google is introducing custom style presets. Users can upload aesthetic reference photos or define corporate color palettes and typography, saving them under dedicated handles. By simply using @mentions like @brandstyle, Gemini can instantly apply those visual guidelines across new posters, presentation slides, or social graphics.</p><p>For professional design workflows, Nano Banana 3 brings native support for layered Scalable Vector Graphics (SVG). Designers can adjust generated text layers or re-position dynamic elements like reflections and shadows directly without needing a full AI re-prompt. Images are created natively in 1K and 2K resolution, with full 4K upscaling available across supported Gemini platforms.</p><h2>Global Rollout and SynthID Watermarking</h2><p>Nano Banana 3 is rolling out globally starting today. Standard users can test the capabilities within Gemini, Google Search, Gemini Notebook, and Antigravity. Premium Google AI Pro and Ultra subscribers gain deeper integration across Google Docs, Slides, and Drive. To ensure transparency and content safety, every visual output generated or edited with Nano Banana 3 includes Google DeepMind's invisible SynthID watermark.</p>",
+    "highlights_ro": [
+      "Google a lansat oficial Nano Banana 3, cel mai avansat model AI de generare și editare de imagini din ecosistemul Gemini.",
+      "Modelul permite izolarea obiectelor, editarea pe straturi separate, exportul în format SVG vectorial și generarea de fundaluri transparente.",
+      "Disponibil de astăzi în aplicația Gemini, Google Search și suita Google Workspace pentru utilizatorii individuali și abonații Pro/Ultra."
+    ],
+    "highlights_en": [
+      "Google officially launched Nano Banana 3, its flagship image generation and editing AI model inside Gemini.",
+      "Features include object-level isolation, layer decomposition, transparent background creation, and editable SVG file exports.",
+      "Rolling out globally today across the Gemini app, Google Search, and Google Workspace applications for Pro and Ultra subscribers."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-08T17:00:00+00:00",
+    "source_names": [
+      "Google The Keyword",
+      "9to5Mac",
+      "Android Authority",
+      "TechCrunch"
+    ],
+    "images": [
+      "assets/images/2026-12-08-google-launches-nano-banana-3-gemini_1.jpg",
+      "assets/images/2026-12-08-google-launches-nano-banana-3-gemini_2.jpg",
+      "assets/images/2026-12-08-google-launches-nano-banana-3-gemini_3.jpg",
+      "assets/images/2026-12-08-google-launches-nano-banana-3-gemini_4.jpg",
+      "assets/images/2026-12-08-google-launches-nano-banana-3-gemini_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-08-motorola-razr-flex-leaks-design-specs",
     "slug_ro": "motorola-razr-flex-randari-specificatii",
     "url": "https://9to5google.com/2026/12/08/motorola-razr-flex-gets-leaked-again-with-fast-charging-and-a-stylus-support/",
