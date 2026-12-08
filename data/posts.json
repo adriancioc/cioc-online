@@ -37,6 +37,40 @@
     ]
   },
   {
+    "slug": "2026-12-08-google-pixel-6-updates-ended",
+    "slug_ro": "google-pixel-6-final-actualizari",
+    "url": "https://9to5google.com/2026/12/07/google-pixel-6-updates-end/",
+    "category": "TELEFOANE",
+    "virality_score": 9,
+    "focus_keyword_ro": "Google Pixel 6 actualizari",
+    "focus_keyword_en": "Google Pixel 6 updates",
+    "title_ro": "Google oprește oficial actualizările pentru seria Pixel 6 și Pixel 6 Pro",
+    "title_en": "Google officially ends updates for Pixel 6 and Pixel 6 Pro",
+    "summary": "Google has officially sunset software updates for the Pixel 6 and Pixel 6 Pro lineup after five years on the market. Read the full story.",
+    "summary_ro": "Google a pus punct suportului software pentru telefoanele Google Pixel 6 și 6 Pro după cinci ani pe piață. Află detaliile complete.",
+    "summary_en": "Google has officially sunset software updates for the Pixel 6 and Pixel 6 Pro lineup after five years on the market. Read the full story.",
+    "body_ro": "<h2>Final de drum pentru primele telefoane cu procesor Tensor</h2><p>A trecut puțin peste o jumătate de deceniu de la momentul în care Google a schimbat macazul în lumea telefoanelor inteligente prin lansarea seriei Pixel 6. Echipate cu primul procesor proprietar Tensor, Pixel 6 și Pixel 6 Pro au reprezentat un pas uriaș pentru companie, venind la pachet și cu o promisiune extinsă de suport software pe o perioadă de cinci ani. Totuși, orice început are și un sfârșit, iar gigantul din Mountain View a încheiat oficial ciclul de actualizări pentru aceste dispozitive populare.</p><br><h2>Ce se întâmplă cu telefoanele Pixel 6 în prezent</h2><p>Deși termenul inițial de expirare a suportului era programat pentru luna octombrie a acestui an, Google a oferit o serie de actualizări de securitate suplimentare atât în toamnă, cât și în luna decembrie. În urma acestor decizii, seria Pixel 6 se oprește oficial la versiunea Android 17 QPR1 și nu va mai primi pachetul QPR2 lansat recent pentru modelele mai noi. Utilizatorii care folosesc în continuare aceste dispozitive în România sau în Uniunea Europeană nu vor mai beneficia de cele mai recente patch-uri de securitate sau optimizări de sistem.</p><br><h2>Situația modelului Pixel 6a și impactul pentru utilizatori</h2><p>În timp ce frații mai mari au fost trecuți oficial pe lista dispozitivelor scoase din ecuația actualizărilor majore, modelul accesibil Pixel 6a rămâne deocamdată pe linia de plutire. Acesta ar urma să beneficieze de suport software până la mijlocul anului 2027, deși primele semne arată că s-ar putea să rateze trecerea la versiunile viitoare de Android. Pentru deținătorii din România, lipsa actualizărilor de securitate înseamnă că este momentul ideal să ia în calcul un upgrade către o generație mai nouă, precum Pixel 8 sau Pixel 9.</p><br><h2>Verdictul cioc.online</h2><p>Odată cu retragerea seriei Pixel 6, Google închide un capitol important din istoria diviziei sale hardware. Chiar dacă telefoanele încă funcționează impecabil în utilizarea de zi cu zi, lipsa actualizărilor de securitate le face vulnerabile în fața amenințărilor cibernetice moderne. Recomandarea noastră este să fiți extrem de vigilenți dacă folosiți în continuare un astfel de dispozitiv ca telefon principal.</p>",
+    "body_en": "<h2>The end of the road for Google's first Tensor phones</h2><p>Just over five years after their initial debut, Google has officially pulled the plug on software updates for the Pixel 6 and Pixel 6 Pro. As the very first smartphones powered by Google's custom Tensor chips, these devices also kicked off the company's commitment to extended five-year support lifecycles, paving the way for the modern era of Pixel hardware.</p><br><h2>What staying on Android 17 QPR1 means for users</h2><p>Although support was originally slated to conclude back in October to mark the five-year anniversary, Google surprised users by pushing out extra security patches through the fall and December. However, the Pixel 6 duo now officially stops at Android 17 QPR1, missing out entirely on the QPR2 software drop released for newer supported devices. For everyday users across Europe and globally, this means no more system improvements or critical security patches going forward.</p><br><h2>Pixel 6a status and what comes next</h2><p>While the flagship models have graduated to legacy status, the mid-range Pixel 6a hangs on for a bit longer, with support anticipated to run through mid-2027. Even so, signs indicate it might skip future major Android versions. For owners of the original Pixel 6 lineup, continuing to use an unpatched daily driver poses increasing security risks, making an upgrade to newer hardware a prudent choice for 2026.</p><br><h2>The cioc.online verdict</h2><p>Google retiring the Pixel 6 series marks the closing of a foundational chapter for its custom silicon journey. While the hardware remains surprisingly capable today, lacking security updates means it is time to look toward newer generations to keep your data fully protected.</p>",
+    "highlights_ro": [
+      "Google a încheiat oficial ciclul de actualizări software pentru seria Pixel 6 și Pixel 6 Pro după puțin peste cinci ani de la lansare.",
+      "Telefoanele rămân blocate la versiunea Android 17 QPR1, fără acces la actualizările viitoare lansate în această lună.",
+      "Modelul mai accesibil Pixel 6a rămâne momentan susținut oficial de către gigantul din Mountain View până la mijlocul anului 2027."
+    ],
+    "highlights_en": [
+      "Google has officially ended software support for the Tensor-powered Pixel 6 and Pixel 6 Pro after just over five years.",
+      "The devices are left running Android 17 QPR1, missing out on the newer QPR2 release rolled out earlier this month.",
+      "The budget-friendly Pixel 6a remains supported for now, with security patches expected to continue through mid-2027."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-08T04:00:00+00:00",
+    "source_names": [
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-08-google-pixel-6-updates-ended_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-08-aarp-principal-financial-offline-security-ai",
     "slug_ro": "aarp-principal-financial-sisteme-offline-securitate",
     "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
