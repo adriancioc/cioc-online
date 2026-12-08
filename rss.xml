@@ -12,6 +12,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-08-apple-watch-siri-recap-privacy-probe_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Realme 17 Ultra: New Flagship with Snapdragon 8 Gen 5</title>
+    <link>https://cioc.online/en/posts/2026-12-08-realme-17-ultra-official-launch/</link>
+    <guid>https://cioc.online/en/posts/2026-12-08-realme-17-ultra-official-launch/</guid>
+    <description>Realme officially confirms the 17 Ultra, the first in its number series to carry the Ultra moniker, featuring the new &#x27;Own Your Game&#x27; slogan.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-08-realme-17-ultra-official-launch_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Six Years of AirPods Max: Apple&#x27;s Premium Audio Journey</title>
     <link>https://cioc.online/en/posts/2026-12-08-six-years-of-airpods-max/</link>
     <guid>https://cioc.online/en/posts/2026-12-08-six-years-of-airpods-max/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-07-teamviewer-urgent-security-patch-rce/</guid>
     <description>TeamViewer warns users to patch a maximum severity remote code execution flaw immediately. Here is what you need to do to stay protected.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-07-teamviewer-urgent-security-patch-rce_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google Blocks Sensitive Android Features During Suspicious Calls</title>
-    <link>https://cioc.online/en/posts/2026-12-07-google-blocks-android-features-during-scam/</link>
-    <guid>https://cioc.online/en/posts/2026-12-07-google-blocks-android-features-during-scam/</guid>
-    <description>New Android security feature blocks banking apps and APK installations while talking to unknown callers to prevent financial scams.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-07-google-blocks-android-features-during-scam_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
