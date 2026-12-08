@@ -1,5 +1,43 @@
 [
   {
+    "slug": "2026-12-08-youtube-on-android-auto-full-app",
+    "slug_ro": "youtube-pe-android-auto-aplicatia-completa",
+    "url": "https://www.androidauthority.com/youtube-android-auto-hands-on-early-look-3743772/",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "YouTube pe Android Auto",
+    "focus_keyword_en": "YouTube on Android Auto",
+    "title_ro": "YouTube pe Android Auto: Aplicația completă vine cu redare 4K și PiP",
+    "title_en": "YouTube on Android Auto Hands-On: Full App, 4K, and PiP Support",
+    "summary": "Discover what the official YouTube app on Android Auto brings, featuring full interface access, high-resolution playback, and strict parking safety rules.",
+    "summary_ro": "Află ce aduce nou aplicația oficială YouTube pe Android Auto, cum funcționează redarea video doar în staționare și ce opțiuni sunt disponibile în mașină.",
+    "summary_en": "Discover what the official YouTube app on Android Auto brings, featuring full interface access, high-resolution playback, and strict parking safety rules.",
+    "body_ro": "<h2>O premieră mult așteptată pentru șoferi</h2><p>Aplicația oficială YouTube a început să își facă apariția în versiunile beta pentru Android Auto, oferind utilizatorilor o experiență completă direct pe ecranul mașinii. Deși momentan funcția este disponibilă doar pentru un grup restrâns de testeri și a fost activată manual, primele teste detaliate scot la iveală o interfață surprinzător de complexă, care depășește cu mult simplul rol de player multimedia minimalist conceput special pentru autovehicule.</p><br><h2>Interfață completă și opțiuni avansate de redare</h2><p>Spre deosebire de alte aplicații adaptate pentru bordul mașinii, YouTube pe Android Auto se prezintă practic sub forma aplicației principale optimizate pentru modul peisaj. Utilizatorii au acces la feed-ul principal, clipuri Shorts, secțiunea de abonamente și istoricul personal. În mod surprinzător, meniurile de calitate merg mult peste rezoluția Full HD promisă inițial, incluzând opțiuni de la 144p până la uimitoarea rezoluție 2160p, deși ecranul mașinii va scala automat conținutul în funcție de specificațiile unității centrale.</p><br><h2>Siguranța pe primul loc: Restricții în mers și PiP</h2><p>Google respectă cu strictețe normele de siguranță rutieră: aplicația poate fi folosită la adevărata sa valoare doar atunci când autovehiculul este oprit și frâna de mână este trasă. În plus, funcția Picture-in-Picture (PiP) este integrată nativ, permițând comutarea ușoară între navigație și conținutul video. Tranziția de la staționare la rulare va transforma automat clipurile în fluxuri audio, un beneficiu probabil rezervat abonaților YouTube Premium, deși gigantul din Mountain View nu a clarificat încă toate detaliile legate de această funcționalitate în Uniunea Europeană.</p><br><h2>Ce urmează pentru utilizatorii din România</h2><p>Pentru șoferii din România care folosesc frecvent Waze sau Google Maps pe Android Auto, această adiție va transforma timpii morți din ambuteiaje sau opririle în benzinării într-o experiență multimedia completă. Rămâne de văzut cât de repede va extinde Google accesul la această funcție pentru toți utilizatorii și ce impact va avea legislația europeană strictă asupra utilizării ecranelor multimedia în timpul staționării la semafor.</p>",
+    "body_en": "<h2>A major infotainment milestone</h2><p>The official YouTube app has started appearing in beta builds of Android Auto, giving a glimpse into how video streaming will integrate into modern vehicle dashboards. Although currently spotted only by select testers via manual workarounds, early hands-on reports reveal a remarkably robust application that mirrors the standard mobile and tablet experience rather than a simplified, car-only variant.</p><br><h2>Full interface and high-resolution playback</h2><p>Unlike restricted media players typically found in cars, YouTube on Android Auto brings the familiar Home feed, Shorts, Subscriptions, and your personal library directly to the dashboard display. Testing showed that video quality selectors go far beyond basic 1080p expectations, listing options all the way up to 2160p 4K, even though head units will ultimately downscale the stream to fit native screen resolutions.</p><br><h2>Safety restrictions and picture-in-picture</h2><p>Google maintains strict safety protocols by enforcing playback strictly while the vehicle is parked. Picture-in-picture functionality allows seamless multitasking when jumping back to navigation apps. As the vehicle shifts from park to drive, media transitions to background audio, though final requirements for non-Premium accounts across European markets remain to be officially detailed by Google.</p><br><h2>Outlook for European drivers</h2><p>For drivers across Europe relying on Android Auto for daily commutes, native YouTube integration represents a welcome addition for long charging stops or stationary traffic delays. As Google prepares for a wider public rollout, European compliance with digital and safety regulations will closely dictate how these in-car entertainment features scale.</p>",
+    "highlights_ro": [
+      "Aplicația oficială YouTube a fost descoperită în stadiu de testare pe Android Auto 18.3 beta, oferind o interfață completă și nu una simplificată.",
+      "Disponibilitatea în România și UE va urma lansării oficiale Google, costul depinzând de abonamentul YouTube Premium pentru redarea în fundal.",
+      "cioc.online consideră că integrarea este extrem de utilă pentru pauzele lungi din trafic, respectând normele stricte de siguranță rutieră."
+    ],
+    "highlights_en": [
+      "The official YouTube app has been spotted in Android Auto 18.3 beta, offering a surprisingly full-featured interface rather than a stripped-down car mode.",
+      "EU and global rollouts will follow Google's official server-side activation, with pricing tied to existing YouTube ecosystem standards.",
+      "cioc.online views this integration as a major quality-of-life upgrade for parked vehicles while strictly adhering to road safety regulations."
+    ],
+    "story_type": "rumor_leak",
+    "published_at": "2026-12-08T04:11:09+00:00",
+    "source_names": [
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-08-youtube-on-android-auto-full-app_1.jpg",
+      "assets/images/2026-12-08-youtube-on-android-auto-full-app_2.jpg",
+      "assets/images/2026-12-08-youtube-on-android-auto-full-app_3.jpg",
+      "assets/images/2026-12-08-youtube-on-android-auto-full-app_4.jpg",
+      "assets/images/2026-12-08-youtube-on-android-auto-full-app_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-08-samsung-galaxy-a58-renders-leak",
     "slug_ro": "samsung-galaxy-a58-randari-scursi",
     "url": "https://www.gsmarena.com/samsung_galaxy_a58_renders_leak-news-75808.php",

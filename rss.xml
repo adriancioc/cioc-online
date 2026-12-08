@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>YouTube on Android Auto Hands-On: Full App, 4K, and PiP Support</title>
+    <link>https://cioc.online/en/posts/2026-12-08-youtube-on-android-auto-full-app/</link>
+    <guid>https://cioc.online/en/posts/2026-12-08-youtube-on-android-auto-full-app/</guid>
+    <description>Discover what the official YouTube app on Android Auto brings, featuring full interface access, high-resolution playback, and strict parking safety rules.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-08-youtube-on-android-auto-full-app_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Samsung Galaxy A58 Renders Leak: Key Island is Gone</title>
     <link>https://cioc.online/en/posts/2026-12-08-samsung-galaxy-a58-renders-leak/</link>
     <guid>https://cioc.online/en/posts/2026-12-08-samsung-galaxy-a58-renders-leak/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-07-critical-microsoft-azure-exchange-vulnerabilities/</guid>
     <description>CISA warns of actively exploited vulnerabilities in Microsoft Azure and Exchange. Learn how to secure your infrastructure against these critical threats.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-07-critical-microsoft-azure-exchange-vulnerabilities_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>vivo S70: First Official Look at the New Series</title>
-    <link>https://cioc.online/en/posts/2026-12-07-vivo-s70-official-look/</link>
-    <guid>https://cioc.online/en/posts/2026-12-07-vivo-s70-official-look/</guid>
-    <description>vivo has officially revealed the design of the S70 series. Check out the hardware specs, including the Snapdragon 8s Gen 4 and 7000mAh battery.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-07-vivo-s70-official-look_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
