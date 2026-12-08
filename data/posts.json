@@ -140,6 +140,40 @@
     ]
   },
   {
+    "slug": "2026-12-07-apple-releases-macos-27-3-rc",
+    "slug_ro": "apple-macos-27-3-rc-noutati",
+    "url": "https://9to5mac.com/2026/12/07/apple-releases-macos-27-3-rc-heres-whats-coming/",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "macOS 27.3 RC",
+    "focus_keyword_en": "macOS 27.3 RC",
+    "title_ro": "Apple lansează macOS 27.3 RC: Ce noutăți aduce pentru Mac",
+    "title_en": "Apple Releases macOS 27.3 RC: Here Is What Is Coming",
+    "summary": "Apple has rolled out macOS 27.3 RC to developers and public beta testers. Discover the key new features, privacy controls, and Safari updates.",
+    "summary_ro": "Apple a lansat macOS 27.3 RC pentru dezvoltatori și beta testeri. Află ce noutăți importante aduce update-ul pentru Mac și Apple Intelligence.",
+    "summary_en": "Apple has rolled out macOS 27.3 RC to developers and public beta testers. Discover the key new features, privacy controls, and Safari updates.",
+    "body_ro": "<h2>Ce aduce macOS 27.3 RC pentru utilizatorii de Mac</h2><p>Apple se apropie cu pași repezi de lansarea finală a unei noi actualizări majore pentru sistemul de operare al computerelor sale. Compania a pus la dispoziția dezvoltatorilor și a testerilor publici prima versiune Release Candidate (RC) pentru macOS 27.3. Această etapă indică faptul că versiunea finală este aproape gata să ajungă pe toate dispozitivele compatibile din întreaga lume, inclusiv în România.</p><p>Actualizarea aduce o serie de modificări importante, atât sub capotă, cât și direct în interfața pe care o folosești zilnic. Printre noutățile principale se numără controale avansate de confidențialitate, funcții extinste pentru asistentul inteligent și îmbunătățiri notabile aduse browserului Safari.</p><h2>Confidențialitate sporită și controale pentru agenții AI</h2><p>Odată cu creșterea popularității agenților AI capabili să interacționeze cu datele personale, Apple a introdus un set nou de controale pentru permisiunea Full Disk Access. Această măsură vine în întâmpinarea utilizatorilor preocupați de confidențialitate, oferind o transparență mult mai mare asupra modului în care aplicațiile accesează fișierele sensibile de pe Mac.</p><p>În plus, actualizarea introduce un indicator permanent în bara de meniu atunci când o aplicație preia controlul asupra altei aplicații prin intermediul permisiunilor speciale. Deși acest indicator a stârnit controverse din cauza lipsei unui comutator nativ de dezactivare în interfață, comunitatea a găsit deja o metodă prin Terminal pentru a-l gestiona.</p><h2>Extinderea Apple Intelligence și noutăți în Safari</h2><p>Pe partea de inteligență artificială, macOS 27.3 extinde suportul Apple Intelligence pentru utilizatorii de Mac din China, adăugând totodată compatibilitate pentru alte patru limbi în Siri AI: chineză tradițională, norvegiană, turcă și vietnameză. Siri primește și capabilități extinse de gestionare a fișierelor și acțiuni mai complexe în aplicațiile native.</p><p>Browserul Safari primește la rândul său două funcții mult așteptate: file verticale (Vertical Tabs) și un mod întunecat adaptiv (Adaptive Dark Mode). La nivelul întregului sistem, utilizatorii se pot bucura de suport nativ pentru Live Activities în bara de meniu și de un nou economisitor de ecran denumit Pro Light.</p>",
+    "body_en": "<h2>What to Expect from macOS 27.3 RC</h2><p>Apple is moving closer to the public rollout of its latest Mac operating system update, releasing the first Release Candidate (RC) build for macOS 27.3 to developers and public beta testers. This milestone indicates that the final public release is just around the corner.</p><p>The new build introduces several under-the-hood enhancements alongside visible user-facing improvements designed to refine the overall Mac experience, security, and multitasking capabilities.</p><h2>Enhanced Privacy and System Controls</h2><p>As increasingly capable AI agents gain deeper access to personal data, Apple is stepping up privacy safeguards. macOS 27.3 introduces new privacy controls for Full Disk Access, giving users better oversight of third-party software interactions.</p><p>Additionally, Apple has added a persistent menu bar indicator that appears when an app uses system override permissions to control another application. While a direct toggle to turn off this indicator is currently absent from system settings, power users have already identified a quick Terminal workaround.</p><h2>Siri AI Expansion and Safari Upgrades</h2><p>On the artificial intelligence front, macOS 27.3 expands Apple Intelligence availability to Mac users in China and adds support for four new languages in Siri AI: Traditional Chinese, Norwegian, Turkish, and Vietnamese. Siri also gains more complex cross-app actions and file management capabilities.</p><p>In Safari, the update brings Vertical Tabs and Adaptive Dark Mode. System-wide additions include native Live Activities support in the menu bar, native Markdown rendering in Quick Look, and a brand-new Pro Light screensaver.</p>",
+    "highlights_ro": [
+      "Apple a lansat macOS 27.3 RC (build 26C60) pentru dezvoltatori și utilizatorii înscrisi în programul public beta.",
+      "Update-ul este disponibil gratuit pentru Mac-urile compatibile și include optimizări importante de sistem.",
+      "Descoperă pe cioc.online pașii exacți pentru comanda din Terminal prin care poți gestiona noile alerte de sistem."
+    ],
+    "highlights_en": [
+      "Apple has released macOS 27.3 RC (build 26C60) for developers and public beta testers.",
+      "The update is free for compatible Mac devices and focuses on security, AI expansion, and browser improvements.",
+      "Check cioc.online for the exact Terminal workaround to manage the new system override menu bar indicator."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-07T18:24:45+00:00",
+    "source_names": [
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-07-apple-releases-macos-27-3-rc_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-07-apple-releases-ipados-watchos-27-3",
     "slug_ro": "apple-lanseaza-ipados-watchos-27-3",
     "url": "https://9to5mac.com/2026/12/07/apple-releases-ipados-27-3-rc-plus-watchos-27-3-and-more/",
