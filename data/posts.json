@@ -37,6 +37,44 @@
     ]
   },
   {
+    "slug": "2026-12-08-samsung-oneplus-battery-upgrades",
+    "slug_ro": "baterii-gigant-samsung-oneplus",
+    "url": "https://www.androidauthority.com/galaxy-s28-early-battery-rumor-3744110/",
+    "category": "TELEFOANE",
+    "virality_score": 8,
+    "focus_keyword_ro": "baterii telefoane 2026",
+    "focus_keyword_en": "smartphone battery capacity 2026",
+    "title_ro": "Baterii de 6000mAh pe Samsung și 10000mAh pe OnePlus",
+    "title_en": "Samsung and OnePlus Push Smartphone Battery Limits",
+    "summary": "Samsung tests 6,000mAh batteries for S28, while OnePlus prepares a 10,000mAh phone. The future of mobile battery life is evolving fast.",
+    "summary_ro": "Samsung testează baterii mai mari pentru S28, în timp ce OnePlus pregătește un telefon cu 10.000mAh. Viitorul autonomiei mobile se schimbă.",
+    "summary_en": "Samsung tests 6,000mAh batteries for S28, while OnePlus prepares a 10,000mAh phone. The future of mobile battery life is evolving fast.",
+    "body_ro": "<h2>Revoluția bateriilor mobile: Samsung și OnePlus cresc miza</h2><p>Industria smartphone-urilor a stagnat mult timp la pragul de 5.000mAh, însă anul 2026 pare să fie momentul în care autonomia devine prioritatea numărul unu. Cele mai recente informații din piață indică schimbări majore pentru giganții Samsung și OnePlus.</p><h2>Samsung Galaxy S28: Spre 6.000mAh</h2><p>Deși seria Galaxy S27 nu a ajuns încă pe piață, zvonurile despre succesorul său, Galaxy S28, au început deja să circule. Conform rapoartelor recente, Samsung testează baterii cu o capacitate semnificativ mai mare decât cele actuale. Dacă S27 Ultra este așteptat să atingă pragul de 5.700mAh sau 5.800mAh, testele pentru S28 sugerează o valoare care ar putea atinge sau depăși 6.000mAh.</p><p>Această evoluție ar marca o schimbare de strategie binevenită pentru Samsung, care a menținut capacități similare timp de peste cinci ani. Totuși, trebuie să privim aceste date cu prudență: dezvoltarea hardware este imprevizibilă, iar planurile se pot schimba până la lansarea finală.</p><h2>OnePlus Turbo 7: Record de 10.000mAh</h2><p>În timp ce Samsung se concentrează pe flagship-uri, OnePlus pare gata să spargă barierele cu modelul Turbo 7. Surse din industrie indică faptul că acest dispozitiv va integra o baterie de 10.000mAh, folosind tehnologia avansată siliciu-carbon (Si-C). Această tehnologie permite densități energetice mult mai mari fără a crește exponențial dimensiunea fizică a celulei.</p><p>Spre deosebire de designul cu celule divizate utilizat pentru încărcare rapidă, OnePlus ar putea opta pentru o singură celulă masivă, gestionată de un cip custom de alimentare. Se speculează că acest model ar putea ajunge pe piețele globale sub numele de Nord 7, oferind o autonomie care ar putea depăși cu ușurință două zile de utilizare intensă.</p><h2>Ce înseamnă acest lucru pentru utilizatori?</h2><p>Trecerea la baterii de peste 6.000mAh și chiar 10.000mAh nu este doar o cifră de marketing. Este un răspuns direct la cererea pentru ecrane cu rată de refresh ridicată și procesare AI intensivă. În timp ce flagship-urile tradiționale pun accent pe echilibru, noile modele OnePlus arată că există o piață vastă pentru utilizatorii care pun autonomia pe primul loc.</p><p>Rămâne de văzut dacă Samsung va reuși să implementeze aceste baterii mari fără a compromite designul subțire al seriei S. Până atunci, competiția între producătorii chinezi și liderii de piață precum Samsung împinge tehnologia bateriilor într-o direcție extrem de promițătoare pentru consumatorul final.</p>",
+    "body_en": "<h2>The Battery Revolution: Samsung and OnePlus Raise the Stakes</h2><p>For years, the smartphone industry has been stuck around the 5,000mAh mark, but 2026 is shaping up to be the year when battery life finally becomes the top priority. Recent industry leaks point to major shifts for both Samsung and OnePlus.</p><h2>Samsung Galaxy S28: Aiming for 6,000mAh</h2><p>Although the Galaxy S27 series hasn't even launched yet, rumors regarding its successor, the Galaxy S28, are already surfacing. According to recent reports, Samsung is testing batteries with significantly higher capacities. While the S27 Ultra is tipped to reach 5,700mAh or 5,800mAh, tests for the S28 suggest a capacity that could hit or exceed 6,000mAh.</p><p>This evolution would mark a welcome strategic shift for Samsung, which has maintained similar capacities for over half a decade. However, these reports should be viewed with caution: hardware development is unpredictable, and plans can change significantly before the final product hits the assembly line.</p><h2>OnePlus Turbo 7: The 10,000mAh Milestone</h2><p>While Samsung focuses on flagship refinement, OnePlus is ready to break boundaries with the upcoming Turbo 7. Industry leaks suggest this device will pack a 10,000mAh battery, utilizing advanced silicon-carbon (Si-C) technology. This tech allows for much higher energy density without exponentially increasing the physical size of the battery cell.</p><p>Unlike the split-cell designs often used for fast charging, OnePlus may opt for a single massive cell, managed by a custom power management chip. There is speculation that this model could reach global markets as the Nord 7, offering battery life that could easily exceed two days of heavy usage.</p><h2>What This Means for Users</h2><p>The move to batteries exceeding 6,000mAh and even 10,000mAh is not just a marketing gimmick. It is a direct response to the demands of high-refresh-rate displays and intensive AI processing. While traditional flagships focus on balance, new models from brands like OnePlus demonstrate a growing market for users who prioritize longevity above all else.</p><p>It remains to be seen whether Samsung can implement these larger batteries without compromising the slim design of the S series. Until then, the competition between Chinese manufacturers and market leaders like Samsung is pushing battery technology in a direction that is extremely promising for the end consumer.</p>",
+    "highlights_ro": [
+      "Samsung testează baterii de până la 6.000mAh pentru seria Galaxy S28.",
+      "OnePlus Turbo 7 va introduce o baterie masivă de 10.000mAh cu tehnologie siliciu-carbon.",
+      "Producătorii renunță treptat la pragul de 5.000mAh, oferind autonomie mult mai mare."
+    ],
+    "highlights_en": [
+      "Samsung is testing batteries up to 6,000mAh for the upcoming Galaxy S28 series.",
+      "OnePlus Turbo 7 is set to launch with a massive 10,000mAh silicon-carbon battery.",
+      "Smartphone manufacturers are finally moving beyond the 5,000mAh standard."
+    ],
+    "story_type": "rumor_leak",
+    "published_at": "2026-12-08T18:40:09+00:00",
+    "source_names": [
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-08-samsung-oneplus-battery-upgrades_1.jpg",
+      "assets/images/2026-12-08-samsung-oneplus-battery-upgrades_2.jpg",
+      "assets/images/2026-12-08-samsung-oneplus-battery-upgrades_3.jpg",
+      "assets/images/2026-12-08-samsung-oneplus-battery-upgrades_4.jpg",
+      "assets/images/2026-12-08-samsung-oneplus-battery-upgrades_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-08-google-gemini-notebook-comics-ai-redesign",
     "slug_ro": "google-gemini-notebook-comics-redesign",
     "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",

@@ -12,6 +12,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-08-microsoft-releases-windows-10-security-update_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Samsung and OnePlus Push Smartphone Battery Limits</title>
+    <link>https://cioc.online/en/posts/2026-12-08-samsung-oneplus-battery-upgrades/</link>
+    <guid>https://cioc.online/en/posts/2026-12-08-samsung-oneplus-battery-upgrades/</guid>
+    <description>Samsung tests 6,000mAh batteries for S28, while OnePlus prepares a 10,000mAh phone. The future of mobile battery life is evolving fast.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-08-samsung-oneplus-battery-upgrades_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Google Gemini Notebook Can Now Turn Your Notes into Comics</title>
     <link>https://cioc.online/en/posts/2026-12-08-google-gemini-notebook-comics-ai-redesign/</link>
     <guid>https://cioc.online/en/posts/2026-12-08-google-gemini-notebook-comics-ai-redesign/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-07-tesla-spacex-merger-failed/</guid>
     <description>Elon Musk&#x27;s attempt to merge Tesla and SpaceX has been called off. Discover the financial reasons and the market impact of this failed deal.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-07-tesla-spacex-merger-failed_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Gemini Voice Switching Bug on Android Auto</title>
-    <link>https://cioc.online/en/posts/2026-12-07-gemini-android-auto-voice-bug/</link>
-    <guid>https://cioc.online/en/posts/2026-12-07-gemini-android-auto-voice-bug/</guid>
-    <description>Android Auto users are reporting that Google Gemini keeps switching voices randomly. Here is what we know about the ongoing issue.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-07-gemini-android-auto-voice-bug_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
