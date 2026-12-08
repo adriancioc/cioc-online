@@ -26,6 +26,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-08-google-launches-nano-banana-3-gemini_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Apple Watch Series 12 Hits New Low Price in US</title>
+    <link>https://cioc.online/en/posts/2026-12-08-apple-watch-series-12-price-drop/</link>
+    <guid>https://cioc.online/en/posts/2026-12-08-apple-watch-series-12-price-drop/</guid>
+    <description>Apple Watch Series 12 reaches an all-time low price in the US. Discover the new features and improvements in this latest model.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-08-apple-watch-series-12-price-drop_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Motorola Razr Flex Leaks Reveal Design, Specs and Stylus Support</title>
     <link>https://cioc.online/en/posts/2026-12-08-motorola-razr-flex-leaks-design-specs/</link>
     <guid>https://cioc.online/en/posts/2026-12-08-motorola-razr-flex-leaks-design-specs/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-07-gemini-android-auto-voice-bug/</guid>
     <description>Android Auto users are reporting that Google Gemini keeps switching voices randomly. Here is what we know about the ongoing issue.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-07-gemini-android-auto-voice-bug_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>macOS Golden Gate 27.3 Release Candidate Now Available</title>
-    <link>https://cioc.online/en/posts/2026-12-07-macos-golden-gate-27-3-rc/</link>
-    <guid>https://cioc.online/en/posts/2026-12-07-macos-golden-gate-27-3-rc/</guid>
-    <description>Apple has seeded the macOS Golden Gate 27.3 release candidate to developers, featuring new Safari tools, upgraded Siri AI, and tighter security.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-07-macos-golden-gate-27-3-rc_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
