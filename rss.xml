@@ -117,6 +117,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-07-android-auto-redesign-features_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Intel Confirms Hyper-Threading Hardware Bug Across Generations</title>
+    <link>https://cioc.online/en/posts/2026-12-07-intel-confirms-hyper-threading-bug/</link>
+    <guid>https://cioc.online/en/posts/2026-12-07-intel-confirms-hyper-threading-bug/</guid>
+    <description>Intel acknowledges a hardware bug affecting Hyper-Threading on multiple processor generations without a direct microcode fix.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-07-intel-confirms-hyper-threading-bug_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>DoorDash Breach: 274 Million Email Addresses Exposed</title>
     <link>https://cioc.online/en/posts/2026-12-07-doordash-breach-274-million-emails/</link>
     <guid>https://cioc.online/en/posts/2026-12-07-doordash-breach-274-million-emails/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-07-review-brother-mfc-j5010dw-mfc-j5117dw/</guid>
     <description>We tested the new Brother MFC-J5010DW and MFC-J5117DW multifunction printers. Discover if these are the right fit for your office productivity.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-07-review-brother-mfc-j5010dw-mfc-j5117dw_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Critical Security Alert: Microsoft Azure and Exchange Exploits</title>
-    <link>https://cioc.online/en/posts/2026-12-07-critical-microsoft-azure-exchange-vulnerabilities/</link>
-    <guid>https://cioc.online/en/posts/2026-12-07-critical-microsoft-azure-exchange-vulnerabilities/</guid>
-    <description>CISA warns of actively exploited vulnerabilities in Microsoft Azure and Exchange. Learn how to secure your infrastructure against these critical threats.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-07-critical-microsoft-azure-exchange-vulnerabilities_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

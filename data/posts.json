@@ -572,6 +572,40 @@
     ]
   },
   {
+    "slug": "2026-12-07-intel-confirms-hyper-threading-bug",
+    "slug_ro": "intel-confirma-bug-hyper-threading-procesoare",
+    "url": "https://zonait.ro/intel-hyper-threading-bug/",
+    "category": "SECURITATE",
+    "virality_score": 8,
+    "focus_keyword_ro": "bug hyper-threading intel",
+    "focus_keyword_en": "intel hyper-threading bug",
+    "title_ro": "Intel confirmă un bug Hyper-Threading pe mai multe generații",
+    "title_en": "Intel Confirms Hyper-Threading Hardware Bug Across Generations",
+    "summary": "Intel acknowledges a hardware bug affecting Hyper-Threading on multiple processor generations without a direct microcode fix.",
+    "summary_ro": "Intel a recunoscut o eroare hardware legată de Hyper-Threading care afectează generațiile recente de procesoare. Află detaliile pe cioc.online.",
+    "summary_en": "Intel acknowledges a hardware bug affecting Hyper-Threading on multiple processor generations without a direct microcode fix.",
+    "body_ro": "<h2>O problemă ignorată sau un compromis hardware inevitabil?</h2><p>Industria hardware este zguduită de o nouă recunoaștere oficială venită din partea Intel. Compania a publicat documentația unei erori hardware care afectează mai multe generații de procesoare Core, punând sub semnul întrebării eficiența tehnologiei Hyper-Threading pe care tot gigantul american a consacrat-o pe piață.</p><p>Conform documentelor observate de specialiștii din industrie, problema generează întârzieri semnificative în execuția instrucțiunilor atunci când două fire de execuție împart același nucleu fizic. Impactul se traduce prin încetiniri de performanță greu de anticipat în aplicațiile uzuale.</p><h2>Generații afectate și lipsa unei soluții clare</h2><p>Eroarea a fost identificată pentru familiile populare Alder Lake, Raptor Lake, Raptor Lake Refresh, dar și pentru unele modele recente din seria Core Ultra 200U. Situația devine complicată prin faptul că Intel nu oferă un remediu direct prin microcod, sugerând că o eventuală rezolvare ar putea veni prin actualizări de BIOS de la producătorii de plăci de bază.</p><p>Această abordare indirectă ridică semne de întrebare cu privire la eventualele scăderi de performanță pe care un astfel de remediu le-ar putea aduce în utilizarea de zi cu zi. Utilizatorii care folosesc PC-uri pentru randare, gaming sau sarcini intense așteaptă cu interes poziția oficială a producătorilor de plăci de bază.</p><h2>Ce trebuie să facă utilizatorii din România</h2><p>Pentru moment, impactul exact în utilizarea zilnică rămâne dificil de cuantificat, iar Intel nu a detaliat frecvența cu care apare această eroare. Recomandarea principală este să fii atent la viitoarele actualizări UEFI/BIOS lansate de producătorul plăcii tale de bază, dar să analizezi cu prudență aplicarea lor dacă acestea vin cu o scădere masivă a performanței generale a sistemului.</p>",
+    "body_en": "<h2>A major hardware oversight affecting core performance</h2><p>The tech industry is facing a new hardware hurdle as Intel quietly published documentation detailing a persistent bug affecting multiple generations of Core processors. The issue is directly tied to Hyper-Threading, a technology pioneered by Intel to improve concurrent task execution on physical cores.</p><p>According to the technical disclosures, processors can experience significant delays in instruction execution when tasks share the same physical core. While it does not necessarily lead to immediate system crashes, it introduces unpredictable performance slowdowns that complicate software optimization.</p><h2>Widespread impact across recent architectures</h2><p>The documented error spans across several popular generations, including Alder Lake, Raptor Lake, Raptor Lake Refresh, and select recently launched Core Ultra 200U processors. What concerns professionals and enthusiasts alike is the lack of a direct microcode patch from Intel.</p><p>Instead, Intel implies that mitigation might rely on motherboard manufacturers pushing out updated BIOS versions. This leaves users wondering about potential performance trade-offs that might accompany future firmware updates.</p><h2>What to watch out for moving forward</h2><p>Since Intel has not specified the exact triggers or the exact performance penalty in daily usage, the real-world impact remains uncertain. Users are advised to monitor upcoming UEFI updates closely and weigh the pros and cons of applying potential workarounds once they become widely available across different hardware platforms.</p>",
+    "highlights_ro": [
+      "Intel a recunoscut oficial o eroare hardware legată de tehnologia Hyper-Threading.",
+      "Bug-ul afectează familiile de procesoare Alder Lake, Raptor Lake și Meteor Lake.",
+      "Nu există momentan un patch direct de la Intel, soluția fiind lăsată pe seama producătorilor de plăci de bază."
+    ],
+    "highlights_en": [
+      "Intel officially documented a hardware bug tied to the Hyper-Threading technology.",
+      "Affected families include Alder Lake, Raptor Lake, and recent Meteor Lake processors.",
+      "No direct fix from Intel yet; motherboard manufacturers might need to issue BIOS updates."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-07T15:16:41+00:00",
+    "source_names": [
+      "Zona IT"
+    ],
+    "images": [
+      "assets/images/2026-12-07-intel-confirms-hyper-threading-bug_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-07-doordash-breach-274-million-emails",
     "slug_ro": "doordash-breach-274-milioane-emailuri",
     "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",

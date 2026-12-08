@@ -354,6 +354,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-07-intel-confirms-hyper-threading-bug/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T15:16:41+00:00</news:publication_date>
+      <news:title>Intel Confirms Hyper-Threading Hardware Bug Across Generations</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-07-intel-confirms-hyper-threading-bug/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07T15:16:41+00:00</news:publication_date>
+      <news:title>Intel confirmă un bug Hyper-Threading pe mai multe generații</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-07-doordash-breach-274-million-emails/</loc>
     <news:news>
       <news:publication>
