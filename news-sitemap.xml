@@ -266,6 +266,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-08-apple-holiday-deals-amazon/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T19:11:58+00:00</news:publication_date>
+      <news:title>Apple Holiday Deals: AirPods, MacBook Air, and Apple Watch</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-08-apple-holiday-deals-amazon/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T19:11:58+00:00</news:publication_date>
+      <news:title>Reduceri Apple de sărbători: AirPods, MacBook Air și Apple Watch</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-08-samsung-cuts-galaxy-a-production/</loc>
     <news:news>
       <news:publication>
