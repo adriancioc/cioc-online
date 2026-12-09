@@ -68,6 +68,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-09-samsung-galaxy-s27-128gb-return/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:17:40+00:00</news:publication_date>
+      <news:title>Samsung Galaxy S27: The 128GB Return</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-09-samsung-galaxy-s27-128gb-return/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:17:40+00:00</news:publication_date>
+      <news:title>Samsung Galaxy S27: Revenire controversată la 128GB</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-09-airpods-pro-3-amazon-deal-analysis/</loc>
     <news:news>
       <news:publication>
