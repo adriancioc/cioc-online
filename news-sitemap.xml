@@ -134,6 +134,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-09-oneplus-turbo-7-10000-mah-battery/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T08:51:02+00:00</news:publication_date>
+      <news:title>OnePlus Turbo 7 rumored to feature a record 10,000 mAh battery</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-09-oneplus-turbo-7-10000-mah-battery/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T08:51:02+00:00</news:publication_date>
+      <news:title>OnePlus Turbo 7 pregătește o baterie record de 10.000 mAh</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-09-samsung-acquires-modexus-ai-cooling/</loc>
     <news:news>
       <news:publication>
