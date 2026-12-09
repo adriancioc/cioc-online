@@ -209,6 +209,40 @@
     ]
   },
   {
+    "slug": "2026-12-09-kodak-slidetag-e-ink-tracker",
+    "slug_ro": "kodak-slidetag-tracker-e-ink",
+    "url": "https://9to5google.com/2026/12/09/kodak-slidetag-android-iphone-e-ink-tracker/",
+    "category": "GADGETURI",
+    "virality_score": 5,
+    "focus_keyword_ro": "Kodak SlideTag",
+    "focus_keyword_en": "Kodak SlideTag",
+    "title_ro": "Kodak SlideTag: Tracker cu ecran E-Ink pentru poze și localizare",
+    "title_en": "Kodak SlideTag: E-Ink Tracker for Photos and Location",
+    "summary": "Kodak introduces the SlideTag, a tracker compatible with Android and iOS featuring an E-Ink display for photos and tracking.",
+    "summary_ro": "Kodak lansează SlideTag, un tracker compatibil Android și iOS care integrează un ecran E-Ink pentru fotografii și funcții de localizare.",
+    "summary_en": "Kodak introduces the SlideTag, a tracker compatible with Android and iOS featuring an E-Ink display for photos and tracking.",
+    "body_ro": "<h2>Un tracker cu personalitate retro</h2><p>Piața dispozitivelor de localizare a devenit extrem de aglomerată, însă Kodak încearcă să aducă un suflu nou cu modelul SlideTag. Spre deosebire de trackerele clasice, acesta integrează un ecran E-Ink care permite afișarea unor fotografii sau informații utile, totul într-un format ce amintește de diapozitivele foto de 35mm.</p><h2>Funcționalități și compatibilitate</h2><p>Kodak SlideTag nu este doar un accesoriu estetic. Acesta oferă compatibilitate duală, fiind capabil să funcționeze atât cu rețeaua Apple Find My, cât și cu Google Find Hub. Această versatilitate îl face util indiferent dacă folosești un iPhone sau un smartphone cu Android. Ecranul E-Ink poate stoca până la 12 fotografii, care pot fi schimbate prin intermediul aplicației dedicate, Kodak Memory Link.</p><h2>Design și experiența de utilizare</h2><p>Dispozitivul este produs de Reto, aceeași companie responsabilă pentru camera foto digitală Kodak Chamera. Utilizatorii pot alege între opt stiluri diferite de carcase, inspirate din estetica retro. Un detaliu interesant este sistemul de vânzare de tip „blind box”, unde designul este o surpriză până la deschiderea cutiei. Există chiar și o variantă rară, disponibilă într-o singură cutie din 64.</p><h2>Merită investiția?</h2><p>La un preț de 35 USD, Kodak SlideTag se poziționează ca un gadget accesibil pentru cei care vor să combine utilul cu plăcutul. Deși funcțiile de afișare a calendarelor sau a listelor sunt binevenite, principalul avantaj rămâne personalizarea vizuală. Totuși, disponibilitatea rămâne limitată la retaileri internaționali precum Amazon sau B&H, ceea ce poate îngreuna achiziția pentru utilizatorii din România. Este un produs de nișă care atrage prin design, dar rămâne de văzut cât de practic va fi ecranul E-Ink în utilizarea zilnică pe termen lung.</p>",
+    "body_en": "<h2>A Tracker with Retro Flair</h2><p>The market for item trackers has become crowded, but Kodak is attempting to differentiate with the new SlideTag. Unlike standard trackers, this device features an E-Ink display that can showcase photos or useful widgets, all wrapped in a design inspired by classic 35mm photo slides.</p><h2>Features and Compatibility</h2><p>The Kodak SlideTag is more than just a visual accessory. It offers dual-network compatibility, working seamlessly with both Apple Find My and Google Find Hub. This versatility makes it an option for both iPhone and Android users. The E-Ink screen can store up to 12 photos, which can be synced and updated via the Kodak Memory Link app.</p><h2>Design and User Experience</h2><p>The device is manufactured by Reto, the same company behind the Kodak Chamera digital keychain camera. Users can choose from eight different frame styles inspired by classic photography. An interesting aspect is the blind-box sales format, where the design remains a surprise until you open the package. There is even a rare ninth style that appears in only one out of every 64 boxes.</p><h2>Is it Worth It?</h2><p>Priced at $35, the Kodak SlideTag is an affordable gadget for those looking to combine utility with aesthetics. While features like displaying calendars or lists are welcome, the main draw is visual personalization. However, availability is currently limited to international retailers like Amazon or B&H, which may be a hurdle for some. It is a niche product that succeeds in design, though its long-term practicality remains to be seen.</p>",
+    "highlights_ro": [
+      "Kodak a lansat SlideTag, un tracker hibrid cu ecran E-Ink.",
+      "Dispozitivul costă 35 USD și funcționează cu rețelele Apple Find My și Google Find Hub.",
+      "Permite stocarea a 12 fotografii și afișarea de widget-uri personalizate."
+    ],
+    "highlights_en": [
+      "Kodak launched the SlideTag, a hybrid tracker with an E-Ink screen.",
+      "The device costs $35 and works with Apple Find My and Google Find Hub.",
+      "It supports storing 12 photos and displaying custom widgets."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-09T14:35:55+00:00",
+    "source_names": [
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-09-kodak-slidetag-e-ink-tracker_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-09-google-launches-gemini-agent-for-business",
     "slug_ro": "google-lanseaza-agentul-gemini-pentru-business",
     "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
