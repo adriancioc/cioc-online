@@ -112,6 +112,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-09-google-launches-gemini-agent-for-business/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T14:30:00+00:00</news:publication_date>
+      <news:title>Google launches Gemini agent for business globally</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-09-google-launches-gemini-agent-for-business/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T14:30:00+00:00</news:publication_date>
+      <news:title>Google lansează agentul Gemini pentru business la nivel global</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-09-why-you-need-passkeys-in-2026/</loc>
     <news:news>
       <news:publication>
@@ -1341,138 +1363,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T20:42:43.644438+00:00</news:publication_date>
       <news:title>Meta Muse Charm: Dispozitivul AI care vrea să înlocuiască telefonul</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-tesla-spacex-merger-failed/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:56:09+00:00</news:publication_date>
-      <news:title>Tesla-SpaceX Merger Fails: Why Musk&#x27;s Grand Plan Collapsed</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-tesla-spacex-merger-failed/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:56:09+00:00</news:publication_date>
-      <news:title>Fuziunea Tesla-SpaceX a picat: De ce planul lui Musk a eșuat</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-gemini-android-auto-voice-bug/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:54:38+00:00</news:publication_date>
-      <news:title>Gemini Voice Switching Bug on Android Auto</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-gemini-android-auto-voice-bug/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:54:38+00:00</news:publication_date>
-      <news:title>Bug Gemini în Android Auto: Asistentul își schimbă vocea singur</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-macos-golden-gate-27-3-rc/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:25:22+00:00</news:publication_date>
-      <news:title>macOS Golden Gate 27.3 Release Candidate Now Available</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-macos-golden-gate-27-3-rc/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:25:22+00:00</news:publication_date>
-      <news:title>macOS Golden Gate 27.3 Release Candidate: Ce aduce nou Apple</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-apple-releases-macos-27-3-rc/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:24:45+00:00</news:publication_date>
-      <news:title>Apple Releases macOS 27.3 RC: Here Is What Is Coming</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-apple-releases-macos-27-3-rc/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:24:45+00:00</news:publication_date>
-      <news:title>Apple lansează macOS 27.3 RC: Ce noutăți aduce pentru Mac</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-apple-releases-ipados-watchos-27-3/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:20:27+00:00</news:publication_date>
-      <news:title>Apple Releases iPadOS 27.3 and watchOS 27.3 RC Updates</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-apple-releases-ipados-watchos-27-3/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:20:27+00:00</news:publication_date>
-      <news:title>Apple lansează iPadOS 27.3 și watchOS 27.3 RC: Ce aduc nou</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-samsung-galaxy-s27-price-rumors/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:02:02+00:00</news:publication_date>
-      <news:title>Samsung Galaxy S27: Good News Regarding Potential Price Hikes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-samsung-galaxy-s27-price-rumors/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:02:02+00:00</news:publication_date>
-      <news:title>Samsung Galaxy S27: Vestea bună despre prețurile noilor modele</news:title>
     </news:news>
   </url>
 </urlset>

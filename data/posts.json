@@ -175,6 +175,41 @@
     ]
   },
   {
+    "slug": "2026-12-09-google-launches-gemini-agent-for-business",
+    "slug_ro": "google-lanseaza-agentul-gemini-pentru-business",
+    "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+    "category": "AI",
+    "virality_score": 9,
+    "focus_keyword_ro": "Google Gemini agent business",
+    "focus_keyword_en": "Google Gemini agent business",
+    "title_ro": "Google lansează agentul Gemini pentru business la nivel global",
+    "title_en": "Google launches Gemini agent for business globally",
+    "summary": "Google expands its Gemini agent for businesses worldwide. Learn how it automates complex tasks in Workspace and integrates third-party AI models.",
+    "summary_ro": "Google extinde accesul la agentul Gemini pentru companii. Află cum automatizează sarcinile complexe în Workspace și integrează modele AI externe.",
+    "summary_en": "Google expands its Gemini agent for businesses worldwide. Learn how it automates complex tasks in Workspace and integrates third-party AI models.",
+    "body_ro": "<h2>Revoluția AI în mediul de lucru</h2><p>Google a anunțat oficial extinderea globală a agentului Gemini pentru companii, marcând o schimbare majoră în modul în care echipele gestionează sarcinile zilnice. Sundar Pichai, CEO-ul Google și Alphabet, a subliniat că trecerea de la un AI care doar oferă informații la unul care execută acțiuni concrete este prioritatea numărul unu.</p><h2>Capabilități avansate pentru productivitate</h2><p>Noul agent Gemini este integrat direct în Google Workspace. Acesta poate coordona calendare, poate extrage date din fișierele companiei și poate redacta răspunsuri complexe în Gmail. Mai mult, agentul funcționează ca un asistent universal, capabil să interacționeze cu platforme externe precum Jira, Microsoft 365, Salesforce, ServiceNow și Slack, fără a fi nevoie de transferuri complicate de date.</p><p>O noutate importantă este introducerea așa-numitelor <strong>minis</strong>. Acestea sunt agenți specializați care pot fi setați pentru sarcini repetitive, cum ar fi onboarding-ul angajaților sau generarea rapoartelor săptămânale, totul fără a scrie cod. Aceste minis pot avea propria identitate și pot colabora direct cu membrii echipei.</p><h2>Platformă deschisă pentru modele multiple</h2><p>Google Cloud devine astfel singurul furnizor care oferă acces la cele mai importante modele AI din piață într-o singură platformă unificată. Administratorii pot opta acum pentru integrarea modelelor Anthropic Claude Opus 5.5 și Claude Sonnet 5.5, urmând ca soluțiile OpenAI să fie disponibile începând de săptămâna viitoare. Această abordare flexibilă permite companiilor să aleagă modelul care se potrivește cel mai bine nevoilor lor specifice.</p><h2>Impactul asupra eficienței</h2><p>Primele rezultate raportate de companii precum Deloitte sau Logitech arată o reducere drastică a timpului necesar pentru fluxurile de lucru complexe. Ceea ce înainte dura zile întregi, acum poate fi finalizat în câteva minute. Cu peste 100 de milioane de licențe vândute pentru servicii de AI, Google mizează pe faptul că acest agent va deveni noul standard pentru munca de birou, punând accent pe securitate și controlul datelor prin Knowledge Catalog.</p>",
+    "body_en": "<h2>The AI revolution in the workplace</h2><p>Google has officially announced the global expansion of the Gemini agent for businesses, marking a major shift in how teams handle daily tasks. Sundar Pichai, CEO of Google and Alphabet, emphasized that moving from an AI that just provides information to one that executes concrete actions is the top priority.</p><h2>Advanced capabilities for productivity</h2><p>The new Gemini agent is integrated directly into Google Workspace. It can coordinate schedules, pull data from company files, and draft complex replies in Gmail. Furthermore, the agent acts as a universal assistant, capable of interacting with external platforms like Jira, Microsoft 365, Salesforce, ServiceNow, and Slack, without the need for complicated data transfers.</p><p>An important new feature is the introduction of so-called <strong>minis</strong>. These are specialized agents that can be set up for repetitive tasks, such as employee onboarding or generating weekly reports, all without writing code. These minis can have their own identity and can collaborate directly with team members.</p><h2>Open platform for multiple models</h2><p>Google Cloud is becoming the only provider to offer access to the most important AI models on the market within a single unified platform. Administrators can now opt to integrate Anthropic Claude Opus 5.5 and Claude Sonnet 5.5 models, with OpenAI solutions set to be available starting next week. This flexible approach allows companies to choose the model that best fits their specific needs.</p><h2>Impact on efficiency</h2><p>Early results reported by companies like Deloitte and Logitech show a drastic reduction in the time required for complex workflows. What used to take days can now be completed in minutes. With over 100 million seats sold for AI services, Google is betting that this agent will become the new standard for office work, focusing on security and data control through the Knowledge Catalog.</p>",
+    "highlights_ro": [
+      "Google a lansat oficial agentul Gemini pentru business la nivel global.",
+      "Acesta automatizează sarcini în Gmail, Sheets și se conectează la Jira, Salesforce sau Slack.",
+      "Companiile pot integra acum și modele de la Anthropic sau OpenAI direct în platforma Google."
+    ],
+    "highlights_en": [
+      "Google has officially launched the Gemini business agent globally.",
+      "It automates tasks in Gmail and Sheets while connecting to Jira, Salesforce, and Slack.",
+      "Companies can now integrate Anthropic and OpenAI models directly into the Google platform."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-09T14:30:00+00:00",
+    "source_names": [
+      "Google The Keyword"
+    ],
+    "images": [
+      "assets/images/2026-12-09-google-launches-gemini-agent-for-business_1.jpg",
+      "assets/images/2026-12-09-google-launches-gemini-agent-for-business_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-09-why-you-need-passkeys-in-2026",
     "slug_ro": "de-ce-sa-folosesti-passkeys-in",
     "url": "https://cioc.online/evergreen/tip-two-factor-passkeys",
