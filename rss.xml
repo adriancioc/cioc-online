@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Apple releases new wallpaper for iPhone and Mac</title>
+    <link>https://cioc.online/en/posts/2026-12-09-new-apple-kukatpally-wallpaper/</link>
+    <guid>https://cioc.online/en/posts/2026-12-09-new-apple-kukatpally-wallpaper/</guid>
+    <description>Apple has released a new artistic wallpaper to celebrate the opening of the Apple Kukatpally store in India. Download it now in high resolution.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-09-new-apple-kukatpally-wallpaper_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple reveals the most downloaded apps of 2026</title>
     <link>https://cioc.online/en/posts/2026-12-09-most-downloaded-apple-apps-2026/</link>
     <guid>https://cioc.online/en/posts/2026-12-09-most-downloaded-apple-apps-2026/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-08-google-analytics-ask-advisor-gemini/</guid>
     <description>Google introduces Ask Advisor in Analytics, a Gemini-powered assistant designed to help marketers analyze 2026 data for 2027 planning.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-08-google-analytics-ask-advisor-gemini_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google Gemini Notebook Can Now Turn Your Notes into Comics</title>
-    <link>https://cioc.online/en/posts/2026-12-08-google-gemini-notebook-comics-ai-redesign/</link>
-    <guid>https://cioc.online/en/posts/2026-12-08-google-gemini-notebook-comics-ai-redesign/</guid>
-    <description>Google updates Gemini Notebook with a comic generator powered by Nano Banana 3 and a redesigned Neural Expressive UI for Android.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-08-google-gemini-notebook-comics-ai-redesign_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

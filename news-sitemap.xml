@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-09-new-apple-kukatpally-wallpaper/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:59:29+00:00</news:publication_date>
+      <news:title>Apple releases new wallpaper for iPhone and Mac</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-09-new-apple-kukatpally-wallpaper/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:59:29+00:00</news:publication_date>
+      <news:title>Apple lansează un nou wallpaper pentru iPhone și Mac</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-09-most-downloaded-apple-apps-2026/</loc>
     <news:news>
       <news:publication>
@@ -1385,72 +1407,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T18:02:02+00:00</news:publication_date>
       <news:title>Samsung Galaxy S27: Vestea bună despre prețurile noilor modele</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-fitbit-edge-december-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:00:00+00:00</news:publication_date>
-      <news:title>Fitbit Edge gets major December update with new features</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-fitbit-edge-december-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:00:00+00:00</news:publication_date>
-      <news:title>Fitbit Edge primește o actualizare majoră cu funcții noi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-google-launches-ai-video-tools/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:00:00+00:00</news:publication_date>
-      <news:title>Google turns your raw clips into professional videos using AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-google-launches-ai-video-tools/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T18:00:00+00:00</news:publication_date>
-      <news:title>Google transformă clipurile tale în videoclipuri profesionale cu AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-xbox-google-apple-login/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T17:57:56+00:00</news:publication_date>
-      <news:title>Xbox Now Supports Google and Apple Account Sign-ins</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-xbox-google-apple-login/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T17:57:56+00:00</news:publication_date>
-      <news:title>Xbox elimină obligativitatea contului Microsoft pentru utilizatori</news:title>
     </news:news>
   </url>
 </urlset>
