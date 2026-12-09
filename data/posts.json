@@ -1,5 +1,40 @@
 [
   {
+    "slug": "2026-12-09-why-you-need-passkeys-in-2026",
+    "slug_ro": "de-ce-sa-folosesti-passkeys-in",
+    "url": "https://cioc.online/evergreen/tip-two-factor-passkeys",
+    "category": "SECURITATE",
+    "virality_score": 8,
+    "focus_keyword_ro": "ce sunt passkeys",
+    "focus_keyword_en": "what are passkeys",
+    "title_ro": "Passkeys vs Parole: De ce să faci schimbarea în 2026",
+    "title_en": "Passkeys vs Passwords: Why to Switch in 2026",
+    "summary": "Stop using weak passwords and SMS 2FA. Learn how to enable Passkeys to secure your accounts in 2026 with our step-by-step guide.",
+    "summary_ro": "Renunță la parolele clasice și SMS 2FA. Află cum să activezi Passkeys pentru conturile tale și de ce sunt mult mai sigure în 2026.",
+    "summary_en": "Stop using weak passwords and SMS 2FA. Learn how to enable Passkeys to secure your accounts in 2026 with our step-by-step guide.",
+    "body_ro": "<h2>Viitorul autentificării este aici</h2><p>În 2026, securitatea digitală a devenit o prioritate critică. Deși am fost obișnuiți decenii la rând să memorăm parole complexe și să așteptăm coduri SMS pentru autentificarea în doi pași (2FA), aceste metode sunt acum veriga slabă a securității tale online. Atacatorii au devenit experți în phishing, iar codurile trimise prin SMS pot fi interceptate cu ușurință.</p><h2>Ce este un Passkey?</h2><p>Un Passkey este standardul modern de autentificare care înlocuiește parola clasică. Acesta funcționează pe baza unui sistem de criptare asimetrică: o cheie publică este stocată pe serverul serviciului pe care îl folosești, iar cheia privată rămâne în siguranță pe dispozitivul tău (iPhone, Android sau PC). Accesul se face prin biometrie (FaceID, amprentă) sau codul de deblocare al telefonului.</p><h2>Cum să activezi Passkeys în 3 pași</h2><ul><li><strong>Pasul 1: Verifică setările contului.</strong> Intră în secțiunea de securitate a platformelor pe care le folosești (ex. Google, Apple, Microsoft sau manageri de parole precum Bitwarden). Caută opțiunea 'Passkeys' sau 'Chei de acces'.</li><li><strong>Pasul 2: Înregistrează dispozitivul.</strong> Apasă pe 'Creează un Passkey'. Sistemul va solicita confirmarea prin biometrie (amprentă sau scanare facială). Odată confirmat, dispozitivul tău devine cheia ta digitală.</li><li><strong>Pasul 3: Elimină metodele vechi.</strong> După ce ai configurat Passkey-ul, poți dezactiva autentificarea prin SMS pentru acel serviciu, reducând drastic riscul de a fi victima unui atac de tip SIM swapping.</li></ul><p><strong>De ce contează pentru tine?</strong> În 2026, nu mai este vorba doar de confort, ci de protecția identității digitale. Passkeys nu pot fi ghicite, nu pot fi partajate accidental și, cel mai important, sunt unice pentru fiecare site. Chiar dacă un site suferă o breșă de date, atacatorii nu pot fura o parolă care nu există.</p><p>La <strong>cioc.online</strong>, recomandăm trecerea completă la acest standard pentru toate conturile critice: bancare, rețele sociale și e-mail. Este o investiție de 5 minute care îți oferă liniște pe termen lung.</p>",
+    "body_en": "<h2>The future of authentication is here</h2><p>In 2026, digital security has become a critical priority. While we have been accustomed for decades to memorizing complex passwords and waiting for SMS codes for two-factor authentication (2FA), these methods are now the weak link in your online security. Attackers have become experts at phishing, and SMS-based codes can be easily intercepted.</p><h2>What is a Passkey?</h2><p>A Passkey is the modern authentication standard that replaces the traditional password. It works based on an asymmetric encryption system: a public key is stored on the service provider's server, while the private key remains securely on your device (iPhone, Android, or PC). Access is granted via biometrics (FaceID, fingerprint) or your device's screen lock PIN.</p><h2>How to enable Passkeys in 3 steps</h2><ul><li><strong>Step 1: Check account settings.</strong> Navigate to the security section of the platforms you use (e.g., Google, Apple, Microsoft, or password managers like Bitwarden). Look for the 'Passkeys' option.</li><li><strong>Step 2: Register your device.</strong> Tap 'Create a Passkey'. The system will prompt you to confirm via biometrics (fingerprint or facial scan). Once confirmed, your device becomes your digital key.</li><li><strong>Step 3: Remove legacy methods.</strong> After setting up the Passkey, you can disable SMS authentication for that service, drastically reducing the risk of falling victim to SIM swapping attacks.</li></ul><p><strong>Why does it matter to you?</strong> In 2026, it is no longer just about convenience, but about protecting your digital identity. Passkeys cannot be guessed, cannot be accidentally shared, and most importantly, they are unique to every site. Even if a site suffers a data breach, attackers cannot steal a password that doesn't exist.</p><p>At <strong>cioc.online</strong>, we recommend fully switching to this standard for all critical accounts: banking, social media, and email. It is a 5-minute investment that provides long-term peace of mind.</p>",
+    "highlights_ro": [
+      "Parolele și codurile SMS sunt vulnerabile la atacuri de tip phishing și interceptare.",
+      "Passkeys folosesc criptografia asimetrică pentru a asigura accesul exclusiv prin biometrie sau PIN-ul dispozitivului.",
+      "Implementarea lor elimină riscul de a pierde conturi prin breșe de date ale furnizorilor de servicii."
+    ],
+    "highlights_en": [
+      "Passwords and SMS codes are highly vulnerable to phishing and interception.",
+      "Passkeys use asymmetric cryptography, requiring biometric or device PIN authentication.",
+      "Adopting Passkeys eliminates the risk of account takeovers from data breaches."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-09T13:30:04.228020+00:00",
+    "source_names": [
+      "cioc.online Editorial"
+    ],
+    "images": [
+      "assets/images/2026-12-09-why-you-need-passkeys-in-2026_1.jpg",
+      "assets/images/2026-12-09-why-you-need-passkeys-in-2026_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-09-instagram-app-apple-tv-expansion",
     "slug_ro": "instagram-app-apple-tv-expansion",
     "url": "https://www.macrumors.com/2026/12/09/instagram-app-for-apple-tv-more-countries/",

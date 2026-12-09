@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Passkeys vs Passwords: Why to Switch in 2026</title>
+    <link>https://cioc.online/en/posts/2026-12-09-why-you-need-passkeys-in-2026/</link>
+    <guid>https://cioc.online/en/posts/2026-12-09-why-you-need-passkeys-in-2026/</guid>
+    <description>Stop using weak passwords and SMS 2FA. Learn how to enable Passkeys to secure your accounts in 2026 with our step-by-step guide.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-09-why-you-need-passkeys-in-2026_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Instagram App for Apple TV Expands to Seven More Countries</title>
     <link>https://cioc.online/en/posts/2026-12-09-instagram-app-apple-tv-expansion/</link>
     <guid>https://cioc.online/en/posts/2026-12-09-instagram-app-apple-tv-expansion/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-08-google-launches-nano-banana-3-gemini/</guid>
     <description>Google unveils Nano Banana 3 for Gemini and Search. Discover new object layer editing, transparent backgrounds, and custom style prompts.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-08-google-launches-nano-banana-3-gemini_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple Watch Series 12 Hits New Low Price in US</title>
-    <link>https://cioc.online/en/posts/2026-12-08-apple-watch-series-12-price-drop/</link>
-    <guid>https://cioc.online/en/posts/2026-12-08-apple-watch-series-12-price-drop/</guid>
-    <description>Apple Watch Series 12 reaches an all-time low price in the US. Discover the new features and improvements in this latest model.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-08-apple-watch-series-12-price-drop_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
