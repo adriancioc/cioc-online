@@ -69,6 +69,41 @@
     ]
   },
   {
+    "slug": "2026-12-08-whatsapp-scam-alert-security-feature",
+    "slug_ro": "whatsapp-scam-alert-protectie-mesaje",
+    "url": "https://www.gsmarena.com/whatsapp_introduces_a_new_feature_to_warn_users_about_scams-news-75817.php",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "WhatsApp Scam Alert",
+    "focus_keyword_en": "WhatsApp Scam Alert",
+    "title_ro": "WhatsApp introduce Scam Alert: Cum te protejează de mesaje suspecte",
+    "title_en": "WhatsApp launches Scam Alert to protect users from fraud",
+    "summary": "WhatsApp introduces Scam Alert, a new on-device feature designed to warn users about potential scams from unknown contacts.",
+    "summary_ro": "WhatsApp lansează funcția Scam Alert pentru a detecta și bloca automat mesajele suspecte de la numere necunoscute. Află cum funcționează.",
+    "summary_en": "WhatsApp introduces Scam Alert, a new on-device feature designed to warn users about potential scams from unknown contacts.",
+    "body_ro": "<h2>WhatsApp lansează Scam Alert pentru mai multă siguranță</h2><p>Securitatea în mediul digital a devenit o prioritate absolută, iar WhatsApp face un pas important în această direcție. Noua funcție, denumită <strong>Scam Alert</strong>, este concepută pentru a identifica și avertiza utilizatorii cu privire la mesajele primite de la contacte necunoscute care prezintă riscuri de fraudă.</p><p>Această actualizare vine într-un moment în care tentativele de tip phishing și escrocheriile prin mesaje instant au devenit tot mai sofisticate. WhatsApp a ales o abordare axată pe confidențialitate, asigurându-se că nicio informație nu părăsește dispozitivul utilizatorului în procesul de analiză.</p><h2>Cum funcționează Scam Alert pe dispozitivul tău</h2><p>Spre deosebire de alte soluții care trimit datele pe serverele companiei, <strong>Scam Alert rulează local</strong>. Acest lucru înseamnă că algoritmul analizează contextul mesajului direct pe telefonul tău. Funcția poate suspenda temporar chat-urile de la numere necunoscute dacă acestea sunt marcate ca fiind potențial frauduloase.</p><p>Sistemul oferă, de asemenea, context suplimentar, cum ar fi sursa mesajului sau dacă expeditorul face parte din grupurile tale existente. Această transparență ajută utilizatorul să ia o decizie informată înainte de a răspunde sau de a accesa eventuale link-uri periculoase.</p><h2>Gestionarea alertelor și controlul utilizatorului</h2><p>Nicio tehnologie de detectare nu este perfectă, iar WhatsApp recunoaște că pot exista alerte false. În cazul în care o conversație legitimă este marcată eronat, utilizatorii au posibilitatea de a marca acel contact ca fiind <strong>de încredere</strong>. Odată făcut acest pas, sistemul nu va mai emite avertismente pentru acea conversație.</p><p>Pentru a activa funcția, utilizatorii trebuie să acceseze meniul de <strong>Setări</strong>, să navigheze către secțiunea <strong>Cont</strong> și să selecteze <strong>Scam Alert</strong>. Este un proces simplu care adaugă un strat suplimentar de protecție, fără a compromite experiența de utilizare sau criptarea end-to-end a mesajelor tale.</p><p>Această mișcare subliniază angajamentul WhatsApp de a oferi un mediu de comunicare mai sigur, punând controlul în mâinile utilizatorului. Indiferent de cât de avansat este algoritmul, vigilența rămâne cea mai bună metodă de prevenție, iar Scam Alert este instrumentul ideal pentru a susține acest comportament responsabil.</p>",
+    "body_en": "<h2>WhatsApp introduces Scam Alert for enhanced security</h2><p>Digital security is becoming a top priority, and WhatsApp is taking a significant step forward. The new feature, called <strong>Scam Alert</strong>, is designed to identify and warn users about messages from unknown contacts that pose a fraud risk.</p><p>This update comes at a time when phishing attempts and instant messaging scams have become increasingly sophisticated. WhatsApp has chosen a privacy-focused approach, ensuring that no data leaves the user's device during the analysis process.</p><h2>How Scam Alert works on your device</h2><p>Unlike other solutions that send data to company servers, <strong>Scam Alert runs locally</strong>. This means the algorithm analyzes the message context directly on your phone. The feature can pause chats from unknown numbers if they are flagged as potentially fraudulent.</p><p>The system also provides additional context, such as the source of the message or whether the sender is part of your existing groups. This transparency helps users make an informed decision before replying or accessing potentially dangerous links.</p><h2>Managing alerts and user control</h2><p>No detection technology is perfect, and WhatsApp acknowledges that false positives can occur. If a legitimate conversation is flagged incorrectly, users have the option to mark that contact as <strong>trusted</strong>. Once this step is taken, the system will no longer issue warnings for that specific conversation.</p><p>To enable the feature, users need to access the <strong>Settings</strong> menu, navigate to the <strong>Account</strong> section, and select <strong>Scam Alert</strong>. It is a simple process that adds an extra layer of protection without compromising the user experience or the end-to-end encryption of your messages.</p><p>This move underscores WhatsApp's commitment to providing a safer communication environment, putting control in the hands of the user. Regardless of how advanced the algorithm is, vigilance remains the best method of prevention, and Scam Alert is the ideal tool to support this responsible behavior.</p>",
+    "highlights_ro": [
+      "WhatsApp a lansat funcția Scam Alert pentru a avertiza utilizatorii despre mesaje potențial frauduloase.",
+      "Sistemul rulează local pe dispozitiv, păstrând criptarea end-to-end intactă.",
+      "Utilizatorii pot marca manual conversațiile ca fiind sigure dacă sistemul dă alerte false."
+    ],
+    "highlights_en": [
+      "WhatsApp is rolling out Scam Alert to warn users about potential fraudulent messages.",
+      "The feature runs entirely on-device, maintaining end-to-end encryption privacy.",
+      "Users can manually mark chats as trusted if they are flagged incorrectly."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-08T22:01:02+00:00",
+    "source_names": [
+      "GSMArena"
+    ],
+    "images": [
+      "assets/images/2026-12-08-whatsapp-scam-alert-security-feature_1.jpg",
+      "assets/images/2026-12-08-whatsapp-scam-alert-security-feature_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-08-apple-robotic-homeview-2027",
     "slug_ro": "apple-robot-homeview-lansare-2027",
     "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
