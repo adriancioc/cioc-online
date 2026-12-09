@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-09-instagram-app-apple-tv-expansion/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T12:29:37+00:00</news:publication_date>
+      <news:title>Instagram App for Apple TV Expands to Seven More Countries</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-09-instagram-app-apple-tv-expansion/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T12:29:37+00:00</news:publication_date>
+      <news:title>Instagram lansează aplicația pentru Apple TV în șapte țări noi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-09-vivo-v80-fe-india-launch/</loc>
     <news:news>
       <news:publication>
@@ -1407,138 +1429,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T12:56:26+00:00</news:publication_date>
       <news:title>TeamViewer: Vulnerabilitate critică de nota 10.0. Actualizează acum!</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-teamviewer-urgent-security-patch-rce/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T12:21:42+00:00</news:publication_date>
-      <news:title>TeamViewer Issues Urgent Security Patch for Critical Flaw</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-teamviewer-urgent-security-patch-rce/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T12:21:42+00:00</news:publication_date>
-      <news:title>Alertă TeamViewer: Actualizează urgent aplicația pentru securitate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-google-blocks-android-features-during-scam/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T11:44:48+00:00</news:publication_date>
-      <news:title>Google Blocks Sensitive Android Features During Suspicious Calls</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-google-blocks-android-features-during-scam/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T11:44:48+00:00</news:publication_date>
-      <news:title>Google blochează funcții în Android în timpul apelurilor suspecte</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-nso-group-access-pegasus-data-poland/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T11:39:40+00:00</news:publication_date>
-      <news:title>Pegasus Scandal: NSO Group Had Full Access to Intercepted Data</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-nso-group-access-pegasus-data-poland/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T11:39:40+00:00</news:publication_date>
-      <news:title>Scandal Pegasus: NSO Group a avut acces total la datele spionate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-meta-muse-ai-agent-app-eu/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T11:31:22+00:00</news:publication_date>
-      <news:title>Meta&#x27;s Muse AI Agent App Expands to the EU on iOS</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-meta-muse-ai-agent-app-eu/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T11:31:22+00:00</news:publication_date>
-      <news:title>Meta Muse AI este disponibil în România: Asistentul AI pe iOS</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-oneplus-pad-go-2r-launch-specs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T10:59:02+00:00</news:publication_date>
-      <news:title>OnePlus Pad Go 2r Officially Announced: 12.6-inch Screen &amp; 11,000mAh</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-oneplus-pad-go-2r-launch-specs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T10:59:02+00:00</news:publication_date>
-      <news:title>OnePlus Pad Go 2r lansat oficial: Ecran 2.4K și baterie 11.000 mAh</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-samsung-galaxy-a18-5g-leak-snapdragon/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T10:49:07+00:00</news:publication_date>
-      <news:title>Samsung Galaxy A18 5G Leak: Snapdragon Switch and Specs Revealed</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-samsung-galaxy-a18-5g-leak-snapdragon/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T10:49:07+00:00</news:publication_date>
-      <news:title>Samsung Galaxy A18 5G pe Snapdragon: Specificații și Preț în România</news:title>
     </news:news>
   </url>
 </urlset>
