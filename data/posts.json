@@ -1,5 +1,40 @@
 [
   {
+    "slug": "2026-12-09-ios-27-apple-pay-ai-updates",
+    "slug_ro": "ios-27-schimbari-apple-pay-si",
+    "url": "https://9to5mac.com/2026/12/08/ios-27-makes-it-easier-to-switch-between-apple-pay-cards/",
+    "category": "APLICAȚII",
+    "virality_score": 5,
+    "focus_keyword_ro": "iOS 27 Apple Pay",
+    "focus_keyword_en": "iOS 27 Apple Pay",
+    "title_ro": "iOS 27: Apple Pay devine mai intuitiv și Apple Intelligence se extinde",
+    "title_en": "iOS 27: Redesigned Apple Pay and Major Apple Intelligence Upgrades",
+    "summary": "Apple introduces iOS 27 with a revamped Apple Pay checkout flow and over 20 new Apple Intelligence features. Here is what is new.",
+    "summary_ro": "Apple lansează iOS 27 cu o interfață Apple Pay complet regândită și peste 20 de funcții noi pentru Apple Intelligence. Află ce s-a schimbat.",
+    "summary_en": "Apple introduces iOS 27 with a revamped Apple Pay checkout flow and over 20 new Apple Intelligence features. Here is what is new.",
+    "body_ro": "<h2>O interfață Apple Pay mult mai prietenoasă</h2><p>iOS 27 aduce o modificare mult așteptată pentru utilizatorii Apple Pay. Apple a decis să simplifice fluxul de checkout pentru aplicații și site-uri web, eliminând confuzia creată de versiunea anterioară. În iOS 26, procesul de schimbare a cardurilor era adesea neintuitiv, ducând utilizatorii către setările de adresă în loc de selecția cardului.</p><p>Noua interfață permite acum schimbarea cardurilor direct prin gesturi de swipe pe ecranul principal de plată. Mai mult, Apple a introdus o vizualizare de tip grilă, care îți permite să vezi toate cardurile disponibile, soldurile, recompensele și opțiunile de plată ulterioară într-un singur loc. Această schimbare oferă un control mai bun asupra deciziilor financiare, fără a mai fi nevoie de navigări inutile prin meniuri.</p><h2>Apple Intelligence: Un salt major în iOS 27</h2><p>Dincolo de plățile digitale, iOS 27 marchează un moment crucial pentru Apple Intelligence. Asistentul Siri a fost reconstruit complet de la zero pentru era modelelor de limbaj mari (LLM), oferind o experiență mult mai capabilă și integrată în ecosistemul Apple.</p><p>Apple a extins capacitățile AI în mai multe aplicații de sistem, transformând modul în care interacționăm zilnic cu iPhone-ul. Cele peste 20 de funcții noi introduse acoperă o gamă largă de nevoi, de la procesarea textului până la automatizări complexe care rulează la nivel de sistem. Aceste îmbunătățiri poziționează iOS 27 drept cea mai inteligentă versiune de sistem de operare lansată până acum de companie.</p><h2>Ce înseamnă aceste schimbări pentru utilizatori</h2><p>Pentru utilizatorul obișnuit, aceste noutăți se traduc printr-o eficiență sporită. Apple Pay nu mai este doar o metodă de plată rapidă, ci un instrument de gestionare financiară mai transparent. Integrarea inteligentă a datelor despre carduri direct în fereastra de checkout elimină nevoia de a deschide aplicația Wallet separat.</p><p>Pe de altă parte, extinderea Apple Intelligence arată direcția clară a Apple către un sistem de operare proactiv. Nu mai vorbim doar de comenzi vocale simple, ci de un asistent care înțelege contextul și poate executa sarcini complexe în interiorul aplicațiilor tale preferate. iOS 27 nu este doar o actualizare de rutină, ci o schimbare de paradigmă în modul în care folosim tehnologia mobilă.</p>",
+    "body_en": "<h2>A more intuitive Apple Pay experience</h2><p>iOS 27 brings a long-awaited change for Apple Pay users. Apple has redesigned the checkout flow for apps and websites, addressing the unintuitive nature of previous versions. In iOS 26, users often found themselves navigating to address settings when they simply wanted to switch payment cards.</p><p>The new interface now allows users to swipe between payment cards directly on the main Apple Pay screen. Additionally, a new grid-style view displays all available cards, rewards, debit balances, and pay-later options in one place. This streamlined design empowers users to make more informed payment decisions without unnecessary menu navigation.</p><h2>Apple Intelligence: A massive leap in iOS 27</h2><p>Beyond digital payments, iOS 27 marks a pivotal moment for Apple Intelligence. Siri has been rebuilt from the ground up for the LLM era, resulting in a significantly more capable assistant that is deeply integrated into the Apple ecosystem.</p><p>Apple has baked these AI capabilities into more system apps, enhancing daily interactions. With over 20 new features introduced, the system now offers advanced capabilities ranging from text processing to complex system-wide automations. These improvements position iOS 27 as the most intelligent mobile operating system update from the company to date.</p><h2>What these changes mean for users</h2><p>For the average user, these updates translate into increased efficiency. Apple Pay has evolved from a simple payment method into a more transparent financial management tool. By surfacing card details directly within the checkout sheet, Apple eliminates the need to jump back and forth between apps.</p><p>Meanwhile, the expansion of Apple Intelligence signals Apple's clear shift toward a proactive operating system. We are moving beyond basic voice commands toward an assistant that understands context and can execute complex tasks within your favorite apps. iOS 27 is not just a routine update; it is a paradigm shift in how we utilize mobile technology.</p>",
+    "highlights_ro": [
+      "Apple a redesenat fluxul de plată Apple Pay pentru a permite schimbarea cardurilor prin swipe.",
+      "iOS 27 aduce peste 20 de funcții noi pentru Apple Intelligence, inclusiv un Siri complet reconstruit.",
+      "Noua interfață elimină confuzia din versiunile anterioare, oferind acces rapid la solduri și recompense."
+    ],
+    "highlights_en": [
+      "Apple redesigned the Apple Pay checkout flow allowing for seamless card switching via swipe.",
+      "iOS 27 introduces 20+ new Apple Intelligence features, including a rebuilt Siri.",
+      "The new interface provides clearer access to rewards, balances, and payment options."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-09T01:21:21+00:00",
+    "source_names": [
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-09-ios-27-apple-pay-ai-updates_1.jpg",
+      "assets/images/2026-12-09-ios-27-apple-pay-ai-updates_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-08-samsung-pay-launches-in-romania",
     "slug_ro": "samsung-pay-disponibil-in-romania",
     "url": "https://gadget.ro/samsung-pay-este-disponibil-in-romania-ce-device-uri-sunt-compatibile-si-care-este-prima-banca-cu-suport-oficial/",

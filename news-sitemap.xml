@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-09-ios-27-apple-pay-ai-updates/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T01:21:21+00:00</news:publication_date>
+      <news:title>iOS 27: Redesigned Apple Pay and Major Apple Intelligence Upgrades</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-09-ios-27-apple-pay-ai-updates/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T01:21:21+00:00</news:publication_date>
+      <news:title>iOS 27: Apple Pay devine mai intuitiv și Apple Intelligence se extinde</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-08-samsung-pay-launches-in-romania/</loc>
     <news:news>
       <news:publication>
@@ -1363,160 +1385,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T09:00:02+00:00</news:publication_date>
       <news:title>Beyond the Spider-Verse are primul trailer: Lansare în 2027 și IMAX</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-top-emag-deals-december-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T02:00:00+00:00</news:publication_date>
-      <news:title>Top eMAG Tech Deals: December 2026 Selection</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-top-emag-deals-december-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T02:00:00+00:00</news:publication_date>
-      <news:title>Top Oferte eMAG: Gadgeturi de urmărit în decembrie 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-apple-no-ios-rebuild/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T01:20:18+00:00</news:publication_date>
-      <news:title>Apple Rejects Fundamental iOS Rebuild for AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-apple-no-ios-rebuild/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T01:20:18+00:00</news:publication_date>
-      <news:title>Apple refuză reconstrucția iOS: Ce înseamnă pentru viitorul AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-tiktok-settlement-funds-misused/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T01:05:21+00:00</news:publication_date>
-      <news:title>TikTok settlement funds allegedly used for political projects</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-tiktok-settlement-funds-misused/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T01:05:21+00:00</news:publication_date>
-      <news:title>Banii din amenda TikTok, folosiți pentru proiecte politice în SUA</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-06-anything-ai-startup-shuts-down/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T21:42:49+00:00</news:publication_date>
-      <news:title>AI Startup Anything Shuts Down After $100M Valuation</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-06-anything-ai-startup-shuts-down/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T21:42:49+00:00</news:publication_date>
-      <news:title>Startup-ul AI Anything se închide după o evaluare de 100 milioane USD</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-06-us-tech-deals-analysis-december/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T21:39:02+00:00</news:publication_date>
-      <news:title>US Tech Deals Analysis: Are They Worth It?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-06-us-tech-deals-analysis-december/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T21:39:02+00:00</news:publication_date>
-      <news:title>Analiza ofertelor tech din SUA: Merită atenția ta?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-06-jensen-huang-nvidia-senate-hearing-ai/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T21:03:40+00:00</news:publication_date>
-      <news:title>Nvidia CEO Jensen Huang Faces US Senate Over AI Chip Smuggling</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-06-jensen-huang-nvidia-senate-hearing-ai/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T21:03:40+00:00</news:publication_date>
-      <news:title>Jensen Huang la audieri în Senatul SUA: Cipurile Nvidia și China</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-06-liberty-mutual-data-breach-exposed/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T21:01:30+00:00</news:publication_date>
-      <news:title>Liberty Mutual Data Breach: Customer Records and Home Photos Leaked</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-06-liberty-mutual-data-breach-exposed/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06T21:01:30+00:00</news:publication_date>
-      <news:title>Breșă majoră la Liberty Mutual: Date și fotografii ale caselor expuse</news:title>
     </news:news>
   </url>
 </urlset>
