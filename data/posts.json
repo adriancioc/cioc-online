@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-09-samsung-acquires-modexus-ai-cooling",
+    "slug_ro": "samsung-cumpara-modexus-solutii-racire-ai",
+    "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+    "category": "TECH",
+    "virality_score": 6,
+    "focus_keyword_ro": "Samsung achiziție Modexus",
+    "focus_keyword_en": "Samsung acquires Modexus",
+    "title_ro": "Samsung cumpără Modexus: 14,5 miliarde $ pentru răcirea centrelor AI",
+    "title_en": "Samsung Acquires Modexus: $14.5B Bet on AI Data Center Cooling",
+    "summary": "Samsung Electronics announces a $14.5 billion acquisition of Modexus Solutions to lead in AI data center thermal management.",
+    "summary_ro": "Samsung Electronics investește 14,5 miliarde dolari pentru a prelua Modexus Solutions, vizând eficiența răcirii centrelor de date AI.",
+    "summary_en": "Samsung Electronics announces a $14.5 billion acquisition of Modexus Solutions to lead in AI data center thermal management.",
+    "body_ro": "<h2>O mișcare strategică pentru viitorul AI</h2><p>Samsung Electronics a făcut un pas major în infrastructura tehnologică globală, anunțând achiziția Modexus Solutions, un lider recunoscut în tehnologia de management termic și soluții HVAC comerciale. Această tranzacție, evaluată la aproximativ 14,5 miliarde USD, marchează o schimbare de paradigmă pentru gigantul sud-coreean, care își concentrează resursele pe segmentul critic al centrelor de date AI.</p><h2>De ce este răcirea critică pentru AI?</h2><p>Pe măsură ce modelele de inteligență artificială devin tot mai complexe, cerințele de calcul cresc exponențial. Acest lucru generează o cantitate masivă de căldură în serverele care rulează algoritmi de tip LLM sau procesare de date în timp real. Fără soluții avansate de răcire, performanța hardware-ului scade, iar riscul de defecțiuni tehnice devine iminent. Samsung înțelege că viitorul AI nu depinde doar de cipuri, ci și de modul în care acestea sunt menținute la temperaturi optime.</p><h2>Integrarea tehnologiei Modexus</h2><p>Modexus Solutions aduce în portofoliul Samsung expertiză în sisteme de răcire lichidă și management termic industrial. Prin integrarea acestor tehnologii, Samsung își propune să ofere soluții complete pentru operatorii de centre de date care se confruntă cu limitările sistemelor tradiționale de răcire cu aer. Această achiziție plasează Samsung într-o poziție de forță în fața competiției care încearcă să optimizeze eficiența energetică a infrastructurii AI.</p><h2>Impactul pe termen lung</h2><p>Această investiție de 14,5 miliarde USD nu este doar o achiziție de active, ci un pariu pe termen lung. Samsung își securizează astfel un rol esențial în lanțul de aprovizionare pentru infrastructura AI globală. În timp ce utilizatorii finali văd doar rezultatele aplicațiilor AI, în spatele acestora stă o nevoie disperată de infrastructură fizică capabilă să susțină consumul energetic masiv. Prin Modexus, Samsung devine un jucător indispensabil în acest ecosistem invizibil, dar vital pentru evoluția tehnologică a deceniului.</p>",
+    "body_en": "<h2>A Strategic Shift for AI Infrastructure</h2><p>Samsung Electronics has taken a major step in global tech infrastructure by announcing the acquisition of Modexus Solutions, a global leader in thermal management and commercial HVAC technology. This transaction, valued at approximately $14.5 billion USD, marks a paradigm shift for the South Korean giant as it pivots its resources toward the critical sector of AI data centers.</p><h2>Why Cooling is Critical for AI</h2><p>As artificial intelligence models grow in complexity, computing requirements increase exponentially. This generates massive amounts of heat within the servers running LLMs and real-time data processing tasks. Without advanced cooling solutions, hardware performance degrades, and the risk of technical failure becomes imminent. Samsung recognizes that the future of AI depends not just on chips, but on how effectively they are kept at optimal temperatures.</p><h2>Integrating Modexus Technology</h2><p>Modexus Solutions brings expertise in liquid cooling systems and industrial thermal management to Samsung's portfolio. By integrating these technologies, Samsung aims to provide comprehensive solutions for data center operators struggling with the limitations of traditional air-cooling systems. This acquisition places Samsung in a strong position against competitors striving to optimize the energy efficiency of AI infrastructure.</p><h2>Long-term Impact</h2><p>This $14.5 billion investment is more than just an asset acquisition; it is a long-term bet. Samsung is securing an essential role in the supply chain for global AI infrastructure. While end-users see only the results of AI applications, behind them lies a desperate need for physical infrastructure capable of supporting massive energy consumption. Through Modexus, Samsung becomes an indispensable player in this invisible yet vital ecosystem for the technological evolution of the decade.</p>",
+    "highlights_ro": [
+      "Samsung a semnat un acord pentru achiziția Modexus Solutions.",
+      "Tranzacția are o valoare de aproximativ 14,5 miliarde USD.",
+      "Strategia vizează dominarea pieței de răcire pentru centrele de date AI."
+    ],
+    "highlights_en": [
+      "Samsung has signed a deal to acquire Modexus Solutions.",
+      "The acquisition is valued at approximately $14.5 billion USD.",
+      "The move targets the growing demand for AI data center cooling infrastructure."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-09T08:10:00+00:00",
+    "source_names": [
+      "Samsung Newsroom"
+    ],
+    "images": [
+      "assets/images/2026-12-09-samsung-acquires-modexus-ai-cooling_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-09-ios-27-apple-pay-ai-updates",
     "slug_ro": "ios-27-schimbari-apple-pay-si",
     "url": "https://9to5mac.com/2026/12/08/ios-27-makes-it-easier-to-switch-between-apple-pay-cards/",
