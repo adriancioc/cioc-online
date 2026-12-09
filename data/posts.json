@@ -348,6 +348,40 @@
     ]
   },
   {
+    "slug": "2026-12-09-apple-fights-eu-antitrust-fine",
+    "slug_ro": "apple-contesta-amenda-ue-spotify",
+    "url": "https://www.macrumors.com/2026/12/09/apple-fights-eu-antitrust-fine-spotify/",
+    "category": "TECH",
+    "virality_score": 9,
+    "focus_keyword_ro": "amenda Apple UE",
+    "focus_keyword_en": "Apple EU antitrust fine",
+    "title_ro": "Apple luptă în instanță împotriva amenzii record de 1.8 miliarde EUR",
+    "title_en": "Apple Fights Record €1.8 Billion EU Antitrust Fine in Court",
+    "summary": "Apple is challenging the €1.8 billion EU antitrust fine in court, arguing the penalty is unjustified and based on flawed theories regarding the App Store.",
+    "summary_ro": "Apple a ajuns în fața instanței UE pentru a contesta amenda de 1.8 miliarde EUR primită în urma plângerilor Spotify privind practicile din App Store.",
+    "summary_en": "Apple is challenging the €1.8 billion EU antitrust fine in court, arguing the penalty is unjustified and based on flawed theories regarding the App Store.",
+    "body_ro": "<h2>Apple în fața instanței europene</h2><p>Gigantul tehnologic Apple a început oficial lupta juridică la al doilea cel mai înalt tribunal al Uniunii Europene. Miza este una uriașă: o amendă de 1.8 miliarde EUR, aplicată de Comisia Europeană în martie 2024. Această sancțiune a fost dictată după ani de investigații declanșate de plângerile depuse de Spotify, care a acuzat Apple de abuz de poziție dominantă.</p><h2>De ce a fost amendată Apple?</h2><p>Comisia Europeană a susținut că Apple a împiedicat dezvoltatorii de aplicații de streaming muzical să informeze utilizatorii despre metode de plată alternative, mai ieftine, disponibile în afara ecosistemului App Store. Această practică a fost considerată o încălcare a regulilor de concurență loială. Mai mult, autoritățile europene au adăugat o sumă suplimentară la amendă, cu scopul de a descuraja comportamente similare din partea altor companii de talie mare.</p><h2>Argumentele Apple în instanță</h2><p>Apple respinge categoric acuzațiile. Compania susține că decizia Comisiei Europene se bazează pe teorii schimbătoare și că nu există dovezi concrete privind prejudicierea consumatorilor. Apple argumentează că:</p><ul><li>Concurența între platforme și posibilitatea serviciilor de streaming de a vinde abonamente în afara App Store limitează puterea sa de piață.</li><li>Taxarea accesului la tehnologia și platforma sa este o practică comercială legitimă.</li><li>Comisia Europeană nu a justificat adecvat calculul amenzii, care depășește cu mult formulele standard.</li><li>Înregistrările discuțiilor dintre Comisie și Spotify au fost incomplete, limitând dreptul la apărare al Apple.</li></ul><h2>Impactul asupra pieței de streaming</h2><p>În urma presiunilor, Apple a fost deja obligată să elimine prevederile care restricționau comunicarea în aplicațiile muzicale din Spațiul Economic European (SEE). Acum, utilizatorii pot vedea link-uri către site-uri externe pentru achiziționarea abonamentelor. Apple subliniază însă că principalul beneficiar al acestei situații este Spotify, care deține o cotă de piață de aproape 60% în Europa și care, în viziunea Apple, nu contribuie financiar la tehnologiile pe care le utilizează pentru a ajunge la clienți. Procesul va continua, iar o decizie finală este așteptată într-o etapă ulterioară, cu posibilitatea ca Apple să facă apel la Curtea de Justiție a UE dacă va pierde acest prim proces.</p>",
+    "body_en": "<h2>Apple Challenges EU Antitrust Ruling</h2><p>Apple has officially appeared before the European Union's second-highest court to challenge a massive €1.8 billion antitrust fine. The penalty, issued by the European Commission in March 2024, follows a long-standing investigation triggered by complaints from Spotify regarding Apple's restrictive App Store policies.</p><h2>The Core of the Dispute</h2><p>The European Commission accused Apple of abusing its dominant market position by preventing music streaming services from informing users about cheaper subscription options available outside the App Store. The Commission imposed the fine as a deterrent, claiming Apple's actions stifled fair competition. As a result of the investigation, Apple was forced to remove anti-steering provisions for music apps within the European Economic Area (EEA).</p><h2>Apple's Legal Defense</h2><p>Apple is challenging the decision on several grounds. The company argues that the Commission's case is built on shifting theories and lacks credible evidence of harm to consumers. Key points in Apple's defense include:</p><ul><li>The existence of competition among devices and alternative subscription channels limits Apple's market power.</li><li>Charging for access to its proprietary platform and technology is not inherently unfair.</li><li>The Commission failed to adequately justify the €1.8 billion figure, which deviates from standard penalty formulas.</li><li>Incomplete records of the Commission's discussions with Spotify have hindered Apple's ability to defend itself properly.</li></ul><h2>A Battle for the Future of the App Store</h2><p>Apple maintains that the biggest beneficiary of the EU's decision is Spotify, which holds nearly 60% of the European market while paying nothing for the tools and technology provided by Apple. The company insists that neither the facts nor the law support the fine. While Apple has already updated its App Store rules in the EEA to allow links to external subscription pages, the legal battle over the fine itself is far from over. If the lower tribunal dismisses the appeal, Apple has indicated it may take the case to the Court of Justice of the European Union.</p>",
+    "highlights_ro": [
+      "Apple a început procesul la tribunalul UE pentru a anula amenda de 1.8 miliarde EUR.",
+      "Comisia Europeană a sancționat Apple pentru restricționarea informațiilor despre abonamente mai ieftine.",
+      "Apple susține că decizia favorizează nejustificat Spotify și nu reflectă realitatea pieței."
+    ],
+    "highlights_en": [
+      "Apple is in court challenging the €1.8 billion EU antitrust fine.",
+      "The fine stems from claims that Apple restricted music streaming apps from informing users about cheaper subscriptions.",
+      "Apple argues the decision unfairly benefits Spotify and lacks evidence of consumer harm."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-09T12:01:35+00:00",
+    "source_names": [
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-09-apple-fights-eu-antitrust-fine_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-09-new-york-governor-uses-ai-reforms",
     "slug_ro": "guvernul-new-york-foloseste-ai-pentru",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
