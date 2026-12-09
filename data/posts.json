@@ -103,6 +103,40 @@
     ]
   },
   {
+    "slug": "2026-12-09-samsung-advances-ai-ran-korea-6g",
+    "slug_ro": "samsung-avans-ai-ran-coreea-6g",
+    "url": "https://news.samsung.com/global/samsung-advances-ai-ran-in-korea-on-the-road-to-6g",
+    "category": "TECH",
+    "virality_score": 6,
+    "focus_keyword_ro": "Samsung AI-RAN 6G",
+    "focus_keyword_en": "Samsung AI-RAN 6G",
+    "title_ro": "Samsung avansează cu tehnologia AI-RAN în Coreea pentru viitorul 6G",
+    "title_en": "Samsung Advances AI-RAN in Korea on the Path to 6G",
+    "summary": "Samsung Electronics announces major progress in its AI-RAN collaborations with KT and SK Telecom in Korea, taking a key step toward 6G networks.",
+    "summary_ro": "Samsung Electronics anunță progrese importante în parteneriatele AI-RAN cu KT și SK Telecom din Coreea, făcând un pas esențial spre rețelele 6G.",
+    "summary_en": "Samsung Electronics announces major progress in its AI-RAN collaborations with KT and SK Telecom in Korea, taking a key step toward 6G networks.",
+    "body_ro": "<h2>Evoluția rețelelor mobile către inteligența artificială</h2><p>Samsung Electronics a marcat un nou punct de referință în industria telecomunicațiilor prin avansarea proiectelor AI-RAN (Artificial Intelligence Radio Access Network) în parteneriat cu principalii operatori din Coreea de Sud, KT și SK Telecom. După ce a fost desemnată drept furnizor unic pentru proiectele naționale de rețele hiper-inteligente, compania a trecut de la faza de planificare la implementarea efectivă pe teren.</p><p>Tehnologia AI-RAN reprezintă o fuziune critică între inteligența artificială și infrastructura de comunicații mobile. Prin utilizarea algoritmilor avansați de învățare automată, operatorii pot optimiza traficul de date în timp real, pot reduce latența și pot crește eficiența energetică a stațiilor de bază, aspecte esențiale pe măsură ce ne îndreptăm spre standardul 6G.</p><h2>Colaborare strânsă cu operatorii majori din Coreea</h2><p>Parteneriatele dezvoltate alături de KT și SK Telecom permit testarea riguroasă a echipamentelor în scenarii reale de trafic intens. Această validare on-site oferă date valoroase pentru rafinarea algoritmilor de inteligență artificială, asigurându-se că rețelele viitorului vor putea gestiona un număr masiv de dispozitive conectate simultan, de la smartphone-uri și vehicule autonome, până la echipamente industriale complexe.</p><p>Investițiile masive în cercetare și dezvoltare pentru arhitectura AI-RAN subliniază ambiția producătorului coreean de a rămâne lider global în standardizarea tehnologiilor de comunicații. În timp ce 5G își continuă expansiunea globală, fundația pentru 6G este deja construită pe fundamente software și algoritmice extrem de inteligente.</p><h2>Impactul pe termen lung asupra industriei</h2><p>Trecerea la rețele native bazate pe inteligență artificială nu va aduce beneficii doar operatorilor de telecomunicații prin reducerea costurilor de operare și mentenanță, ci va transforma radical experiența utilizatorului final. Conexiunile vor deveni mult mai stabile, iar serviciile bazate pe cloud, realitate augmentată și procesare în timp real vor rula fără întreruperi.</p><p>Prin aceste realizări, Samsung demonstrează capacitatea de a livra soluții integrate de la nivelul dispozitivelor mobile până la infrastructura de bază a operatorilor. Deși drumul până la lansarea comercială a rețelelor 6G mai presupune ani de cercetare și standardizare internațională, pașii actuali din Coreea arată clar direcția în care se va îndrepta lumea digitală în următorul deceniu.</p>",
+    "body_en": "<h2>The Evolution of Mobile Networks Toward Artificial Intelligence</h2><p>Samsung Electronics has marked a new milestone in the telecommunications industry by advancing its AI-RAN (Artificial Intelligence Radio Access Network) projects in partnership with major South Korean operators KT and SK Telecom. Having been selected as the sole vendor for national hyper AI network projects, the company has transitioned from the planning phase to actual on-site deployment.</p><p>AI-RAN technology represents a critical fusion between artificial intelligence and mobile communication infrastructure. By leveraging advanced machine learning algorithms, operators can optimize data traffic in real time, reduce latency, and increase the energy efficiency of base stations, which are essential aspects as we move toward the 6G standard.</p><h2>Close Collaboration with Major Korean Operators</h2><p>The partnerships developed alongside KT and SK Telecom allow for rigorous equipment testing in real, high-traffic scenarios. This on-site validation provides valuable data for refining artificial intelligence algorithms, ensuring that future networks will be able to handle a massive number of simultaneously connected devices, from smartphones and autonomous vehicles to complex industrial equipment.</p><p>Massive investments in research and development for AI-RAN architecture underline the South Korean manufacturer's ambition to remain a global leader in the standardization of communication technologies. While 5G continues its global expansion, the foundation for 6G is already being built on highly intelligent software and algorithmic bases.</p><h2>Long-Term Industry Impact</h2><p>The shift toward native AI-driven networks will not only benefit telecom operators by reducing operating and maintenance costs, but it will also radically transform the end-user experience. Connections will become much more stable, and services based on cloud computing, augmented reality, and real-time processing will run seamlessly.</p><p>Through these achievements, Samsung demonstrates its capability to deliver integrated solutions from mobile devices to core operator infrastructure. Although the road to the commercial launch of 6G networks still requires years of research and international standardization, current steps in Korea clearly show the direction of the digital world in the coming decade.</p>",
+    "highlights_ro": [
+      "Samsung a trecut de la faza de proiect la implementarea și validarea on-site a tehnologiei AI-RAN în rețelele din Coreea.",
+      "Colaborările strânse cu operatorii KT și SK Telecom vizează tranziția către viitoarea generație de rețele 6G.",
+      "Acest progres consolidează poziția Samsung ca furnizor global cheie pentru infrastructura de comunicații de nouă generație."
+    ],
+    "highlights_en": [
+      "Samsung has moved from project kick-off to on-site network deployment and validation of AI-RAN technology in Korea.",
+      "Collaborations with major operators KT and SK Telecom aim to accelerate the transition toward next-generation 6G networks.",
+      "This progress strengthens Samsung's position as a key global provider for advanced telecommunications infrastructure."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-09T10:00:00+00:00",
+    "source_names": [
+      "Samsung Newsroom"
+    ],
+    "images": [
+      "assets/images/2026-12-09-samsung-advances-ai-ran-korea-6g_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-09-apple-all-glass-iphone-patent",
     "slug_ro": "apple-continua-visul-iphone-din-sticla",
     "url": "https://www.macrumors.com/2026/12/09/apple-jony-ive-all-glass-iphone/",

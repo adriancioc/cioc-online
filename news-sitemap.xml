@@ -68,6 +68,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-09-samsung-advances-ai-ran-korea-6g/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T10:00:00+00:00</news:publication_date>
+      <news:title>Samsung Advances AI-RAN in Korea on the Path to 6G</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-09-samsung-advances-ai-ran-korea-6g/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T10:00:00+00:00</news:publication_date>
+      <news:title>Samsung avansează cu tehnologia AI-RAN în Coreea pentru viitorul 6G</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-09-apple-all-glass-iphone-patent/</loc>
     <news:news>
       <news:publication>
