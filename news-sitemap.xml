@@ -46,6 +46,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-09-new-york-governor-uses-ai-reforms/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T12:00:00+00:00</news:publication_date>
+      <news:title>New York governor uses AI to implement over 500 reforms</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-09-new-york-governor-uses-ai-reforms/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T12:00:00+00:00</news:publication_date>
+      <news:title>Guvernul din New York a folosit AI pentru peste 500 de reforme</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-09-vivo-v80-fe-india-launch/</loc>
     <news:news>
       <news:publication>
