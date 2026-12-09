@@ -390,6 +390,41 @@
     ]
   },
   {
+    "slug": "2026-12-09-apple-robotic-homeview-details",
+    "slug_ro": "apple-homeview-brat-robotic",
+    "url": "https://www.gsmarena.com/more_details_about_apples_upcoming_robotic_homeview_have_emerged_today-news-75826.php",
+    "category": "GADGETURI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Apple HomeView robotic",
+    "focus_keyword_en": "Apple robotic HomeView",
+    "title_ro": "Apple lucrează la un nou HomeView cu braț robotic și ecran mai mare",
+    "title_en": "Apple developing new robotic HomeView with larger display",
+    "summary": "Apple is working on a new robotic smart home device featuring a 9-inch display and a motorized arm. Here are the latest details on the project.",
+    "summary_ro": "Apple dezvoltă o versiune avansată a dispozitivului HomeView, dotată cu un braț robotic și un ecran de 9 inch. Află detaliile despre lansare.",
+    "summary_en": "Apple is working on a new robotic smart home device featuring a 9-inch display and a motorized arm. Here are the latest details on the project.",
+    "body_ro": "<h2>Viitorul smart home de la Apple</h2><p>Apple pare să nu se mulțumească cu actualul HomeView și lucrează deja la o iterație mult mai ambițioasă. Conform celor mai recente informații din industrie, compania dezvoltă un dispozitiv smart home echipat cu un braț robotic, menit să schimbe modul în care interacționăm cu tehnologia în propria locuință.</p><h2>Ce aduce nou brațul robotic?</h2><p>Spre deosebire de modelul actual, care este static, noul dispozitiv va dispune de un braț subțire capabil să se miște atât pe verticală, cât și pe orizontală. Această funcționalitate îi va permite ecranului să urmărească utilizatorul prin cameră, oferind o experiență mult mai dinamică. Mai mult, ecranul va crește în dimensiune, ajungând la 9 inch, și va adopta un format dreptunghiular, mai apropiat de cel al unui iPad sau al unui televizor, renunțând la forma pătrată a modelului curent.</p><h2>Lansare și așteptări</h2><p>Deși zvonurile indică posibilitatea unei prezentări în cadrul WWDC din iunie anul viitor, unii angajați Apple sunt sceptici, sugerând că lansarea ar putea fi amânată până în 2028. Provocarea principală rămâne integrarea inteligenței artificiale, care trebuie să devină mult mai capabilă pentru a susține un astfel de asistent robotic. Apple analizează în prezent un interval de preț destul de larg, de la câteva sute de dolari până la pragul de 1.000 de dolari, fără a fi luată încă o decizie finală.</p><h2>De ce contează această schimbare?</h2><p>Această mișcare arată dorința Apple de a transforma dispozitivele smart home din simple ecrane pasive în companionii activi ai utilizatorului. Dacă tehnologia va funcționa conform așteptărilor, HomeView ar putea deveni centrul de comandă al casei, capabil să te urmărească și să îți afișeze informații exact atunci când ai nevoie, indiferent unde te afli în încăpere. Rămâne de văzut dacă Siri va reuși să evolueze suficient de rapid pentru a face acest concept nu doar util, ci și indispensabil.</p>",
+    "body_en": "<h2>The next evolution of Apple's smart home</h2><p>Apple is reportedly pushing the boundaries of its smart home lineup with a new, more ambitious version of the HomeView. According to recent reports, the company is actively developing a model equipped with a robotic arm, designed to make the device a more interactive presence in the home.</p><h2>Robotic movement and display upgrades</h2><p>The standout feature of this upcoming device is the thin robotic arm, capable of both vertical and horizontal movement. This will allow the screen to physically follow users around a room, making it easier to interact with content or video calls. The display itself is also getting a significant upgrade, moving from the current 7-inch square screen to a 9-inch rectangular panel, which is said to have proportions more similar to an iPad or a TV.</p><h2>Timeline and pricing uncertainty</h2><p>While some rumors suggest a potential preview at WWDC in June next year, internal sources indicate that the project could face delays, with some employees believing a 2028 release is more realistic. The success of the device will heavily depend on significant improvements to Apple's AI capabilities. Regarding pricing, Apple is still weighing its options, with estimates ranging from several hundred dollars up to $1,000.</p><h2>Why this matters for the smart home market</h2><p>This development signals Apple's intent to move beyond static smart displays. By adding physical movement, the device aims to act as a true AI companion rather than just a wall-mounted hub. If executed correctly, this could redefine how we interact with voice assistants and smart home controls, turning the device into a proactive participant in our daily routines. The challenge will be ensuring that the robotic movement feels natural and that the software is robust enough to handle the increased complexity.</p>",
+    "highlights_ro": [
+      "Apple dezvoltă o nouă versiune a dispozitivului HomeView echipată cu un braț robotic mobil.",
+      "Ecranul va crește la 9 inch, iar brațul va permite mișcări verticale și orizontale pentru a urmări utilizatorul.",
+      "Lansarea este vizată pentru finalul anului 2027, cu posibile întârzieri până în 2028."
+    ],
+    "highlights_en": [
+      "Apple is developing a new HomeView model featuring a robotic arm for movement.",
+      "The device will include a 9-inch rectangular screen, larger than the current 7-inch model.",
+      "Expected launch is late 2027, though internal timelines suggest it could slip to 2028."
+    ],
+    "story_type": "rumor_leak",
+    "published_at": "2026-12-09T13:21:02+00:00",
+    "source_names": [
+      "GSMArena"
+    ],
+    "images": [
+      "assets/images/2026-12-09-apple-robotic-homeview-details_1.jpg",
+      "assets/images/2026-12-09-apple-robotic-homeview-details_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-09-instagram-app-apple-tv-expansion",
     "slug_ro": "instagram-app-apple-tv-expansion",
     "url": "https://www.macrumors.com/2026/12/09/instagram-app-for-apple-tv-more-countries/",
