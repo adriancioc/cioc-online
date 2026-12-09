@@ -156,6 +156,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-09-samsung-galaxy-a58-leaks-6000-mah/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T09:09:37+00:00</news:publication_date>
+      <news:title>Samsung Galaxy A58 Leaks: CAD Renders, 6000 mAh Battery</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-09-samsung-galaxy-a58-leaks-6000-mah/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T09:09:37+00:00</news:publication_date>
+      <news:title>Samsung Galaxy A58: Randări CAD, baterie de 6000 mAh și schimbări</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-09-oneplus-turbo-7-10000-mah-battery/</loc>
     <news:news>
       <news:publication>
