@@ -68,6 +68,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-09-microsoft-fixes-sql-server-and-boot/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T11:56:28+00:00</news:publication_date>
+      <news:title>Microsoft fixes SQL Server performance bugs and boot loops</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-09-microsoft-fixes-sql-server-and-boot/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T11:56:28+00:00</news:publication_date>
+      <news:title>Microsoft a remediat erorile SQL Server și buclele de boot din Windows</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-09-vivo-v80-fe-india-launch/</loc>
     <news:news>
       <news:publication>

@@ -103,6 +103,44 @@
     ]
   },
   {
+    "slug": "2026-12-09-microsoft-fixes-sql-server-and-boot",
+    "slug_ro": "microsoft-repara-problemele-sql-server-si",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+    "category": "SECURITATE",
+    "virality_score": 8,
+    "focus_keyword_ro": "microsoft windows update",
+    "focus_keyword_en": "microsoft windows update",
+    "title_ro": "Microsoft a remediat erorile SQL Server și buclele de boot din Windows",
+    "title_en": "Microsoft fixes SQL Server performance bugs and boot loops",
+    "summary": "Microsoft releases cumulative updates resolving SQL Server query degradation and boot loop errors tied to legacy PxHlpa64.sys drivers.",
+    "summary_ro": "Microsoft a lansat actualizări cumulative care repară problemele de performanță SQL Server și buclele de boot cauzate de driverul PxHlpa64.sys.",
+    "summary_en": "Microsoft releases cumulative updates resolving SQL Server query degradation and boot loop errors tied to legacy PxHlpa64.sys drivers.",
+    "body_ro": "<h2>Actualizări majore pentru problemele critice din Windows</h2><p>Microsoft a pus capăt unei perioade dificile pentru administratorii de sistem și utilizatorii de rând, lansând remedieri oficiale pentru două dintre cele mai supărătoare probleme apărute după actualizările din toamna anului 2026. Este vorba despre degradarea performanței pentru baze de date SQL Server și despre blocajele grave de sistem în bucle de boot.</p><p>Aceste erori au afectat atât infrastructurile de servere, cât și stațiile de lucru care rulează versiuni recente de Windows, generând frustrare în mediul IT și necesitând intervenții manuale constante pentru menținerea serviciilor online.</p><h2>Problema SQL Server legată de interogări externe</h2><p>Începând cu luna octombrie 2026, utilizatorii de Windows Server și sisteme client au raportat scăderi drastice de performanță pe serverele SQL. Cauza a fost identificată într-un bug care menținea deschise conexiunile către baze de date externe prin intermediul furnizorilor OLE DB, cum ar fi Oracle sau PostgreSQL, chiar și după finalizarea interogărilor.</p><p>Acest comportament ducea la o acumulare masivă de conexiuni active care blocau resursele sistemului. Odată cu pachetele cumulative recente, printre care KB5135566 pentru Windows 11, KB5134635 pentru Windows Server 2025 și KB5133464 pentru Windows Server 2022, Microsoft a corectat definitiv gestionarea acestor conexiuni persistente.</p><h2>Bucle de boot cauzate de driverul PxHlpa64.sys</h2><p>O altă problemă majoră rezolvată recent vizează computerele care intrau în bucle infinite de resetare sau ecran de recuperare după instalarea update-urilor. Vinovatul a fost identificat ca fiind versiunea 3.1.16 sau mai veche a driverului PxHlpa64.sys, instalat de aplicații vechi de scriere optică sau editare foto, în special atunci când funcțiile de securitate bazate pe virtualizare VBS erau active.</p><p>Pentru sistemele deja afectate care nu mai pornesc normal, compania a implementat un mecanism de recuperare rapidă prin intermediul mediei de recuperare Windows, permițând descărcarea automată a actualizării de depanare KB5143112 direct din mediul de recuperare.</p><h2>Ce trebuie să facă administratorii și utilizatorii</h2><p>Specialiștii IT și administratorii de rețea sunt sfătuiți să aplice noile actualizări cumulative în mediile de producție pentru a elimina riscurile de stabilitate. Soluțiile temporare, cum ar fi repornirea forțată a serviciilor SQL sau ocolirea manuală a barierelor de securitate VBS, nu mai sunt necesare odată ce pachetele oficiale au fost instalate.</p>",
+    "body_en": "<h2>Major patches for critical Windows stability bugs</h2><p>Microsoft has rolled out definitive fixes for two persistent issues that have plagued IT administrators and system users following updates released since October 2026. The patches successfully address severe performance drops in SQL Server environments and dangerous startup boot loops affecting Windows systems.</p><p>These glitches impacted both enterprise server deployments and client workstations, creating significant operational hurdles and requiring manual interventions to maintain service availability.</p><h2>Fixing SQL Server linked query performance</h2><p>Since last autumn, administrators observed noticeable performance degradation on database servers running SQL Server. The issue stemmed from linked server queries using OLE DB providers to connect to external databases like Oracle and PostgreSQL, where connections failed to close properly after execution.</p><p>This resulted in a compounding accumulation of open connections that drained server resources over time. The newly released cumulative updates—including KB5135566 for Windows 11, KB5134635 for Windows Server 2025, and KB5133464 for Windows Server 2022—permanently resolve this connection leakage.</p><h2>Resolving PxHlpa64.sys boot loops</h2><p>Another prominent issue tackled by Microsoft involves systems entering automatic repair or crash loops due to outdated PxHlpa64.sys driver versions (3.1.16 and earlier) installed by legacy software. When virtualization-based security features were enabled, Windows failed to load the driver correctly during startup.</p><p>For devices already trapped in recovery loops, Microsoft enabled automated Quick machine recovery updates via the Windows Recovery Environment, allowing offline systems to fetch the necessary corrective patch KB5143112 upon connecting to the internet.</p><h2>Recommended actions for system administrators</h2><p>IT professionals are strongly encouraged to deploy the latest cumulative updates across enterprise environments to ensure long-term system stability. Temporary workarounds, such as frequent service restarts, can now be safely retired in favor of official software patches.</p>",
+    "highlights_ro": [
+      "Microsoft a lansat pachete cumulative care rezolvă bug-urile majore apărute după update-urile din octombrie 2026.",
+      "Sunt vizate blocajele SQL Server provocate de conexiuni deschise și erorile de pornire pe sistemele cu driverul vechi PxHlpa64.sys.",
+      "Actualizările corecte sunt disponibile prin intermediul canalelor oficiale Windows Update."
+    ],
+    "highlights_en": [
+      "Microsoft issued cumulative patches fixing major stability issues introduced by updates since October 2026.",
+      "The fixes address SQL Server performance degradation caused by lingering connections and startup crash loops.",
+      "Users can restore affected machines and normalize server operations through standard Windows update channels."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-09T11:56:28+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-09-microsoft-fixes-sql-server-and-boot_1.jpg",
+      "assets/images/2026-12-09-microsoft-fixes-sql-server-and-boot_2.jpg",
+      "assets/images/2026-12-09-microsoft-fixes-sql-server-and-boot_3.jpg",
+      "assets/images/2026-12-09-microsoft-fixes-sql-server-and-boot_4.jpg",
+      "assets/images/2026-12-09-microsoft-fixes-sql-server-and-boot_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-09-vivo-v80-fe-india-launch",
     "slug_ro": "vivo-v80-fe-lansare-india",
     "url": "https://www.gsmarena.com/vivo_v80_fe_india_launch_date-news-75825.php",
