@@ -12,6 +12,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-09-inside-apples-grenoble-technology-center_1.jpg" medium="image" />
   </item>
   <item>
+    <title>ChatGPT gets stricter: OpenAI adds violence prevention tools</title>
+    <link>https://cioc.online/en/posts/2026-12-09-openai-introduces-violence-prevention-chatgpt/</link>
+    <guid>https://cioc.online/en/posts/2026-12-09-openai-introduces-violence-prevention-chatgpt/</guid>
+    <description>OpenAI is rolling out new automated warnings and account restrictions in ChatGPT to prevent violent interactions and improve user safety.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-09-openai-introduces-violence-prevention-chatgpt_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>How to use Google Gemini to plan your dream wedding</title>
     <link>https://cioc.online/en/posts/2026-12-09-plan-your-wedding-with-gemini/</link>
     <guid>https://cioc.online/en/posts/2026-12-09-plan-your-wedding-with-gemini/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-08-samsung-pay-launches-in-romania/</guid>
     <description>Samsung Pay is now officially available in Romania via Samsung Wallet. Learn about the first banking partner and how to set up your device.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-08-samsung-pay-launches-in-romania_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Microsoft releases KB5134642 security update for Windows 10</title>
-    <link>https://cioc.online/en/posts/2026-12-08-microsoft-releases-windows-10-security-update/</link>
-    <guid>https://cioc.online/en/posts/2026-12-08-microsoft-releases-windows-10-security-update/</guid>
-    <description>Microsoft has released the KB5134642 update for Windows 10, part of the December 2026 Patch Tuesday, fixing critical vulnerabilities and bugs.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-08-microsoft-releases-windows-10-security-update_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

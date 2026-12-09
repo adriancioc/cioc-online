@@ -34,6 +34,44 @@
     ]
   },
   {
+    "slug": "2026-12-09-openai-introduces-violence-prevention-chatgpt",
+    "slug_ro": "openai-introduce-masuri-impotriva-violentei-chatgpt",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "siguranta ChatGPT",
+    "focus_keyword_en": "ChatGPT safety features",
+    "title_ro": "ChatGPT devine mai strict: OpenAI introduce măsuri anti-violență",
+    "title_en": "ChatGPT gets stricter: OpenAI adds violence prevention tools",
+    "summary": "OpenAI is rolling out new automated warnings and account restrictions in ChatGPT to prevent violent interactions and improve user safety.",
+    "summary_ro": "OpenAI implementează noi avertismente și restricții automate în ChatGPT pentru a preveni interacțiunile violente și a proteja utilizatorii.",
+    "summary_en": "OpenAI is rolling out new automated warnings and account restrictions in ChatGPT to prevent violent interactions and improve user safety.",
+    "body_ro": "<h2>Noi măsuri de siguranță în ChatGPT</h2><p>OpenAI a anunțat o actualizare majoră a politicilor de siguranță pentru ChatGPT, introducând noi mecanisme menite să prevină utilizarea inteligenței artificiale în scopuri violente. Această inițiativă, dezvoltată în colaborare cu organizația Moonshot, marchează o schimbare de abordare: trecerea de la simpla refuzare a cererilor la o monitorizare activă a comportamentului utilizatorului în timpul conversației.</p><p>Sistemul nu vizează discuțiile teoretice despre violență, ci acele interacțiuni care arată un interes persistent și îngrijorător pentru acest subiect. OpenAI subliniază că simpla menționare a violenței în contextul știrilor sau al educației nu va declanșa aceste măsuri de siguranță.</p><h2>Cum funcționează noile intervenții</h2><p>Intervențiile sunt structurate pe mai multe niveluri de severitate, în funcție de contextul conversației:</p><ul><li><strong>Avertismente automate:</strong> În momentele în care modelul detectează o fixare pe teme violente, utilizatorul va primi un avertisment în chat, oferindu-i posibilitatea de a schimba subiectul.</li><li><strong>Închiderea conversațiilor:</strong> Dacă riscul pentru siguranța altor persoane este considerat ridicat, ChatGPT va încheia conversația, va afișa un mesaj explicativ și va sugera accesarea unor servicii de suport sau contactarea unor persoane de încredere.</li><li><strong>Suspendarea contului:</strong> În cazurile în care comportamentul problematic persistă, OpenAI poate suspenda temporar accesul la cont pentru 24 de ore. Pentru încălcări grave, contul poate fi dezactivat permanent.</li></ul><h2>Parteneriatul cu Moonshot și eficiența sistemului</h2><p>Colaborarea cu Moonshot, un lider global în prevenirea violenței online, a fost esențială pentru calibrarea acestor noi funcții. Experții au ajutat la definirea momentelor critice în care AI-ul trebuie să intervină. Rezultatele preliminare sunt încurajatoare: în grupurile de testare, conturile cu aceste protecții activate au generat cu 43% mai puține mesaje care indicau un potențial risc de vătămare.</p><p>De asemenea, pentru conturile de adolescenți, OpenAI a introdus notificări pentru părinți sau tutori în situațiile în care contul este suspendat din cauza unor preocupări serioase legate de violență. Aceste măsuri fac parte dintr-o strategie mai amplă de a transforma ChatGPT într-un instrument mai sigur, capabil să identifice și să gestioneze proactiv situațiile care pot escalada în lumea reală.</p>",
+    "body_en": "<h2>New safety measures in ChatGPT</h2><p>OpenAI has announced a major update to its safety policies for ChatGPT, introducing new mechanisms designed to prevent the use of AI for violent purposes. This initiative, developed in collaboration with the organization Moonshot, marks a shift in approach: moving from simple request refusal to active monitoring of user behavior during conversations.</p><p>The system does not target theoretical discussions about violence, but rather interactions that show a persistent and concerning interest in the topic. OpenAI emphasizes that simply mentioning violence in the context of news or education will not trigger these safety measures.</p><h2>How the new interventions work</h2><p>The interventions are structured across several levels of severity, depending on the context of the conversation:</p><ul><li><strong>Automated warnings:</strong> When the model detects a fixation on violent themes, the user will receive an in-chat warning, giving them a chance to change the subject.</li><li><strong>Ending conversations:</strong> If the risk to the safety of others is considered high, ChatGPT will end the exchange, display an explanatory message, and suggest reaching out to support services or trusted individuals.</li><li><strong>Account suspension:</strong> In cases where problematic behavior persists, OpenAI may temporarily pause account access for 24 hours. For serious violations, the account may be permanently deactivated.</li></ul><h2>Partnership with Moonshot and system efficiency</h2><p>The collaboration with Moonshot, a global leader in online violence prevention, was essential for calibrating these new features. Experts helped define the critical moments when the AI needs to intervene. Preliminary results are encouraging: in test groups, accounts with these protections enabled generated 43% fewer messages indicating a potential risk of harm.</p><p>Furthermore, for teen accounts, OpenAI has introduced notifications for parents or guardians in situations where the account is paused due to serious concerns regarding violence. These measures are part of a broader strategy to make ChatGPT a safer tool, capable of proactively identifying and managing situations that could escalate into real-world harm.</p>",
+    "highlights_ro": [
+      "OpenAI a lansat noi mecanisme de siguranță pentru a detecta și bloca interacțiunile care sugerează un risc de violență.",
+      "Sistemul include avertismente în chat, închiderea conversațiilor problematice și suspendarea conturilor pentru 24 de ore.",
+      "Parteneriatul cu Moonshot vizează reducerea cu 43% a mesajelor cu potențial de risc prin intervenții timpurii."
+    ],
+    "highlights_en": [
+      "OpenAI has launched new safety mechanisms to detect and interrupt interactions suggesting a risk of violence.",
+      "The system includes in-chat warnings, ending concerning conversations, and 24-hour account pauses.",
+      "A partnership with Moonshot aims to reduce high-risk messages by 43% through early intervention."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-09T18:00:00+00:00",
+    "source_names": [
+      "OpenAI News"
+    ],
+    "images": [
+      "assets/images/2026-12-09-openai-introduces-violence-prevention-chatgpt_1.jpg",
+      "assets/images/2026-12-09-openai-introduces-violence-prevention-chatgpt_2.jpg",
+      "assets/images/2026-12-09-openai-introduces-violence-prevention-chatgpt_3.jpg",
+      "assets/images/2026-12-09-openai-introduces-violence-prevention-chatgpt_4.jpg",
+      "assets/images/2026-12-09-openai-introduces-violence-prevention-chatgpt_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-09-plan-your-wedding-with-gemini",
     "slug_ro": "planificare-nunta-cu-gemini",
     "url": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
