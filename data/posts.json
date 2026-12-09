@@ -278,6 +278,45 @@
     ]
   },
   {
+    "slug": "2026-12-09-android-18-beta-1-features",
+    "slug_ro": "android-18-beta-1-noutati",
+    "url": "https://www.androidauthority.com/google-pixel-lock-screen-editor-android-18-beta-1-apk-teardown-3744586/",
+    "category": "TECH",
+    "virality_score": 8,
+    "focus_keyword_ro": "Android 18 Beta 1",
+    "focus_keyword_en": "Android 18 Beta 1",
+    "title_ro": "Android 18 Beta 1: Interfață nouă și securitate NFC avansată",
+    "title_en": "Android 18 Beta 1: New Lock Screen Editor and NFC Security",
+    "summary": "Google tests an iOS-style lock screen editor in Android 18 Beta 1 and adds critical NFC relay attack protections.",
+    "summary_ro": "Google testează un editor de ecran blocat stil iOS în Android 18 Beta 1 și introduce protecții critice împotriva atacurilor NFC.",
+    "summary_en": "Google tests an iOS-style lock screen editor in Android 18 Beta 1 and adds critical NFC relay attack protections.",
+    "body_ro": "<h2>O nouă eră pentru personalizarea Pixel</h2><p>Google a început testarea unei schimbări majore pentru utilizatorii de telefoane Pixel în cadrul primei versiuni Beta a Android 18. Cea mai vizibilă noutate este un editor de ecran blocat care împrumută filosofia de design a celor de la Apple. Dacă până acum setările pentru ecranul blocat erau împrăștiate în mai multe meniuri, noul sistem aduce totul într-o singură galerie centralizată.</p><p>Interfața funcționează sub forma unui carusel, unde utilizatorii pot vedea ecranul curent și pot naviga rapid prin setările recente. Butoanele de „Edit” și „Create” oferă acces direct la personalizarea tapetului, a ceasului și a scurtăturilor rapide, eliminând nevoia de a naviga prin submeniuri complicate.</p><h2>Securitate sporită pentru plăți contactless</h2><p>Dincolo de schimbările estetice, Android 18 Beta 1 pune un accent puternic pe securitate. Google a introdus protecții specifice împotriva atacurilor de tip NFC relay. Aceste atacuri, care permit infractorilor să intercepteze și să transmită datele cardurilor bancare în timp real, reprezintă o amenințare tot mai mare pentru utilizatorii de plăți mobile.</p><p>Prin implementarea unor noi protocoale de verificare, Android 18 urmărește să blocheze aceste tentative de fraudă, oferind un strat suplimentar de siguranță pentru portofelul digital. De asemenea, Google a integrat un nou codec PNG bazat pe limbajul Rust în biblioteca grafică Skia, ceea ce ar trebui să îmbunătățească stabilitatea și performanța randării imaginilor pe întreg sistemul de operare.</p><h2>Ce înseamnă acest lucru pentru utilizatori</h2><p>Deși editorul de ecran blocat este încă în stadiu incipient, acesta semnalează dorința Google de a oferi o experiență mai fluidă și mai intuitivă. În prezent, editorul permite accesul la surse variate de fundal, de la fotografii personale la AI Wallpaper, și păstrează opțiunile clasice de ceas și scurtături, precum lanterna sau scanerul QR.</p><p>Este important de reținut că, fiind vorba despre o versiune Beta, multe dintre aceste funcții pot suferi modificări până la lansarea finală. Totuși, direcția este clară: Google vrea ca telefonul tău Pixel să fie nu doar mai sigur, ci și mult mai ușor de personalizat conform preferințelor tale, fără a te pierde în setări inutile.</p>",
+    "body_en": "<h2>A New Era for Pixel Customization</h2><p>Google has begun testing a major overhaul for Pixel users within the first Beta release of Android 18. The most prominent change is a new lock screen editor that draws heavy inspiration from Apple's design philosophy. Previously, lock screen settings were scattered across multiple menus, but the new system centralizes everything into a single, gallery-style interface.</p><p>The interface operates as a carousel, allowing users to view their current lock screen and navigate through recent setups. Dedicated 'Edit' and 'Create' buttons provide immediate access to wallpaper, clock, and shortcut customization, eliminating the need to dig through complex submenus.</p><h2>Enhanced Security for Contactless Payments</h2><p>Beyond the aesthetic updates, Android 18 Beta 1 places a strong emphasis on security. Google has introduced specific protections against NFC relay attacks. These attacks, which allow criminals to intercept and transmit live card data in real-time, have become a growing threat to mobile payment users.</p><p>By implementing new verification protocols, Android 18 aims to block these fraud attempts, providing an extra layer of security for digital wallets. Additionally, Google has integrated a new Rust-based PNG codec into the Skia graphics library, which is expected to improve stability and image rendering performance across the entire operating system.</p><h2>What This Means for Users</h2><p>While the lock screen editor is still in its early stages, it signals Google's intent to provide a more fluid and intuitive experience. Currently, the editor allows access to various wallpaper sources, from personal photos to AI-generated backgrounds, while retaining classic clock and shortcut options like the flashlight or QR code scanner.</p><p>It is important to note that as this is a Beta release, many of these features may change before the final launch. However, the direction is clear: Google wants your Pixel device to be not only more secure but also significantly easier to customize according to your preferences, without getting lost in unnecessary settings.</p>",
+    "highlights_ro": [
+      "Google a lansat Android 18 Beta 1, aducând un editor de ecran blocat inspirat de iOS și noi măsuri de securitate.",
+      "Editorul permite personalizarea rapidă a ceasului, fundalurilor și scurtăturilor, în timp ce sistemul primește protecție anti-relay pentru NFC.",
+      "Google încearcă să unifice experiența de personalizare, eliminând fragmentarea setărilor actuale din meniul Wallpaper & style."
+    ],
+    "highlights_en": [
+      "Google has released Android 18 Beta 1, featuring a new lock screen editor and enhanced security protocols.",
+      "The update introduces a carousel-based customization UI and protections against NFC relay attacks for contactless payments.",
+      "Google aims to streamline the Pixel UI by centralizing lock screen settings into a single, cohesive gallery."
+    ],
+    "story_type": "rumor_leak",
+    "published_at": "2026-12-09T13:55:26+00:00",
+    "source_names": [
+      "Android Authority",
+      "The Hacker News"
+    ],
+    "images": [
+      "assets/images/2026-12-09-android-18-beta-1-features_1.jpg",
+      "assets/images/2026-12-09-android-18-beta-1-features_2.jpg",
+      "assets/images/2026-12-09-android-18-beta-1-features_3.jpg",
+      "assets/images/2026-12-09-android-18-beta-1-features_4.jpg",
+      "assets/images/2026-12-09-android-18-beta-1-features_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-09-why-you-need-passkeys-in-2026",
     "slug_ro": "de-ce-sa-folosesti-passkeys-in",
     "url": "https://cioc.online/evergreen/tip-two-factor-passkeys",

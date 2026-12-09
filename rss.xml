@@ -61,6 +61,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-09-google-launches-gemini-agent-for-business_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Android 18 Beta 1: New Lock Screen Editor and NFC Security</title>
+    <link>https://cioc.online/en/posts/2026-12-09-android-18-beta-1-features/</link>
+    <guid>https://cioc.online/en/posts/2026-12-09-android-18-beta-1-features/</guid>
+    <description>Google tests an iOS-style lock screen editor in Android 18 Beta 1 and adds critical NFC relay attack protections.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-09-android-18-beta-1-features_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Passkeys vs Passwords: Why to Switch in 2026</title>
     <link>https://cioc.online/en/posts/2026-12-09-why-you-need-passkeys-in-2026/</link>
     <guid>https://cioc.online/en/posts/2026-12-09-why-you-need-passkeys-in-2026/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-08-microsoft-releases-windows-10-security-update/</guid>
     <description>Microsoft has released the KB5134642 update for Windows 10, part of the December 2026 Patch Tuesday, fixing critical vulnerabilities and bugs.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-08-microsoft-releases-windows-10-security-update_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Samsung Galaxy Watch 8 and 9 get major US price cuts</title>
-    <link>https://cioc.online/en/posts/2026-12-08-samsung-galaxy-watch-8-and-9/</link>
-    <guid>https://cioc.online/en/posts/2026-12-08-samsung-galaxy-watch-8-and-9/</guid>
-    <description>Samsung Galaxy Watch 8 and Galaxy Watch 9 receive significant price drops in the US market through retailers like Woot and Samsung.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-08-samsung-galaxy-watch-8-and-9_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
