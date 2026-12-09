@@ -69,6 +69,40 @@
     ]
   },
   {
+    "slug": "2026-12-08-apple-robotic-smart-display-rumors",
+    "slug_ro": "apple-pregateste-ecran-robotizat",
+    "url": "https://www.androidauthority.com/apple-robot-arm-smart-display-3744157/",
+    "category": "GADGETURI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Apple ecran robotizat",
+    "focus_keyword_en": "Apple robotic smart display",
+    "title_ro": "Apple pregătește un ecran inteligent cu braț robotizat pentru casă",
+    "title_en": "Apple developing robotic smart display for home",
+    "summary": "Apple is working on a robotic smart display with an articulated arm. Here is what we know about the upcoming home device expected by 2027.",
+    "summary_ro": "Apple dezvoltă un nou dispozitiv smart home cu ecran robotizat, capabil să se miște autonom. Află detaliile despre acest proiect ambițios.",
+    "summary_en": "Apple is working on a robotic smart display with an articulated arm. Here is what we know about the upcoming home device expected by 2027.",
+    "body_ro": "<h2>O nouă eră pentru casa inteligentă Apple</h2><p>Apple pare să accelereze planurile pentru extinderea ecosistemului smart home, vizând un produs care ar putea schimba modul în care interacționăm cu tehnologia din locuință. Conform celor mai recente rapoarte, compania dezvoltă un ecran inteligent montat pe un braț robotizat, un concept care amintește de lămpile de birou articulate, dar cu o funcționalitate avansată.</p><p>Spre deosebire de dispozitivele statice pe care le cunoaștem deja, acest nou gadget ar urma să aibă capacitatea de a se roti la 360 de grade și de a ajusta unghiul ecranului în funcție de poziția utilizatorului. Această mișcare autonomă, susținută de motoare silențioase, promite să mențină ecranul orientat permanent către utilizator, indiferent de locul în care acesta se află în cameră.</p><h2>Design și funcționalitate AI</h2><p>Designul vizat de Apple pune accent pe o estetică prietenoasă, menită să integreze dispozitivul natural în mediul de acasă. Ecranul ar urma să fie mai mare decât cel al modelului HomeView actual, având o formă mai dreptunghiulară. Mai mult, interfața utilizatorului va fi susținută de capabilități AI, care vor permite dispozitivului să comunice intențiile sale prin mișcări expresive.</p><p>Utilizatorii vor putea, de asemenea, să repoziționeze manual ecranul, oferind un control hibrid între automatizarea robotizată și interacțiunea tactilă directă. Această combinație de hardware și software, care ar putea rula pe o variantă viitoare de iOS 28, sugerează că Apple dorește să creeze un centru de comandă pentru casă care să fie mult mai mult decât un simplu afișaj.</p><h2>Provocarea prețului și lansarea</h2><p>Deși entuziasmul este mare, există și semne de întrebare legate de poziționarea pe piață. Se speculează că prețul dispozitivului ar putea atinge pragul de 1000 USD, o sumă considerabilă pentru un gadget de acest tip. Această strategie de preț ar putea limita publicul țintă, dar ar putea fi justificată prin complexitatea tehnologiei integrate.</p><p>În ceea ce privește calendarul lansării, cele mai optimiste scenarii indică o prezentare în cadrul conferinței WWDC din luna iunie, însă o lansare spre finalul anului 2027 pare mult mai probabilă. Rămâne de văzut dacă Apple va reuși să convingă consumatorii că un astfel de asistent robotizat este investiția necesară pentru o casă modernă.</p>",
+    "body_en": "<h2>A new direction for Apple's smart home</h2><p>Apple is reportedly accelerating its plans to expand its smart home ecosystem with a product that could redefine home interaction. Recent reports indicate that the company is developing a smart display mounted on a robotic arm, a concept that functions similarly to an articulated desk lamp but with advanced smart capabilities.</p><p>Unlike current static smart displays, this upcoming device is expected to feature a base capable of 360-degree rotation and an arm that can move up and down. These movements, powered by silent motors, would allow the screen to track the user's position, ensuring the display is always oriented toward them, regardless of where they move in the room.</p><h2>Design and AI integration</h2><p>The design philosophy focuses on a friendly aesthetic, aiming to make the device feel like a natural part of the home. The screen is expected to be larger than the current HomeView model, featuring a more rectangular shape. Furthermore, the user interface will be heavily powered by AI, allowing the device to communicate its status through expressive movements.</p><p>Users will also have the ability to manually grab and reposition the screen, providing a hybrid control experience. This blend of hardware and software, potentially running on a future version of iOS 28, suggests that Apple aims to create a home command center that is far more interactive than existing solutions.</p><h2>Pricing and release expectations</h2><p>While the concept is intriguing, the price point remains a major talking point. Speculation suggests that the device could cost around $1,000, a significant investment for a smart home gadget. This premium positioning might limit the initial target audience, but it reflects the high level of engineering involved in the robotic components.</p><p>Regarding the release timeline, while some hope for a reveal at WWDC in June, a launch toward the end of 2027 seems more realistic. It remains to be seen whether consumers will embrace a robotic home assistant at this price point, but it is clear that Apple is looking to disrupt the smart home market dominated by competitors like Google.</p>",
+    "highlights_ro": [
+      "Apple lucrează la un ecran smart home montat pe un braț robotizat articulat.",
+      "Dispozitivul ar putea costa în jur de 1000 USD și ar rula o versiune de iOS 28.",
+      "Lansarea este estimată pentru finalul anului 2027, vizând competiția directă cu Google Home."
+    ],
+    "highlights_en": [
+      "Apple is developing a smart display mounted on an articulated robotic arm.",
+      "The device could cost around $1,000 and run a version of iOS 28.",
+      "A late 2027 release is expected as Apple challenges Google Home."
+    ],
+    "story_type": "rumor_leak",
+    "published_at": "2026-12-08T22:21:05+00:00",
+    "source_names": [
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-08-apple-robotic-smart-display-rumors_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-08-whatsapp-scam-alert-security-feature",
     "slug_ro": "whatsapp-scam-alert-protectie-mesaje",
     "url": "https://www.gsmarena.com/whatsapp_introduces_a_new_feature_to_warn_users_about_scams-news-75817.php",
