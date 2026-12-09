@@ -316,6 +316,43 @@
     ]
   },
   {
+    "slug": "2026-12-08-macos-malware-hidden-virtual-display",
+    "slug_ro": "malware-macos-ascuns-display-virtual",
+    "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "malware macOS LawfulRAT",
+    "focus_keyword_en": "LawfulRAT macOS malware",
+    "title_ro": "Atenție: Malware-ul macOS care te spionează prin display virtual",
+    "title_en": "New macOS Malware Uses Hidden Virtual Display to Spy",
+    "summary": "A new macOS malware called LawfulRAT uses a hidden virtual display to control your browser and steal credentials. Learn how to stay safe.",
+    "summary_ro": "Un nou malware macOS numit LawfulRAT preia controlul computerului tău folosind un display virtual invizibil. Află cum să te protejezi.",
+    "summary_en": "A new macOS malware called LawfulRAT uses a hidden virtual display to control your browser and steal credentials. Learn how to stay safe.",
+    "body_ro": "<h2>O nouă amenințare pentru utilizatorii de Mac</h2><p>Securitatea ecosistemului Apple a fost pusă sub semnul întrebării de descoperirea unui nou malware periculos, denumit <strong>LawfulRAT</strong>. Această amenințare, scrisă în limbajul Rust, a fost identificată de cercetătorii de la Jamf Threat Labs și vizează utilizatorii de macOS, oferind atacatorilor control total asupra sistemului infectat.</p><h2>Cum funcționează LawfulRAT</h2><p>Cea mai îngrijorătoare caracteristică a acestui malware este capacitatea sa de a crea un <strong>display virtual invizibil</strong>. Prin această metodă, atacatorii pot interacționa cu aplicațiile și browserele de pe computerul victimei fără ca aceasta să vadă vreo activitate suspectă pe ecranul fizic. Dacă crearea display-ului virtual eșuează, malware-ul folosește o metodă de rezervă, poziționând ferestrele aplicațiilor în afara zonei vizibile a ecranului.</p><p>LawfulRAT se deghizează adesea ca un instrument de tranzacționare, folosind pictograma aplicației TradingView. Deși nu este semnat digital sau notarizat de Apple, acesta reușește să păcălească utilizatorii neatenți să îi aprobe lansarea, trecând astfel de protecțiile Gatekeeper.</p><h2>Ce date sunt în pericol</h2><p>Odată instalat, LawfulRAT acționează ca un infostealer complet. Acesta poate extrage:</p><ul><li>Credențiale de browser, cookie-uri și jetoane de autentificare.</li><li>Date din Keychain și manageri de parole.</li><li>Portofele de criptomonede (inclusiv fraze de recuperare Ledger sau Trezor).</li><li>Documente sensibile și baze de date din aplicații de mesagerie.</li><li>SSH keys și credențiale AWS sau Git.</li></ul><p>Mai mult, malware-ul poate înregistra apăsările de taste (keylogging), poate capta capturi de ecran și poate accesa camera web sau microfonul victimei.</p><h2>Tehnici de control și persistență</h2><p>Atacatorii folosesc protocolul <em>Chrome DevTools Protocol (CDP)</em> pentru a manipula browserele bazate pe Chromium. Această tehnică le permite să injecteze cookie-uri, să navigheze pe site-uri și să interacționeze cu conturile autentificate ale victimei, totul folosind adresa IP a utilizatorului. Pentru a se asigura că rămâne activ, LawfulRAT copiază fișierele sale în directoarele de sistem și rulează scripturi de reparație care verifică periodic integritatea componentelor sale.</p><p>Pentru a vă proteja, este esențial să descărcați aplicații doar din surse oficiale și să fiți extrem de precauți cu orice fișier DMG care solicită permisiuni neobișnuite la instalare, chiar dacă pare a fi un software legitim.</p>",
+    "body_en": "<h2>A Serious Threat to macOS Users</h2><p>The security of the Apple ecosystem has been challenged by the discovery of a dangerous new malware dubbed <strong>LawfulRAT</strong>. Written in Rust, this threat was identified by Jamf Threat Labs and targets macOS users, granting attackers full control over infected machines.</p><h2>The Invisible Threat</h2><p>The most alarming feature of LawfulRAT is its ability to create an <strong>invisible virtual display</strong>. This allows attackers to interact with apps and browsers on the victim's computer without any visible activity on the physical screen. If the virtual display creation fails, the malware falls back to positioning application windows outside the visible screen area.</p><p>The malware often disguises itself as a trading tool, using the TradingView icon. Although it is neither digitally signed nor notarized by Apple, it relies on tricking users into manually approving its launch, effectively bypassing Gatekeeper protections.</p><h2>What Data Is at Risk</h2><p>Once installed, LawfulRAT functions as a comprehensive infostealer. It can harvest:</p><ul><li>Browser credentials, cookies, and authentication tokens.</li><li>Keychain and password manager data.</li><li>Cryptocurrency wallets, including recovery phrases for Ledger and Trezor.</li><li>Sensitive documents and messaging app databases.</li><li>SSH keys, AWS, and Git credentials.</li></ul><p>Furthermore, the malware can perform keylogging, take screenshots, and hijack the webcam or microphone.</p><h2>Control and Persistence</h2><p>Attackers utilize the <em>Chrome DevTools Protocol (CDP)</em> to manipulate Chromium-based browsers. This allows them to inject cookies, navigate websites, and interact with the victim's authenticated accounts using the victim's own IP address. To maintain persistence, LawfulRAT copies itself into system directories and runs repair scripts that check its integrity every few minutes.</p><p>To protect yourself, always download software from official sources and remain vigilant about any DMG files requesting unusual permissions, even if they appear to be legitimate tools.</p>",
+    "highlights_ro": [
+      "Un nou malware numit LawfulRAT atacă utilizatorii de macOS, mascându-se sub forma unei aplicații TradingView.",
+      "Acesta creează un display virtual invizibil pentru a controla browserul și a fura date bancare sau parole fără ca utilizatorul să observe.",
+      "Deși nu este semnat digital, malware-ul folosește tehnici avansate de persistență și monitorizare a activității utilizatorului."
+    ],
+    "highlights_en": [
+      "A new macOS malware named LawfulRAT is targeting users by disguising itself as a TradingView tool.",
+      "It creates an invisible virtual display to remotely control browsers and steal sensitive data without the user noticing.",
+      "The malware can capture keystrokes, crypto wallet phrases, and browser credentials using advanced persistence techniques."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-08T18:55:03+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-08-macos-malware-hidden-virtual-display_1.jpg",
+      "assets/images/2026-12-08-macos-malware-hidden-virtual-display_2.jpg",
+      "assets/images/2026-12-08-macos-malware-hidden-virtual-display_3.jpg",
+      "assets/images/2026-12-08-macos-malware-hidden-virtual-display_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-08-samsung-oneplus-battery-upgrades",
     "slug_ro": "baterii-gigant-samsung-oneplus",
     "url": "https://www.androidauthority.com/galaxy-s28-early-battery-rumor-3744110/",

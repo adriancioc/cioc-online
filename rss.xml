@@ -68,6 +68,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-08-samsung-cuts-galaxy-a-production_1.jpg" medium="image" />
   </item>
   <item>
+    <title>New macOS Malware Uses Hidden Virtual Display to Spy</title>
+    <link>https://cioc.online/en/posts/2026-12-08-macos-malware-hidden-virtual-display/</link>
+    <guid>https://cioc.online/en/posts/2026-12-08-macos-malware-hidden-virtual-display/</guid>
+    <description>A new macOS malware called LawfulRAT uses a hidden virtual display to control your browser and steal credentials. Learn how to stay safe.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-08-macos-malware-hidden-virtual-display_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Samsung and OnePlus Push Smartphone Battery Limits</title>
     <link>https://cioc.online/en/posts/2026-12-08-samsung-oneplus-battery-upgrades/</link>
     <guid>https://cioc.online/en/posts/2026-12-08-samsung-oneplus-battery-upgrades/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-08-six-years-of-airpods-max/</guid>
     <description>Apple&#x27;s AirPods Max turn six today. We look back at the evolution of these premium headphones from the 2020 launch to the current second generation.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-08-six-years-of-airpods-max_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>HashiCorp halts updates following critical infrastructure cyberattack</title>
-    <link>https://cioc.online/en/posts/2026-12-08-hashicorp-security-alert-terraform-vault/</link>
-    <guid>https://cioc.online/en/posts/2026-12-08-hashicorp-security-alert-terraform-vault/</guid>
-    <description>HashiCorp has suspended automated updates for Terraform and Vault after a cyberattack compromised its internal automation accounts.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-08-hashicorp-security-alert-terraform-vault_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
