@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-09-apple-all-glass-iphone-patent/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T09:48:09+00:00</news:publication_date>
+      <news:title>Apple Still Pursuing All-Glass iPhone Design in New Patent</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-09-apple-all-glass-iphone-patent/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T09:48:09+00:00</news:publication_date>
+      <news:title>Apple nu renunță la iPhone-ul din sticlă: Un nou brevet dezvăluit</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-09-samsung-acquires-modexus-ai-cooling/</loc>
     <news:news>
       <news:publication>
@@ -1495,94 +1517,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T10:49:07+00:00</news:publication_date>
       <news:title>Samsung Galaxy A18 5G pe Snapdragon: Specificații și Preț în România</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-review-brother-mfc-j5010dw-mfc-j5117dw/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T10:15:50+00:00</news:publication_date>
-      <news:title>Brother MFC-J5010DW and MFC-J5117DW Review: Office Powerhouses</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-review-brother-mfc-j5010dw-mfc-j5117dw/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T10:15:50+00:00</news:publication_date>
-      <news:title>Review Brother MFC-J5010DW și MFC-J5117DW: Imprimante pentru birou</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-critical-microsoft-azure-exchange-vulnerabilities/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T09:34:17+00:00</news:publication_date>
-      <news:title>Critical Security Alert: Microsoft Azure and Exchange Exploits</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-critical-microsoft-azure-exchange-vulnerabilities/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T09:34:17+00:00</news:publication_date>
-      <news:title>Alertă de securitate: Vulnerabilități critice Microsoft Azure și Exchange</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-vivo-s70-official-look/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T09:05:02+00:00</news:publication_date>
-      <news:title>vivo S70: First Official Look at the New Series</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-vivo-s70-official-look/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T09:05:02+00:00</news:publication_date>
-      <news:title>vivo S70: Design oficial și specificații pentru noua serie</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-beyond-the-spider-verse-trailer-release/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T09:00:02+00:00</news:publication_date>
-      <news:title>Beyond the Spider-Verse Trailer Released: 2027 Date and IMAX News</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-beyond-the-spider-verse-trailer-release/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T09:00:02+00:00</news:publication_date>
-      <news:title>Beyond the Spider-Verse are primul trailer: Lansare în 2027 și IMAX</news:title>
     </news:news>
   </url>
 </urlset>

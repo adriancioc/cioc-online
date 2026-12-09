@@ -1,5 +1,40 @@
 [
   {
+    "slug": "2026-12-09-apple-all-glass-iphone-patent",
+    "slug_ro": "apple-continua-visul-iphone-din-sticla",
+    "url": "https://www.macrumors.com/2026/12/09/apple-jony-ive-all-glass-iphone/",
+    "category": "TELEFOANE",
+    "virality_score": 7,
+    "focus_keyword_ro": "iPhone din sticlă",
+    "focus_keyword_en": "all-glass iPhone",
+    "title_ro": "Apple nu renunță la iPhone-ul din sticlă: Un nou brevet dezvăluit",
+    "title_en": "Apple Still Pursuing All-Glass iPhone Design in New Patent",
+    "summary": "Apple has been granted a new patent for a seamless all-glass iPhone, keeping Jony Ive's design vision alive. Here is what the latest filing reveals.",
+    "summary_ro": "Apple a obținut un nou brevet pentru un iPhone complet din sticlă, continuând viziunea lui Jony Ive. Află ce presupune acest design futurist.",
+    "summary_en": "Apple has been granted a new patent for a seamless all-glass iPhone, keeping Jony Ive's design vision alive. Here is what the latest filing reveals.",
+    "body_ro": "<h2>O viziune care refuză să dispară</h2><p>Apple a primit recent un nou brevet din partea Oficiului de Brevete și Mărci din SUA, care detaliază construcția unor dispozitive cu carcase din sticlă fără îmbinări vizibile. Această mișcare sugerează că gigantul din Cupertino nu a abandonat complet ideea unui iPhone realizat dintr-o singură bucată de sticlă, un concept care a fost mult timp asociat cu fostul director de design, Jony Ive.</p><h2>Cum ar funcționa un iPhone din sticlă</h2><p>Brevetul descrie un proces complex prin care mai multe piese de sticlă sunt fuzionate, prelucrate și lustruite pentru a crea un aspect unitar. Tehnologia permite ca sticla să fie mai groasă la margini pentru rezistență și mai subțire în centru pentru a găzdui un ecran OLED flexibil care urmează curbura carcasei. Componentele optice, precum camerele și senzorii, ar urma să fie integrate în cavități speciale din sticla posterioară, totul fiind susținut de o structură metalică internă invizibilă din exterior.</p><h2>Obstacolele tehnologice și viitorul</h2><p>Deși ideea sună spectaculos, provocările de fabricație sunt imense. Apple a explorat acest design timp de peste un deceniu, însă dificultățile legate de îmbinarea panourilor de sticlă au dus la abandonarea unor prototipuri în trecut. Recent, zvonurile indicau că Apple ar fi renunțat la un design mai ambițios pentru viitoarele modele aniversare din cauza acestor probleme tehnice.</p><p>Totuși, faptul că Apple continuă să actualizeze și să protejeze acest brevet arată că inginerii companiei caută în continuare soluții pentru a depăși limitările actuale. Experții din industrie speculează că, odată cu evoluția limbajului de design Liquid Glass UI, am putea vedea o abordare radical diferită a hardware-ului după anul 2027. Rămâne de văzut dacă Apple va reuși să transforme acest vis într-un produs comercial sau dacă va rămâne doar o dovadă a ambiției inginerești a companiei.</p>",
+    "body_en": "<h2>A vision that refuses to fade</h2><p>Apple has been granted a new patent by the U.S. Patent and Trademark Office, detailing the construction of devices with seamless glass enclosures. This move suggests that the Cupertino giant has not completely abandoned the idea of an iPhone made from a single slab of glass, a concept long associated with former design chief Jony Ive.</p><h2>How an all-glass iPhone would work</h2><p>The patent describes a complex process where multiple pieces of glass are fused, machined, and polished to create a unified appearance. The technology allows the glass to be thicker at the edges for durability and thinner in the center to accommodate a flexible OLED display that follows the curvature of the housing. Optical components, such as cameras and sensors, would be integrated into recesses within the rear glass, all supported by an internal metal structure hidden from view.</p><h2>Technological hurdles and the future</h2><p>While the concept sounds spectacular, the manufacturing challenges are immense. Apple has explored this design for over a decade, but difficulties in joining glass panels have led to the abandonment of prototypes in the past. Recent reports suggested that Apple had moved away from more ambitious glass-heavy designs for upcoming anniversary models due to these technical limitations.</p><p>However, the fact that Apple continues to update and protect this patent shows that the company's engineers are still seeking solutions to overcome current constraints. Industry experts speculate that with the evolution of the Liquid Glass UI design language, we might see a radically different hardware approach beyond 2027. Whether Apple will succeed in turning this vision into a commercial product or if it remains merely a testament to the company's engineering ambition remains to be seen.</p>",
+    "highlights_ro": [
+      "Apple a primit un nou brevet pentru un dispozitiv cu carcasă din sticlă continuă.",
+      "Designul integrează ecrane OLED flexibile și senzori ascunși sub sticlă.",
+      "Deși este o viziune veche, Apple continuă să protejeze tehnologia pentru viitor."
+    ],
+    "highlights_en": [
+      "Apple secured a new patent for a device with a seamless glass enclosure.",
+      "The design features flexible OLED displays and sensors integrated into glass.",
+      "Apple continues to protect this long-standing vision despite manufacturing hurdles."
+    ],
+    "story_type": "rumor_leak",
+    "published_at": "2026-12-09T09:48:09+00:00",
+    "source_names": [
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-09-apple-all-glass-iphone-patent_1.jpg",
+      "assets/images/2026-12-09-apple-all-glass-iphone-patent_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-09-samsung-acquires-modexus-ai-cooling",
     "slug_ro": "samsung-cumpara-modexus-solutii-racire-ai",
     "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
