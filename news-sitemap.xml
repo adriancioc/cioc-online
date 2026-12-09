@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-09-most-downloaded-apple-apps-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:22:23+00:00</news:publication_date>
+      <news:title>Apple reveals the most downloaded apps of 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-09-most-downloaded-apple-apps-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:22:23+00:00</news:publication_date>
+      <news:title>Apple dezvăluie topul celor mai descărcate aplicații din 2026</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-09-why-you-need-passkeys-in-2026/</loc>
     <news:news>
       <news:publication>
@@ -1429,182 +1451,6 @@
       </news:publication>
       <news:publication_date>2026-12-07T17:57:56+00:00</news:publication_date>
       <news:title>Xbox elimină obligativitatea contului Microsoft pentru utilizatori</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-android-auto-redesign-features/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T15:20:00+00:00</news:publication_date>
-      <news:title>Android Auto Redesign: Widgets and New Features Incoming</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-android-auto-redesign-features/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T15:20:00+00:00</news:publication_date>
-      <news:title>Android Auto primește un redesign major: widget-uri și funcții noi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-intel-confirms-hyper-threading-bug/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T15:16:41+00:00</news:publication_date>
-      <news:title>Intel Confirms Hyper-Threading Hardware Bug Across Generations</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-intel-confirms-hyper-threading-bug/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T15:16:41+00:00</news:publication_date>
-      <news:title>Intel confirmă un bug Hyper-Threading pe mai multe generații</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-doordash-breach-274-million-emails/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T14:51:42+00:00</news:publication_date>
-      <news:title>DoorDash Breach: 274 Million Email Addresses Exposed</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-doordash-breach-274-million-emails/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T14:51:42+00:00</news:publication_date>
-      <news:title>Breach masiv la DoorDash: 274 milioane de emailuri expuse</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-apple-watch-instant-iphone-unlock/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T14:43:58+00:00</news:publication_date>
-      <news:title>Apple Tests Instant Apple Watch Unlock for Face ID iPhones</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-apple-watch-instant-iphone-unlock/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T14:43:58+00:00</news:publication_date>
-      <news:title>Apple testează deblocarea instantă a iPhone-ului cu Apple Watch</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-oneplus-12r-gets-android-17-ahead/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T14:31:26+00:00</news:publication_date>
-      <news:title>OnePlus 12R receives stable Android 17 and ColorOS 17 early</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-oneplus-12r-gets-android-17-ahead/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T14:31:26+00:00</news:publication_date>
-      <news:title>OnePlus 12R primește Android 17 și ColorOS 17 în avans față de termen</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-google-photos-recap-2026-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T14:00:00+00:00</news:publication_date>
-      <news:title>Google Photos Recap 2026: How to View Your Year in Review</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-google-photos-recap-2026-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T14:00:00+00:00</news:publication_date>
-      <news:title>Google Photos Recap 2026: Cum să-ți vezi rezumatul anului</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-cohere-transcribe-2-nano-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T14:00:00+00:00</news:publication_date>
-      <news:title>Cohere Launches Transcribe 2 and Nano Model for On-Device AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-cohere-transcribe-2-nano-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T14:00:00+00:00</news:publication_date>
-      <news:title>Cohere lansează Transcribe 2: AI pentru transcriere pe dispozitive</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-tv-shipments-q3-2026-samsung-tcl/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T13:32:33+00:00</news:publication_date>
-      <news:title>TV Shipments in Q3 2026: Samsung Leads, TCL Closes the Gap</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-tv-shipments-q3-2026-samsung-tcl/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T13:32:33+00:00</news:publication_date>
-      <news:title>Livrările de televizoare în T3 2026: Samsung rămâne lider, TCL urcă</news:title>
     </news:news>
   </url>
 </urlset>

@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Apple reveals the most downloaded apps of 2026</title>
+    <link>https://cioc.online/en/posts/2026-12-09-most-downloaded-apple-apps-2026/</link>
+    <guid>https://cioc.online/en/posts/2026-12-09-most-downloaded-apple-apps-2026/</guid>
+    <description>Apple has officially revealed the most downloaded iPhone and iPad apps of 2026. See which apps dominated the App Store charts this year.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-09-most-downloaded-apple-apps-2026_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Passkeys vs Passwords: Why to Switch in 2026</title>
     <link>https://cioc.online/en/posts/2026-12-09-why-you-need-passkeys-in-2026/</link>
     <guid>https://cioc.online/en/posts/2026-12-09-why-you-need-passkeys-in-2026/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-08-google-gemini-notebook-comics-ai-redesign/</guid>
     <description>Google updates Gemini Notebook with a comic generator powered by Nano Banana 3 and a redesigned Neural Expressive UI for Android.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-08-google-gemini-notebook-comics-ai-redesign_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google Launches Nano Banana 3 AI Model in Gemini and Search</title>
-    <link>https://cioc.online/en/posts/2026-12-08-google-launches-nano-banana-3-gemini/</link>
-    <guid>https://cioc.online/en/posts/2026-12-08-google-launches-nano-banana-3-gemini/</guid>
-    <description>Google unveils Nano Banana 3 for Gemini and Search. Discover new object layer editing, transparent backgrounds, and custom style prompts.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-08-google-launches-nano-banana-3-gemini_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
