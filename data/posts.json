@@ -355,6 +355,41 @@
     ]
   },
   {
+    "slug": "2026-12-08-google-analytics-ask-advisor-gemini",
+    "slug_ro": "google-analytics-ask-advisor-gemini",
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "category": "AI",
+    "virality_score": 6,
+    "focus_keyword_ro": "Ask Advisor Google Analytics",
+    "focus_keyword_en": "Ask Advisor Google Analytics",
+    "title_ro": "Google Analytics lansează Ask Advisor cu Gemini pentru marketeri",
+    "title_en": "Google Analytics launches Ask Advisor with Gemini",
+    "summary": "Google introduces Ask Advisor in Analytics, a Gemini-powered assistant designed to help marketers analyze 2026 data for 2027 planning.",
+    "summary_ro": "Google introduce Ask Advisor în Analytics, un asistent bazat pe Gemini care analizează datele de marketing pentru planificarea anului 2027.",
+    "summary_en": "Google introduces Ask Advisor in Analytics, a Gemini-powered assistant designed to help marketers analyze 2026 data for 2027 planning.",
+    "body_ro": "<h2>Analiză inteligentă pentru campaniile tale</h2><p>Google a introdus o funcție nouă în Google Analytics, numită <strong>Ask Advisor</strong>, menită să ajute echipele de marketing să înțeleagă mai rapid ce a funcționat și ce nu în strategiile lor din 2026. Într-o perioadă în care planificarea bugetelor pentru anul viitor devine critică, acest instrument bazat pe capabilitățile Gemini promite să transforme datele brute în răspunsuri conversaționale clare.</p><p>Spre deosebire de rapoartele tradiționale care doar afișează cifre, Ask Advisor funcționează ca un partener de analiză. Utilizatorii pot pune întrebări directe despre performanța vânzărilor, segmentele de public care convertesc cel mai bine sau pot cere explicații pentru scăderile bruște de trafic. De exemplu, poți întreba de ce rata de conversie a scăzut în timpul perioadelor de reduceri, iar sistemul va încerca să diagnosticheze cauza.</p><h2>Cum funcționează integrarea Gemini</h2><p>Tehnologia din spatele Ask Advisor este un model agentic care înțelege contextul datelor tale. Aceasta nu se limitează la a prezenta grafice, ci poate oferi perspective despre comportamentul utilizatorilor. Dacă un marketer observă o anomalie, poate continua conversația cu întrebări de tip follow-up pentru a înțelege exact unde au abandonat cumpărătorii procesul de achiziție.</p><p>Pe lângă analiza retrospectivă, instrumentul poate ajuta și la navigarea platformei. Dacă ai nevoie de ajutor pentru crearea unei audiențe noi sau vrei să verifici numărul de fluxuri de date active, poți întreba pur și simplu asistentul, eliminând nevoia de a căuta prin meniurile complexe ale platformei.</p><h2>Disponibilitate și limitări</h2><p>Ask Advisor este disponibil în prezent în versiune beta. Este important de menționat că, pentru moment, funcția este limitată la proprietățile Google Analytics configurate în limba engleză. Google încurajează utilizatorii să exploreze diferite tipuri de interogări pentru a vedea cum se adaptează modelul la nevoile specifice ale afacerii lor.</p><p>Această lansare marchează un pas important în integrarea inteligenței artificiale generative în instrumentele de analiză profesională. Pentru echipele de marketing, acest lucru înseamnă mai puțin timp petrecut în configurarea rapoartelor manuale și mai mult timp dedicat optimizării strategiei bazate pe insight-uri concrete oferite de AI.</p>",
+    "body_en": "<h2>Smart analysis for your marketing campaigns</h2><p>Google has introduced a new feature in Google Analytics called <strong>Ask Advisor</strong>, designed to help marketing teams quickly understand what worked and what didn't in their 2026 strategies. As planning for the upcoming year becomes critical, this tool, built with Gemini capabilities, promises to turn raw data into clear, conversational insights.</p><p>Unlike traditional reports that only display numbers, Ask Advisor acts as an analysis partner. Users can ask direct questions about sales performance, the audience segments that convert best, or request explanations for sudden traffic drops. For example, you can ask why the conversion rate fell during promotional periods, and the system will attempt to diagnose the root cause.</p><h2>How the Gemini integration works</h2><p>The technology behind Ask Advisor is an agentic model that understands the context of your data. It doesn't just present charts; it can provide insights into user behavior. If a marketer notices an anomaly, they can continue the conversation with follow-up questions to understand exactly where shoppers dropped off in the purchasing process.</p><p>Beyond retrospective analysis, the tool can also assist with platform navigation. If you need help creating a new audience or want to check the number of active data streams, you can simply ask the assistant, eliminating the need to search through the platform's complex menus.</p><h2>Availability and limitations</h2><p>Ask Advisor is currently available in beta. It is important to note that, for the time being, the feature is limited to Google Analytics properties configured in English. Google encourages users to explore different types of prompts to see how the model adapts to their specific business needs.</p><p>This launch marks a significant step in integrating generative AI into professional analytics tools. For marketing teams, this means less time spent on manual report configuration and more time dedicated to optimizing strategy based on concrete insights provided by AI.</p>",
+    "highlights_ro": [
+      "Google a lansat Ask Advisor, un asistent conversațional integrat în Google Analytics.",
+      "Funcția utilizează tehnologia Gemini pentru a diagnostica performanțele campaniilor de marketing.",
+      "Instrumentul este disponibil momentan în versiune beta pentru proprietățile setate în limba engleză."
+    ],
+    "highlights_en": [
+      "Google launched Ask Advisor, a conversational assistant integrated into Google Analytics.",
+      "The feature uses Gemini capabilities to diagnose marketing campaign performance.",
+      "The tool is currently available in beta for English-language properties."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-08T17:00:00+00:00",
+    "source_names": [
+      "Google The Keyword"
+    ],
+    "images": [
+      "assets/images/2026-12-08-google-analytics-ask-advisor-gemini_1.jpg",
+      "assets/images/2026-12-08-google-analytics-ask-advisor-gemini_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-08-google-gemini-notebook-comics-ai-redesign",
     "slug_ro": "google-gemini-notebook-comics-redesign",
     "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
