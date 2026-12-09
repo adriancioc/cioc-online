@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Inside Apple&#x27;s Secret Grenoble Technology Center R&amp;D Lab</title>
+    <link>https://cioc.online/en/posts/2026-12-09-inside-apples-grenoble-technology-center/</link>
+    <guid>https://cioc.online/en/posts/2026-12-09-inside-apples-grenoble-technology-center/</guid>
+    <description>Apple officially showcases its Grenoble Technology Center in France, detailing the R&amp;D work behind iPhone camera sensors, optics, and laser systems.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-09-inside-apples-grenoble-technology-center_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>How to use Google Gemini to plan your dream wedding</title>
     <link>https://cioc.online/en/posts/2026-12-09-plan-your-wedding-with-gemini/</link>
     <guid>https://cioc.online/en/posts/2026-12-09-plan-your-wedding-with-gemini/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-08-samsung-cuts-galaxy-a-production/</guid>
     <description>Samsung is scaling back its 2027 smartphone production targets, with the Galaxy A series taking the biggest hit due to profitability concerns.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-08-samsung-cuts-galaxy-a-production_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>New macOS Malware Uses Hidden Virtual Display to Spy</title>
-    <link>https://cioc.online/en/posts/2026-12-08-macos-malware-hidden-virtual-display/</link>
-    <guid>https://cioc.online/en/posts/2026-12-08-macos-malware-hidden-virtual-display/</guid>
-    <description>A new macOS malware called LawfulRAT uses a hidden virtual display to control your browser and steal credentials. Learn how to stay safe.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-08-macos-malware-hidden-virtual-display_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
