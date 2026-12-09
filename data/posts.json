@@ -354,6 +354,43 @@
     ]
   },
   {
+    "slug": "2026-12-08-openai-ai-uncovers-critical-vulnerabilities",
+    "slug_ro": "openai-ai-descopera-vulnerabilitati-critice",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "vulnerabilitati securitate AI",
+    "focus_keyword_en": "AI security vulnerabilities",
+    "title_ro": "OpenAI folosește AI pentru a descoperi vulnerabilități critice",
+    "title_en": "OpenAI uses AI to uncover critical software vulnerabilities",
+    "summary": "OpenAI is using Codex and Daybreak models to identify and patch critical vulnerabilities in widely used enterprise software.",
+    "summary_ro": "OpenAI utilizează modelele Codex și Daybreak pentru a identifica și remedia vulnerabilități critice în software-ul utilizat la nivel mondial.",
+    "summary_en": "OpenAI is using Codex and Daybreak models to identify and patch critical vulnerabilities in widely used enterprise software.",
+    "body_ro": "<h2>Revoluția AI în securitatea cibernetică</h2><p>Pe măsură ce tehnologia avansează, OpenAI își extinde implicarea în securitatea cibernetică, utilizând modelele sale avansate, precum Codex și Daybreak, pentru a identifica vulnerabilități în software-ul critic utilizat la nivel global. Această abordare nu doar că accelerează procesul de descoperire a erorilor de cod, dar oferă și un mecanism de răspuns coordonat pentru a proteja infrastructurile digitale înainte ca atacatorii să poată exploata aceste breșe.</p><h2>Cazul NemesIIS: O vulnerabilitate complexă</h2><p>Recent, cercetătorii de la Searchlight Cyber, folosind instrumentele OpenAI, au descoperit o vulnerabilitate serioasă denumită NemesIIS. Aceasta a afectat componente software partajate de Microsoft Exchange Server și SharePoint Server. Dificultatea a constat în faptul că cele două produse utilizează codul în mod diferit, ceea ce a necesitat o analiză complexă pentru a înțelege riscurile specifice fiecărei platforme.</p><p>Utilizând Codex, OpenAI a analizat binarele ambelor produse, verificând independent modul în care un atacator ar putea executa cod la distanță. În cazul Exchange, riscul era de execuție neautorizată (RCE), în timp ce la SharePoint era necesar un cont cu permisiuni specifice. Această diferențiere a permis echipelor de securitate să prioritizeze intervențiile în mod eficient.</p><h2>Colaborarea ca strategie de apărare</h2><p>OpenAI subliniază că, în fața unor vulnerabilități care afectează o mare parte din internet, viteza de reacție este esențială. Compania a colaborat strâns cu Microsoft și cu agenția americană CISA pentru a dezvolta și testa patch-uri de securitate. Mai mult, AI-ul a fost utilizat pentru a crea protecții temporare în laborator, oferind organizațiilor timpul necesar pentru a implementa actualizările oficiale pe scară largă.</p><p>Această metodologie a fost aplicată anterior și în cazul unor vulnerabilități critice din limbajul PHP, unde OpenAI a coordonat eforturile cu Wiz și Cloudflare pentru a securiza ecosistemul web. Extinderea accesului la modelul Daybreak pentru cercetători de securitate și organizații care protejează servicii esențiale marchează o schimbare de paradigmă: AI-ul devine un instrument defensiv indispensabil într-o lume în care atacatorii au acces la aceleași capabilități de analiză.</p>",
+    "body_en": "<h2>AI as a force for cybersecurity</h2><p>OpenAI is increasingly leveraging its advanced models, such as Codex and Daybreak, to identify critical vulnerabilities in software that has been in use for decades. This proactive approach aims to accelerate the discovery of security flaws and coordinate responses to protect customers before vulnerabilities are exploited by malicious actors.</p><h2>The NemesIIS discovery</h2><p>In a recent collaboration with Searchlight Cyber, OpenAI researchers identified a serious vulnerability dubbed NemesIIS. This flaw involved logic errors in software shared by Microsoft Exchange Server and SharePoint Server. Because these products implement the software differently, the risk profile for each platform varied significantly, requiring deep analysis to understand the exposure.</p><p>By using Codex to analyze binaries, the team verified that an attacker could achieve unauthenticated remote code execution (RCE) on Exchange, while SharePoint required specific user permissions. This granular analysis allowed security teams to prioritize their defensive efforts effectively and understand the real-world impact of the flaw.</p><h2>Coordinated defense strategies</h2><p>OpenAI emphasizes that as vulnerability discovery accelerates, the ability of defenders to act quickly depends on collaboration. In the case of NemesIIS, OpenAI worked closely with Microsoft and the U.S. Cybersecurity and Infrastructure Security Agency (CISA) to ensure a patch was developed and deployed. Furthermore, the team used Codex to design and test temporary protections in their labs, providing organizations with a buffer while they prepared their systems for the official update.</p><p>This methodology mirrors previous efforts, such as the discovery of critical vulnerabilities in PHP, where OpenAI coordinated with industry partners like Wiz and Cloudflare to release identification tools. By expanding access to the Daybreak model for trusted security researchers and essential service providers, OpenAI is ensuring that defenders have the same advanced capabilities as those who might seek to exploit these systems.</p>",
+    "highlights_ro": [
+      "OpenAI utilizează modele AI pentru a identifica vulnerabilități în software utilizat de decenii.",
+      "A fost descoperită o vulnerabilitate critică (NemesIIS) în Microsoft Exchange și SharePoint.",
+      "AI accelerează atât descoperirea riscurilor, cât și testarea soluțiilor de protecție înainte de patch-uri."
+    ],
+    "highlights_en": [
+      "OpenAI is using AI to find vulnerabilities in software that has been in use for decades.",
+      "A critical vulnerability (NemesIIS) was discovered in Microsoft Exchange and SharePoint.",
+      "AI is accelerating both vulnerability discovery and the testing of defensive patches."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-08T18:00:00+00:00",
+    "source_names": [
+      "OpenAI News"
+    ],
+    "images": [
+      "assets/images/2026-12-08-openai-ai-uncovers-critical-vulnerabilities_1.jpg",
+      "assets/images/2026-12-08-openai-ai-uncovers-critical-vulnerabilities_2.jpg",
+      "assets/images/2026-12-08-openai-ai-uncovers-critical-vulnerabilities_3.jpg",
+      "assets/images/2026-12-08-openai-ai-uncovers-critical-vulnerabilities_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-08-canva-launches-cora-ai-assistant",
     "slug_ro": "canva-lanseaza-asistentul-ai-cora",
     "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",

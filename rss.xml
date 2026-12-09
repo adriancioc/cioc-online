@@ -75,6 +75,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-08-samsung-oneplus-battery-upgrades_1.jpg" medium="image" />
   </item>
   <item>
+    <title>OpenAI uses AI to uncover critical software vulnerabilities</title>
+    <link>https://cioc.online/en/posts/2026-12-08-openai-ai-uncovers-critical-vulnerabilities/</link>
+    <guid>https://cioc.online/en/posts/2026-12-08-openai-ai-uncovers-critical-vulnerabilities/</guid>
+    <description>OpenAI is using Codex and Daybreak models to identify and patch critical vulnerabilities in widely used enterprise software.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-08-openai-ai-uncovers-critical-vulnerabilities_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Canva Launches Cora: The New AI Assistant for Design</title>
     <link>https://cioc.online/en/posts/2026-12-08-canva-launches-cora-ai-assistant/</link>
     <guid>https://cioc.online/en/posts/2026-12-08-canva-launches-cora-ai-assistant/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-08-hashicorp-security-alert-terraform-vault/</guid>
     <description>HashiCorp has suspended automated updates for Terraform and Vault after a cyberattack compromised its internal automation accounts.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-08-hashicorp-security-alert-terraform-vault_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Fortra Revokes All Cobalt Strike Licenses After AI Cyberattack</title>
-    <link>https://cioc.online/en/posts/2026-12-08-fortra-revokes-cobalt-strike-licenses/</link>
-    <guid>https://cioc.online/en/posts/2026-12-08-fortra-revokes-cobalt-strike-licenses/</guid>
-    <description>Fortra has revoked all Cobalt Strike license keys following a sophisticated cyberattack. Here is what security teams need to know.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-08-fortra-revokes-cobalt-strike-licenses_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
