@@ -398,6 +398,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-08-samsung-galaxy-watch-8-and-9/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T19:36:00+00:00</news:publication_date>
+      <news:title>Samsung Galaxy Watch 8 and 9 get major US price cuts</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-08-samsung-galaxy-watch-8-and-9/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T19:36:00+00:00</news:publication_date>
+      <news:title>Reduceri mari pentru Samsung Galaxy Watch 8 și 9 în SUA</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-08-apple-holiday-deals-amazon/</loc>
     <news:news>
       <news:publication>
