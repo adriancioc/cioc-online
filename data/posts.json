@@ -354,6 +354,40 @@
     ]
   },
   {
+    "slug": "2026-12-09-google-launches-gemini-minis-ai-agents",
+    "slug_ro": "google-lanseaza-gemini-minis-agenti-ai",
+    "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+    "category": "AI",
+    "virality_score": 9,
+    "focus_keyword_ro": "Google Gemini Minis",
+    "focus_keyword_en": "Google Gemini Minis",
+    "title_ro": "Google lansează Gemini Minis: noii tăi colegi de muncă AI",
+    "title_en": "Google Launches Gemini Minis: Your New AI Coworkers",
+    "summary": "Google introduces Gemini Minis, small AI agents designed to handle daily tasks and collaborate within Google Workspace.",
+    "summary_ro": "Google introduce Gemini Minis, agenți AI sub formă de avatare care te ajută să delegi sarcini direct în Google Workspace.",
+    "summary_en": "Google introduces Gemini Minis, small AI agents designed to handle daily tasks and collaborate within Google Workspace.",
+    "body_ro": "<h2>O nouă eră a productivității cu Gemini Minis</h2><p>Google a făcut un pas important în evoluția inteligenței artificiale pentru mediul enterprise, lansând <strong>Gemini Minis</strong>. Acești noi agenți AI sunt concepuți pentru a prelua sarcinile zilnice, transformând modul în care interacționăm cu ecosistemul Google Workspace. Spre deosebire de un simplu chatbot, Minis sunt sub-agenți dedicați care pot opera în paralel cu utilizatorul.</p><h2>Cum funcționează acești asistenți</h2><p>Conceptul din spatele Gemini Minis este simplu: delegarea. Fiecare \"Mini\" funcționează sub credențialele tale existente, având acces doar la sistemele și datele pe care le permiți. Mai mult, aceștia primesc propria adresă de email și cont de Google Drive, permițând o colaborare fluidă, exact ca și cum ai lucra cu un coleg uman. Această abordare permite împărțirea proiectelor complexe în fluxuri de lucru paralele.</p><h2>Integrare profundă în Workspace</h2><p>Lansarea Minis face parte dintr-o actualizare mult mai amplă a agentului Gemini, prezentat inițial în octombrie. Acum, acesta este capabil să lucreze nu doar în platformele Google, ci și în aplicații terțe precum Slack. O funcție remarcabilă este <strong>multi-model orchestration</strong>, care permite utilizatorului (sau sistemului automat) să aleagă cel mai eficient model AI pentru fiecare sarcină specifică, menținând în același timp controlul asupra datelor și politicilor de securitate.</p><h2>Viitorul colaborării om-AI</h2><p>Google nu este singura companie care adoptă această strategie. Meta și OpenAI au introdus deja avatare similare, însă integrarea nativă în suita de productivitate Google oferă un avantaj competitiv clar. Gemini Minis nu sunt doar niște simple pictograme colorate, ci instrumente care pot naviga prin sarcini complexe pentru echipe întregi, facilitând transferul de responsabilități între utilizatori. Această evoluție marchează trecerea de la un AI care doar răspunde la întrebări, la un AI care execută activități concrete în locul tău.</p>",
+    "body_en": "<h2>A New Era of Productivity with Gemini Minis</h2><p>Google has taken a significant step in the evolution of artificial intelligence for the enterprise environment by launching <strong>Gemini Minis</strong>. These new AI agents are designed to handle daily tasks, transforming how we interact with the Google Workspace ecosystem. Unlike a simple chatbot, Minis are dedicated sub-agents that can operate in parallel with the user.</p><h2>How These Assistants Work</h2><p>The concept behind Gemini Minis is simple: delegation. Each \"Mini\" operates under your existing credentials, accessing only the systems and data you grant them. Furthermore, they receive their own email address and Google Drive account, allowing for seamless collaboration, just as if you were working with a human colleague. This approach allows for splitting complex projects into parallel workstreams.</p><h2>Deep Workspace Integration</h2><p>The launch of Minis is part of a much broader update to the Gemini agent, initially unveiled in October. Now, it is capable of working not only across Google platforms but also within third-party apps like Slack. A remarkable feature is <strong>multi-model orchestration</strong>, which allows the user (or the system automatically) to choose the most efficient AI model for each specific task, while maintaining control over data and security policies.</p><h2>The Future of Human-AI Collaboration</h2><p>Google is not the only company adopting this strategy. Meta and OpenAI have already introduced similar avatars, but the native integration into Google's productivity suite offers a clear competitive advantage. Gemini Minis are not just colorful icons, but tools that can navigate complex tasks for entire teams, facilitating handoffs between users. This evolution marks the shift from an AI that only answers questions to an AI that executes concrete activities on your behalf.</p>",
+    "highlights_ro": [
+      "Google a lansat Gemini Minis, mici agenți AI specializați pentru sarcini repetitive.",
+      "Aceștia funcționează ca extensii ale contului tău, având propriul email și acces securizat în Drive.",
+      "Poți delega sarcini complexe către acești agenți, care colaborează cu tine ca niște colegi reali."
+    ],
+    "highlights_en": [
+      "Google launched Gemini Minis, specialized AI sub-agents for daily task management.",
+      "They operate as extensions of your account with their own email and Drive access.",
+      "Users can delegate complex tasks to these agents, which work like human teammates."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-09T14:30:00+00:00",
+    "source_names": [
+      "TechCrunch"
+    ],
+    "images": [
+      "assets/images/2026-12-09-google-launches-gemini-minis-ai-agents_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-09-google-launches-gemini-agent-for-business",
     "slug_ro": "google-lanseaza-agentul-gemini-pentru-business",
     "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
