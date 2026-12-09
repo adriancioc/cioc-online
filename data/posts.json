@@ -34,6 +34,44 @@
     ]
   },
   {
+    "slug": "2026-12-09-clickfix-ai-attack-steals-data",
+    "slug_ro": "atac-clickfix-foloseste-ai-pentru-furt",
+    "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "atac ClickFix AI",
+    "focus_keyword_en": "ClickFix AI attack",
+    "title_ro": "Atac periculos ClickFix: Cum este folosit AI pentru furtul de date",
+    "title_en": "New ClickFix Attack Uses AI Agents to Steal Sensitive Data",
+    "summary": "A new ClickFix campaign is abusing legitimate AI coding tools to steal browser data and crypto credentials. Here is how the attack works.",
+    "summary_ro": "O nouă campanie ClickFix abuzează de instrumente AI legitime pentru a fura parole și date din browsere. Află cum să te protejezi.",
+    "summary_en": "A new ClickFix campaign is abusing legitimate AI coding tools to steal browser data and crypto credentials. Here is how the attack works.",
+    "body_ro": "<h2>O nouă amenințare cibernetică folosește AI</h2><p>O campanie recentă de tip ClickFix a fost identificată de cercetătorii Microsoft, vizând utilizatorii de Windows prin tactici ingenioase. Atacatorii profită de instrumente legitime de inteligență artificială pentru a transforma computerul victimei într-un instrument de colectare a datelor sensibile. Totul începe cu un simplu mesaj de tip CAPTCHA fals pe site-uri care afișează prețuri pentru criptomonede.</p><h2>Cum funcționează atacul ClickFix</h2><p>Victimele sunt păcălite să ruleze o comandă PowerShell prin fereastra Run din Windows, sub pretextul rezolvării unui test de verificare umană. Odată executată, comanda instalează o extensie de browser malițioasă, mascată sub numele de 'PDF Viewer 1.0.5', și aplicația OpenCode. Aceasta din urmă este un instrument legitim de programare AI, dar în acest context, este configurat să primească instrucțiuni de la distanță pentru a efectua operațiuni pe computerul utilizatorului.</p><p>Atacatorii nu mai scriu cod malițios complex, ci folosesc limbaj natural pentru a instrui agentul AI să colecteze informații. Aceștia pot accesa baze de date cu cookie-uri din Chrome și Edge, pot face capturi de ecran și pot injecta scripturi JavaScript în paginile web vizitate de victimă. Mai mult, sistemul este conceput pentru a fura chei private, seed-uri pentru portofele crypto și parole salvate.</p><h2>Persistența atacului și cum te protejezi</h2><p>Un aspect critic al acestui atac este persistența. Atacatorii au creat un task programat numit 'PDFViewerMaintenance', care verifică și reinstalează extensia sau agentul AI la fiecare oră, dacă acestea au fost șterse. Prin urmare, simpla dezinstalare a aplicațiilor nu oprește atacul.</p><p>Pentru a elimina amenințarea, utilizatorii trebuie să identifice și să șteargă acest task programat din Windows Task Scheduler. Recomandările experților sunt clare: nu rulați niciodată comenzi PowerShell primite de la site-uri web dubioase sub pretextul unui CAPTCHA. De asemenea, companiile ar trebui să restricționeze execuția scripturilor neautorizate și să monitorizeze activitatea PowerShell pe stațiile de lucru.</p><p>Această campanie demonstrează cum instrumentele AI, deși utile în dezvoltarea software, pot fi deturnate pentru a automatiza atacuri cibernetice la scară largă, transformând productivitatea în vulnerabilitate.</p>",
+    "body_en": "<h2>The Rise of AI-Powered Cyberattacks</h2><p>A sophisticated new campaign identified by Microsoft researchers is leveraging the ClickFix technique to compromise Windows systems. By abusing legitimate AI coding tools, attackers are turning standard development software into a powerful data exfiltration engine. The attack typically begins on websites showing cryptocurrency prices, where users are prompted to solve a fake CAPTCHA that triggers a malicious PowerShell command.</p><h2>The Mechanics of the AI-Driven Threat</h2><p>Once the PowerShell command is executed, it installs a malicious browser extension disguised as 'PDF Viewer 1.0.5' and the OpenCode application. OpenCode is a legitimate, open-source AI coding agent, but in this scenario, it is weaponized to receive remote instructions. Instead of hardcoding malicious operations, attackers send natural-language prompts to the agent, instructing it to perform tasks directly on the victim's machine.</p><p>The agent is capable of accessing browser cookie databases, stealing saved passwords, capturing screenshots, and injecting malicious JavaScript into websites. While the researchers found prompts for stealing cryptocurrency seed phrases and private keys, these specific capabilities were not observed in the active campaign. However, the potential for widespread damage remains high.</p><h2>Persistence and Mitigation</h2><p>The attackers have ensured persistence by creating a scheduled task named 'PDFViewerMaintenance'. This task runs every hour to repair or reinstall the malicious components if the user attempts to remove them. Simply deleting the browser extension or the OpenCode app is insufficient to clean the system; the scheduled task must be purged from the Windows Task Scheduler.</p><p>To protect against such threats, users should never execute PowerShell commands prompted by websites, especially under the guise of a CAPTCHA. Organizations are advised to restrict the execution of unauthorized scripts and enforce strict security policies on Windows endpoints. This incident serves as a stark reminder that as AI tools become more integrated into our workflows, they also become prime targets for exploitation by threat actors.</p>",
+    "highlights_ro": [
+      "Atacatorii folosesc o campanie de tip ClickFix pentru a instala un agent AI malițios pe Windows.",
+      "Sistemul abuzează de aplicația OpenCode pentru a executa comenzi și a fura cookie-uri, parole și portofele crypto.",
+      "Ștergerea aplicației nu este suficientă; trebuie eliminat task-ul programat 'PDFViewerMaintenance'."
+    ],
+    "highlights_en": [
+      "A ClickFix campaign is using malicious PowerShell commands to install AI agents on Windows.",
+      "The attack abuses the OpenCode app to steal browser cookies, passwords, and crypto wallet data.",
+      "Users must delete the 'PDFViewerMaintenance' scheduled task to fully remove the infection."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-09T20:11:08+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-09-clickfix-ai-attack-steals-data_1.jpg",
+      "assets/images/2026-12-09-clickfix-ai-attack-steals-data_2.jpg",
+      "assets/images/2026-12-09-clickfix-ai-attack-steals-data_3.jpg",
+      "assets/images/2026-12-09-clickfix-ai-attack-steals-data_4.jpg",
+      "assets/images/2026-12-09-clickfix-ai-attack-steals-data_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-09-cloudflare-ceo-bitcoin-security-clash",
     "slug_ro": "razboi-crypto-cloudflare-bitcoin",
     "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",

@@ -12,6 +12,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-09-inside-apples-grenoble-technology-center_1.jpg" medium="image" />
   </item>
   <item>
+    <title>New ClickFix Attack Uses AI Agents to Steal Sensitive Data</title>
+    <link>https://cioc.online/en/posts/2026-12-09-clickfix-ai-attack-steals-data/</link>
+    <guid>https://cioc.online/en/posts/2026-12-09-clickfix-ai-attack-steals-data/</guid>
+    <description>A new ClickFix campaign is abusing legitimate AI coding tools to steal browser data and crypto credentials. Here is how the attack works.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-09-clickfix-ai-attack-steals-data_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Cloudflare CEO Sparks Crypto War Over Bitcoin Security</title>
     <link>https://cioc.online/en/posts/2026-12-09-cloudflare-ceo-bitcoin-security-clash/</link>
     <guid>https://cioc.online/en/posts/2026-12-09-cloudflare-ceo-bitcoin-security-clash/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-08-apple-robotic-homeview-2027/</guid>
     <description>Apple is working on a robotic version of its HomeView smart display featuring a moving arm and AI capabilities. Expected launch in 2027.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-08-apple-robotic-homeview-2027_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Mophie Juice Pack Extreme for iPhone 18 Pro: Battery and Stand</title>
-    <link>https://cioc.online/en/posts/2026-12-08-mophie-juice-pack-extreme-iphone-18/</link>
-    <guid>https://cioc.online/en/posts/2026-12-08-mophie-juice-pack-extreme-iphone-18/</guid>
-    <description>Mophie introduces the Juice Pack Extreme for iPhone 18 Pro, featuring a 3,800 mAh battery, integrated kickstand, and enhanced protection.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-08-mophie-juice-pack-extreme-iphone-18_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
