@@ -430,6 +430,43 @@
     ]
   },
   {
+    "slug": "2026-12-10-openai-resources-human-rights-defenders",
+    "slug_ro": "openai-resurse-pentru-aparatorii-drepturilor-omului",
+    "url": "https://openai.com/index/honoring-human-rights-defenders",
+    "category": "AI",
+    "virality_score": 5,
+    "focus_keyword_ro": "OpenAI drepturile omului",
+    "focus_keyword_en": "OpenAI human rights defenders",
+    "title_ro": "OpenAI lansează resurse dedicate apărătorilor drepturilor omului",
+    "title_en": "OpenAI Launches Resources for Human Rights Defenders",
+    "summary": "OpenAI introduces new security tools and resources to support human rights defenders using AI in their critical work.",
+    "summary_ro": "OpenAI introduce noi măsuri de securitate și resurse pentru activiștii care utilizează inteligența artificială în protejarea drepturilor omului.",
+    "summary_en": "OpenAI introduces new security tools and resources to support human rights defenders using AI in their critical work.",
+    "body_ro": "<h2>O nouă abordare pentru protecția activiștilor</h2><p>De Ziua Drepturilor Omului, OpenAI a făcut un pas important pentru a sprijini persoanele care luptă pentru dreptate la nivel global. Compania a recunoscut rolul esențial al activiștilor, jurnaliștilor și avocaților, oferindu-le resurse tehnice menite să le faciliteze munca, protejându-le totodată identitatea și siguranța în mediul digital.</p><h2>Securitate avansată și controlul datelor</h2><p>Pentru cei care lucrează în condiții de risc, securitatea contului este prioritară. OpenAI pune acum un accent sporit pe utilizarea cheilor de acces (passkeys) și a autentificării cu mai mulți factori. Mai mult, utilizatorii pot accesa funcții precum <strong>Lockdown Mode</strong>, care limitează conexiunile ce ar putea expune informații sensibile. De asemenea, opțiunile de control al datelor și funcția <strong>Temporary Chat</strong> permit activiștilor să gestioneze mai bine istoricul conversațiilor și retenția informațiilor, esențiale atunci când lucrează cu surse confidențiale.</p><h2>Programul Daybreak și combaterea abuzurilor</h2><p>O componentă cheie a acestui anunț este programul <strong>Daybreak</strong>, care oferă echipelor calificate acces la capabilități avansate pentru investigarea amenințărilor cibernetice. OpenAI subliniază că acest acces este strict reglementat pentru a preveni utilizarea abuzivă a tehnologiei. În paralel, compania continuă să documenteze și să blocheze tentativele de utilizare a modelelor sale pentru hărțuirea disidenților sau supravegherea ilegală, așa cum s-a întâmplat în cazuri recente raportate în China.</p><h2>Dialogul cu societatea civilă</h2><p>Dincolo de instrumentele tehnice, OpenAI a inițiat o serie de mese rotunde cu practicieni din diverse regiuni. Scopul este înțelegerea priorităților și a riscurilor specifice cu care se confruntă apărătorii drepturilor omului. Această colaborare directă este menită să influențeze dezvoltarea viitoare a produselor, asigurându-se că inteligența artificială devine un aliat în consolidarea drepturilor fundamentale, nu o unealtă de opresiune.</p>",
+    "body_en": "<h2>Supporting those who protect human rights</h2><p>On Human Rights Day, OpenAI has introduced a series of resources aimed at supporting human rights defenders worldwide. Recognizing the critical work of community organizers, lawyers, and journalists, the company is providing technical guidance to help them leverage AI while maintaining their safety and the confidentiality of their sources.</p><h2>Enhanced security and data privacy</h2><p>For those working under pressure, digital security is paramount. OpenAI is highlighting the importance of passkeys and multi-factor authentication. Additionally, <strong>Lockdown Mode</strong> is available to limit connections that could expose sensitive information. Users also have access to granular data controls and <strong>Temporary Chat</strong>, which allow for better management of history and data retention, ensuring that sensitive evidence remains protected.</p><h2>The Daybreak program and threat investigation</h2><p>A significant part of this initiative is the <strong>Daybreak</strong> program, which grants qualified teams access to advanced capabilities for authorized defensive work, such as investigating threats and identifying vulnerabilities. Given the potential for misuse, access is strictly limited and subject to rigorous safeguards. OpenAI continues to monitor and ban accounts that attempt to use its models for harassment or surveillance of dissidents, reinforcing its commitment to safety.</p><h2>Engaging with civil society</h2><p>Beyond technical tools, OpenAI is convening roundtables with practitioners from various regions. By listening to those who work on the front lines, the company aims to understand the unique challenges and risks associated with AI. This feedback loop is crucial for shaping future safety practices and ensuring that AI development strengthens the ability of human rights defenders to hold power to account.</p>",
+    "highlights_ro": [
+      "OpenAI a anunțat noi instrumente și ghiduri de securitate pentru apărătorii drepturilor omului.",
+      "Inițiativa include acces la funcții avansate de securitate, protecția datelor și programe pentru organizații non-profit.",
+      "Compania colaborează direct cu activiștii pentru a preveni utilizarea AI în scopuri de hărțuire sau supraveghere."
+    ],
+    "highlights_en": [
+      "OpenAI announced new tools and security guidelines for human rights defenders.",
+      "The initiative includes advanced account security, data controls, and nonprofit access programs.",
+      "OpenAI is engaging with activists to prevent AI misuse for harassment or surveillance."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-10T14:00:00+00:00",
+    "source_names": [
+      "OpenAI News"
+    ],
+    "images": [
+      "assets/images/2026-12-10-openai-resources-human-rights-defenders_1.jpg",
+      "assets/images/2026-12-10-openai-resources-human-rights-defenders_2.jpg",
+      "assets/images/2026-12-10-openai-resources-human-rights-defenders_3.jpg",
+      "assets/images/2026-12-10-openai-resources-human-rights-defenders_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-10-ipad-mini-oled-vs-ipad-air",
     "slug_ro": "ipad-mini-oled-vs-ipad-air",
     "url": "https://cioc.online/evergreen/vs-auto-18",
