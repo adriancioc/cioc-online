@@ -24,6 +24,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-10-apple-homeview-27-3-update-features/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T18:20:23+00:00</news:publication_date>
+      <news:title>Apple releases HomeView 27.3 with new AI and Soundscapes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-10-apple-homeview-27-3-update-features/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T18:20:23+00:00</news:publication_date>
+      <news:title>Apple lansează HomeView 27.3: Soundscapes și AI pentru smart home</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-10-holiday-tech-deals-analysis/</loc>
     <news:news>
       <news:publication>
@@ -1319,160 +1341,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T21:05:00+00:00</news:publication_date>
       <news:title>Pixel 11 Pro XL primește o reducere majoră de preț în SUA</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-samsung-pay-launches-in-romania/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T20:08:50+00:00</news:publication_date>
-      <news:title>Samsung Pay Officially Launches in Romania: What to Know</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-samsung-pay-launches-in-romania/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T20:08:50+00:00</news:publication_date>
-      <news:title>Samsung Pay a ajuns oficial în România: Tot ce trebuie să știi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-microsoft-releases-windows-10-security-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T19:55:16+00:00</news:publication_date>
-      <news:title>Microsoft releases KB5134642 security update for Windows 10</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-microsoft-releases-windows-10-security-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T19:55:16+00:00</news:publication_date>
-      <news:title>Microsoft lansează update-ul de securitate KB5134642 pentru Windows 10</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-samsung-galaxy-watch-8-and-9/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T19:36:00+00:00</news:publication_date>
-      <news:title>Samsung Galaxy Watch 8 and 9 get major US price cuts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-samsung-galaxy-watch-8-and-9/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T19:36:00+00:00</news:publication_date>
-      <news:title>Reduceri mari pentru Samsung Galaxy Watch 8 și 9 în SUA</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-apple-holiday-deals-amazon/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T19:11:58+00:00</news:publication_date>
-      <news:title>Apple Holiday Deals: AirPods, MacBook Air, and Apple Watch</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-apple-holiday-deals-amazon/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T19:11:58+00:00</news:publication_date>
-      <news:title>Reduceri Apple de sărbători: AirPods, MacBook Air și Apple Watch</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-samsung-cuts-galaxy-a-production/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T19:03:02+00:00</news:publication_date>
-      <news:title>Samsung cuts Galaxy A production plans for 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-samsung-cuts-galaxy-a-production/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T19:03:02+00:00</news:publication_date>
-      <news:title>Samsung reduce drastic productia de telefoane Galaxy A pentru 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-macos-malware-hidden-virtual-display/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T18:55:03+00:00</news:publication_date>
-      <news:title>New macOS Malware Uses Hidden Virtual Display to Spy</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-macos-malware-hidden-virtual-display/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T18:55:03+00:00</news:publication_date>
-      <news:title>Atenție: Malware-ul macOS care te spionează prin display virtual</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-samsung-oneplus-battery-upgrades/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T18:40:09+00:00</news:publication_date>
-      <news:title>Samsung and OnePlus Push Smartphone Battery Limits</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-samsung-oneplus-battery-upgrades/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T18:40:09+00:00</news:publication_date>
-      <news:title>Baterii de 6000mAh pe Samsung și 10000mAh pe OnePlus</news:title>
     </news:news>
   </url>
 </urlset>
