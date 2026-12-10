@@ -598,6 +598,41 @@
     ]
   },
   {
+    "slug": "2026-12-09-samsung-galaxy-s26-defence-edition",
+    "slug_ro": "samsung-galaxy-s26-defence-edition",
+    "url": "https://www.gsmarena.com/samsung_galaxy_s26_defence_edition_features_price_sale_date-news-75830.php",
+    "category": "TELEFOANE",
+    "virality_score": 8,
+    "focus_keyword_ro": "Samsung Galaxy S26 Defence Edition",
+    "focus_keyword_en": "Samsung Galaxy S26 Defence Edition",
+    "title_ro": "Samsung lansează Galaxy S26 Defence Edition pentru armată",
+    "title_en": "Samsung Unveils Galaxy S26 Defence Edition for Armed Forces",
+    "summary": "Samsung announces the Galaxy S26 Defence Edition, a specialized smartphone for European armed forces with tactical features and advanced security.",
+    "summary_ro": "Samsung a anunțat Galaxy S26 Defence Edition, o versiune specială pentru forțele armate europene, cu funcții tactice și securitate avansată.",
+    "summary_en": "Samsung announces the Galaxy S26 Defence Edition, a specialized smartphone for European armed forces with tactical features and advanced security.",
+    "body_ro": "<h2>O versiune militară pentru Galaxy S26</h2><p>Samsung a surprins piața tehnologică prin anunțarea oficială a modelului Galaxy S26 Defence Edition. Acest dispozitiv nu este destinat publicului larg, ci a fost conceput în urma consultărilor cu ministerele apărării din Europa pentru a echipa forțele armate ale continentului. Bazat pe modelul Enterprise Edition, acesta aduce modificări hardware și software esențiale pentru scenarii tactice.</p><h2>Funcții tactice pentru teren</h2><p>Designul robust al telefonului este completat de funcții software specifice. Printre acestea se numără un mod de noapte (Dark Mode) care controlează pixelii ecranului pentru a minimiza reflexiile și a preveni detectarea soldaților. De asemenea, a fost implementat un mod de zbor (Flight Mode) care dezactivează la nivel hardware toate semnalele wireless, inclusiv Wi-Fi, Bluetooth și NFC, eliminând riscul de localizare prin semnale radio.</p><p>Ecranul a primit îmbunătățiri pentru utilizarea în condiții extreme. Pe lângă certificarea IP68, telefonul dispune de un mod special pentru ploaie care previne atingerile accidentale, precum și o sensibilitate ajustabilă, permițând operarea cu mănuși sau echipament tactic.</p><h2>Conectivitate și securitate de nivel militar</h2><p>Capacitățile de comunicare sunt critice în acest segment. Galaxy S26 Defence Edition poate fi conectat simultan la două radiouri tactice prin cablu, comutând automat între ele în cazul pierderii semnalului. Dispozitivul este compatibil cu protocoalele rețelelor militare și sistemele de management al luptei.</p><p>Securitatea datelor este asigurată de platforma Samsung Knox, oferind un nivel de protecție de grad militar. Mai mult, sistemul permite țărilor europene să implementeze propriile soluții de criptare și să controleze fluxul de date, oferind o autonomie decizională totală în ceea ce privește furnizorii și infrastructura utilizată. Momentan, telefonul se află în faza de testare pilot în mai multe state europene și este disponibil pentru comandă prin integratori acreditați de sisteme de apărare.</p>",
+    "body_en": "<h2>A Military-Grade Galaxy S26</h2><p>Samsung has officially announced the Galaxy S26 Defence Edition, a specialized device developed in consultation with European defense ministries for the continent's armed forces. Based on the Galaxy S26 Enterprise Edition, this model introduces significant hardware and software modifications tailored for tactical operations and high-stakes environments.</p><h2>Tactical Features for Field Use</h2><p>The device is built with a rugged design, but the real innovation lies in its software. It includes a specialized Dark Mode that automatically manages display pixels to minimize glare, helping soldiers remain undetected during night operations. Additionally, a hardware-level Flight Mode cuts off all wireless signals—including cellular, Wi-Fi, Bluetooth, and NFC—to prevent location tracking.</p><p>The screen has been optimized for extreme conditions. Beyond its IP68 rating, the device features a Rain Mode to prevent accidental touches from water droplets and an adjustable touch sensitivity setting, allowing soldiers to operate the phone while wearing gloves or using other tactical equipment.</p><h2>Advanced Connectivity and Security</h2><p>Communication reliability is paramount. The Galaxy S26 Defence Edition supports simultaneous connection to two tactical radios via cable, with automatic switching if a link is lost. It is also fully compatible with military network protocols and battle management systems used by armed forces.</p><p>Security is handled by the Samsung Knox platform, providing defense-grade protection. Crucially, the device supports national encryption and European software solutions, allowing each country to maintain control over its data and supplier choices. The smartphone is currently undergoing pilot testing across several European nations and is available for order through accredited defense system integrators.</p>",
+    "highlights_ro": [
+      "Samsung a prezentat Galaxy S26 Defence Edition, creat în colaborare cu ministerele apărării din Europa.",
+      "Include moduri tactice precum Dark Mode pentru noapte, hardware Flight Mode și compatibilitate cu radiouri militare.",
+      "Dispozitivul este securizat prin platforma Knox și permite controlul național al datelor și criptării."
+    ],
+    "highlights_en": [
+      "Samsung introduced the Galaxy S26 Defence Edition, developed with European defense ministries.",
+      "Features include tactical software, hardware-level flight mode, and dual-radio connectivity.",
+      "The device is secured by Samsung Knox and supports national encryption protocols."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-09T14:23:02+00:00",
+    "source_names": [
+      "GSMArena"
+    ],
+    "images": [
+      "assets/images/2026-12-09-samsung-galaxy-s26-defence-edition_1.jpg",
+      "assets/images/2026-12-09-samsung-galaxy-s26-defence-edition_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-09-android-18-beta-1-features",
     "slug_ro": "android-18-beta-1-noutati",
     "url": "https://www.androidauthority.com/google-pixel-lock-screen-editor-android-18-beta-1-apk-teardown-3744586/",

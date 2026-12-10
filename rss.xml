@@ -124,6 +124,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-09-google-launches-gemini-agent-for-business_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Samsung Unveils Galaxy S26 Defence Edition for Armed Forces</title>
+    <link>https://cioc.online/en/posts/2026-12-09-samsung-galaxy-s26-defence-edition/</link>
+    <guid>https://cioc.online/en/posts/2026-12-09-samsung-galaxy-s26-defence-edition/</guid>
+    <description>Samsung announces the Galaxy S26 Defence Edition, a specialized smartphone for European armed forces with tactical features and advanced security.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-09-samsung-galaxy-s26-defence-edition_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Android 18 Beta 1: New Lock Screen Editor and NFC Security</title>
     <link>https://cioc.online/en/posts/2026-12-09-android-18-beta-1-features/</link>
     <guid>https://cioc.online/en/posts/2026-12-09-android-18-beta-1-features/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-09-samsung-galaxy-a58-leaks-6000-mah/</guid>
     <description>First CAD renders of the Samsung Galaxy A58 reveal a 6000 mAh battery, the removal of the Key Island design, and other updates. Check the full details.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-09-samsung-galaxy-a58-leaks-6000-mah_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>OnePlus Turbo 7 rumored to feature a record 10,000 mAh battery</title>
-    <link>https://cioc.online/en/posts/2026-12-09-oneplus-turbo-7-10000-mah-battery/</link>
-    <guid>https://cioc.online/en/posts/2026-12-09-oneplus-turbo-7-10000-mah-battery/</guid>
-    <description>Discover the latest leaks regarding the OnePlus Turbo 7, featuring a massive 10,000 mAh single-cell battery and 80W charging support.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-09-oneplus-turbo-7-10000-mah-battery_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

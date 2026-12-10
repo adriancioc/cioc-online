@@ -376,6 +376,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-09-samsung-galaxy-s26-defence-edition/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T14:23:02+00:00</news:publication_date>
+      <news:title>Samsung Unveils Galaxy S26 Defence Edition for Armed Forces</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-09-samsung-galaxy-s26-defence-edition/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T14:23:02+00:00</news:publication_date>
+      <news:title>Samsung lansează Galaxy S26 Defence Edition pentru armată</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-09-android-18-beta-1-features/</loc>
     <news:news>
       <news:publication>
