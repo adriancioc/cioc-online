@@ -222,6 +222,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-10-nvidia-relaunching-rtx-3070-ti/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:26:37+00:00</news:publication_date>
+      <news:title>Nvidia might relaunch GeForce RTX 3070 Ti in 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-10-nvidia-relaunching-rtx-3070-ti/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T15:26:37+00:00</news:publication_date>
+      <news:title>Nvidia ar putea relansa GeForce RTX 3070 Ti în 2027</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-10-ipad-mini-oled-vs-ipad-air/</loc>
     <news:news>
       <news:publication>
