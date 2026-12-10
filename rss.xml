@@ -12,6 +12,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-10-samsung-verizon-vran-intel-xeon_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Emergency Patches for Microsoft IIS and Cisco: Update Now</title>
+    <link>https://cioc.online/en/posts/2026-12-10-urgent-microsoft-cisco-patches/</link>
+    <guid>https://cioc.online/en/posts/2026-12-10-urgent-microsoft-cisco-patches/</guid>
+    <description>Microsoft and Cisco have released emergency patches for actively exploited zero-day vulnerabilities. Secure your servers immediately.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-10-urgent-microsoft-cisco-patches_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple releases HomeView 27.3 with new AI and Soundscapes</title>
     <link>https://cioc.online/en/posts/2026-12-10-apple-homeview-27-3-update-features/</link>
     <guid>https://cioc.online/en/posts/2026-12-10-apple-homeview-27-3-update-features/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-09-clickfix-ai-attack-steals-data/</guid>
     <description>A new ClickFix campaign is abusing legitimate AI coding tools to steal browser data and crypto credentials. Here is how the attack works.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-09-clickfix-ai-attack-steals-data_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Anker 140W Charger: Power Management with a Color Display</title>
-    <link>https://cioc.online/en/posts/2026-12-09-anker-140w-charger-display/</link>
-    <guid>https://cioc.online/en/posts/2026-12-09-anker-140w-charger-display/</guid>
-    <description>We review the new Anker 140W four-port charger featuring a built-in color display for real-time power monitoring and efficient device charging.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-09-anker-140w-charger-display_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

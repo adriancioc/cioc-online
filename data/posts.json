@@ -34,6 +34,44 @@
     ]
   },
   {
+    "slug": "2026-12-10-urgent-microsoft-cisco-patches",
+    "slug_ro": "patch-uri-urgente-microsoft-cisco",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "vulnerabilitati zero-day",
+    "focus_keyword_en": "zero-day vulnerabilities",
+    "title_ro": "Patch-uri critice pentru Microsoft IIS și Cisco: Updatează acum",
+    "title_en": "Emergency Patches for Microsoft IIS and Cisco: Update Now",
+    "summary": "Microsoft and Cisco have released emergency patches for actively exploited zero-day vulnerabilities. Secure your servers immediately.",
+    "summary_ro": "Microsoft și Cisco au lansat patch-uri de urgență pentru vulnerabilități zero-day exploatate activ. Securizează-ți serverele imediat.",
+    "summary_en": "Microsoft and Cisco have released emergency patches for actively exploited zero-day vulnerabilities. Secure your servers immediately.",
+    "body_ro": "<h2>Alertă de securitate: Zero-day-uri critice la Microsoft și Cisco</h2><p>Lumea securității cibernetice se află în alertă după ce atât Microsoft, cât și Cisco au raportat vulnerabilități critice de tip zero-day, care sunt deja exploatate activ de către atacatori. Aceste breșe vizează infrastructuri esențiale: serverele web IIS și gateway-urile de e-mail securizate.</p><h2>Vulnerabilitatea IIS (CVE-2026-105519)</h2><p>Microsoft a lansat un update de urgență pentru o vulnerabilitate critică în Internet Information Services (IIS). Aceasta, marcată cu un scor CVSS de 8.1, permite atacatorilor neautentificați să ocolească restricțiile de acces sau chiar să execute cod de la distanță. Problema este cauzată de o eroare în rezoluția echivalenței căilor, iar riscul este maxim pentru serverele expuse la internet care utilizează autentificarea ASP.NET Forms.</p><h2>Probleme majore și la Cisco</h2><p>În paralel, Cisco a emis un avertisment pentru o vulnerabilitate în Secure Email Gateway (SEG), urmărită sub codul CVE-2026-131530. Aceasta permite unui atacator să obțină privilegii de root prin trimiterea unui e-mail special creat. Impactul este devastator, deoarece atacatorii pot prelua controlul total asupra echipamentului, executând comenzi arbitrare la nivel de sistem de operare.</p><h2>Ce trebuie să facă administratorii</h2><p>Situația este extrem de serioasă, având în vedere că ambele vulnerabilități sunt exploatate „în sălbăticie”. Recomandările experților sunt clare:</p><ul><li><strong>Aplicarea imediată a patch-urilor:</strong> Nu amânați actualizarea serverelor, în special a celor care sunt expuse direct către internet.</li><li><strong>Verificarea log-urilor:</strong> Cisco și Microsoft avertizează că atacatorii pot șterge urmele activității lor după compromitere. Verificați log-urile de firewall și rețea pentru activități suspecte.</li><li><strong>Restricționarea accesului:</strong> Implementați mecanisme robuste de control al accesului și, acolo unde este posibil, reînnoiți credențialele și materialele criptografice dacă există suspiciuni de compromitere.</li></ul><p>Această săptămână a fost una aglomerată pentru echipele de securitate, Microsoft lansând un alt patch critic (NemesIIS) cu doar două zile înainte. Este esențial să monitorizați constant alertele oficiale și să mențineți infrastructura la zi pentru a evita riscurile de ransomware sau exfiltrare de date.</p>",
+    "body_en": "<h2>Security Alert: Critical Zero-Days at Microsoft and Cisco</h2><p>The cybersecurity landscape is on high alert as both Microsoft and Cisco have reported critical zero-day vulnerabilities that are already being actively exploited by threat actors. These flaws target essential infrastructure: Microsoft's IIS web servers and Cisco's Secure Email Gateways.</p><h2>The IIS Vulnerability (CVE-2026-105519)</h2><p>Microsoft has released an out-of-band security update for a critical vulnerability in Internet Information Services (IIS). Tracked with a CVSS score of 8.1, this flaw allows unauthenticated attackers to bypass access restrictions or execute code remotely. The issue stems from an improper path-equivalence resolution weakness, posing a maximum risk to internet-facing servers utilizing ASP.NET Forms authentication.</p><h2>Major Issues at Cisco</h2><p>Simultaneously, Cisco has issued a warning for a vulnerability in its Secure Email Gateway (SEG), tracked as CVE-2026-131530. This flaw allows an attacker to gain root-level privileges by sending a maliciously crafted email. The impact is devastating, as attackers can take full control of the appliance, executing arbitrary commands with root privileges on the underlying operating system.</p><h2>Action Plan for Administrators</h2><p>The situation is extremely serious, given that both vulnerabilities are currently being exploited in the wild. Expert recommendations are clear:</p><ul><li><strong>Apply Patches Immediately:</strong> Do not delay updating your servers, especially those exposed directly to the internet.</li><li><strong>Audit Logs:</strong> Both Cisco and Microsoft warn that attackers may attempt to remove evidence of exploitation. Review firewall and network logs for any suspicious activity.</li><li><strong>Restrict Access:</strong> Implement robust access control mechanisms and, where possible, renew credentials and cryptographic materials if there is any suspicion of compromise.</li></ul><p>This has been an intense week for security teams, with Microsoft having released another critical patch (NemesIIS) just two days prior. It is essential to monitor official security advisories constantly and keep your infrastructure up to date to mitigate the risks of ransomware or data exfiltration.</p>",
+    "highlights_ro": [
+      "Microsoft și Cisco au emis patch-uri de urgență pentru vulnerabilități zero-day critice exploatate deja în atacuri.",
+      "CVE-2026-105519 (IIS) și CVE-2026-131530 (Cisco SEG) permit execuția de cod de la distanță și acces root.",
+      "Administratorii trebuie să aplice actualizările imediat și să verifice log-urile pentru semne de compromitere."
+    ],
+    "highlights_en": [
+      "Microsoft and Cisco issued emergency patches for critical zero-day vulnerabilities already exploited in the wild.",
+      "CVE-2026-105519 (IIS) and CVE-2026-131530 (Cisco SEG) allow remote code execution and root access.",
+      "Administrators must apply updates immediately and audit logs for signs of compromise."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-10T20:18:19+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-10-urgent-microsoft-cisco-patches_1.jpg",
+      "assets/images/2026-12-10-urgent-microsoft-cisco-patches_2.jpg",
+      "assets/images/2026-12-10-urgent-microsoft-cisco-patches_3.jpg",
+      "assets/images/2026-12-10-urgent-microsoft-cisco-patches_4.jpg",
+      "assets/images/2026-12-10-urgent-microsoft-cisco-patches_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-10-apple-homeview-27-3-update-features",
     "slug_ro": "apple-homeview-27-3-update-functii",
     "url": "https://9to5mac.com/2026/12/10/apple-releases-homeview-27-3-software-update/",
