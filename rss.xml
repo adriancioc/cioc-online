@@ -26,6 +26,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-10-apple-releases-homeview-software-update-27_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Google Gemini gets major productivity boost with new app integrations</title>
+    <link>https://cioc.online/en/posts/2026-12-10-gemini-new-connected-apps/</link>
+    <guid>https://cioc.online/en/posts/2026-12-10-gemini-new-connected-apps/</guid>
+    <description>Google Gemini now supports over 70 connected apps, including Any.do, Calm, and upcoming Apple Health integration. Here is how it works.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-10-gemini-new-connected-apps_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Holiday Tech Deals: Pixel Watch 5 and Galaxy Watch 9</title>
     <link>https://cioc.online/en/posts/2026-12-10-holiday-tech-deals-analysis/</link>
     <guid>https://cioc.online/en/posts/2026-12-10-holiday-tech-deals-analysis/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-09-openai-introduces-violence-prevention-chatgpt/</guid>
     <description>OpenAI is rolling out new automated warnings and account restrictions in ChatGPT to prevent violent interactions and improve user safety.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-09-openai-introduces-violence-prevention-chatgpt_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>How to use Google Gemini to plan your dream wedding</title>
-    <link>https://cioc.online/en/posts/2026-12-09-plan-your-wedding-with-gemini/</link>
-    <guid>https://cioc.online/en/posts/2026-12-09-plan-your-wedding-with-gemini/</guid>
-    <description>Learn how to use Google Gemini to streamline your wedding planning, from budget management and vendor contracts to seating charts.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-09-plan-your-wedding-with-gemini_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

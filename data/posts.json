@@ -102,6 +102,43 @@
     ]
   },
   {
+    "slug": "2026-12-10-gemini-new-connected-apps",
+    "slug_ro": "gemini-integreaza-aplicatii-noi",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Google Gemini extensii",
+    "focus_keyword_en": "Google Gemini connected apps",
+    "title_ro": "Google Gemini devine hub-ul tău central: noi integrări și Apple Health",
+    "title_en": "Google Gemini gets major productivity boost with new app integrations",
+    "summary": "Google Gemini now supports over 70 connected apps, including Any.do, Calm, and upcoming Apple Health integration. Here is how it works.",
+    "summary_ro": "Google Gemini primește peste 70 de extensii noi, inclusiv Any.do, Calm și suport viitor pentru Apple Health. Află cum îți simplifică viața.",
+    "summary_en": "Google Gemini now supports over 70 connected apps, including Any.do, Calm, and upcoming Apple Health integration. Here is how it works.",
+    "body_ro": "<h2>Gemini nu mai este doar un chatbot</h2><p>Google continuă să transforme Gemini dintr-un simplu asistent conversațional într-un centru de comandă pentru viața ta digitală. Cea mai recentă actualizare aduce ecosistemul de aplicații conectate la peste 70 de integrări, eliminând nevoia de a sări constant între ferestrele browserului sau aplicațiile de pe telefon.</p><h2>Productivitate și sănătate la un singur prompt distanță</h2><p>Printre cele mai importante noutăți lansate astăzi se numără instrumente dedicate organizării și stării de bine. Utilizatorii pot acum să conecteze <strong>Any.do</strong> pentru gestionarea listelor de sarcini și a calendarului, sau <strong>ReadAI</strong> pentru a obține rezumate rapide ale ședințelor. Pentru cei preocupați de sănătate, Google a adăugat <strong>Cost Plus Drugs</strong> și aplicația de meditație <strong>Calm</strong>.</p><p>Mai mult, Google a anunțat că, în viitorul apropiat, Gemini va putea accesa datele din <strong>Apple Health</strong>. Aceasta este o mișcare strategică majoră, care va permite utilizatorilor de iPhone să interogheze asistentul despre starea lor de sănătate direct din chat, fără a deschide aplicația dedicată.</p><h2>Plugin-urile: organizare pe categorii</h2><p>Pe lângă aplicațiile individuale, Google lansează și <strong>plugin-uri pentru Gemini</strong>. Acestea sunt pachete predefinite de extensii și abilități, menite să personalizeze experiența în funcție de nevoile tale. Primele categorii disponibile includ:</p><ul><li><strong>Productivity Suite:</strong> Pentru managementul sarcinilor și al timpului.</li><li><strong>Travel Planning & Booking:</strong> Pentru organizarea completă a călătoriilor.</li><li><strong>Business:</strong> Instrumente dedicate eficienței la locul de muncă.</li></ul><p>Pentru a activa aceste funcții, tot ce trebuie să faci este să accesezi setările Gemini sau să folosești simbolul @ în fereastra de chat urmat de numele aplicației dorite. Această abordare modulară transformă Gemini într-un asistent care înțelege contextul și poate acționa în numele tău, fie că rezervi o ședință sau îți verifici prognoza de sănătate.</p><p>Această evoluție confirmă direcția Google: Gemini vrea să fie interfața principală prin care interacționăm cu restul serviciilor digitale. Rămâne de văzut cât de precis va fi asistentul în gestionarea datelor complexe din Apple Health, dar direcția este clară – integrarea profundă este viitorul asistenților AI.</p>",
+    "body_en": "<h2>Gemini is evolving beyond chat</h2><p>Google is pushing Gemini further into the role of a central digital command center. With the latest update, the connected app ecosystem has grown to over 70 integrations, aiming to eliminate the need to switch between different apps to get things done. By bringing tools directly into the chat interface, Google is streamlining workflows for millions of users.</p><h2>New tools for productivity and wellness</h2><p>The latest rollout focuses on high-impact categories. Productivity enthusiasts can now connect <strong>Any.do</strong> for task management and calendar synchronization, or <strong>ReadAI</strong> to generate meeting recaps instantly. On the wellness front, Google has added <strong>Cost Plus Drugs</strong> and the popular meditation app <strong>Calm</strong> to the list.</p><p>Perhaps the most significant announcement is the upcoming integration with <strong>Apple Health</strong>. While not available today, Google confirmed that Gemini will soon be able to access health insights, allowing users to query their health data directly within the chat interface. This bridges a major gap for iPhone users who rely on Apple’s ecosystem for their biometric data.</p><h2>Introducing Gemini Plugins</h2><p>To help users manage these integrations, Google is launching <strong>Gemini app plugins</strong>. These are curated bundles of connected apps and skills designed to tailor the AI experience. The first wave of plugins includes:</p><ul><li><strong>Productivity Suite:</strong> Focused on task and time management.</li><li><strong>Travel Planning & Booking:</strong> Designed for end-to-end trip organization.</li><li><strong>Business:</strong> Tools aimed at workplace efficiency and storefront insights.</li></ul><p>Getting started is straightforward: you can link your favorite apps via the Gemini settings menu or simply use the @ mention feature in your prompt to trigger a specific app. This modular approach allows Gemini to act as an agent, performing tasks like booking appointments or summarizing data without requiring the user to leave the conversation.</p><p>This update reinforces Google's strategy to position Gemini as the primary interface for digital interaction. By consolidating third-party services, Google is making its AI not just a source of information, but a functional tool for daily operations. As the ecosystem expands, the utility of Gemini will likely continue to grow, making it an indispensable part of the modern digital toolkit.</p>",
+    "highlights_ro": [
+      "Google a extins ecosistemul Gemini cu noi aplicații conectate pentru productivitate, business și sănătate.",
+      "Printre noutăți se numără Any.do, ReadAI, Calm și Cost Plus Drugs, plus integrarea viitoare cu Apple Health.",
+      "Gemini introduce acum și 'plugin-uri' care grupează extensiile pe categorii precum Travel sau Productivity."
+    ],
+    "highlights_en": [
+      "Google expanded the Gemini connected app ecosystem with new tools for productivity, business, and health.",
+      "New additions include Any.do, ReadAI, Calm, and Cost Plus Drugs, with Apple Health support coming soon.",
+      "Gemini now features 'plugins' that bundle extensions for specific use cases like travel and business."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-10T17:00:00+00:00",
+    "source_names": [
+      "Google The Keyword",
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-10-gemini-new-connected-apps_1.jpg",
+      "assets/images/2026-12-10-gemini-new-connected-apps_2.jpg",
+      "assets/images/2026-12-10-gemini-new-connected-apps_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-10-holiday-tech-deals-analysis",
     "slug_ro": "reduceri-amazon-best-buy-decembrie",
     "url": "https://9to5google.com/2026/12/10/deals-pixel-watch-5-galaxy-watch-9-echo-spot/",
