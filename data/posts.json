@@ -175,6 +175,42 @@
     ]
   },
   {
+    "slug": "2026-12-10-google-updates-gemini-interface-android-iphone",
+    "slug_ro": "google-actualizeaza-interfata-gemini-android-iphone",
+    "url": "https://www.androidauthority.com/gemini-side-panel-redesign-chat-button-3744892/",
+    "category": "APLICAȚII",
+    "virality_score": 7,
+    "focus_keyword_ro": "Google Gemini interfață",
+    "focus_keyword_en": "Google Gemini interface",
+    "title_ro": "Google actualizează interfața Gemini pe Android și iPhone",
+    "title_en": "Google updates Gemini interface on Android and iPhone",
+    "summary": "Google has updated the Gemini mobile app with a relocated chat button in the side panel for easier one-handed use on Android and iOS.",
+    "summary_ro": "Google a lansat o modificare pentru aplicația Gemini pe telefoane, mutând butonul de chat în colțul inferior pentru o utilizare mai ușoară.",
+    "summary_en": "Google has updated the Gemini mobile app with a relocated chat button in the side panel for easier one-handed use on Android and iOS.",
+    "body_ro": "<h2>O schimbare bine venită pentru utilizarea cu o singură mână</h2><p>Google continuă să ajusteze interfața aplicației sale de inteligență artificială, Gemini, concentrându-se de data aceasta pe ergonomie. O nouă modificare adusă panoului lateral pe telefoanele Android și iPhone vine în ajutorul celor care folosesc dispozitive cu ecrane mari, eliminând necesitatea de a întinde degetul mare până în partea de sus a ecranului.</p><p>În versiunea actualizată a aplicației, opțiunea clasică de începere a unei conversații noi a fost înlocuită cu un buton albastru poziționat direct în colțul din dreapta jos. Această mutare simplifică semnificativ interacțiunea rapidă și face ca lansarea unui nou chat să fie mult mai naturală în timpul utilizării zilnice.</p><h2>Modificări suplimentare în interfața Gemini</h2><p>Pe lângă repoziționarea butonului principal de chat, gigantul din Mountain View a mutat și pictograma pentru setări în colțul din stânga jos al panoului lateral, eliminând în același timp comutatorul de cont din aceeași zonă pentru a reduce aglomerația vizuală. Aceste ajustări fuseseră deja observate în versiunile de testare din luna precedentă.</p><p>În paralel, Google lucrează și la alte elemente vizuale, cum ar fi o nouă pictogramă pentru funcția Gemini Live, care înlocuiește clasicul simbol sub formă de undă sonoră cu o grafică stilizată ce sugerează o gură care vorbește. De asemenea, versiunea web a primit o opțiune dedicată de căutare în meniul de unelte, completând opțiunile existente de generare media.</p><h2>Disponibilitate și implementare</h2><p>Modificările legate de panoul lateral și meniul web au început deja să fie livrate treptat către utilizatori. Pentru a beneficia de acestea, este recomandat să verificați actualizările recente pentru aplicațiile Google și Gemini din magazinele oficiale de aplicații și să aveți puțină răbdare până când serverele activează noile elemente pentru contul dumneavoastră.</p>",
+    "body_en": "<h2>A welcome update for one-handed smartphone use</h2><p>Google is rolling out a small but practical interface tweak to the Gemini app on Android and iPhone, aimed at improving everyday ergonomics. Users with larger smartphones will no longer need to stretch their thumbs to the top of the screen to start a fresh conversation.</p><p>In the updated side panel design, the old new-chat option has been replaced by a prominent blue button positioned directly in the bottom-right corner. This simple relocation makes interacting with the AI assistant much smoother during single-handed operation.</p><h2>Additional interface tweaks and icon updates</h2><p>Alongside the repositioned chat button, Google has shifted the settings gear icon to the bottom-left corner of the side panel while removing the account switcher to keep the layout clean. These changes follow earlier tests spotted in preview builds.</p><p>Meanwhile, Google is also preparing a new icon for Gemini Live, swapping the traditional waveform graphic for a talking-mouth design, though this change has not yet deployed widely. The web version of Gemini has also gained a dedicated search tool option in its menu.</p><h2>Rollout and availability</h2><p>Most of these interface adjustments are already rolling out globally to users. If the changes are not yet visible on your device, ensure your Google and Gemini apps are updated to the latest available versions and wait for the server-side rollout to complete.</p>",
+    "highlights_ro": [
+      "Google a actualizat panoul lateral din aplicația Gemini pe Android și iOS.",
+      "Butonul de chat a fost mutat în colțul din dreapta jos pentru acces facil cu o singură mână.",
+      "Noile elemente de interfață sunt deja în curs de implementare pentru utilizatori."
+    ],
+    "highlights_en": [
+      "Google has refreshed the Gemini side panel interface on both Android and iOS.",
+      "The chat button is now located in the bottom-right corner for effortless one-handed use.",
+      "The interface updates are currently rolling out widely to users."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-10T05:07:57+00:00",
+    "source_names": [
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-10-google-updates-gemini-interface-android-iphone_1.jpg",
+      "assets/images/2026-12-10-google-updates-gemini-interface-android-iphone_2.jpg",
+      "assets/images/2026-12-10-google-updates-gemini-interface-android-iphone_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-10-essential-iphone-messages-features",
     "slug_ro": "functii-esentiale-imessage-iphone",
     "url": "https://9to5mac.com/2026/12/09/best-messages-features-iphone/",

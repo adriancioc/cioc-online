@@ -40,6 +40,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-10-e-boda-the-vibe-500-arena_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Google updates Gemini interface on Android and iPhone</title>
+    <link>https://cioc.online/en/posts/2026-12-10-google-updates-gemini-interface-android-iphone/</link>
+    <guid>https://cioc.online/en/posts/2026-12-10-google-updates-gemini-interface-android-iphone/</guid>
+    <description>Google has updated the Gemini mobile app with a relocated chat button in the side panel for easier one-handed use on Android and iOS.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-10-google-updates-gemini-interface-android-iphone_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>5 iMessage features on iPhone that simplify your digital life</title>
     <link>https://cioc.online/en/posts/2026-12-10-essential-iphone-messages-features/</link>
     <guid>https://cioc.online/en/posts/2026-12-10-essential-iphone-messages-features/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-09-samsung-galaxy-s26-defence-edition/</guid>
     <description>Samsung announces the Galaxy S26 Defence Edition, a specialized smartphone for European armed forces with tactical features and advanced security.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-09-samsung-galaxy-s26-defence-edition_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Android 18 Beta 1: New Lock Screen Editor and NFC Security</title>
-    <link>https://cioc.online/en/posts/2026-12-09-android-18-beta-1-features/</link>
-    <guid>https://cioc.online/en/posts/2026-12-09-android-18-beta-1-features/</guid>
-    <description>Google tests an iOS-style lock screen editor in Android 18 Beta 1 and adds critical NFC relay attack protections.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-09-android-18-beta-1-features_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
