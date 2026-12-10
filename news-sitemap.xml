@@ -90,6 +90,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-09-gemini-beats-siri-on-iphone/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T21:26:45+00:00</news:publication_date>
+      <news:title>Google Gemini becomes second most downloaded app on iPhone</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-09-gemini-beats-siri-on-iphone/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T21:26:45+00:00</news:publication_date>
+      <news:title>Google Gemini devine a doua cea mai descărcată aplicație pe iPhone</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-09-inside-apples-grenoble-technology-center/</loc>
     <news:news>
       <news:publication>
