@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-10-essential-iphone-messages-features",
+    "slug_ro": "functii-esentiale-imessage-iphone",
+    "url": "https://9to5mac.com/2026/12/09/best-messages-features-iphone/",
+    "category": "APLICAȚII",
+    "virality_score": 5,
+    "focus_keyword_ro": "funcții iMessage iPhone",
+    "focus_keyword_en": "essential iMessage features",
+    "title_ro": "5 funcții iMessage pe iPhone care îți simplifică viața digitală",
+    "title_en": "5 iMessage features on iPhone that simplify your digital life",
+    "summary": "Discover the most useful features in the iPhone Messages app, from spam filtering to intelligent message summarization.",
+    "summary_ro": "Descoperă cele mai utile funcții din aplicația Messages pe iPhone, de la filtrarea spam-ului la sumarizarea inteligentă a conversațiilor.",
+    "summary_en": "Discover the most useful features in the iPhone Messages app, from spam filtering to intelligent message summarization.",
+    "body_ro": "<h2>Organizarea conversațiilor pe iPhone</h2><p>Aplicația Messages a devenit un instrument complex care necesită o gestionare atentă pentru a nu deveni copleșitoare. În ultimele versiuni de iOS, Apple a introdus setări care transformă modul în care interacționăm cu mesajele primite zilnic.</p><h2>Filtrarea mesajelor și gestionarea spam-ului</h2><p>Cea mai eficientă metodă de a curăța lista de conversații este utilizarea filtrării pentru expeditori necunoscuți. Prin activarea opțiunii din setări, poți separa mesajele importante de cele comerciale sau spam. Această funcție permite notificări personalizate, astfel încât să fii alertat doar pentru mesajele urgente, menținând inbox-ul principal curat.</p><h2>Sumarizarea inteligentă cu Apple Intelligence</h2><p>Apple Intelligence a adus o schimbare de paradigmă în gestionarea conversațiilor lungi. În loc să vezi doar ultimul mesaj primit într-un grup, aplicația generează acum un sumar al mesajelor necitite. Această funcție este esențială pentru a tria rapid conversațiile care necesită atenție imediată, fără a fi nevoie să parcurgi zeci de mesaje.</p><h2>Productivitate și control granular</h2><p>Printre îmbunătățirile recente se numără și posibilitatea de a selecta porțiuni specifice dintr-un mesaj, eliminând necesitatea de a copia întregul text pentru a extrage o singură informație. De asemenea, iOS a rezolvat problemele de trimitere, introducând reîncercarea automată a mesajelor eșuate și trimiterea continuă a fișierelor media, unde fiecare element are propria bară de progres.</p><h2>Personalizarea interfeței</h2><p>Un alt aspect apreciat este posibilitatea de a ascunde elemente din interfață care nu sunt utilizate frecvent, cum ar fi butonul pentru mesaje audio. Această flexibilitate oferă un spațiu de lucru mai curat și adaptat nevoilor individuale ale fiecărui utilizator. Aceste mici ajustări, deși par banale, contribuie semnificativ la o experiență de utilizare mai fluidă și mai puțin frustrantă pe termen lung.</p>",
+    "body_en": "<h2>Organizing conversations on iPhone</h2><p>The Messages app has become a complex tool that requires careful management to avoid becoming overwhelming. In recent iOS versions, Apple has introduced settings that transform how we interact with daily messages.</p><h2>Message filtering and spam management</h2><p>The most effective way to clean up your conversation list is by using filtering for unknown senders. By enabling the option in settings, you can separate important messages from commercial or spam content. This feature allows for customized notifications, ensuring you are only alerted for urgent messages while keeping your main inbox clean.</p><h2>Intelligent summarization with Apple Intelligence</h2><p>Apple Intelligence has brought a paradigm shift in managing long conversations. Instead of just seeing the last received message in a thread, the app now generates a summary of unread messages. This feature is essential for quickly triaging conversations that require immediate attention without having to scroll through dozens of messages.</p><h2>Productivity and granular control</h2><p>Recent improvements also include the ability to select specific portions of a message, eliminating the need to copy the entire text to extract a single piece of information. Additionally, iOS has fixed sending issues by introducing automatic retries for failed messages and continuous sending of media files, where each element has its own progress bar.</p><h2>Interface customization</h2><p>Another appreciated aspect is the ability to hide interface elements that are not frequently used, such as the audio message button. This flexibility provides a cleaner workspace tailored to each user's individual needs. These small adjustments, while seemingly minor, contribute significantly to a smoother and less frustrating user experience in the long run.</p>",
+    "highlights_ro": [
+      "Aplicația Messages a primit îmbunătățiri majore pentru organizare și eficiență.",
+      "Filtrarea mesajelor, sumarizarea AI și selecția parțială a textului sunt acum standard.",
+      "Poți optimiza fluxul de lucru eliminând butoanele inutile și automatizând trimiterea mesajelor."
+    ],
+    "highlights_en": [
+      "The Messages app has received major updates for organization and efficiency.",
+      "Message filtering, AI summarization, and partial text selection are now standard.",
+      "You can optimize your workflow by removing unused buttons and automating message delivery."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-10T00:55:59+00:00",
+    "source_names": [
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-10-essential-iphone-messages-features_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-10-gemini-lab-best-buy-retail-spaces",
     "slug_ro": "gemini-lab-best-buy-magazine-fizice",
     "url": "https://9to5google.com/2026/12/09/gemini-lab-best-buy/",
