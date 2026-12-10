@@ -134,6 +134,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-10-xiaomi-watch-6-1200mah-battery/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T16:32:02+00:00</news:publication_date>
+      <news:title>Xiaomi Watch 6 Debuts with Massive 1200mAh Battery</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-10-xiaomi-watch-6-1200mah-battery/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T16:32:02+00:00</news:publication_date>
+      <news:title>Xiaomi Watch 6: Baterie de 1200mAh și control prin gesturi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-10-ipad-mini-oled-vs-ipad-air/</loc>
     <news:news>
       <news:publication>
