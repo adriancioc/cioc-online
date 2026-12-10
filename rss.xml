@@ -40,6 +40,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-10-apple-releases-homeview-software-update-27_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Critical Palo Alto Firewall Vulnerability: Patch Now</title>
+    <link>https://cioc.online/en/posts/2026-12-10-critical-palo-alto-firewall-vulnerability/</link>
+    <guid>https://cioc.online/en/posts/2026-12-10-critical-palo-alto-firewall-vulnerability/</guid>
+    <description>Palo Alto Networks confirms active exploitation of a critical PAN-OS vulnerability. Learn how to secure your infrastructure immediately.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-10-critical-palo-alto-firewall-vulnerability_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Google Gemini gets major productivity boost with new app integrations</title>
     <link>https://cioc.online/en/posts/2026-12-10-gemini-new-connected-apps/</link>
     <guid>https://cioc.online/en/posts/2026-12-10-gemini-new-connected-apps/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-09-apple-maps-look-around-uk/</guid>
     <description>Apple has expanded its Look Around feature across the entire UK. Explore streets in England, Scotland, Wales, and Northern Ireland in 3D.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-09-apple-maps-look-around-uk_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google Gemini becomes second most downloaded app on iPhone</title>
-    <link>https://cioc.online/en/posts/2026-12-09-gemini-beats-siri-on-iphone/</link>
-    <guid>https://cioc.online/en/posts/2026-12-09-gemini-beats-siri-on-iphone/</guid>
-    <description>iPhone users are flocking to Google Gemini over Siri. Discover why Google&#x27;s AI is dominating Apple&#x27;s 2026 download charts.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-09-gemini-beats-siri-on-iphone_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
