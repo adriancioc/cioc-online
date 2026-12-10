@@ -134,6 +134,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-10-cyberattacks-target-critical-ivanti-microsoft-sap/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:41:22+00:00</news:publication_date>
+      <news:title>Cyberattacks target critical CVSS 10.0 flaws right after patching</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-10-cyberattacks-target-critical-ivanti-microsoft-sap/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T06:41:22+00:00</news:publication_date>
+      <news:title>Atacuri cibernetice masive: Flaw-uri CVSS 10.0 vânate imediat după…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-10-google-updates-gemini-interface-android-iphone/</loc>
     <news:news>
       <news:publication>

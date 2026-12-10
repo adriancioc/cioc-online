@@ -212,6 +212,43 @@
     ]
   },
   {
+    "slug": "2026-12-10-cyberattacks-target-critical-ivanti-microsoft-sap",
+    "slug_ro": "atacuri-cibernetice-vulnerabilitati-critice-ivanti-microsoft",
+    "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "vulnerabilitati critice securitate",
+    "focus_keyword_en": "critical security vulnerabilities patch",
+    "title_ro": "Atacuri cibernetice masive: Flaw-uri CVSS 10.0 vânate imediat după…",
+    "title_en": "Cyberattacks target critical CVSS 10.0 flaws right after patching",
+    "summary": "Active exploitation detected targeting critical CVSS 10.0 vulnerabilities in Ivanti ITSM, Microsoft ASP.NET, and SAP following emergency security patches.",
+    "summary_ro": "Atacatorii exploatează activ vulnerabilități critice CVSS 10.0 în Ivanti ITSM, Microsoft și SAP imediat după lansarea patch-urilor de securitate.",
+    "summary_en": "Active exploitation detected targeting critical CVSS 10.0 vulnerabilities in Ivanti ITSM, Microsoft ASP.NET, and SAP following emergency security patches.",
+    "body_ro": "<h2>Val de atacuri cibernetice pe servere enterprise</h2><p>Peisajul securității cibernetice se confruntă cu o nouă criză majoră, după ce mai mulți furnizori importanți de software enterprise, printre care Ivanti, Microsoft și SAP, au fost nevoiți să lanseze patch-uri urgente pentru vulnerabilități critice. Ceea ce îngrijorează cel mai mult comunitatea de securitate este rapiditatea cu care actorii malitioși trec la fapte: în cazul Ivanti ITSM, primele tentative de exploatare au fost înregistrate pe rețelele honeypot la doar 24 de ore de la publicarea remedierii oficiale.</p><br><h2>Vulnerabilitatea CVSS 10.0 din Ivanti ITSM vizată de hackeri</h2><p>Sisteme Ivanti IT Service Management (ITSM) sunt în vizorul atacatorilor care încearcă să execute cod arbitrar prin intermediul unor cereri HTTP POST special construite ce conțin payload-uri .NET. Această breșă a primit scorul maxim de severitate CVSS 10.0 și nu necesită autentificare prealabilă, permițând infractorilor cibernetici să obțină controlul asupra serverelor neactualizate. Telemetria furnizată de companiile de securitate confirmă că scanările și tentativele de pătrundere sunt deja în desfășurare la scară globală.</p><br><h2>Microsoft Corectează NemesIIS și SAP aduce patch-uri majore</h2><p>În paralel, gigantul din Redmond a remediat o vulnerabilitate critică în clasicul ASP.NET, urmărită sub denumirea CVE-2026-142748 și botezată NemesIIS. Această hibă permite unui atacator neautentificat să ruleze cod direct pe serverele Internet Information Services (IIS) afectate. De asemenea, SAP a livrat actualizări pentru a bloca două breșe majore de tip CVSS 10.0 în SAP Commerce Cloud, care ofereau posibilitatea citirii și modificării datelor protejate fără drepturi de acces.</p><br><h2>Ce trebuie să facă administratorii IT urgent</h2><p>Situația actuală subliniază importanța aplicării imediate a patch-urilor de securitate de îndată ce acestea devin disponibile de la producători. Fereastra de vulnerabilitate între momentul publicării unei soluții și momentul în care hackerii reușesc să inverseze ingineria patch-ului pentru a crea exploit-uri automate devine tot mai îngustă. Administratorii de rețele și specialiștii în infosec sunt sfătuiți să verifice jurnalele de server și să finalizeze actualizările fără întârziere.</p>",
+    "body_en": "<h2>Wave of cyberattacks hits enterprise servers</h2><p>The enterprise cybersecurity landscape is facing a major escalation as multiple major software vendors—including Ivanti, Microsoft, and SAP—rush out emergency patches for critical vulnerabilities. Most alarming to security researchers is the speed atoids malicious actors move: in the case of Ivanti ITSM, exploitation attempts were observed on global honeypot networks just 24 hours after the official fix dropped.</p><br><h2>Ivanti ITSM CVSS 10.0 flaw under active attack</h2><p>Attackers have been spotted attempting to break into Ivanti IT Service Management (ITSM) servers to execute arbitrary code using crafted HTTP POST requests containing .NET payloads. This severe bug carries a maximum CVSS score of 10.0 and requires no login to exploit, granting unauthorized outsiders a foothold. Threat telemetry confirms that automated scanning and exploitation tools are actively targeting unpatched instances worldwide.</p><br><h2>Microsoft patches NemesIIS and SAP updates Commerce Cloud</h2><p>Concurrently, Microsoft addressed a critical flaw in classic ASP.NET tracked as CVE-2026-142748 and dubbed NemesIIS, which allows unauthenticated code execution on vulnerable Internet Information Services (IIS) servers. Furthermore, SAP released security updates covering two maximum-severity CVSS 10.0 bugs in SAP Commerce Cloud that allowed outsiders to read and alter protected corporate data without credentials.</p><br><h2>Urgent action required for IT administrators</h2><p>This incident cycle highlights the narrow window organizations have between vulnerability disclosure and active exploitation. As attackers increasingly reverse-engineer patches instantly to weaponize flaws, IT administrators and security teams are urged to apply all critical vendor updates without delay and monitor server logs for suspicious HTTP requests.</p>",
+    "highlights_ro": [
+      "Atacatorii au început exploatarea activă a unei vulnerabilități CVSS 10.0 în Ivanti ITSM la doar o zi după apariția patch-ului.",
+      "Microsoft a corectat o breșă critică în ASP.NET (NemesIIS, CVE-2026-142748) care permite executarea de cod de la distanță fără autentificare.",
+      "Administratorii de sisteme IT trebuie să aplice imediat actualizările de securitate lansate de Ivanti, SAP și Microsoft pentru a preveni compromiterea serverelor."
+    ],
+    "highlights_en": [
+      "Threat actors began actively targeting an Ivanti ITSM CVSS 10.0 flaw just one day after patches were released.",
+      "Microsoft patched a critical ASP.NET flaw dubbed NemesIIS (CVE-2026-142748) enabling unauthenticated remote code execution.",
+      "Enterprise administrators must immediately apply security updates released by Ivanti, SAP, and Microsoft to prevent server compromise."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-10T06:41:22+00:00",
+    "source_names": [
+      "The Hacker News"
+    ],
+    "images": [
+      "assets/images/2026-12-10-cyberattacks-target-critical-ivanti-microsoft-sap_1.jpg",
+      "assets/images/2026-12-10-cyberattacks-target-critical-ivanti-microsoft-sap_2.jpg",
+      "assets/images/2026-12-10-cyberattacks-target-critical-ivanti-microsoft-sap_3.jpg",
+      "assets/images/2026-12-10-cyberattacks-target-critical-ivanti-microsoft-sap_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-10-google-updates-gemini-interface-android-iphone",
     "slug_ro": "google-actualizeaza-interfata-gemini-android-iphone",
     "url": "https://www.androidauthority.com/gemini-side-panel-redesign-chat-button-3744892/",
