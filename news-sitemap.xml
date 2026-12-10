@@ -46,6 +46,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-10-apple-releases-homeview-software-update-27/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T18:18:30+00:00</news:publication_date>
+      <news:title>Apple Releases HomeView 27.3 Software Update for Smart Home</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-10-apple-releases-homeview-software-update-27/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T18:18:30+00:00</news:publication_date>
+      <news:title>Apple a lansat actualizarea HomeView 27.3 pentru smart home</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-10-holiday-tech-deals-analysis/</loc>
     <news:news>
       <news:publication>
