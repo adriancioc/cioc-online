@@ -40,6 +40,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-09-google-updates-gemini-notebook-gemini-4_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Google Brings Gemini 4 to Third-Party AI Coding Agents</title>
+    <link>https://cioc.online/en/posts/2026-12-09-google-gemini-4-ai-ultra-coding/</link>
+    <guid>https://cioc.online/en/posts/2026-12-09-google-gemini-4-ai-ultra-coding/</guid>
+    <description>Google AI Ultra subscribers can now access Gemini 4 models directly in third-party coding tools like Amp, OpenCode, and Vercel fx.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-09-google-gemini-4-ai-ultra-coding_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple Maps Look Around Now Available Across the United Kingdom</title>
     <link>https://cioc.online/en/posts/2026-12-09-apple-maps-look-around-uk/</link>
     <guid>https://cioc.online/en/posts/2026-12-09-apple-maps-look-around-uk/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-09-youtube-native-spatial-video-support-iphone/</guid>
     <description>YouTube has officially updated its upload guidelines to support MV-HEVC spatial video files captured on Apple iPhones and Vision Pro headsets.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-09-youtube-native-spatial-video-support-iphone_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple Fights Record €1.8 Billion EU Antitrust Fine in Court</title>
-    <link>https://cioc.online/en/posts/2026-12-09-apple-fights-eu-antitrust-fine/</link>
-    <guid>https://cioc.online/en/posts/2026-12-09-apple-fights-eu-antitrust-fine/</guid>
-    <description>Apple is challenging the €1.8 billion EU antitrust fine in court, arguing the penalty is unjustified and based on flawed theories regarding the App Store.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-09-apple-fights-eu-antitrust-fine_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
