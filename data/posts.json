@@ -530,6 +530,40 @@
     ]
   },
   {
+    "slug": "2026-12-09-social-engineering-attacks-2026",
+    "slug_ro": "atacuri-inginerie-sociala-2026",
+    "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+    "category": "SECURITATE",
+    "virality_score": 8,
+    "focus_keyword_ro": "inginerie socială",
+    "focus_keyword_en": "social engineering",
+    "title_ro": "Ingineria socială în 2026: De ce nu mai putem avea încredere în voce",
+    "title_en": "Social Engineering in 2026: Why We Can No Longer Trust Our Senses",
+    "summary": "The year 2026 proved that social engineering and deepfake audio/video attacks have become the primary threat to identity security.",
+    "summary_ro": "Anul 2026 a demonstrat că atacurile de inginerie socială și deepfake-urile audio/video au devenit principala amenințare la adresa securității identității.",
+    "summary_en": "The year 2026 proved that social engineering and deepfake audio/video attacks have become the primary threat to identity security.",
+    "body_ro": "<h2>O nouă eră a manipulării digitale</h2><p>Anul 2026 a marcat o schimbare radicală în peisajul amenințărilor cibernetice. În timp ce ne concentrăm pe patch-uri și vulnerabilități software, atacatorii au găsit o cale mult mai simplă: exploatarea încrederii umane. Ingineria socială a evoluat de la simple mesaje de tip phishing la campanii complexe care implică deepfake-uri și identități false.</p><h2>Vishing-ul și deepfake-urile: noile arme ale atacatorilor</h2><p>Datele recente arată că vishing-ul (phishing-ul vocal) a devenit unul dintre vectorii principali de acces inițial. Atacatorii nu mai au nevoie de exploit-uri sofisticate când pot pur și simplu să sune un angajat, pretinzând că sunt de la suportul IT. Folosind tehnologia AI, aceștia pot replica voci și chiar fețe în apeluri video, făcând imposibilă distingerea între un coleg real și un impostor.</p><h2>Infiltrarea prin procesul de recrutare</h2><p>O altă tendință alarmantă observată în 2026 este utilizarea identităților false pentru a obține locuri de muncă legitime în companii. Acești „angajați” falși, adesea susținuți de actori statali, primesc acces legal la rețelele corporative, credențiale și cod sursă. Odată ce au intrat în sistem, aceștia pot extrage date sensibile fără a declanșa alarmele de securitate standard.</p><h2>Cum ne protejăm identitatea digitală?</h2><p>Organizațiile trebuie să adopte o abordare de tip „identity in depth”. Aceasta înseamnă că verificarea identității nu trebuie să se oprească la autentificarea cu doi factori (MFA). Este necesară implementarea unor protocoale stricte de verificare la fiecare etapă a ciclului de viață al unui angajat, de la interviu până la accesul la resursele critice. Încrederea oarbă în judecata umană este, în prezent, cea mai mare vulnerabilitate a oricărei companii.</p>",
+    "body_en": "<h2>A new era of digital manipulation</h2><p>The year 2026 marked a radical shift in the cyber threat landscape. While we focus on patches and software vulnerabilities, attackers have found a much simpler path: exploiting human trust. Social engineering has evolved from simple phishing messages to complex campaigns involving deepfakes and fake identities.</p><h2>Vishing and deepfakes: the new weapons</h2><p>Recent data shows that vishing (voice phishing) has become one of the primary vectors for initial access. Attackers no longer need sophisticated exploits when they can simply call an employee, pretending to be from IT support. Using AI technology, they can replicate voices and even faces in video calls, making it impossible to distinguish between a real colleague and an impostor.</p><h2>Infiltration through the recruitment process</h2><p>Another alarming trend observed in 2026 is the use of fake identities to secure legitimate jobs in companies. These fake employees, often backed by state actors, receive legal access to corporate networks, credentials, and source code. Once inside the system, they can extract sensitive data without triggering standard security alerts.</p><h2>How to protect digital identity?</h2><p>Organizations must adopt an 'identity in depth' approach. This means that identity verification must not stop at multi-factor authentication (MFA). It is necessary to implement strict verification protocols at every stage of an employee's lifecycle, from the interview to access to critical resources. Blind trust in human judgment is currently the greatest vulnerability of any company.</p>",
+    "highlights_ro": [
+      "Atacurile de inginerie socială au depășit vulnerabilitățile software ca metodă principală de compromitere a companiilor.",
+      "Deepfake-urile audio și video sunt folosite frecvent pentru a păcăli angajații și departamentele IT.",
+      "Securitatea identității trebuie regândită dincolo de simplele parole, incluzând verificări riguroase la angajare."
+    ],
+    "highlights_en": [
+      "Social engineering attacks have surpassed software vulnerabilities as the main method for corporate compromise.",
+      "Audio and video deepfakes are frequently used to deceive employees and IT departments.",
+      "Identity security must be rethought beyond simple passwords to include rigorous verification at hiring."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-09T15:01:11+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-09-social-engineering-attacks-2026_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-09-samsung-galaxy-s26-defence-edition-military",
     "slug_ro": "samsung-galaxy-s26-defence-edition",
     "url": "https://zonait.ro/samsung-galaxy-s26-defence-edition/",

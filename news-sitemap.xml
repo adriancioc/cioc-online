@@ -332,6 +332,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-09-social-engineering-attacks-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T15:01:11+00:00</news:publication_date>
+      <news:title>Social Engineering in 2026: Why We Can No Longer Trust Our Senses</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-09-social-engineering-attacks-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T15:01:11+00:00</news:publication_date>
+      <news:title>Ingineria socială în 2026: De ce nu mai putem avea încredere în voce</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-09-samsung-galaxy-s26-defence-edition-military/</loc>
     <news:news>
       <news:publication>
