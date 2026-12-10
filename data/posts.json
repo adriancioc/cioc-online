@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-10-gemini-lab-best-buy-retail-spaces",
+    "slug_ro": "gemini-lab-best-buy-magazine-fizice",
+    "url": "https://9to5google.com/2026/12/09/gemini-lab-best-buy/",
+    "category": "AI",
+    "virality_score": 4,
+    "focus_keyword_ro": "Gemini Lab Best Buy",
+    "focus_keyword_en": "Gemini Lab Best Buy",
+    "title_ro": "Google și Best Buy lansează spațiile fizice Gemini Lab",
+    "title_en": "Google and Best Buy launch physical Gemini Lab spaces",
+    "summary": "Google is introducing dedicated Gemini Lab retail spaces in select Best Buy stores across the US to showcase AI integration across hardware.",
+    "summary_ro": "Google deschide spațiile dedicate Gemini Lab în magazinele fizice Best Buy din SUA, promovând ecosistemul AI pe dispozitive multiple.",
+    "summary_en": "Google is introducing dedicated Gemini Lab retail spaces in select Best Buy stores across the US to showcase AI integration across hardware.",
+    "body_ro": "<h2>Ce sunt spațiile Gemini Lab lansate în magazinele Best Buy?</h2><p>Google continuă strategia de extindere a ecosistemului său bazat pe inteligență artificială și face un pas important spre retailul fizic. Gigantul din Mountain View a încheiat un parteneriat cu retailerul american Best Buy pentru a introduce „Gemini Lab”, zone dedicate unde cumpărătorii pot interacționa direct cu tehnologia Gemini pe diverse categorii de produse.</p><p>Aceste spații vin în completarea zonelor deja existente pentru dispozitivele Google Nest sau Chromebook, transformate recent în „Googlebook desks”. Astfel, compania își propune să ofere o experiență practică într-un format similar cu cel utilizat deja de competitori precum Apple sau Samsung în marile magazine fizice.</p><h2>Cum funcționează experimentul AI în retail?</h2><p>Designul noilor spații preia estetica din lemn deja consacrată în magazinele oficiale Google, creând un mediu prietenos și modern. Scopul principal este de a le arăta clienților cum funcționează asistentul bazat pe inteligență artificială în scenarii reale de utilizare, fie că este vorba despre planificare, creație, divertisment sau productivitate zilnică pe multiple dispozitive.</p><p>Vizitatorii pot testa capabilitățile Gemini pe o gamă largă de hardware, incluzând telefoane Pixel, ceasuri inteligente, dispozitive purtabile, tablete Samsung, televizoare inteligente TCL, dar și pe laptopuri de la producători precum HP, Dell sau Lenovo.</p><h2>Disponibilitate și viitorul interacțiunii AI</h2><p>Momentan, primele locații Gemini Lab sunt deschise în magazine selectate din Statele Unite, în orașe precum Los Angeles, Chicago sau Miami. Reprezentanții au confirmat că extinderea va continua în alte magazine până la finalul anului, clienții având la dispoziție o unealtă online dedicată pentru localizarea acestora.</p><p>Deși această inițiativă este limitată în prezent la piața nord-americană, ea subliniază eforturile tot mai mari ale companiilor de tehnologie de a aduce inteligența artificială mai aproape de consumatorul de rând, explicând beneficiile practice dincolo de mediul exclusiv online.</p>",
+    "body_en": "<h2>What are the new Gemini Lab retail spaces?</h2><p>Google is taking its AI ecosystem closer to everyday consumers through a new collaboration with major retail chain Best Buy. The initiative introduces dedicated in-store spaces called Gemini Lab, designed to let shoppers explore Google Gemini capabilities firsthand across a wide variety of hardware devices.</p><p>This partnership builds upon existing retail areas dedicated to Google Nest and Chromebooks, aligning with similar hardware showcases traditionally hosted by giants like Apple and Samsung inside large retail outlets.</p><h2>How the in-store AI experience works</h2><p>Featuring the distinct wooden aesthetic found in official Google Stores, the Gemini Lab spaces are built to demonstrate how AI can assist users with planning, productivity, creation, and entertainment in practical, everyday scenarios.</p><p>Visitors can test the assistant across multiple form factors including smartphones, wearables, smart TVs, and laptops from major manufacturers like HP, Dell, and Lenovo, as well as Google's own Pixel ecosystem.</p><h2>Current availability and outlook</h2><p>The first Gemini Lab locations have officially opened in select Best Buy stores in cities including Los Angeles, Chicago, and Miami, with additional rollouts scheduled before the end of the year.</p><p>While currently restricted to the US market, this retail move highlights the broader industry shift toward making advanced artificial intelligence tangible and accessible to general retail shoppers.</p>",
+    "highlights_ro": [
+      "Google și Best Buy colaborează pentru a lansa Gemini Lab, spații dedicate în magazine fizice.",
+      "Utilizatorii pot testa capabilitățile AI pe telefoane Pixel, tablete Samsung și alte dispozitive.",
+      "Inițiativa este disponibilă momentan în locații selectate din SUA, urmând să se extindă."
+    ],
+    "highlights_en": [
+      "Google and Best Buy are partnering to introduce dedicated physical Gemini Lab spaces.",
+      "Shoppers can test AI capabilities on Pixel phones, Samsung tablets, and various laptops.",
+      "The initial rollout is available in select US cities with further expansion planned."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-10T00:35:26+00:00",
+    "source_names": [
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-10-gemini-lab-best-buy-retail-spaces_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-09-google-updates-gemini-notebook-gemini-4",
     "slug_ro": "google-actualizeaza-gemini-notebook-gemini-4",
     "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",

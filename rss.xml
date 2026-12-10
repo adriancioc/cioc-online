@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Google and Best Buy launch physical Gemini Lab spaces</title>
+    <link>https://cioc.online/en/posts/2026-12-10-gemini-lab-best-buy-retail-spaces/</link>
+    <guid>https://cioc.online/en/posts/2026-12-10-gemini-lab-best-buy-retail-spaces/</guid>
+    <description>Google is introducing dedicated Gemini Lab retail spaces in select Best Buy stores across the US to showcase AI integration across hardware.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-10-gemini-lab-best-buy-retail-spaces_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Google Updates Gemini Notebook with Gemini 4 Models</title>
     <link>https://cioc.online/en/posts/2026-12-09-google-updates-gemini-notebook-gemini-4/</link>
     <guid>https://cioc.online/en/posts/2026-12-09-google-updates-gemini-notebook-gemini-4/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-09-ios-27-apple-pay-ai-updates/</guid>
     <description>Apple introduces iOS 27 with a revamped Apple Pay checkout flow and over 20 new Apple Intelligence features. Here is what is new.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-09-ios-27-apple-pay-ai-updates_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple developing robotic smart display for home</title>
-    <link>https://cioc.online/en/posts/2026-12-08-apple-robotic-smart-display-rumors/</link>
-    <guid>https://cioc.online/en/posts/2026-12-08-apple-robotic-smart-display-rumors/</guid>
-    <description>Apple is working on a robotic smart display with an articulated arm. Here is what we know about the upcoming home device expected by 2027.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-08-apple-robotic-smart-display-rumors_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

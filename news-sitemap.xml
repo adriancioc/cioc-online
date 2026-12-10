@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-10-gemini-lab-best-buy-retail-spaces/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T00:35:26+00:00</news:publication_date>
+      <news:title>Google and Best Buy launch physical Gemini Lab spaces</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-10-gemini-lab-best-buy-retail-spaces/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T00:35:26+00:00</news:publication_date>
+      <news:title>Google și Best Buy lansează spațiile fizice Gemini Lab</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-09-google-updates-gemini-notebook-gemini-4/</loc>
     <news:news>
       <news:publication>
