@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-10-nvidia-releases-reflex-2/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T10:00:00+00:00</news:publication_date>
+      <news:title>Nvidia Finally Releases Reflex 2 to Cut Latency on RTX GPUs</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-10-nvidia-releases-reflex-2/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T10:00:00+00:00</news:publication_date>
+      <news:title>Nvidia lansează Reflex 2: Reducere drastică a latenței pentru plăcile RTX</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-10-essential-iphone-messages-features/</loc>
     <news:news>
       <news:publication>
@@ -1473,116 +1495,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T12:03:46+00:00</news:publication_date>
       <news:title>Google a oprit suportul pentru Pixel 6 și Pixel 6 Pro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-google-play-services-december-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:32:55+00:00</news:publication_date>
-      <news:title>Google Play Services December Update: New Features Explained</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-google-play-services-december-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:32:55+00:00</news:publication_date>
-      <news:title>Update Google Play Services: Noutăți pentru autentificare și jocuri</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-realme-17-ultra-official-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:12:02+00:00</news:publication_date>
-      <news:title>Realme 17 Ultra: New Flagship with Snapdragon 8 Gen 5</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-realme-17-ultra-official-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:12:02+00:00</news:publication_date>
-      <news:title>Realme 17 Ultra: Noul flagship cu procesor Snapdragon 8 Gen 5</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-six-years-of-airpods-max/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:00:12+00:00</news:publication_date>
-      <news:title>Six Years of AirPods Max: Apple&#x27;s Premium Audio Journey</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-six-years-of-airpods-max/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T09:00:12+00:00</news:publication_date>
-      <news:title>Șase ani de AirPods Max: Evoluția căștilor premium de la Apple</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-hashicorp-security-alert-terraform-vault/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T08:48:17+00:00</news:publication_date>
-      <news:title>HashiCorp halts updates following critical infrastructure cyberattack</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-hashicorp-security-alert-terraform-vault/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T08:48:17+00:00</news:publication_date>
-      <news:title>HashiCorp oprește update-urile: Atac cibernetic asupra infrastructurii</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-fortra-revokes-cobalt-strike-licenses/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T07:36:09+00:00</news:publication_date>
-      <news:title>Fortra Revokes All Cobalt Strike Licenses After AI Cyberattack</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-fortra-revokes-cobalt-strike-licenses/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T07:36:09+00:00</news:publication_date>
-      <news:title>Fortra anulează toate licențele Cobalt Strike după un atac AI</news:title>
     </news:news>
   </url>
 </urlset>

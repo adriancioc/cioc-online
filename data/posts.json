@@ -1,5 +1,40 @@
 [
   {
+    "slug": "2026-12-10-nvidia-releases-reflex-2",
+    "slug_ro": "nvidia-lanseaza-reflex-2",
+    "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
+    "category": "TECH",
+    "virality_score": 8,
+    "focus_keyword_ro": "Nvidia Reflex 2",
+    "focus_keyword_en": "Nvidia Reflex 2",
+    "title_ro": "Nvidia lansează Reflex 2: Reducere drastică a latenței pentru plăcile RTX",
+    "title_en": "Nvidia Finally Releases Reflex 2 to Cut Latency on RTX GPUs",
+    "summary": "Nvidia officially launches Reflex 2 featuring Frame Warp technology to drastically reduce gaming latency across RTX graphics cards.",
+    "summary_ro": "Nvidia lansează oficial Reflex 2 cu tehnologia Frame Warp pentru scăderea latenței în jocuri. Află cum funcționează și pe ce plăci RTX va fi disponibil.",
+    "summary_en": "Nvidia officially launches Reflex 2 featuring Frame Warp technology to drastically reduce gaming latency across RTX graphics cards.",
+    "body_ro": "<h2>Ce este Nvidia Reflex 2 și ce aduce nou pentru gameri</h2><p>Nvidia a lansat în sfârșit noua sa tehnologie de reducere a latenței, Reflex 2, la aproape doi ani de la primul anunț oficial. Această actualizare majoră promite să schimbe modul în care jucătorii interacționează cu acțiunea de pe ecran, oferind timpi de răspuns mult mai buni în competițiile online și nu numai. Deși prima versiune a tehnologiei Reflex era deja integrată în peste 200 de jocuri, Reflex 2 vine cu o abordare complet nouă bazată pe predicție avansată.</p><br><p>Lansarea inițială are loc în jocul The Finals, însă producătorul de plăci video a confirmat că tehnologia va fi extinsă treptat către toate plăcile grafice din seriile RTX și dispozitivele RTX Spark. Planurile inițiale indicau o exclusivitate temporară pentru noua generație RTX 50, dar Nvidia a decis o compatibilitate mai largă pentru comunitatea de gameri pe PC.</p><br><h2>Tehnologia Frame Warp și cum reduce latența</h2><p>Inovația din spatele Reflex 2 poartă numele de Frame Warp. Această metodă calculează poziția camerei pentru următorul cadru bazat pe cele mai recente comenzi primite de la mouse sau controler. Întregul proces se desfășoară chiar înainte ca imaginea randată să fie trimisă către monitor, asigurând că mișcările recente sunt reflectate instantaneu pe ecran.</p><br><p>Pentru a preveni apariția unor mici imperfecțiuni vizuale cauzate de schimbarea bruscă a perspectivei camerei, Nvidia a dezvoltat un algoritm de randare predictivă optimizat pentru latență. Ac Acesta utilizează date legate de culori și adâncime din cadrele anterioare pentru a completa corect zonele lipsă. Astfel, jucătorii își pot îmbunătăți considerabil precizia la țintire fără artefacte vizuale deranjante.</p><br><h2>Performanțe măsurate și compatibilitate</h2><p>Testele realizate de companie pe o configurație echipată cu un RTX 5070 și un procesor AMD Ryzen 7 9800X3D arată diferențe remarcabile. Dacă fără tehnologia Reflex latența ajungea la 50ms, iar prima versiune o reducea la 26ms, noua tehnologie Reflex 2 coboară acest prag la doar 13ms. Aceasta reprezintă o scădere spectaculoasă a latenței cu 74 de procente, un avantaj major în titlurile competitive unde fiecare milisecundă contează.</p><br><p>Un alt aspect important este că Reflex 2 reușește să ajute inclusiv în scenariile în care sistemul este limitat de procesor (CPU-bound). Totuși, există și o limitare actuală: tehnologia nu este compatibilă cu funcția Frame Generation, deși compania ar putea adăuga suport pe viitor. SDK-ul este deja disponibil public pentru dezvoltatori, iar titluri viitoare precum Valorant sunt așteptate să adopte această inovație în curând.</p>",
+    "body_en": "<h2>What is Nvidia Reflex 2 and What It Brings to Gamers</h2><p>Nvidia is finally releasing its long-awaited latency-reducing technology, Reflex 2, nearly two years after first announcing it. While the original Reflex tech supports over 200 games, Reflex 2 introduces advanced predictive rendering to dramatically improve input response times for competitive and casual gamers alike.</p><br><p>Reflex 2 is launching today exclusively in The Finals, but the GPU maker is expanding the technology to all RTX GPUs and RTX Spark devices. Although it was originally rumored to debut as an RTX 50-series exclusive, broader hardware compatibility is great news for PC players.</p><br><h2>Frame Warp Technology Explained</h2><p>Reflex 2 builds upon standard latency reduction by introducing Frame Warp, a method that calculates the camera position of the next frame based on the latest mouse or controller input. The warp is conducted as late as possible right before the rendered frame reaches the display, ensuring maximum responsiveness.</p><br><p>To handle small gaps created by sudden camera shifts, Nvidia created a latency-optimized predictive rendering algorithm. It uses camera, color, and depth data from prior frames to in-paint those holes accurately, giving players a clean view while helping them aim better and track enemies more precisely.</p><br><h2>Performance Metrics and Compatibility</h2><p>Nvidia tested Reflex 2 using an RTX 5070 and an AMD Ryzen 7 9800X3D CPU. While standard operation yields around 50ms of latency and original Reflex cuts it to 26ms, Reflex 2 drives it down to just 13ms—an overall latency reduction of 74 percent. It even helps when a game is CPU-bound.</p><br><p>Currently, Reflex 2 is not compatible with Frame Generation, though Nvidia might add support later. The Reflex 2 SDK is now publicly available for developers, and games like Valorant are expected to integrate the technology in future updates.</p>",
+    "highlights_ro": [
+      "Nvidia a lansat oficial tehnologia Reflex 2, la aproape doi ani de la primul anunț.",
+      "Noua funcție folosește Frame Warp pentru a reduce latența la doar 13ms pe hardware compatibil.",
+      "Tehnologia este disponibilă inițial doar în jocul The Finals, dar va fi extinsă la toate plăcile RTX."
+    ],
+    "highlights_en": [
+      "Nvidia has officially released Reflex 2 nearly two years after its initial announcement.",
+      "The new feature uses Frame Warp to cut gaming latency down to just 13ms on compatible setups.",
+      "Reflex 2 launches today in The Finals and will expand to all RTX GPUs via a public SDK."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-10T10:00:00+00:00",
+    "source_names": [
+      "The Verge"
+    ],
+    "images": [
+      "assets/images/2026-12-10-nvidia-releases-reflex-2_1.jpg",
+      "assets/images/2026-12-10-nvidia-releases-reflex-2_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-10-essential-iphone-messages-features",
     "slug_ro": "functii-esentiale-imessage-iphone",
     "url": "https://9to5mac.com/2026/12/09/best-messages-features-iphone/",

@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Nvidia Finally Releases Reflex 2 to Cut Latency on RTX GPUs</title>
+    <link>https://cioc.online/en/posts/2026-12-10-nvidia-releases-reflex-2/</link>
+    <guid>https://cioc.online/en/posts/2026-12-10-nvidia-releases-reflex-2/</guid>
+    <description>Nvidia officially launches Reflex 2 featuring Frame Warp technology to drastically reduce gaming latency across RTX graphics cards.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-10-nvidia-releases-reflex-2_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>5 iMessage features on iPhone that simplify your digital life</title>
     <link>https://cioc.online/en/posts/2026-12-10-essential-iphone-messages-features/</link>
     <guid>https://cioc.online/en/posts/2026-12-10-essential-iphone-messages-features/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-09-apple-fights-eu-antitrust-fine/</guid>
     <description>Apple is challenging the €1.8 billion EU antitrust fine in court, arguing the penalty is unjustified and based on flawed theories regarding the App Store.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-09-apple-fights-eu-antitrust-fine_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>New York governor uses AI to implement over 500 reforms</title>
-    <link>https://cioc.online/en/posts/2026-12-09-new-york-governor-uses-ai-reforms/</link>
-    <guid>https://cioc.online/en/posts/2026-12-09-new-york-governor-uses-ai-reforms/</guid>
-    <description>New York administration leveraged artificial intelligence to scan legislation, eliminate outdated rules, and streamline public services.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-09-new-york-governor-uses-ai-reforms_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
