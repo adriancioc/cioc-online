@@ -247,6 +247,41 @@
     ]
   },
   {
+    "slug": "2026-12-09-anker-140w-charger-display",
+    "slug_ro": "incarcator-anker-140w-display",
+    "url": "https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale",
+    "category": "GADGETURI",
+    "virality_score": 5,
+    "focus_keyword_ro": "incarcator Anker 140W",
+    "focus_keyword_en": "Anker 140W charger",
+    "title_ro": "Anker 140W: Încărcătorul cu ecran color care îți monitorizează gadgeturile",
+    "title_en": "Anker 140W Charger: Power Management with a Color Display",
+    "summary": "We review the new Anker 140W four-port charger featuring a built-in color display for real-time power monitoring and efficient device charging.",
+    "summary_ro": "Analizăm noul încărcător Anker de 140W cu patru porturi și ecran color integrat, capabil să alimenteze simultan laptopuri și accesorii.",
+    "summary_en": "We review the new Anker 140W four-port charger featuring a built-in color display for real-time power monitoring and efficient device charging.",
+    "body_ro": "<h2>Performanță și control într-un singur încărcător</h2><p>Anker continuă să inoveze în segmentul accesoriilor de alimentare, lansând un încărcător de 140W care promite să elimine nevoia de a transporta mai multe adaptoare în călătorii. Dispozitivul se remarcă printr-o configurație versatilă cu patru porturi, fiind capabil să gestioneze simultan un laptop, un smartphone și alte accesorii periferice.</p><h2>Ecranul color: Diferențiatorul cheie</h2><p>Cea mai interesantă funcție a acestui model este ecranul color integrat. Spre deosebire de încărcătoarele convenționale, acesta oferă date în timp real despre puterea absorbită de fiecare dispozitiv conectat. Utilizatorii pot verifica instantaneu dacă laptopul sau telefonul lor se încarcă la viteza maximă suportată, eliminând incertitudinea legată de calitatea cablurilor sau a porturilor utilizate.</p><p>Ecranul afișează, de asemenea, puterea totală de ieșire și starea temperaturii interne, oferind o transparență rară în acest segment. Posibilitatea de a roti informațiile de pe ecran facilitează vizualizarea, indiferent de poziția în care este introdus încărcătorul în priză.</p><h2>Capacități tehnice și distribuția puterii</h2><p>Cu trei porturi USB-C și un port USB-A, încărcătorul Anker este proiectat pentru eficiență. Două dintre porturile USB-C pot livra individual până la 140W, suficient pentru a încărca un MacBook Pro de 16 inchi la 50% în aproximativ 30 de minute. Atunci când sunt utilizate mai multe porturi simultan, puterea este distribuită inteligent, permițând încărcarea a două laptopuri la 70W fiecare sau partajarea a 134W între toate cele patru porturi.</p><p>Designul include pini pliabili pentru portabilitate sporită și porturi poziționate strategic pe partea inferioară pentru o mai bună stabilitate în priză. Pachetul include și un cablu USB-C de 1,5 metri, completând soluția de alimentare pentru utilizatorii mobili care doresc un setup minimalist și performant.</p>",
+    "body_en": "<h2>Power and Precision in One Adapter</h2><p>Anker continues to push the boundaries of charging technology with its latest 140W wall charger. Designed to replace the need for multiple bulky power bricks, this four-port solution is built for efficiency and high-demand devices, making it a strong candidate for power users and travelers alike.</p><h2>The Built-in Color Display</h2><p>The standout feature of this new Anker charger is its integrated color display. Unlike standard chargers that leave you guessing about charging speeds, this unit provides real-time data on how much power each connected device is drawing. This allows users to verify if their laptop or smartphone is charging at its maximum rated speed, providing peace of mind regarding cable quality and port performance.</p><p>Beyond individual port monitoring, the screen displays the charger’s total power output and internal temperature status. The ability to rotate the on-screen information makes it easy to read regardless of the orientation of the wall outlet, adding a layer of convenience that is often missing from high-wattage chargers.</p><h2>Technical Capabilities and Power Distribution</h2><p>Equipped with three USB-C ports and one USB-A port, the charger is highly versatile. Two of the USB-C ports can deliver up to 140W individually, which is enough to charge a 16-inch MacBook Pro to 50 percent in about 30 minutes. When multiple devices are connected, the charger intelligently distributes power, supporting two laptops at 70W each or spreading up to 134W across all four ports simultaneously.</p><p>The design features foldable prongs for portability and ports positioned on the bottom for a more secure fit in wall sockets. Anker also includes a five-foot USB-C cable in the box, ensuring that users have everything they need for a clean, high-performance charging setup right out of the box.</p>",
+    "highlights_ro": [
+      "Anker a lansat un încărcător de 140W cu patru porturi (3x USB-C, 1x USB-A) și ecran color.",
+      "Dispozitivul oferă monitorizare în timp real a puterii consumate și poate încărca rapid două laptopuri simultan.",
+      "Ecranul integrat afișează consumul per port, temperatura și puterea totală, oferind control total asupra încărcării."
+    ],
+    "highlights_en": [
+      "Anker introduced a 140W charger with four ports (3x USB-C, 1x USB-A) and a color screen.",
+      "The device features real-time power monitoring for each port and supports simultaneous laptop charging.",
+      "The integrated display shows per-port power draw, temperature, and total output for better control."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-09T19:30:00+00:00",
+    "source_names": [
+      "The Verge"
+    ],
+    "images": [
+      "assets/images/2026-12-09-anker-140w-charger-display_1.jpg",
+      "assets/images/2026-12-09-anker-140w-charger-display_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-09-cloudflare-ceo-bitcoin-security-clash",
     "slug_ro": "razboi-crypto-cloudflare-bitcoin",
     "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
