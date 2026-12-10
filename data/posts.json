@@ -316,6 +316,40 @@
     ]
   },
   {
+    "slug": "2026-12-10-pixel-camera-11-3-update-slider",
+    "slug_ro": "pixel-camera-11-3-update-controale",
+    "url": "https://9to5google.com/2026/12/09/pixel-camera-11-3/",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "Pixel Camera 11.3 update",
+    "focus_keyword_en": "Pixel Camera 11.3 update features",
+    "title_ro": "Pixel Camera 11.3 aduce controale manuale noi și setări de lansare",
+    "title_en": "Pixel Camera 11.3 Update Rolls Out with Redesigned Viewfinder Sliders",
+    "summary": "Google is rolling out Pixel Camera 11.3 to older Pixel phones. Learn about the new quick access sliders, default launch modes, and Content Credentials.",
+    "summary_ro": "Google lansase inițial Pixel Camera 11 pe noile flagship-uri, dar versiunea 11.3 ajunge acum pe mai multe modele cu opțiuni de ajustare manuală mai precise.",
+    "summary_en": "Google is rolling out Pixel Camera 11.3 to older Pixel phones. Learn about the new quick access sliders, default launch modes, and Content Credentials.",
+    "body_ro": "<h2>O actualizare de interfață axată pe fotografii rapizi</h2><p>Aplicația de imagine dezvoltat de Google trece printr-o refacere vizibilă pentru utilizatorii de telefoane Pixel. După ce a fost testată inițial pe cele mai noi modele ale gigantului american, versiunea <strong>Pixel Camera 11.3</strong> a început să fie distribuită pe scară largă prin Google Play Store către canalul stabil de utilizatori. Schimbările nu se rezumă doar la o simplă actualizare de rutină, ci modifică modul în care utilizatorii interactionează cu setările foto manuale chiar în timpul încadrării.</p><p>Prima schimbare sesizabilă după instalare este o pictogramă ușor modificată pe ecranul principal, urmată de o reorganizare completă a meniului <strong>Quick access controls</strong>. În loc să fie un simplu buton de activare sau dezactivare în preferințe, noul meniu permite poziționarea directă a glisoarelor pe marginea stângă sau dreaptă a vizorului optic.</p><h2>Controale glisante mai precise pentru balans de alb și expunere</h2><p>Pentru cei care preferă să ajusteze manual lumina înainte de a apăsa declanșatorul, noua versiune oferă valori numerice clare direct pe ecran. Glisoarele dedicate pentru <strong>balansul de alb, expunere și umbre</strong> au fost redesenate pentru a oferi o ajustare mult mai fină și mai previzibilă.</p><ul><li><strong>Ajustare vizuală clară:</strong> Valorile numerice afișate pe margine ajută la reglarea precisă a luminozității.</li><li><strong>Amplasare personalizabilă:</strong> Utilizatorii pot alege pe ce parte a ecranului să apară controalele pentru a fotografia mai ușor cu o singură mână.</li><li><strong>Trecere rapidă:</strong> Meniul simplificat reduce timpul petrecut prin submeniuri opace.</li></ul><h2>Mod de lansare direct pe Video și etichete Content Credentials</h2><p>O altă noutate practică introdusă în preferințele aplicației sub secțiunea Fast access este opțiunea <strong>Launch mode</strong>. Această funcție le permite utilizatorilor să stabilească ce modul de fotografiere sau filmare se deschide automat atunci când pornesc camera. Dacă până acum aplicația se deschidea implicit în modul Foto, acum poți seta ca dubla apăsare a butonului fizic de pornire să deschidă direct interfața Video, un detaliu excelent pentru cei care filmează frecvent clipuri scurte.</p><p>În plus, meniul de setări generale include acum starea explicită <strong>Content Credentials</strong>. Google integrează nativ un semnal digital nealterabil în fișierele foto și video generate de telefon, arătând tuturor dacă imaginea este originală sau dacă a fost modificată prin instrumente de inteligență artificială. Funcția rulează automat în fundal fără să solicite configurări suplimentare din partea utilizatorilor.</p>",
+    "body_en": "<h2>A viewfinder overhaul focused on speed and manual precision</h2><p>Google has begun rolling out version <strong>Pixel Camera 11.3</strong> to a wider selection of Pixel smartphones on the stable Play Store channel. Initially introduced alongside the latest Pixel flagship generation, this release refines how users handle on-screen manual controls. Rather than burying essential adjustments behind submenus, the update puts granular sliders right at your fingertips while composing a shot.</p><p>Upon updating, users will spot a refreshed app icon on their homescreen along with a revamped layout for <strong>Quick access controls</strong>. The toggle inside camera preferences has been replaced with a rich customization menu that allows photographers to anchor manual sliders directly onto either side of the viewfinder.</p><h2>Finer exposure controls and customizable placement</h2><p>For users who prefer adjusting lighting manually before snapping a picture, the redesigned interface provides precise numeric feedback right on the edge of the screen. Sliders for <strong>white balance, exposure, and shadow levels</strong> are now more responsive and easier to manipulate during handheld operation.</p><ul><li><strong>Visual precision:</strong> Numerical values on screen offer immediate feedback for exact adjustments.</li><li><strong>Flexible layout:</strong> Position sliders on either the left or right side based on your dominant hand.</li><li><strong>Streamlined view:</strong> Eliminates crowded overlays in favor of clean edge-aligned controls.</li></ul><h2>Default Video launch mode and automated Content Credentials</h2><p>Another welcome addition in preferences under Fast access is the new <strong>Launch mode</strong> setting. Users are no longer forced into opening the camera in standard Photo mode by default. You can now configure the app to launch directly into Video mode whenever you tap the shortcut or double-tap the physical power button on your device.</p><p>Furthermore, Pixel Camera 11.3 features an explicit status indicator for <strong>Content Credentials</strong> in the general settings tab. Google automatically attaches metadata signals to captured photos and videos to indicate whether media is untouched or edited using AI tools. This background feature ensures transparent origin tracking across all captured media without requiring extra setup steps from the user.</p>",
+    "highlights_ro": [
+      "Google extinde versiunea Pixel Camera 11.3 pe canalul stabil pentru seria Pixel 11 și generațiile anterioare.",
+      "Meniul de acces rapid aduce glisoare personalizabile pe ecran pentru expunere, umbre și balans de alb.",
+      "Utilizatorii pot alege modul de lansare implicit (Foto sau Video) la deschiderea rapidă din butonul de pornire."
+    ],
+    "highlights_en": [
+      "Google is expanding the Pixel Camera 11.3 update beyond beta to stable users across Pixel devices.",
+      "The update introduces customizable edge sliders for exposure and white balance, alongside a new launch mode option.",
+      "Pixel owners get finer manual photography control and explicit AI Content Credentials integration."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-10T00:10:00+00:00",
+    "source_names": [
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-10-pixel-camera-11-3-update-slider_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-09-google-updates-gemini-notebook-gemini-4",
     "slug_ro": "google-actualizeaza-gemini-notebook-gemini-4",
     "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",

@@ -200,6 +200,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-10-pixel-camera-11-3-update-slider/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T00:10:00+00:00</news:publication_date>
+      <news:title>Pixel Camera 11.3 Update Rolls Out with Redesigned Viewfinder Sliders</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-10-pixel-camera-11-3-update-slider/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T00:10:00+00:00</news:publication_date>
+      <news:title>Pixel Camera 11.3 aduce controale manuale noi și setări de lansare</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-09-google-updates-gemini-notebook-gemini-4/</loc>
     <news:news>
       <news:publication>
