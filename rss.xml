@@ -19,6 +19,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-10-gemini-lab-best-buy-retail-spaces_1.jpg" medium="image" />
   </item>
   <item>
+    <title>iOS 27.3: Major Update Brings New AI Features to iPhone</title>
+    <link>https://cioc.online/en/posts/2026-12-10-ios-27-3-new-features/</link>
+    <guid>https://cioc.online/en/posts/2026-12-10-ios-27-3-new-features/</guid>
+    <description>Apple is releasing iOS 27.3 next week. Discover the new Siri AI capabilities, Adaptive Dark Mode for Safari, and HomeView AI chatbot support.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-10-ios-27-3-new-features_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Google Updates Gemini Notebook with Gemini 4 Models</title>
     <link>https://cioc.online/en/posts/2026-12-09-google-updates-gemini-notebook-gemini-4/</link>
     <guid>https://cioc.online/en/posts/2026-12-09-google-updates-gemini-notebook-gemini-4/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-09-new-york-governor-uses-ai-reforms/</guid>
     <description>New York administration leveraged artificial intelligence to scan legislation, eliminate outdated rules, and streamline public services.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-09-new-york-governor-uses-ai-reforms_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Microsoft fixes SQL Server performance bugs and boot loops</title>
-    <link>https://cioc.online/en/posts/2026-12-09-microsoft-fixes-sql-server-and-boot/</link>
-    <guid>https://cioc.online/en/posts/2026-12-09-microsoft-fixes-sql-server-and-boot/</guid>
-    <description>Microsoft releases cumulative updates resolving SQL Server query degradation and boot loop errors tied to legacy PxHlpa64.sys drivers.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-09-microsoft-fixes-sql-server-and-boot_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

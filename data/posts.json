@@ -68,6 +68,43 @@
     ]
   },
   {
+    "slug": "2026-12-10-ios-27-3-new-features",
+    "slug_ro": "ios-27-3-noutati-importante",
+    "url": "https://www.macrumors.com/2026/12/09/ios-27-3-whats-new/",
+    "category": "APLICAȚII",
+    "virality_score": 9,
+    "focus_keyword_ro": "iOS 27.3 noutăți",
+    "focus_keyword_en": "iOS 27.3 features",
+    "title_ro": "iOS 27.3: Ce aduce nou actualizarea majoră pentru iPhone",
+    "title_en": "iOS 27.3: Major Update Brings New AI Features to iPhone",
+    "summary": "Apple is releasing iOS 27.3 next week. Discover the new Siri AI capabilities, Adaptive Dark Mode for Safari, and HomeView AI chatbot support.",
+    "summary_ro": "Apple lansează iOS 27.3. Află totul despre noile funcții Siri AI, Safari cu Dark Mode adaptiv și suportul pentru chatbot în HomeView.",
+    "summary_en": "Apple is releasing iOS 27.3 next week. Discover the new Siri AI capabilities, Adaptive Dark Mode for Safari, and HomeView AI chatbot support.",
+    "body_ro": "<h2>Actualizarea iOS 27.3 aduce schimbări majore</h2><p>Apple se pregătește să lanseze iOS 27.3, cea mai importantă actualizare pentru sistemul de operare iOS 27 de până acum. Această versiune aduce o serie de funcții noi, anunțate inițial în toamnă, care promit să schimbe modul în care interacționăm cu dispozitivele noastre.</p><h2>Safari și Dark Mode Adaptiv</h2><p>Una dintre cele mai așteptate funcții este <strong>Dark Mode-ul adaptiv</strong> în Safari. Dacă navighezi pe site-uri care nu au un mod întunecat nativ, Safari va aplica acum o versiune întunecată automat. Browserul ajustează fundalul, textul și elementele grafice pentru a asigura o lizibilitate optimă, fără a strica designul original al paginii. În plus, utilizatorii de iPhone Duo beneficiază acum de o opțiune de tab-uri verticale, mutând filele în partea stângă a ecranului pentru o gestionare mai eficientă.</p><h2>Siri devine cu adevărat inteligentă</h2><p>Utilizatorii care au dispozitive compatibile cu Apple Intelligence vor observa o îmbunătățire semnificativă a asistentului Siri. Aceasta poate acum să execute acțiuni complexe în aplicațiile native Apple. Siri poate gestiona e-mailuri, organiza fișiere, șterge conținut vechi sau chiar închide tab-uri duplicate în Safari. Datorită noului API, dezvoltatorii pot integra funcții personalizate, permițând Siri să execute comenzi complexe printr-o singură solicitare.</p><h2>HomeView și Find My</h2><p>O altă noutate importantă vizează ecosistemul HomeView. iOS 27.3 introduce suport pentru „aplicații conversaționale”, ceea ce înseamnă că chatbot-urile AI precum ChatGPT, Claude sau Gemini vor fi disponibile direct în interfața HomeView. De asemenea, aplicația Find My a fost îmbunătățită pentru a oferi mesaje de eroare mai clare. În loc de erori generice, utilizatorii vor fi notificați specific dacă un dispozitiv, cum ar fi un AirTag, este inutilizabil din cauza deteriorării fizice.</p><ul><li><strong>Safari:</strong> Dark Mode adaptiv pentru toate site-urile.</li><li><strong>Siri AI:</strong> Acțiuni complexe în aplicații native și third-party.</li><li><strong>HomeView:</strong> Integrare pentru chatbot-uri AI.</li></ul><p>iOS 27.3 reprezintă un pas înainte pentru ecosistemul Apple, punând accent pe utilitate și inteligență artificială. Actualizarea va fi disponibilă pentru toți utilizatorii compatibili în cursul săptămânii viitoare.</p>",
+    "body_en": "<h2>iOS 27.3 Brings Major Enhancements</h2><p>Apple is set to release iOS 27.3 next week, marking the most significant update to the iOS 27 platform to date. This release introduces several highly anticipated features that aim to refine the user experience across the entire iPhone ecosystem.</p><h2>Adaptive Dark Mode and Safari Improvements</h2><p>A standout feature in this update is the <strong>Adaptive Dark Mode</strong> for Safari. For websites that lack a native dark theme, Safari will now automatically render a dark version. The browser intelligently adjusts backgrounds, text, and vector graphics to ensure readability while maintaining the site's original intent. Additionally, iPhone Duo users now have access to a vertical tab layout, which moves tabs to the left side of the screen for better organization.</p><h2>Siri AI Gets Smarter</h2><p>For devices supporting Apple Intelligence, Siri is receiving a major performance boost. The assistant can now take direct actions within Apple apps, such as Mail, Files, and Safari. Siri can unsubscribe from mailing lists, organize files, and close duplicate browser tabs. With the new App Intents API, developers can tie custom app functions to Siri, allowing the assistant to chain multiple actions into a single command.</p><h2>HomeView and Find My Updates</h2><p>The HomeView ecosystem is also seeing a major shift with the introduction of support for \"conversational apps.\" This means AI chatbots like ChatGPT, Claude, and Gemini will be available directly within the HomeView interface. Furthermore, the Find My app has been updated to provide more transparency. Users will now receive specific error messages if a device, such as an AirTag, is unusable due to physical damage, rather than receiving a generic error code.</p><ul><li><strong>Safari:</strong> Adaptive Dark Mode for all websites.</li><li><strong>Siri AI:</strong> Enhanced actions in native and third-party apps.</li><li><strong>HomeView:</strong> Native support for AI chatbots.</li></ul><p>iOS 27.3 is a significant step forward for Apple, focusing on practical AI integration and system reliability. The update is expected to roll out to all compatible devices next week.</p>",
+    "highlights_ro": [
+      "Apple lansează iOS 27.3 săptămâna viitoare, fiind cel mai mare update pentru iOS 27 de până acum.",
+      "Include funcții avansate pentru Siri AI, Safari cu Dark Mode adaptiv și suport pentru chatbot-uri în HomeView.",
+      "Utilizatorii de iPhone Duo primesc opțiunea de tab-uri verticale în Safari, iar Find My devine mai precis în diagnosticare."
+    ],
+    "highlights_en": [
+      "Apple is launching iOS 27.3 next week, the biggest update to iOS 27 so far.",
+      "Key features include advanced Siri AI actions, Adaptive Dark Mode in Safari, and HomeView chatbot support.",
+      "iPhone Duo users get vertical tabs in Safari, and Find My now provides specific physical damage alerts."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-10T00:21:41+00:00",
+    "source_names": [
+      "MacRumors",
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-10-ios-27-3-new-features_1.jpg",
+      "assets/images/2026-12-10-ios-27-3-new-features_2.jpg",
+      "assets/images/2026-12-10-ios-27-3-new-features_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-09-google-updates-gemini-notebook-gemini-4",
     "slug_ro": "google-actualizeaza-gemini-notebook-gemini-4",
     "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
