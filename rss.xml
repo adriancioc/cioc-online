@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>ChatGPT hit by major outage as OpenAI launches Dotmail</title>
+    <link>https://cioc.online/en/posts/2026-12-10-chatgpt-outage-and-dotmail-launch/</link>
+    <guid>https://cioc.online/en/posts/2026-12-10-chatgpt-outage-and-dotmail-launch/</guid>
+    <description>ChatGPT web and Codex faced widespread outages while OpenAI introduces Dotmail, bringing dedicated email addresses to ChatGPT Dots.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-10-chatgpt-outage-and-dotmail-launch_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Xiaomi 18: Live Images and Specs Ahead of Official Launch</title>
     <link>https://cioc.online/en/posts/2026-12-10-xiaomi-18-live-images-and-specs/</link>
     <guid>https://cioc.online/en/posts/2026-12-10-xiaomi-18-live-images-and-specs/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-09-google-launches-gemini-minis-ai-agents/</guid>
     <description>Google introduces Gemini Minis, small AI agents designed to handle daily tasks and collaborate within Google Workspace.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-09-google-launches-gemini-minis-ai-agents_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google launches Gemini agent for business globally</title>
-    <link>https://cioc.online/en/posts/2026-12-09-google-launches-gemini-agent-for-business/</link>
-    <guid>https://cioc.online/en/posts/2026-12-09-google-launches-gemini-agent-for-business/</guid>
-    <description>Google expands its Gemini agent for businesses worldwide. Learn how it automates complex tasks in Workspace and integrates third-party AI models.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-09-google-launches-gemini-agent-for-business_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

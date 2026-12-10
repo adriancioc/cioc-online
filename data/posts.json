@@ -1,5 +1,42 @@
 [
   {
+    "slug": "2026-12-10-chatgpt-outage-and-dotmail-launch",
+    "slug_ro": "chatgpt-picaje-si-lansare-dotmail",
+    "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+    "category": "AI",
+    "virality_score": 9,
+    "focus_keyword_ro": "ChatGPT",
+    "focus_keyword_en": "ChatGPT",
+    "title_ro": "ChatGPT a suferit o pană majoră, iar OpenAI lansează Dotmail",
+    "title_en": "ChatGPT hit by major outage as OpenAI launches Dotmail",
+    "summary": "ChatGPT web and Codex faced widespread outages while OpenAI introduces Dotmail, bringing dedicated email addresses to ChatGPT Dots.",
+    "summary_ro": "ChatGPT web și Codex s-au confruntat cu o pană majoră, în timp ce OpenAI introduce Dotmail, o adresă de email dedicată pentru asistenții Dots.",
+    "summary_en": "ChatGPT web and Codex faced widespread outages while OpenAI introduces Dotmail, bringing dedicated email addresses to ChatGPT Dots.",
+    "body_ro": "<h2>O pană majoră a afectat ChatGPT web și Codex</h2><p>Utilizatorii din întreaga lume au întâmpinat dificultăți majore în accesarea platformei ChatGPT pe web, a instrumentului Codex și a altor componente esențiale ale ecosistemului OpenAI. Erorile au afectat încărcarea conversațiilor, accesul la Projects, GPTs, dar și funcționalități secundare precum Dots, Pages și instrumentele administrative. Incidentul a determinat o reacție promptă din partea echipei de inginerie OpenAI, care a identificat rapid cauza generatoare.</p><p>Conform paginii oficiale de status a companiei, echipa tehnică a implementat un remediu pentru a stabiliza serviciile afectate. Cu toate că platforma a început să revină la parametri normali, utilizatorii au fost sfătuiți să urmărească actualizările oficiale privind recuperarea completă a tuturor funcțiilor conexe. Astfel de întreruperi subliniază dependența tot mai mare a utilizatorilor de infrastructura bazată pe inteligență artificială în activitățile zilnice.</p><h2>OpenAI introduce Dotmail pentru asistenții Dots</h2><p>În paralel cu problemele tehnice, OpenAI a anunțat o funcție inedită numită Dotmail, care oferă asistenților ChatGPT Dots propriile adrese de email. Noua capabilitate le permite utilizatorilor să trimită sarcini, să redirecționeze conversații sau atașamente și chiar să introducă asistentul în CC pe un fir de discuție, fără a fi necesară conectarea întregii căsuțe poștale la ChatGPT. Adresele folosesc domeniul personal dotmail.com, iar fiecare Dot primește un identificator unic care nu poate fi modificat ulterior.</p><p>Sistemul de securitate conceput de OpenAI limitează interacțiunile exclusiv la adresa de email asociată contului principal ChatGPT, prevenind accesul neautorizat din partea terților. Asistentul poate răspunde direct participanților dintr-o conversație sau poate genera un draft privat pentru revizuire, în funcție de modul în care este utilizat firul de mesaje. Funcția este lansată treptat pentru abonații planurilor Pro și Business, urmând să ajungă în curând și la utilizatorii Plus.</p><h2>Impactul asupra utilizatorilor și viitorul asistenților AI</h2><p>Integrarea serviciilor de poștă electronică direct în fluxul de lucru al agenților AI marchează un pas important către autonomia acestora în mediul digital. Capacitatea de a gestiona emailuri în mod nativ reduce considerabil pașii manuali necesari pentru automatizarea sarcinilor repetitive. În același timp, stabilitatea infrastructurii rămâne o provocare constantă pentru OpenAI, pe măsură ce portofoliul de funcționalități avansate continuă să se extindă la nivel global.</p><p>Pentru utilizatorii profesioniști și companii, aceste inovații oferă un plus de eficiență, dar impun și o atenție sporită asupra permisiunilor acordate sistemelor automate. Rămâne de văzut cum va evolua performanța generală a platformei după integrarea completă a noilor instrumente de comunicare și dacă infrastructura va face față cererii masive din partea publicului.</p>",
+    "body_en": "<h2>Major outage hits ChatGPT web and Codex</h2><p>Users worldwide encountered significant difficulties accessing ChatGPT on the web, Codex, and several other core OpenAI features. The errors impacted conversation loading, access to Projects, GPTs, and secondary tools including Dots, Pages, and administrative consoles. The incident prompted a rapid response from OpenAI engineering teams, who quickly identified the root cause of the disruptions.</p><p>According to the company's official status page, technical teams deployed a targeted fix to mitigate the rising error rates. Although services began returning to normal operation, users were advised to monitor official status updates for full recovery across all affected components. Such disruptions highlight the growing reliance of modern digital workflows on cloud-based artificial intelligence infrastructure.</p><h2>OpenAI introduces Dotmail for ChatGPT Dots</h2><p>Alongside technical updates, OpenAI announced Dotmail, a feature that equips ChatGPT Dots with their own dedicated email addresses. This new capability allows users to assign tasks, forward email threads or attachments, and CC their assistant on conversations without connecting their entire inbox to ChatGPT. Personal addresses use the dotmail.com domain, and each Dot receives a permanent unique handle.</p><p>Security measures implemented by OpenAI ensure that only messages sent from the verified email address linked to the main ChatGPT account can issue instructions to the Dot. The assistant can reply to all participants or generate private drafts for user review depending on how threads are forwarded. The feature is rolling out gradually to Pro and Business subscribers, with availability for Plus users expected soon.</p><h2>Impact on users and the future of AI assistants</h2><p>Integrating email capabilities directly into the workflow of AI agents represents a major step toward genuine digital autonomy. The ability to handle incoming messages and documents natively drastically reduces the manual steps required to automate everyday tasks. At the same time, maintaining robust infrastructure stability remains a crucial challenge for OpenAI as its feature set rapidly expands.</p><p>For professionals and enterprises, these innovations deliver tangible productivity gains while requiring careful management of automated system permissions. Observing how platform performance adapts following the rollout of advanced communication tools will be essential for gauging the long-term reliability of AI assistants.</p>",
+    "highlights_ro": [
+      "ChatGPT web și Codex au înregistrat erori majore care au afectat conversațiile și instrumentele OpenAI.",
+      "OpenAI a remediat problema și a lansat Dotmail, oferind fiecărui asistent Dots o adresă de email dedicată.",
+      "Noile adrese permit trimiterea de sarcini și atașamente direct prin email, fiind disponibile pentru utilizatorii Pro și Business."
+    ],
+    "highlights_en": [
+      "ChatGPT web and Codex experienced elevated error rates affecting conversations and core OpenAI tools.",
+      "OpenAI deployed a fix for the outage and announced Dotmail, giving ChatGPT Dots dedicated email addresses.",
+      "The new feature lets users email tasks and attachments directly to their AI assistant, rolling out for Pro and Business tiers."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-10T12:15:11+00:00",
+    "source_names": [
+      "BleepingComputer",
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-10-chatgpt-outage-and-dotmail-launch_1.jpg",
+      "assets/images/2026-12-10-chatgpt-outage-and-dotmail-launch_2.jpg",
+      "assets/images/2026-12-10-chatgpt-outage-and-dotmail-launch_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-10-xiaomi-18-live-images-and-specs",
     "slug_ro": "xiaomi-18-imagini-reale-specificatii",
     "url": "https://www.gsmarena.com/more_xiaomi_18_live_images_leak_ahead_of_its_imminent_unveiling-news-75849.php",
