@@ -19,6 +19,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-10-urgent-microsoft-cisco-patches_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Fitbit Air December 2026 Update: Pickleball and Better Stats</title>
+    <link>https://cioc.online/en/posts/2026-12-10-fitbit-air-december-2026-update/</link>
+    <guid>https://cioc.online/en/posts/2026-12-10-fitbit-air-december-2026-update/</guid>
+    <description>Google is rolling out a new update for Fitbit Air. Discover the new workout modes, including pickleball, and improved calorie tracking accuracy.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-10-fitbit-air-december-2026-update_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple releases HomeView 27.3 with new AI and Soundscapes</title>
     <link>https://cioc.online/en/posts/2026-12-10-apple-homeview-27-3-update-features/</link>
     <guid>https://cioc.online/en/posts/2026-12-10-apple-homeview-27-3-update-features/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-09-inside-apples-grenoble-technology-center/</guid>
     <description>Apple officially showcases its Grenoble Technology Center in France, detailing the R&amp;D work behind iPhone camera sensors, optics, and laser systems.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-09-inside-apples-grenoble-technology-center_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>New ClickFix Attack Uses AI Agents to Steal Sensitive Data</title>
-    <link>https://cioc.online/en/posts/2026-12-09-clickfix-ai-attack-steals-data/</link>
-    <guid>https://cioc.online/en/posts/2026-12-09-clickfix-ai-attack-steals-data/</guid>
-    <description>A new ClickFix campaign is abusing legitimate AI coding tools to steal browser data and crypto credentials. Here is how the attack works.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-09-clickfix-ai-attack-steals-data_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
