@@ -72,6 +72,41 @@
     ]
   },
   {
+    "slug": "2026-12-09-apple-maps-look-around-uk",
+    "slug_ro": "apple-maps-look-around-uk",
+    "url": "https://www.macrumors.com/2026/12/09/apple-maps-look-around-uk/",
+    "category": "APLICAȚII",
+    "virality_score": 7,
+    "focus_keyword_ro": "Apple Maps Look Around UK",
+    "focus_keyword_en": "Apple Maps Look Around UK",
+    "title_ro": "Apple Maps Look Around este acum disponibil în tot Regatul Unit",
+    "title_en": "Apple Maps Look Around Now Available Across the United Kingdom",
+    "summary": "Apple has expanded its Look Around feature across the entire UK. Explore streets in England, Scotland, Wales, and Northern Ireland in 3D.",
+    "summary_ro": "Apple a extins funcția Look Around în tot Regatul Unit. Explorează străzile din Anglia, Scoția, Țara Galilor și Irlanda de Nord direct din Apple Maps.",
+    "summary_en": "Apple has expanded its Look Around feature across the entire UK. Explore streets in England, Scotland, Wales, and Northern Ireland in 3D.",
+    "body_ro": "<h2>Apple Maps Look Around ajunge în tot Regatul Unit</h2><p>Apple a făcut un pas important în îmbunătățirea serviciului său de hărți, extinzând funcția <strong>Look Around</strong> la nivelul întregului Regat Unit. Până recent, această opțiune era limitată doar la marile metropole precum Londra și Edinburgh, lăsând restul regiunilor fără posibilitatea de a explora străzile în format 3D imersiv.</p><p>Conform rapoartelor recente de la utilizatorii Apple Maps, acoperirea include acum întreaga Anglie, Scoția, Țara Galilor și Irlanda de Nord. Această mișcare face parte dintr-o strategie mai amplă a companiei de a aduce funcții avansate de cartografiere în cât mai multe teritorii, concurând direct cu Google Street View.</p><h2>Ce este Look Around și cum funcționează?</h2><p>Look Around este răspunsul Apple la nevoia utilizatorilor de a vedea locațiile la nivelul solului înainte de a ajunge la destinație. Spre deosebire de hărțile tradiționale, aceasta oferă:</p><ul><li>Imagini de înaltă rezoluție, capturate la nivelul străzii.</li><li>Tranziții 3D fluide și naturale în timp ce navighezi prin oraș.</li><li>Integrare nativă cu punctele de interes, permițând vizualizarea restaurantelor sau a monumentelor.</li></ul><p>Funcția este disponibilă pe toate dispozitivele Apple, inclusiv iPhone, iPad și Mac, dar poate fi accesată și direct din browserul web, oferind o flexibilitate sporită pentru planificarea călătoriilor.</p><h2>O expansiune globală mai amplă</h2><p>Pe lângă noutățile din Regatul Unit, Apple a lucrat intens și la extinderea funcției <strong>Flyover</strong>. Aceasta permite explorarea orașelor și a monumentelor din aer, folosind imagini 3D fotorealiste. Recent, suportul pentru Flyover a fost adăugat în zeci de locații noi, inclusiv în orașe din Brazilia precum São Paulo și Porto Alegre.</p><p>Apple continuă să actualizeze lista de disponibilitate a funcțiilor pe pagina oficială de suport, însă expansiunea rapidă din ultimele săptămâni arată că echipa de cartografiere a accelerat ritmul. Pentru utilizatorii care călătoresc frecvent în Regatul Unit, această actualizare transformă Apple Maps dintr-un simplu instrument de navigație într-un ghid turistic digital complet.</p>",
+    "body_en": "<h2>Apple Maps Look Around Expands Across the UK</h2><p>Apple has significantly upgraded its mapping services by rolling out the <strong>Look Around</strong> feature across the entire United Kingdom. Previously restricted to major cities like London and Edinburgh, the immersive street-level view is now available throughout England, Scotland, Wales, and Northern Ireland.</p><p>This expansion, confirmed by numerous users, marks a major milestone in Apple's effort to provide a more competitive alternative to Google Street View. By offering high-resolution imagery and seamless 3D navigation, Apple Maps is becoming an increasingly powerful tool for both local navigation and travel planning.</p><h2>Key Features of Look Around</h2><p>Look Around provides a ground-level perspective that allows users to explore surroundings as if they were physically there. Key benefits include:</p><ul><li>High-resolution photography captured at street level.</li><li>Fluid 3D transitions that make moving through streets feel natural.</li><li>Detailed views of landmarks, restaurants, and other points of interest.</li></ul><p>The feature is accessible across the entire Apple ecosystem, including the Maps app on iPhone, iPad, and Mac. Furthermore, it is available via the web, ensuring that users can access these immersive views regardless of the device they are using.</p><h2>Broader Global Updates</h2><p>The UK expansion is part of a wider push by Apple to improve its mapping data. In addition to Look Around, Apple has been aggressively expanding its <strong>Flyover</strong> feature, which provides photorealistic 3D aerial views of cities and landmarks. Recent reports indicate that Flyover support has been added to dozens of new locations globally, including major cities in Brazil.</p><p>While Apple's official feature availability page is often updated with a delay, the rapid deployment of these features suggests that the company is prioritizing map data quality to improve user experience. For those traveling or living in the UK, the arrival of Look Around is a welcome addition that makes navigating complex urban environments significantly easier.</p>",
+    "highlights_ro": [
+      "Apple a extins funcția Look Around în tot Regatul Unit, acoperind acum întreaga regiune.",
+      "Funcția oferă imagini 3D interactive la nivelul solului, similar cu Google Street View.",
+      "Utilizatorii pot accesa vizualizarea imersivă pe iPhone, iPad, Mac și prin browserul web."
+    ],
+    "highlights_en": [
+      "Apple has expanded Look Around coverage to the entire United Kingdom.",
+      "The feature provides interactive, high-resolution street-level imagery.",
+      "Users can access the immersive view on iPhone, iPad, Mac, and the web."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-09T22:22:32+00:00",
+    "source_names": [
+      "MacRumors",
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-09-apple-maps-look-around-uk_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-09-inside-apples-grenoble-technology-center",
     "slug_ro": "apple-dezvaluie-laboratorul-secret-din-grenoble",
     "url": "https://9to5mac.com/2026/12/09/apple-showcases-french-rd-lab-as-ternus-meets-astronaut-who-used-iphone-aboard-the-iss/",
