@@ -103,6 +103,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-09-samsung-galaxy-s27-128gb-return_1.jpg" medium="image" />
   </item>
   <item>
+    <title>OpenAI and Mazda Revolutionize Automotive Design with AI</title>
+    <link>https://cioc.online/en/posts/2026-12-09-openai-mazda-ai-automotive-design/</link>
+    <guid>https://cioc.online/en/posts/2026-12-09-openai-mazda-ai-automotive-design/</guid>
+    <description>OpenAI is working with Mazda to optimize vehicle aerodynamics and safety using AI agents. Discover how Astra is transforming automotive engineering.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-09-openai-mazda-ai-automotive-design_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>AirPods Pro 3 Amazon Deal: What You Need to Know</title>
     <link>https://cioc.online/en/posts/2026-12-09-airpods-pro-3-amazon-deal-analysis/</link>
     <guid>https://cioc.online/en/posts/2026-12-09-airpods-pro-3-amazon-deal-analysis/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-09-microsoft-fixes-sql-server-and-boot/</guid>
     <description>Microsoft releases cumulative updates resolving SQL Server query degradation and boot loop errors tied to legacy PxHlpa64.sys drivers.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-09-microsoft-fixes-sql-server-and-boot_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Vivo V80 FE India Launch Date Announced</title>
-    <link>https://cioc.online/en/posts/2026-12-09-vivo-v80-fe-india-launch/</link>
-    <guid>https://cioc.online/en/posts/2026-12-09-vivo-v80-fe-india-launch/</guid>
-    <description>Vivo V80 FE is launching in India on December 17. Check out the key specs including the Dimensity 7400 Turbo and 7,000 mAh battery.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-09-vivo-v80-fe-india-launch_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

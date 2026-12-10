@@ -310,6 +310,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-09-openai-mazda-ai-automotive-design/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:00:00+00:00</news:publication_date>
+      <news:title>OpenAI and Mazda Revolutionize Automotive Design with AI</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-09-openai-mazda-ai-automotive-design/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T16:00:00+00:00</news:publication_date>
+      <news:title>OpenAI și Mazda revoluționează designul auto cu ajutorul AI</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-09-airpods-pro-3-amazon-deal-analysis/</loc>
     <news:news>
       <news:publication>
