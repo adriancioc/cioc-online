@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-10-samsung-verizon-vran-intel-xeon/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T23:00:00+00:00</news:publication_date>
+      <news:title>Samsung and Verizon Deploy Next-Gen 5G vRAN Powered by Intel Xeon</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-10-samsung-verizon-vran-intel-xeon/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T23:00:00+00:00</news:publication_date>
+      <news:title>Samsung și Verizon lansează rețele 5G de nouă generație cu Intel</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-10-ipad-mini-oled-vs-ipad-air/</loc>
     <news:news>
       <news:publication>
@@ -1407,138 +1429,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T18:40:09+00:00</news:publication_date>
       <news:title>Baterii de 6000mAh pe Samsung și 10000mAh pe OnePlus</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-openai-ai-uncovers-critical-vulnerabilities/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T18:00:00+00:00</news:publication_date>
-      <news:title>OpenAI uses AI to uncover critical software vulnerabilities</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-openai-ai-uncovers-critical-vulnerabilities/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T18:00:00+00:00</news:publication_date>
-      <news:title>OpenAI folosește AI pentru a descoperi vulnerabilități critice</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-canva-launches-cora-ai-assistant/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T18:00:00+00:00</news:publication_date>
-      <news:title>Canva Launches Cora: The New AI Assistant for Design</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-canva-launches-cora-ai-assistant/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T18:00:00+00:00</news:publication_date>
-      <news:title>Canva lansează Cora: Asistentul AI care vrea să revoluționeze designul</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-google-analytics-ask-advisor-gemini/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T17:00:00+00:00</news:publication_date>
-      <news:title>Google Analytics launches Ask Advisor with Gemini</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-google-analytics-ask-advisor-gemini/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T17:00:00+00:00</news:publication_date>
-      <news:title>Google Analytics lansează Ask Advisor cu Gemini pentru marketeri</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-google-gemini-notebook-comics-ai-redesign/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T17:00:00+00:00</news:publication_date>
-      <news:title>Google Gemini Notebook Can Now Turn Your Notes into Comics</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-google-gemini-notebook-comics-ai-redesign/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T17:00:00+00:00</news:publication_date>
-      <news:title>Google Gemini Notebook generează benzi desenate din notele tale</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-google-launches-nano-banana-3-gemini/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T17:00:00+00:00</news:publication_date>
-      <news:title>Google Launches Nano Banana 3 AI Model in Gemini and Search</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-google-launches-nano-banana-3-gemini/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T17:00:00+00:00</news:publication_date>
-      <news:title>Google a lansat Nano Banana 3: Noul AI de editare foto în Gemini</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-apple-watch-series-12-price-drop/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T16:43:23+00:00</news:publication_date>
-      <news:title>Apple Watch Series 12 Hits New Low Price in US</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-apple-watch-series-12-price-drop/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T16:43:23+00:00</news:publication_date>
-      <news:title>Apple Watch Series 12: Reducere de preț în SUA</news:title>
     </news:news>
   </url>
 </urlset>
