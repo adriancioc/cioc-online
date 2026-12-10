@@ -173,6 +173,43 @@
     ]
   },
   {
+    "slug": "2026-12-10-apple-managed-financing-restricted-mode-iphone",
+    "slug_ro": "apple-managed-financing-restricted-mode-iphone",
+    "url": "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps",
+    "category": "TELEFOANE",
+    "virality_score": 9,
+    "focus_keyword_ro": "Managed Financing Apple iPhone",
+    "focus_keyword_en": "Apple Managed Financing iPhone",
+    "title_ro": "Apple lansează Managed Financing: iPhone-ul blochează aplicațiile la…",
+    "title_en": "Apple Introduces Managed Financing That Disables iPhone Apps on Missed…",
+    "summary": "Apple details a new Managed Financing program that can restrict access to iPhone apps via Restricted Mode if customers miss their payment deadlines.",
+    "summary_ro": "Apple introduce un nou program de finanțare care poate bloca accesul la aplicațiile de pe iPhone prin Restricted Mode dacă ratele nu sunt plătite la timp.",
+    "summary_en": "Apple details a new Managed Financing program that can restrict access to iPhone apps via Restricted Mode if customers miss their payment deadlines.",
+    "body_ro": "<h2>Ce este Managed Financing și cum funcționează noul sistem Apple</h2><p>Apple a introdus oficial un program de finanțare numit <strong>Managed Financing</strong>, destinat utilizatorilor care achiziționează un iPhone prin intermediul unor reselleri parteneri și creditori aprobați. Această inițiativă introduce o măsură radicală pentru recuperarea ratelor restante: un mod special de funcționare a dispozitivului care limitează accesul la aplicații dacă plățile nu sunt efectuate la timp.</p><p>Sistemul nu este oferit direct de Apple, ci prin parteneri financiari externi și se adresează modelelor de iPhone 15 sau mai recente care rulează versiuni software compatibile. În momentul în care un client înregistrează o întârziere la plată, dispozitivul poate fi trecut automat într-o stare restrictivă.</p><h2>Cum se activează Restricted Mode și ce aplicații rămân blocate</h2><p>Atunci când un utilizator ratează o plată în cadrul programului Managed Financing, iPhone-ul intră în <strong>Restricted Mode</strong>. În această stare, pictogramele majorității aplicațiilor de pe ecranul principal devin estompate și afișează mesaje de tipul „App Not Allowed” în momentul în care se încearcă accesarea lor.</p><p>Cu toate acestea, Apple a specificat că utilizatorii își păstrează accesul la o serie de funcții esențiale pentru siguranță și comunicare de bază. Printre aplicațiile care rămân active se numără Telefon, Mesaje, Setări, App Store, Apple Support, Ceas, Sănătate, Locuință, Magnificator, Parole și Portofel.</p><h2>Condiții stricte pentru utilizatori și extinderea programului</h2><p>Conform documentației oficiale Apple, dispozitivul va rămâne înscris în acest program pe întreaga durată a contractului de finanțare, chiar dacă utilizatorul decide să resetare telefonul la setările din fabrică. De asemenea, în funcție de partener, s-ar putea solicita instalarea obligatorie a unor aplicații terta parte care nu pot fi șterse până la achitarea integrală.</p><p>Dacă un utilizator dorește deblocarea temporară sau completă a telefonului, va trebui să contacteze creditorul pentru a achita sumele restante. La finalul contractului, restricțiile sunt eliminate automat printr-o notificare oficială trimisă pe dispozitiv. Momentan, programul a debutat în Africa de Sud, însă Apple intenționează să îl extindă treptat și pe alte piețe internaționale.</p>",
+    "body_en": "<h2>What Is Apple Managed Financing and How Restricted Mode Works</h2><p>Apple has detailed a new <strong>Managed Financing</strong> program allowing customers to purchase iPhones through approved third-party lenders and participating resellers. Alongside this purchasing option, Apple introduced a mechanism called <strong>Restricted Mode</strong>, designed to penalize missed payments by blocking access to certain applications on the device.</p><p>The program applies to iPhone 15 models or newer running modern iOS versions. Rather than being managed directly by Apple, the financing is handled by external partners who can trigger software-level restrictions if a customer falls behind on their scheduled installments.</p><h2>What Happens When an iPhone Enters Restricted Mode</h2><p>If a customer misses a payment under the Managed Financing agreement, their iPhone may be placed into Restricted Mode. While this mode is active, app icons on the Home Screen become dimmed, and attempting to open restricted apps displays an \"App Not Allowed\" notice.</p><p>Despite these strict limitations, Apple ensures that users retain access to critical system functionality. Essential apps that remain fully operational include Phone, Messages, Settings, App Store, Apple Support, Clock, Health, Home, Magnifier, Passwords, and Wallet. Users may contact their lender to request temporary or full access once payments are updated.</p><h2>Contract Terms and Global Availability</h2><p>Devices enrolled in Managed Financing remain tied to the program for the entire duration of the financial contract, meaning a factory reset will not bypass the restrictions. Additionally, users might be required to keep specific third-party apps installed until the contract concludes.</p><p>Once all payments are completed, the lender removes the device from the program, triggering a confirmation push notification. While currently limited to participating resellers in South Africa, Apple has confirmed plans to expand Managed Financing to additional countries and regions in the future.</p>",
+    "highlights_ro": [
+      "Apple a detaliat un nou program numit Managed Financing care activează un mod restrictiv pe iPhone în caz de neplată.",
+      "Dacă o rată este ratată, majoritatea aplicațiilor sunt dezactivate, rămânând active doar funcții de bază precum Apeluri, Mesaje și Setări.",
+      "Programul este disponibil momentan prin reselleri parteneri în Africa de Sud, urmând să se extindă și în alte regiuni globale."
+    ],
+    "highlights_en": [
+      "Apple detailed a new Managed Financing option that introduces Restricted Mode for iPhones purchased through partner lenders.",
+      "If a payment is missed, most third-party apps are dimmed and disabled, while essential functions like Phone, Messages, and Settings remain accessible.",
+      "The program is currently rolling out via participating resellers in South Africa with plans for broader international expansion."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-10T16:50:15+00:00",
+    "source_names": [
+      "The Verge",
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-10-apple-managed-financing-restricted-mode-iphone_1.jpg",
+      "assets/images/2026-12-10-apple-managed-financing-restricted-mode-iphone_2.jpg",
+      "assets/images/2026-12-10-apple-managed-financing-restricted-mode-iphone_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-10-apple-and-google-holiday-deals-amazon",
     "slug_ro": "reduceri-apple-si-google-amazon-decembrie",
     "url": "https://9to5mac.com/2026/12/10/deals-m5-macbook-air-macbook-pro-airpods-ipad-air/",
