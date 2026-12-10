@@ -1,5 +1,43 @@
 [
   {
+    "slug": "2026-12-09-google-updates-gemini-notebook-gemini-4",
+    "slug_ro": "google-actualizeaza-gemini-notebook-gemini-4",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+    "category": "AI",
+    "virality_score": 9,
+    "focus_keyword_ro": "Gemini Notebook Gemini 4",
+    "focus_keyword_en": "Gemini Notebook Gemini 4",
+    "title_ro": "Google actualizează Gemini Notebook cu noile modele Gemini 4",
+    "title_en": "Google Updates Gemini Notebook with Gemini 4 Models",
+    "summary": "Google brings Gemini 4 reasoning models to Gemini Notebook, cutting hallucinations by 93% and boosting processing speed for complex research.",
+    "summary_ro": "Google aduce modelele Gemini 4 în Gemini Notebook, reducând halucinațiile cu 93% și crescând viteza de procesare pentru cercetare complexă.",
+    "summary_en": "Google brings Gemini 4 reasoning models to Gemini Notebook, cutting hallucinations by 93% and boosting processing speed for complex research.",
+    "body_ro": "<h2>Revoluția cercetării cu Gemini 4</h2><p>Google a anunțat o actualizare majoră pentru Gemini Notebook, instrumentul dedicat cercetării și analizei documentelor complexe. Prin integrarea noilor modele de raționament Gemini 4, platforma devine mult mai capabilă în gestionarea bibliotecilor mari de fișiere, oferind răspunsuri mai precise și mai rapide.</p><h2>Reducerea halucinațiilor și precizie sporită</h2><p>Una dintre cele mai importante îmbunătățiri este reducerea ratei de halucinații cu 93%. Acest lucru înseamnă că Gemini Notebook va oferi citări mai clare și va interpreta datele din tabele sau documente lungi cu o fidelitate mult mai mare. Pentru utilizatorii care lucrează cu sute de documente simultan, această schimbare transformă modul în care informația este sintetizată.</p><h2>Performanță și control avansat</h2><p>Pe lângă precizie, viteza a fost un punct central al acestui update. Interogările complexe sunt procesate cu 33% mai rapid, iar timpul general de răspuns a scăzut cu 13%. Google introduce, de asemenea, un control mai strict asupra surselor: utilizatorii pot acum dezactiva căutarea pe web, forțând AI-ul să se bazeze exclusiv pe fișierele încărcate local. În săptămânile următoare, va fi implementat și API-ul Gemini Decisions, care va optimiza rutarea întrebărilor pentru o eficiență și mai mare.</p><h2>Disponibilitate</h2><p>Aceste funcții sunt disponibile începând de astăzi pentru abonații Google AI. Google continuă să rafineze experiența de utilizare, transformând Gemini Notebook dintr-un simplu asistent într-un instrument de cercetare robust, capabil să facă față unor sarcini de lucru exigente, fie că este vorba de studii academice sau proiecte profesionale complexe.</p>",
+    "body_en": "<h2>Revolutionizing Research with Gemini 4</h2><p>Google has announced a major update for Gemini Notebook, its dedicated tool for research and complex document analysis. By integrating the new Gemini 4 reasoning models, the platform becomes significantly more capable of handling large libraries of files, providing sharper and faster answers.</p><h2>Reducing Hallucinations and Improving Accuracy</h2><p>One of the most significant improvements is a 93% reduction in hallucination rates. This means Gemini Notebook will provide clearer citations and interpret data from tables or long documents with much higher fidelity. For users working with hundreds of documents simultaneously, this change transforms how information is synthesized.</p><h2>Performance and Advanced Control</h2><p>Beyond accuracy, speed has been a central focus of this update. Complex queries are processed 33% faster, and overall response time has decreased by 13%. Google is also introducing stricter control over sources: users can now disable web search, forcing the AI to rely exclusively on locally uploaded files. In the coming weeks, the Gemini Decisions API will also be implemented, which will optimize query routing for even greater efficiency.</p><h2>Availability</h2><p>These features are available starting today for Google AI subscribers. Google continues to refine the user experience, transforming Gemini Notebook from a simple assistant into a robust research tool capable of handling demanding workloads, whether for academic studies or complex professional projects.</p>",
+    "highlights_ro": [
+      "Google a integrat modelele de raționament Gemini 4 în platforma Gemini Notebook.",
+      "Actualizarea reduce halucinațiile AI cu 93% și crește viteza de răspuns cu până la 33%.",
+      "Utilizatorii pot acum restricționa sursele de căutare exclusiv la documentele proprii."
+    ],
+    "highlights_en": [
+      "Google integrated Gemini 4 reasoning models into the Gemini Notebook platform.",
+      "The update reduces AI hallucinations by 93% and increases response speed by up to 33%.",
+      "Users can now restrict search sources strictly to their own uploaded documents."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-09T23:00:00+00:00",
+    "source_names": [
+      "Google The Keyword"
+    ],
+    "images": [
+      "assets/images/2026-12-09-google-updates-gemini-notebook-gemini-4_1.jpg",
+      "assets/images/2026-12-09-google-updates-gemini-notebook-gemini-4_2.jpg",
+      "assets/images/2026-12-09-google-updates-gemini-notebook-gemini-4_3.jpg",
+      "assets/images/2026-12-09-google-updates-gemini-notebook-gemini-4_4.jpg",
+      "assets/images/2026-12-09-google-updates-gemini-notebook-gemini-4_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-09-inside-apples-grenoble-technology-center",
     "slug_ro": "apple-dezvaluie-laboratorul-secret-din-grenoble",
     "url": "https://9to5mac.com/2026/12/09/apple-showcases-french-rd-lab-as-ternus-meets-astronaut-who-used-iphone-aboard-the-iss/",

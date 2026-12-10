@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-09-google-updates-gemini-notebook-gemini-4/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T23:00:00+00:00</news:publication_date>
+      <news:title>Google Updates Gemini Notebook with Gemini 4 Models</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-09-google-updates-gemini-notebook-gemini-4/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09T23:00:00+00:00</news:publication_date>
+      <news:title>Google actualizează Gemini Notebook cu noile modele Gemini 4</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-09-inside-apples-grenoble-technology-center/</loc>
     <news:news>
       <news:publication>
@@ -1363,204 +1385,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T05:00:00+00:00</news:publication_date>
       <news:title>OpenAI extinde parteneriatul cu fondul Millennium pentru modelele GPT-6</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-youtube-on-android-auto-full-app/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T04:11:09+00:00</news:publication_date>
-      <news:title>YouTube on Android Auto Hands-On: Full App, 4K, and PiP Support</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-youtube-on-android-auto-full-app/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T04:11:09+00:00</news:publication_date>
-      <news:title>YouTube pe Android Auto: Aplicația completă vine cu redare 4K și PiP</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-samsung-galaxy-a58-renders-leak/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T04:00:02+00:00</news:publication_date>
-      <news:title>Samsung Galaxy A58 Renders Leak: Key Island is Gone</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-samsung-galaxy-a58-renders-leak/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T04:00:02+00:00</news:publication_date>
-      <news:title>Samsung Galaxy A58 scapă pe internet: Ce aduce nou seria mid-range</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-google-pixel-6-updates-ended/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T04:00:00+00:00</news:publication_date>
-      <news:title>Google officially ends updates for Pixel 6 and Pixel 6 Pro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-google-pixel-6-updates-ended/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T04:00:00+00:00</news:publication_date>
-      <news:title>Google oprește oficial actualizările pentru seria Pixel 6 și Pixel 6 Pro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-aarp-principal-financial-offline-security-ai/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T01:25:53+00:00</news:publication_date>
-      <news:title>AARP and Principal Financial Take Systems Offline After Breaches</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-aarp-principal-financial-offline-security-ai/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T01:25:53+00:00</news:publication_date>
-      <news:title>Sisteme offline după atacuri cibernetice și riscuri AI la AARP</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-google-system-updates-december-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T23:58:54+00:00</news:publication_date>
-      <news:title>What is new in Android&#x27;s December 2026 Google System Updates</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-google-system-updates-december-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T23:58:54+00:00</news:publication_date>
-      <news:title>Ce aduce nou update-ul Google System din decembrie 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-acer-predator-atlas-8-price-hike/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T23:51:17+00:00</news:publication_date>
-      <news:title>Acer Predator Atlas 8 Price Hike Confirmed at Best Buy</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-acer-predator-atlas-8-price-hike/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T23:51:17+00:00</news:publication_date>
-      <news:title>Acer Predator Atlas 8: Creștere de preț la Best Buy</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-first-images-nasa-roman-telescope/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T23:46:01+00:00</news:publication_date>
-      <news:title>NASA Releases First Images From Roman Space Telescope</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-first-images-nasa-roman-telescope/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T23:46:01+00:00</news:publication_date>
-      <news:title>NASA a publicat primele imagini de la Telescopul Spațial Roman</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-ios-27-3-features-iphone-duo/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T22:36:36+00:00</news:publication_date>
-      <news:title>iOS 27.3: Major updates for iPhone Duo and Safari enhancements</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-ios-27-3-features-iphone-duo/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T22:36:36+00:00</news:publication_date>
-      <news:title>iOS 27.3: Noutăți majore pentru iPhone Duo și funcții noi în Safari</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-07-meta-muse-charm-launch-and-eu/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T20:42:43.644438+00:00</news:publication_date>
-      <news:title>Meta Launches Muse Charm AI Wearable and Expands Muse AI to EU</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-07-meta-muse-charm-launch-and-eu/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07T20:42:43.644438+00:00</news:publication_date>
-      <news:title>Meta Muse Charm: Dispozitivul AI care vrea să înlocuiască telefonul</news:title>
     </news:news>
   </url>
 </urlset>
