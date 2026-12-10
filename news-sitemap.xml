@@ -134,6 +134,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-10-youtube-adds-spatial-video-support-iphone/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T10:48:22+00:00</news:publication_date>
+      <news:title>YouTube Adds Support for Spatial 3D Videos From iPhone and Vision Pro</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-10-youtube-adds-spatial-video-support-iphone/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T10:48:22+00:00</news:publication_date>
+      <news:title>YouTube adaugă suport pentru clipuri 3D spațiale de pe iPhone</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-10-nvidia-releases-reflex-2/</loc>
     <news:news>
       <news:publication>
@@ -1517,160 +1539,6 @@
       </news:publication>
       <news:publication_date>2026-12-08T16:43:23+00:00</news:publication_date>
       <news:title>Apple Watch Series 12: Reducere de preț în SUA</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-motorola-razr-flex-leaks-design-specs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T16:16:54+00:00</news:publication_date>
-      <news:title>Motorola Razr Flex Leaks Reveal Design, Specs and Stylus Support</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-motorola-razr-flex-leaks-design-specs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T16:16:54+00:00</news:publication_date>
-      <news:title>Motorola Razr Flex: Noi scurgeri dezvăluie designul și stylusul</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-realme-17-5g-launch-leaks/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T16:14:02+00:00</news:publication_date>
-      <news:title>Realme 17 5G Reportedly Launching in 2027: Leaked Details</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-realme-17-5g-launch-leaks/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T16:14:02+00:00</news:publication_date>
-      <news:title>Realme 17 5G: Zvonurile indică o lansare la începutul lui 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-sneaky-sasquatch-holiday-update-apple-arcade/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T15:46:30+00:00</news:publication_date>
-      <news:title>Sneaky Sasquatch Gets Festive Holiday Update on Apple Arcade</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-sneaky-sasquatch-holiday-update-apple-arcade/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T15:46:30+00:00</news:publication_date>
-      <news:title>Sneaky Sasquatch primește un update major de iarnă pe Apple Arcade</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-apple-expands-self-service-repair/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T15:44:25+00:00</news:publication_date>
-      <news:title>Apple Expands Self Service Repair to Peripherals and Mac</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-apple-expands-self-service-repair/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T15:44:25+00:00</news:publication_date>
-      <news:title>Apple extinde programul de reparații DIY pentru periferice și Mac</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-samsung-dynamic-island-one-ui-9/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T14:31:26+00:00</news:publication_date>
-      <news:title>Samsung Brings Dynamic Island to One UI 9.5</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-samsung-dynamic-island-one-ui-9/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T14:31:26+00:00</news:publication_date>
-      <news:title>Samsung adoptă Dynamic Island în One UI 9.5: Ce trebuie să știi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-airpods-5-price-drop-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T14:20:43+00:00</news:publication_date>
-      <news:title>AirPods 5 Price Drop: Is It Worth It?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-airpods-5-price-drop-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T14:20:43+00:00</news:publication_date>
-      <news:title>Reduceri AirPods 5: Merită atenția ta?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-life360-launches-apple-watch-app-kids/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T14:00:00+00:00</news:publication_date>
-      <news:title>Life360 Launches Apple Watch App to Track Kids Without Smartphones</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-life360-launches-apple-watch-app-kids/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T14:00:00+00:00</news:publication_date>
-      <news:title>Life360 se lansează pe Apple Watch: Monitorizare fără smartphone</news:title>
     </news:news>
   </url>
 </urlset>

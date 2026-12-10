@@ -212,6 +212,42 @@
     ]
   },
   {
+    "slug": "2026-12-10-youtube-adds-spatial-video-support-iphone",
+    "slug_ro": "youtube-suport-videoclipuri-spatiale-iphone-vision",
+    "url": "https://www.macrumors.com/2026/12/10/youtube-adds-support-iphone-apple-vision-pro/",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "videoclipuri spatiale YouTube",
+    "focus_keyword_en": "YouTube spatial video support",
+    "title_ro": "YouTube adaugă suport pentru clipuri 3D spațiale de pe iPhone",
+    "title_en": "YouTube Adds Support for Spatial 3D Videos From iPhone and Vision Pro",
+    "summary": "YouTube now officially supports uploading 3D spatial videos recorded on iPhone and Apple Vision Pro in MV-HEVC format. Here is what you need to know.",
+    "summary_ro": "YouTube suportă oficial încărcarea videoclipurilor spațiale 3D formate în MV-HEVC filmate cu iPhone și Apple Vision Pro. Vezi toate detaliile tehnice.",
+    "summary_en": "YouTube now officially supports uploading 3D spatial videos recorded on iPhone and Apple Vision Pro in MV-HEVC format. Here is what you need to know.",
+    "body_ro": "<p>Google a actualizat silențios infrastructura platformei YouTube pentru a permite utilizatorilor să încarce videoclipuri spațiale 3D realizate cu cele mai recente dispozitive Apple. Această schimbare importantă deschide noi oportunități pentru creatorii de conținut care doresc să ofere experiențe imersive pe platformă, fără a se limita la clipurile tradiționale la 360 de grade.</p><h2>Ce reprezintă videoclipurile spațiale pe YouTube</h2><p>Spre deosebire de videoclipurile la 360 de grade care învăluie complet privitorul, formatul spațial adoptat de Google este descris drept un video 3D stereoscopic prezentat într-un cadru dreptunghiular. Este practic o experiență similară cu cea dintr-o sală de cinema 3D, unde imaginea oferă o profunzime realistă în interiorul ecranului virtual.</p><p>Actualizarea paginii oficiale de asistență a confirmat că YouTube acceptă acum fișiere cu extensia <strong>.mov</strong> sau <strong>.mp4</strong> codate în formatul <strong>Multi-View HEVC (MV-HEVC)</strong>. Aceasta este tehnologia standard pe care Apple o folosește pentru a înregistra clipuri spațiale începând cu seria iPhone 15 Pro și casca Apple Vision Pro, dar este disponibilă și prin diverse unelte profesionale de editare video.</p><h2>Dispozitive compatibile și suport pentru căști XR</h2><p>Adoptarea standardului MV-HEVC reprezintă un pas mare pentru ecosistemul de realitate extinsă (XR). Deși tehnologia a fost popularizată masiv de Apple, noul format este compatibil și cu alte dispozitive de pe piață, precum casca Meta Quest 3, Meta Quest Pro sau dispozitivele bazate pe platforma Android XR precum Samsung Galaxy XR.</p><p>Pentru vizualizare, experiența depinde direct de hardware-ul utilizat:</p><ul><li><strong>Pe căști XR compatibile:</strong> Videoclipul va fi redat automat în format 3D stereoscopic complet, oferind adâncimea nativă a imaginii.</li><li><strong>Pe ecrane convenționale (iPhone, Mac, Android, TV):</strong> YouTube va reda o versiune bidimensională (2D) standard a clipului, păstrând o calitate ridicată de până la rezoluție 8K.</li></ul><h2>Cum poți încărca propriile filmări 3D</h2><p>Procesul de încărcare nu necesită pași complicați din partea creatorilor. Odată ce un videoclip spațial filmat pe iPhone sau Vision Pro este exportat și urcat pe YouTube, serverele platformei procesează automat metadatele MV-HEVC. Utilizatorii nu mai sunt nevoiți să convertească fișierele în formate stereoscopice mai vechi (precum side-by-side sau top-bottom).</p><p>Decizia celor de la Google de a adopta acest format arată o aliniere clară între marii jucători din industrie. Pe măsură ce tot mai multe telefoane inteligente adoptă senzori capabili de captură spațială, YouTube devine principala bibliotecă publică unde aceste amintiri 3D pot fi distribuite și păstrate la cea mai înaltă rezoluție.</p>",
+    "body_en": "<p>Google has quietly updated YouTube's backend to support native uploads of 3D spatial videos recorded using Apple devices. This update represents a major milestone for content creators looking to share immersive high-definition video directly on the world's largest video streaming platform.</p><h2>Understanding YouTube Spatial Video Support</h2><p>Unlike 360-degree surrounding videos, spatial video as defined by Google and Apple delivers stereoscopic 3D depth bounded within a standard rectangular frame. This is comparable to watching a 3D movie in a theater or viewing depth-enhanced spatial memories inside a virtual cinema layout.</p><p>An updated support documentation page confirms that YouTube officially accepts <strong>.mov</strong> or <strong>.mp4</strong> files encoded in <strong>Multi-View HEVC (MV-HEVC)</strong>. This codec is the native standard used by Apple for spatial video capture on the iPhone 15 Pro, iPhone 16 lineup, and Apple Vision Pro headset, as well as specialized third-party video editors.</p><h2>Device Compatibility and XR Headsets</h2><p>The choice to support MV-HEVC opens up ecosystem cross-compatibility across multiple spatial hardware platforms. While pioneered commercially by Apple, this format is also supported by devices such as the Meta Quest 3, Meta Quest Pro, and upcoming headsets running Android XR like the Samsung Galaxy XR.</p><p>Playback behavior varies based on your viewing device:</p><ul><li><strong>On supported XR headsets:</strong> The official YouTube application renders the video in native stereoscopic 3D depth.</li><li><strong>On standard 2D displays (Smartphones, Macs, PCs, TVs):</strong> YouTube automatically delivers a traditional 2D version at resolutions up to 8K.</li></ul><h2>How Creators Can Start Uploading 3D Content</h2><p>Publishing spatial content to YouTube no longer requires tedious manual conversions to legacy side-by-side or top-bottom 3D layouts. Creators can upload their spatial videos directly from their iPhone camera roll or Vision Pro library, and YouTube automatically processes the embedded MV-HEVC metadata for seamless streaming.</p><p>Google's adoption of this universal spatial standard confirms that 3D media is moving toward mainstream consumption. As mobile spatial video capturing becomes accessible on more smartphones, YouTube is positioning itself as the primary open hub for hosting high-quality 3D spatial content.</p>",
+    "highlights_ro": [
+      "YouTube permite acum încărcarea directă a videoclipurilor spațiale 3D în format MV-HEVC.",
+      "Funcția este compatibilă cu filmările realizate pe iPhone 15 Pro, iPhone 16 și Apple Vision Pro.",
+      "Redarea 3D stereoscopică este disponibilă pe căștile XR, iar pe ecranele clasice clipul este afișat în 2D."
+    ],
+    "highlights_en": [
+      "YouTube now supports uploading 3D spatial videos encoded in the MV-HEVC format.",
+      "Compatible with spatial footage recorded on iPhone 15 Pro, iPhone 16 series, and Apple Vision Pro.",
+      "Stereoscopic 3D playback is enabled on supported XR headsets, while standard screens play a 2D version."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-10T10:48:22+00:00",
+    "source_names": [
+      "MacRumors",
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-10-youtube-adds-spatial-video-support-iphone_1.jpg",
+      "assets/images/2026-12-10-youtube-adds-spatial-video-support-iphone_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-10-nvidia-releases-reflex-2",
     "slug_ro": "nvidia-lanseaza-reflex-2",
     "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
