@@ -178,6 +178,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-10-apple-rumors-macos-ios-future/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T21:33:20+00:00</news:publication_date>
+      <news:title>Apple Rumors: macOS 27.3, iOS AI, and New Materials</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-10-apple-rumors-macos-ios-future/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T21:33:20+00:00</news:publication_date>
+      <news:title>Noi zvonuri Apple: macOS 27.3, AI în iOS și materiale noi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-10-iphone-duo-survives-million-folds/</loc>
     <news:news>
       <news:publication>
@@ -1385,270 +1407,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T13:21:02+00:00</news:publication_date>
       <news:title>Apple lucrează la un nou HomeView cu braț robotic și ecran mai mare</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-instagram-app-apple-tv-expansion/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T12:29:37+00:00</news:publication_date>
-      <news:title>Instagram App for Apple TV Expands to Seven More Countries</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-instagram-app-apple-tv-expansion/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T12:29:37+00:00</news:publication_date>
-      <news:title>Instagram lansează aplicația pentru Apple TV în șapte țări noi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-youtube-native-spatial-video-support-iphone/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T12:05:15+00:00</news:publication_date>
-      <news:title>YouTube adds native 3D video support for iPhone and Vision Pro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-youtube-native-spatial-video-support-iphone/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T12:05:15+00:00</news:publication_date>
-      <news:title>YouTube introduce suport nativ pentru videoclipurile 3D de pe iPhone</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-apple-fights-eu-antitrust-fine/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T12:01:35+00:00</news:publication_date>
-      <news:title>Apple Fights Record €1.8 Billion EU Antitrust Fine in Court</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-apple-fights-eu-antitrust-fine/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T12:01:35+00:00</news:publication_date>
-      <news:title>Apple luptă în instanță împotriva amenzii record de 1.8 miliarde EUR</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-new-york-governor-uses-ai-reforms/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T12:00:00+00:00</news:publication_date>
-      <news:title>New York governor uses AI to implement over 500 reforms</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-new-york-governor-uses-ai-reforms/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T12:00:00+00:00</news:publication_date>
-      <news:title>Guvernul din New York a folosit AI pentru peste 500 de reforme</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-microsoft-fixes-sql-server-and-boot/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T11:56:28+00:00</news:publication_date>
-      <news:title>Microsoft fixes SQL Server performance bugs and boot loops</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-microsoft-fixes-sql-server-and-boot/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T11:56:28+00:00</news:publication_date>
-      <news:title>Microsoft a remediat erorile SQL Server și buclele de boot din Windows</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-vivo-v80-fe-india-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T10:19:02+00:00</news:publication_date>
-      <news:title>Vivo V80 FE India Launch Date Announced</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-vivo-v80-fe-india-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T10:19:02+00:00</news:publication_date>
-      <news:title>Vivo V80 FE: Detalii despre lansarea oficială în India</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-samsung-advances-ai-ran-korea-6g/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T10:00:00+00:00</news:publication_date>
-      <news:title>Samsung Advances AI-RAN in Korea on the Path to 6G</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-samsung-advances-ai-ran-korea-6g/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T10:00:00+00:00</news:publication_date>
-      <news:title>Samsung avansează cu tehnologia AI-RAN în Coreea pentru viitorul 6G</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-apple-all-glass-iphone-patent/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T09:48:09+00:00</news:publication_date>
-      <news:title>Apple Still Pursuing All-Glass iPhone Design in New Patent</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-apple-all-glass-iphone-patent/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T09:48:09+00:00</news:publication_date>
-      <news:title>Apple nu renunță la iPhone-ul din sticlă: Un nou brevet dezvăluit</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-samsung-galaxy-a58-leaks-6000-mah/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T09:09:37+00:00</news:publication_date>
-      <news:title>Samsung Galaxy A58 Leaks: CAD Renders, 6000 mAh Battery</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-samsung-galaxy-a58-leaks-6000-mah/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T09:09:37+00:00</news:publication_date>
-      <news:title>Samsung Galaxy A58: Randări CAD, baterie de 6000 mAh și schimbări</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-oneplus-turbo-7-10000-mah-battery/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T08:51:02+00:00</news:publication_date>
-      <news:title>OnePlus Turbo 7 rumored to feature a record 10,000 mAh battery</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-oneplus-turbo-7-10000-mah-battery/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T08:51:02+00:00</news:publication_date>
-      <news:title>OnePlus Turbo 7 pregătește o baterie record de 10.000 mAh</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-samsung-acquires-modexus-ai-cooling/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T08:10:00+00:00</news:publication_date>
-      <news:title>Samsung Acquires Modexus: $14.5B Bet on AI Data Center Cooling</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-samsung-acquires-modexus-ai-cooling/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T08:10:00+00:00</news:publication_date>
-      <news:title>Samsung cumpără Modexus: 14,5 miliarde $ pentru răcirea centrelor AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-google-year-in-search-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T08:01:00+00:00</news:publication_date>
-      <news:title>Google Year in Search 2026: Top Trends and Moments Revealed</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-google-year-in-search-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T08:01:00+00:00</news:publication_date>
-      <news:title>Google Year in Search 2026: Ce a căutat lumea anul acesta</news:title>
     </news:news>
   </url>
 </urlset>
