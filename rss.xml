@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>AI Assistant Instinct Expands With Own App and New Platforms</title>
+    <link>https://cioc.online/en/posts/2026-12-11-ai-assistant-instinct-expands/</link>
+    <guid>https://cioc.online/en/posts/2026-12-11-ai-assistant-instinct-expands/</guid>
+    <description>Instinct AI is launching dedicated apps and expanding to Telegram and Signal as Meta imposes new restrictions on WhatsApp AI agents.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-11-ai-assistant-instinct-expands_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Samsung expands Smart Home Savings to 42 US states</title>
     <link>https://cioc.online/en/posts/2026-12-11-samsung-smart-home-savings-us/</link>
     <guid>https://cioc.online/en/posts/2026-12-11-samsung-smart-home-savings-us/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-10-xiaomi-18-live-images-and-specs/</guid>
     <description>Discover everything about the new Xiaomi 18: live images in a sparkly purple color, Snapdragon 8 Elite Gen 6 chip, and massive battery before launch.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-10-xiaomi-18-live-images-and-specs_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>OpenAI Updates Privacy Information for Australian Users</title>
-    <link>https://cioc.online/en/posts/2026-12-10-openai-privacy-policy-australia-update/</link>
-    <guid>https://cioc.online/en/posts/2026-12-10-openai-privacy-policy-australia-update/</guid>
-    <description>OpenAI clarifies how it manages personal data for Australian users. Learn about data usage, fraud detection, and privacy implications.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-10-openai-privacy-policy-australia-update_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

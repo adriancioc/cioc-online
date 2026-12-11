@@ -1,5 +1,40 @@
 [
   {
+    "slug": "2026-12-11-ai-assistant-instinct-expands",
+    "slug_ro": "asistentul-ai-instinct-se-extinde",
+    "url": "https://www.macrumors.com/2026/12/11/ai-assistant-instinct-expand-imessage-own-app/",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "asistent AI Instinct",
+    "focus_keyword_en": "Instinct AI assistant",
+    "title_ro": "Asistentul AI Instinct se extinde: Aplicație proprie și noi platforme",
+    "title_en": "AI Assistant Instinct Expands With Own App and New Platforms",
+    "summary": "Instinct AI is launching dedicated apps and expanding to Telegram and Signal as Meta imposes new restrictions on WhatsApp AI agents.",
+    "summary_ro": "Asistentul AI Instinct lansează aplicații dedicate și se extinde pe Telegram și Signal, pe măsură ce Meta impune restricții pe WhatsApp.",
+    "summary_en": "Instinct AI is launching dedicated apps and expanding to Telegram and Signal as Meta imposes new restrictions on WhatsApp AI agents.",
+    "body_ro": "<h2>Instinct caută independența față de platformele de mesagerie</h2><p>Asistentul AI Instinct, evaluat la 10 miliarde de dolari, face o schimbare majoră de strategie. După ce a devenit popular prin integrarea în iMessage, startup-ul din San Francisco își dezvoltă acum propriul ecosistem, lansând aplicații dedicate pentru iOS și Android. Această mișcare vine într-un moment critic, marcat de tensiuni cu Meta.</p><h2>Războiul asistenților pe WhatsApp</h2><p>Meta a decis să impună restricții severe asupra asistenților AI generaliști pe WhatsApp, forțând companii precum Instinct și Twin să își retragă serviciile din majoritatea regiunilor lumii începând cu 14 decembrie. Totuși, există excepții notabile: în Europa, Brazilia și Turcia, reglementările locale au forțat Meta să mențină accesul acestor asistenți, prevenind astfel o blocare totală.</p><p>CEO-ul Instinct, Noah Shinn, a declarat că startup-ul nu stă pe loc. Pe lângă aplicațiile native, asistentul este deja disponibil pe Telegram și Signal, iar recent a fost lansat suportul pentru protocolul RCS în Statele Unite, urmând ca acesta să fie extins global. Această diversificare a canalelor de comunicare este esențială pentru a menține baza de utilizatori care numără deja milioane de persoane.</p><h2>Modelul de business: Gratuitate prin parteneriate</h2><p>În ciuda complexității tehnice și a costurilor de operare, Instinct își menține promisiunea de a oferi serviciul gratuit. Shinn susține că eficiența procesării a crescut dramatic, iar costurile per utilizator vor deveni neglijabile în următoarele 12-18 luni. Modelul de venituri se bazează pe parteneriate comerciale integrate direct în fluxul de lucru al asistentului, permițându-i acestuia să execute sarcini precum planificarea călătoriilor sau cumpărăturile fără a taxa utilizatorul final.</p><p>În timp ce Meta își promovează propriul asistent, Muse, care a atins deja peste 35 de milioane de descărcări, mișcările de blocare a competitorilor pe WhatsApp atrag atenția autorităților de reglementare. Competiția în spațiul „agentic AI” devine tot mai acerbă, iar Instinct pariază pe independența față de platformele de social media pentru a supraviețui și a inova pe termen lung.</p>",
+    "body_en": "<h2>Instinct seeks independence from messaging platforms</h2><p>The AI assistant Instinct, valued at $10 billion, is making a major strategic shift. After gaining popularity through its iMessage integration, the San Francisco-based startup is now building its own ecosystem by launching dedicated apps for iOS and Android. This move comes at a critical time, marked by growing tensions with Meta.</p><h2>The war of AI agents on WhatsApp</h2><p>Meta has decided to impose severe restrictions on general-purpose AI assistants on WhatsApp, forcing companies like Instinct and Twin to withdraw their services from most regions starting December 14. However, there are notable exceptions: in Europe, Brazil, and Turkey, local regulations have forced Meta to maintain access for these assistants, preventing a total shutdown.</p><p>Instinct CEO Noah Shinn stated that the startup is not standing still. In addition to native apps, the assistant is already available on Telegram and Signal, and support for the RCS protocol was recently launched in the United States, with plans for global expansion. This diversification of communication channels is essential to maintain a user base that already counts millions of people.</p><h2>Business model: Free service through partnerships</h2><p>Despite the technical complexity and operating costs, Instinct keeps its promise to provide the service for free. Shinn claims that processing efficiency has increased dramatically, and the cost per user will become negligible in the next 12 to 18 months. The revenue model relies on commerce partnerships integrated directly into the assistant's workflow, allowing it to execute tasks like travel planning or grocery ordering without charging the end user.</p><p>While Meta promotes its own assistant, Muse, which has already reached over 35 million downloads, the move to block competitors on WhatsApp is drawing the attention of regulators. Competition in the agentic AI space is becoming increasingly fierce, and Instinct is betting on independence from social media platforms to survive and innovate in the long run.</p>",
+    "highlights_ro": [
+      "Instinct lansează aplicații dedicate pentru iOS și Android și se extinde pe Telegram, Signal și RCS.",
+      "Meta restricționează accesul asistenților AI pe WhatsApp, forțând dezvoltatorii să caute alternative.",
+      "Instinct rămâne gratuit, mizând pe parteneriate comerciale pentru a acoperi costurile operaționale."
+    ],
+    "highlights_en": [
+      "Instinct is launching dedicated iOS and Android apps and expanding to Telegram, Signal, and RCS.",
+      "Meta is restricting third-party AI agents on WhatsApp, forcing developers to seek alternatives.",
+      "Instinct remains free, relying on commerce partnerships to cover operational costs."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-11T10:18:05+00:00",
+    "source_names": [
+      "MacRumors",
+      "TechCrunch"
+    ],
+    "images": [
+      "assets/images/2026-12-11-ai-assistant-instinct-expands_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-11-samsung-smart-home-savings-us",
     "slug_ro": "samsung-smart-home-savings-sua",
     "url": "https://news.samsung.com/global/samsung-expands-smart-home-savings-to-42-us-states",
