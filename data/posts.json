@@ -179,6 +179,45 @@
     ]
   },
   {
+    "slug": "2026-12-11-major-breach-us-cyber-command",
+    "slug_ro": "breach-major-pentagon-cyber-command",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "breach US Cyber Command",
+    "focus_keyword_en": "US Cyber Command breach",
+    "title_ro": "Breach major la US Cyber Command: Pentagonul sub asediu cibernetic",
+    "title_en": "Major Breach at US Cyber Command: Pentagon Under Cyber Attack",
+    "summary": "US Cyber Command and the Pentagon have been targeted by recent cyber attacks. Learn about the compromised systems and the broader security implications.",
+    "summary_ro": "US Cyber Command și Pentagonul au fost ținta unor atacuri cibernetice recente. Află ce sisteme au fost compromise și care este impactul real.",
+    "summary_en": "US Cyber Command and the Pentagon have been targeted by recent cyber attacks. Learn about the compromised systems and the broader security implications.",
+    "body_ro": "<h2>Un atac fără precedent asupra securității americane</h2><p>Într-o serie de evenimente care au zguduit comunitatea de informații, US Cyber Command (USCYBERCOM) a raportat o breșă de securitate semnificativă. Atacatorii au reușit să pătrundă în două rețele interne critice, coordonând operațiunile cibernetice ale armatei americane. Deși oficialii susțin că misiunile critice nu au fost afectate, situația rămâne tensionată.</p><h2>Pentagonul oprește dezvoltarea software</h2><p>Ca răspuns direct la un atac separat care a vizat lanțul de aprovizionare software, Departamentul Apărării a luat măsura drastică de a suspenda temporar activitățile de dezvoltare. Această acțiune face parte dintr-un plan mai amplu de modernizare și fortificare a rețelelor neclasificate, menită să prevină viitoare intruziuni similare.</p><h2>Un val de atacuri la nivel guvernamental</h2><p>Acest incident nu este izolat. În ultimele luni, infrastructura guvernamentală a SUA a fost sub un asediu constant. Printre țintele recente se numără CIA, National Geospatial-Intelligence Agency, FBI și chiar platforma Cloud One a Forțelor Aeriene. Utilizarea unor framework-uri avansate, precum ARTEX, indică faptul că atacatorii dispun de resurse tehnice sofisticate.</p><h2>Ce înseamnă acest lucru pentru securitatea globală?</h2><p>Pe lângă atacurile asupra SUA, cercetătorii au identificat și campanii de spionaj cibernetic, precum cea a grupării Caspian Raven, care vizează sectoarele energetic și de apărare în regiunile Asiei Centrale și Caucazului. Aceste breșe demonstrează că nicio organizație, oricât de bine protejată, nu este imună. Pentru utilizatorii obișnuiți, aceasta este o reamintire că securitatea digitală a devenit un câmp de luptă geopolitic unde datele sunt principala monedă de schimb.</p>",
+    "body_en": "<h2>An unprecedented attack on American security</h2><p>In a series of events that have shaken the intelligence community, US Cyber Command (USCYBERCOM) has reported a significant security breach. Attackers managed to gain access to two critical internal networks that coordinate US military cyberspace operations. While officials claim that critical missions have not been compromised, the situation remains highly sensitive.</p><h2>The Pentagon halts software development</h2><p>As a direct response to a separate attack targeting the software supply chain, the Department of Defense has taken the drastic measure of temporarily suspending development work. This action is part of a broader plan to modernize and strengthen unclassified networks, aimed at preventing future intrusions of this nature.</p><h2>A wave of government-level attacks</h2><p>This incident is not isolated. In recent months, US government infrastructure has been under constant siege. Recent targets include the CIA, the National Geospatial-Intelligence Agency, the FBI, and even the Air Force's Cloud One platform. The use of advanced frameworks like ARTEX indicates that the attackers possess sophisticated technical resources.</p><h2>What does this mean for global security?</h2><p>Beyond the attacks on the US, researchers have also identified cyber espionage campaigns, such as the one by the Caspian Raven group, targeting energy and defense sectors across Central Asia and the Caucasus. These breaches demonstrate that no organization, no matter how well-protected, is immune. For the average user, this serves as a reminder that digital security has become a geopolitical battlefield where data is the primary currency.</p>",
+    "highlights_ro": [
+      "US Cyber Command a confirmat accesul neautorizat în două rețele interne.",
+      "Pentagonul a suspendat dezvoltarea software-ului ca răspuns la un atac asupra lanțului de aprovizionare.",
+      "Aceste incidente fac parte dintr-un val masiv de atacuri asupra agențiilor de informații americane."
+    ],
+    "highlights_en": [
+      "US Cyber Command confirmed unauthorized access to two internal networks.",
+      "The Pentagon halted software development due to a supply chain attack.",
+      "These incidents are part of a broader wave of attacks targeting US intelligence agencies."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-11T07:04:46+00:00",
+    "source_names": [
+      "BleepingComputer",
+      "The Hacker News"
+    ],
+    "images": [
+      "assets/images/2026-12-11-major-breach-us-cyber-command_1.jpg",
+      "assets/images/2026-12-11-major-breach-us-cyber-command_2.jpg",
+      "assets/images/2026-12-11-major-breach-us-cyber-command_3.jpg",
+      "assets/images/2026-12-11-major-breach-us-cyber-command_4.jpg",
+      "assets/images/2026-12-11-major-breach-us-cyber-command_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-11-huawei-freebuds-7-global-launch",
     "slug_ro": "huawei-freebuds-7-lansare-globala",
     "url": "https://www.gsmarena.com/huawei_freebuds_7_go_global_alongside_new_colors_for_freeclip_2_and_freeclip_2s-news-75839.php",

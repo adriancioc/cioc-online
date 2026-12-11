@@ -40,6 +40,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-11-persistent-iphone-spyware-detected_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Major Breach at US Cyber Command: Pentagon Under Cyber Attack</title>
+    <link>https://cioc.online/en/posts/2026-12-11-major-breach-us-cyber-command/</link>
+    <guid>https://cioc.online/en/posts/2026-12-11-major-breach-us-cyber-command/</guid>
+    <description>US Cyber Command and the Pentagon have been targeted by recent cyber attacks. Learn about the compromised systems and the broader security implications.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-11-major-breach-us-cyber-command_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Huawei FreeBuds 7 Global Launch and New FreeClip 2 Colors</title>
     <link>https://cioc.online/en/posts/2026-12-11-huawei-freebuds-7-global-launch/</link>
     <guid>https://cioc.online/en/posts/2026-12-11-huawei-freebuds-7-global-launch/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-10-nvidia-relaunching-rtx-3070-ti/</guid>
     <description>Nvidia is reportedly planning to relaunch the GeForce RTX 3070 Ti. Find out why this older GPU is returning and if it makes sense for gamers in 2027.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-10-nvidia-relaunching-rtx-3070-ti_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>OpenAI Launches Resources for Human Rights Defenders</title>
-    <link>https://cioc.online/en/posts/2026-12-10-openai-resources-human-rights-defenders/</link>
-    <guid>https://cioc.online/en/posts/2026-12-10-openai-resources-human-rights-defenders/</guid>
-    <description>OpenAI introduces new security tools and resources to support human rights defenders using AI in their critical work.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-10-openai-resources-human-rights-defenders_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

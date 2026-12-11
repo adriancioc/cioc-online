@@ -112,6 +112,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-11-major-breach-us-cyber-command/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T07:04:46+00:00</news:publication_date>
+      <news:title>Major Breach at US Cyber Command: Pentagon Under Cyber Attack</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-11-major-breach-us-cyber-command/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T07:04:46+00:00</news:publication_date>
+      <news:title>Breach major la US Cyber Command: Pentagonul sub asediu cibernetic</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-11-huawei-freebuds-7-global-launch/</loc>
     <news:news>
       <news:publication>
