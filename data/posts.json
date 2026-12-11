@@ -1,5 +1,40 @@
 [
   {
+    "slug": "2026-12-11-openai-introduces-gpt-6-3-astra",
+    "slug_ro": "openai-lanseaza-gpt-6-3-astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "category": "AI",
+    "virality_score": 10,
+    "focus_keyword_ro": "GPT-6.3 Astra",
+    "focus_keyword_en": "GPT-6.3 Astra",
+    "title_ro": "OpenAI lansează GPT-6.3 Astra: Un nou standard în AI și inginerie",
+    "title_en": "OpenAI Introduces GPT-6.3 Astra: A New Frontier in AI",
+    "summary": "OpenAI launches GPT-6.3 Astra, a faster, more efficient flagship model with native audio and motion processing capabilities.",
+    "summary_ro": "OpenAI a lansat GPT-6.3 Astra, un model AI mai rapid, mai ieftin și capabil să proceseze nativ sunet și mișcare. Află ce aduce nou pentru utilizatori.",
+    "summary_en": "OpenAI launches GPT-6.3 Astra, a faster, more efficient flagship model with native audio and motion processing capabilities.",
+    "body_ro": "<h2>O nouă eră pentru inteligența artificială</h2><p>OpenAI a făcut un pas important în evoluția modelelor sale prin lansarea oficială a <strong>GPT-6.3 Astra</strong>. Acesta nu este doar un simplu update incremental, ci un model construit pentru a gestiona sarcini complexe care anterior necesitau intervenție umană constantă sau instrumente auxiliare.</p><p>Noul model se remarcă printr-o capacitate superioară de a înțelege contextul, fiind optimizat pentru programare, design vizual și inginerie avansată. OpenAI susține că Astra este capabil să rezolve probleme de codare și design mai rapid, fiind totodată mult mai eficient din punct de vedere al resurselor consumate.</p><h2>Capabilități native: Sunet și Mișcare</h2><p>Una dintre cele mai mari inovații aduse de GPT-6.3 Astra este capacitatea de a procesa <strong>sunetul și mișcarea în mod nativ</strong>. Până acum, modelele AI depindeau de transcrieri sau de extragerea cadrelor statice din clipuri video. Astra poate acum să analizeze tonul vocii, zgomotele de fundal și mișcările subtile din videoclipuri, oferind o înțelegere mult mai profundă a contextului.</p><p>Această funcționalitate permite modelului să înțeleagă cum interacționează sunetul cu acțiunea vizuală, un avantaj major pentru sarcini care implică analiză video complexă sau interacțiuni în timp real. De asemenea, noua metodă de compresie a cadrelor video face ca analiza să fie mai rapidă și mai puțin costisitoare.</p><h2>Performanță și eficiență pentru profesioniști</h2><p>În testele interne, GPT-6.3 Astra a demonstrat rezultate impresionante pe benchmark-uri precum Terminal-Bench 4.1, depășind modele concurente. Mai mult, OpenAI a anunțat o creștere de 3x a limitelor de utilizare pentru abonații ChatGPT Plus, Pro și Business, punând puterea acestui model la dispoziția unui număr mai mare de utilizatori.</p><p>Pentru dezvoltatori, modelul oferă o rată de succes de 89,6% în migrarea codului între limbaje de programare, facilitând sarcini dificile precum traducerea shader-elor grafice. Colaborarea cu ingineri din diverse industrii, inclusiv automotive, a confirmat că Astra poate gestiona eficient fluxuri de lucru complexe, de la circuite electronice până la simulări mecanice.</p><p>Această lansare confirmă direcția OpenAI către un model care nu doar generează text, ci devine un colaborator activ în procesele de creație și inginerie, reducând timpul necesar pentru finalizarea proiectelor complexe.</p>",
+    "body_en": "<h2>A New Frontier for Artificial Intelligence</h2><p>OpenAI has taken a significant step forward in the evolution of its AI models with the official release of <strong>GPT-6.3 Astra</strong>. This is not just an incremental update, but a model built to handle complex tasks that previously required constant human intervention or auxiliary tools.</p><p>The new model excels in understanding context, specifically optimized for coding, visual design, and advanced engineering. OpenAI claims that Astra is capable of solving programming and design problems faster while being significantly more resource-efficient.</p><h2>Native Capabilities: Sound and Motion</h2><p>One of the biggest innovations in GPT-6.3 Astra is its ability to process <strong>sound and motion natively</strong>. Until now, AI models relied on transcriptions or extracting individual frames from video. Astra can now analyze voice tone, background noise, and subtle movements in videos, providing a much deeper understanding of the context.</p><p>This functionality allows the model to understand how sound interacts with visual action, a major advantage for tasks involving complex video analysis or real-time interactions. Additionally, a new video frame compression method makes analysis faster and less expensive.</p><h2>Performance and Efficiency for Professionals</h2><p>In internal tests, GPT-6.3 Astra has demonstrated impressive results on benchmarks like Terminal-Bench 4.1, outperforming competing models. Furthermore, OpenAI has announced a 3x increase in usage limits for ChatGPT Plus, Pro, and Business subscribers, putting the power of this model within reach of more users.</p><p>For developers, the model offers an 89.6% success rate in migrating code between programming languages, facilitating difficult tasks such as translating graphics shaders. Collaborations with engineers across various industries, including automotive, have confirmed that Astra can efficiently handle complex workflows, from electronic circuits to mechanical simulations.</p><p>This release confirms OpenAI's direction toward a model that not only generates text but becomes an active collaborator in creative and engineering processes, reducing the time required to complete complex projects.</p>",
+    "highlights_ro": [
+      "OpenAI a anunțat GPT-6.3 Astra, noul model flagship optimizat pentru sarcini complexe de inginerie și programare.",
+      "Modelul aduce procesare nativă pentru sunet și mișcare, fiind de 3 ori mai utilizabil pentru abonații Plus și Business.",
+      "Astra surclasează competitorii în benchmark-uri, oferind eficiență sporită și costuri operaționale reduse."
+    ],
+    "highlights_en": [
+      "OpenAI has introduced GPT-6.3 Astra, its new flagship model designed for complex engineering and coding tasks.",
+      "The model features native audio and motion processing, with a 3x usage increase for Plus and Business users.",
+      "GPT-6.3 Astra outperforms competitors in key benchmarks while maintaining lower operational costs."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-11T19:00:00+00:00",
+    "source_names": [
+      "OpenAI News"
+    ],
+    "images": [
+      "assets/images/2026-12-11-openai-introduces-gpt-6-3-astra_1.jpg",
+      "assets/images/2026-12-11-openai-introduces-gpt-6-3-astra_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-11-run-ios-on-android-app",
     "slug_ro": "ruleaza-ios-pe-android-aplicatie",
     "url": "https://www.androidauthority.com/idroid-run-ios-on-android-3745743/",

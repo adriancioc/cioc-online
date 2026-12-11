@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>OpenAI Introduces GPT-6.3 Astra: A New Frontier in AI</title>
+    <link>https://cioc.online/en/posts/2026-12-11-openai-introduces-gpt-6-3-astra/</link>
+    <guid>https://cioc.online/en/posts/2026-12-11-openai-introduces-gpt-6-3-astra/</guid>
+    <description>OpenAI launches GPT-6.3 Astra, a faster, more efficient flagship model with native audio and motion processing capabilities.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-11-openai-introduces-gpt-6-3-astra_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>How to run iOS on your Android phone without root</title>
     <link>https://cioc.online/en/posts/2026-12-11-run-ios-on-android-app/</link>
     <guid>https://cioc.online/en/posts/2026-12-11-run-ios-on-android-app/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-10-urgent-microsoft-cisco-patches/</guid>
     <description>Microsoft and Cisco have released emergency patches for actively exploited zero-day vulnerabilities. Secure your servers immediately.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-10-urgent-microsoft-cisco-patches_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Fitbit Air December 2026 Update: Pickleball and Better Stats</title>
-    <link>https://cioc.online/en/posts/2026-12-10-fitbit-air-december-2026-update/</link>
-    <guid>https://cioc.online/en/posts/2026-12-10-fitbit-air-december-2026-update/</guid>
-    <description>Google is rolling out a new update for Fitbit Air. Discover the new workout modes, including pickleball, and improved calorie tracking accuracy.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-10-fitbit-air-december-2026-update_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
