@@ -34,6 +34,41 @@
     ]
   },
   {
+    "slug": "2026-12-10-iphone-duo-survives-million-folds",
+    "slug_ro": "iphone-duo-rezista-un-milion-plieri",
+    "url": "https://www.macrumors.com/2026/12/10/iphone-duo-1-million-folds/",
+    "category": "TELEFOANE",
+    "virality_score": 8,
+    "focus_keyword_ro": "iPhone Duo durabilitate",
+    "focus_keyword_en": "iPhone Duo durability",
+    "title_ro": "iPhone Duo atinge pragul de 1 milion de plieri: Rezistă sau nu?",
+    "title_en": "iPhone Duo Hits 1 Million Folds: Does It Actually Last?",
+    "summary": "The iPhone Duo has surpassed 1 million folds in a stress test. Discover how the hinge held up and what this means for long-term durability.",
+    "summary_ro": "iPhone Duo a trecut testul de 1 milion de plieri. Află cum a rezistat balamaua și cât timp ar putea funcționa telefonul în condiții reale de utilizare.",
+    "summary_en": "The iPhone Duo has surpassed 1 million folds in a stress test. Discover how the hinge held up and what this means for long-term durability.",
+    "body_ro": "<h2>Un test de anduranță extrem pentru iPhone Duo</h2><p>Industria telefoanelor pliabile a fost mereu sub semnul întrebării când vine vorba de durabilitatea balamalei. Recent, iPhone Duo a fost supus unui test de stres intens, fiind pliat de peste un milion de ori într-un experiment transmis live. Rezultatele oferă o perspectivă fascinantă asupra ingineriei Apple și a limitelor fizice ale acestui dispozitiv.</p><p>Testul, desfășurat pe parcursul unei luni întregi, a utilizat un dispozitiv mecanic special construit pentru a simula plierea repetată. Deși Apple nu a oferit cifre oficiale privind durata de viață a balamalei, acest experiment independent a reușit să pună la încercare rezistența structurală a telefonului mult mai mult decât ar face-o orice utilizator într-o viață întreagă.</p><h2>Semnele uzurii după un milion de cicluri</h2><p>După atingerea pragului de un milion de plieri, iPhone Duo a început să arate semne clare de oboseală mecanică. Cea mai vizibilă problemă este faptul că dispozitivul nu se mai închide perfect, rămânând o mică fantă între cele două jumătăți. Totuși, ecranul în sine a rămas intact și complet funcțional, ceea ce reprezintă o realizare tehnică remarcabilă.</p><p>Pe parcursul testului, au existat momente de tensiune, inclusiv o scurtă perioadă în care a fost necesară înlocuirea unui fir uzat al dispozitivului de testare. Totuși, condițiile de eșec predefinite — cum ar fi pierderea alimentării sau defectarea senzorilor de ecran — nu au fost atinse, demonstrând o robusteză surprinzătoare a componentelor interne.</p><h2>Ce înseamnă acest rezultat pentru utilizatori?</h2><p>Dacă ne raportăm la o utilizare medie de 100 de plieri pe zi, testul sugerează că iPhone Duo ar putea funcționa fără probleme majore de afișare timp de peste două decenii. Chiar și luând în calcul pragul de 400.000 de plieri, unde balamaua a început să prezinte primele semne de uzură estetică, telefonul ar putea fi utilizat confortabil timp de peste zece ani.</p><p>Acest experiment demonstrează că, deși mecanismele de pliere sunt punctul critic al acestor dispozitive, tehnologia a avansat suficient de mult pentru a elimina teama de o defecțiune prematură. iPhone Duo reușește astfel să se impună ca un dispozitiv construit pentru longevitate, nu doar pentru designul inovator.</p>",
+    "body_en": "<h2>An extreme endurance test for the iPhone Duo</h2><p>The foldable smartphone industry has always faced scrutiny regarding hinge durability. Recently, the iPhone Duo was subjected to an intense stress test, being folded over a million times in a live-streamed experiment. The results offer a fascinating look at Apple's engineering and the physical limits of this device.</p><p>The test, conducted over a month, used a custom mechanical device to simulate repeated folding. While Apple has not shared official figures regarding the hinge's lifespan, this independent experiment pushed the device's structural integrity far beyond what any typical user would experience in a lifetime.</p><h2>Signs of wear after a million cycles</h2><p>After hitting the one-million-fold mark, the iPhone Duo began to show clear signs of mechanical fatigue. The most noticeable issue is that the device no longer closes flush, leaving a small gap between the two halves. However, the screen itself remained intact and fully functional, which is a remarkable technical achievement.</p><p>During the test, there were tense moments, including a brief period where a worn wire in the testing device had to be replaced. However, the predefined failure conditions—such as power loss or screen sensor failure—were not met, demonstrating surprising robustness of the internal components.</p><h2>What does this mean for users?</h2><p>If we consider an average of 100 folds per day, the testing suggests that the iPhone Duo could function without major display issues for over two decades. Even when considering the 400,000-fold mark, where the hinge first started showing aesthetic wear, the phone could still be used comfortably for over a decade.</p><p>This experiment proves that while folding mechanisms are the critical point of these devices, technology has advanced enough to eliminate the fear of premature failure. The iPhone Duo successfully establishes itself as a device built for longevity, not just innovative design.</p>",
+    "highlights_ro": [
+      "iPhone Duo a depășit 1 milion de plieri într-un test de stres continuu realizat de CNET.",
+      "Deși balamaua prezintă semne de uzură și nu se mai închide perfect, ecranul rămâne complet funcțional.",
+      "Testele sugerează o durată de viață de peste un deceniu pentru utilizatorul obișnuit."
+    ],
+    "highlights_en": [
+      "The iPhone Duo surpassed 1 million folds in a continuous stress test conducted by CNET.",
+      "While the hinge shows signs of wear and no longer closes flush, the display remains fully functional.",
+      "Testing suggests the device could last over a decade under normal daily usage conditions."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-10T21:16:53+00:00",
+    "source_names": [
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-10-iphone-duo-survives-million-folds_1.jpg",
+      "assets/images/2026-12-10-iphone-duo-survives-million-folds_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-10-urgent-microsoft-cisco-patches",
     "slug_ro": "patch-uri-urgente-microsoft-cisco",
     "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",

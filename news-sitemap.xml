@@ -24,6 +24,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-10-iphone-duo-survives-million-folds/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T21:16:53+00:00</news:publication_date>
+      <news:title>iPhone Duo Hits 1 Million Folds: Does It Actually Last?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-10-iphone-duo-survives-million-folds/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T21:16:53+00:00</news:publication_date>
+      <news:title>iPhone Duo atinge pragul de 1 milion de plieri: Rezistă sau nu?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-10-urgent-microsoft-cisco-patches/</loc>
     <news:news>
       <news:publication>
@@ -1407,138 +1429,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T08:01:00+00:00</news:publication_date>
       <news:title>Google Year in Search 2026: Ce a căutat lumea anul acesta</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-ios-27-apple-pay-ai-updates/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T01:21:21+00:00</news:publication_date>
-      <news:title>iOS 27: Redesigned Apple Pay and Major Apple Intelligence Upgrades</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-ios-27-apple-pay-ai-updates/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T01:21:21+00:00</news:publication_date>
-      <news:title>iOS 27: Apple Pay devine mai intuitiv și Apple Intelligence se extinde</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-apple-robotic-smart-display-rumors/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T22:21:05+00:00</news:publication_date>
-      <news:title>Apple developing robotic smart display for home</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-apple-robotic-smart-display-rumors/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T22:21:05+00:00</news:publication_date>
-      <news:title>Apple pregătește un ecran inteligent cu braț robotizat pentru casă</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-whatsapp-scam-alert-security-feature/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T22:01:02+00:00</news:publication_date>
-      <news:title>WhatsApp launches Scam Alert to protect users from fraud</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-whatsapp-scam-alert-security-feature/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T22:01:02+00:00</news:publication_date>
-      <news:title>WhatsApp introduce Scam Alert: Cum te protejează de mesaje suspecte</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-apple-robotic-homeview-2027/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T21:25:51+00:00</news:publication_date>
-      <news:title>Apple developing robotic HomeView with moving screen for 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-apple-robotic-homeview-2027/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T21:25:51+00:00</news:publication_date>
-      <news:title>Apple pregătește un robot de casă cu ecran mobil pentru 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-mophie-juice-pack-extreme-iphone-18/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T21:09:24+00:00</news:publication_date>
-      <news:title>Mophie Juice Pack Extreme for iPhone 18 Pro: Battery and Stand</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-mophie-juice-pack-extreme-iphone-18/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T21:09:24+00:00</news:publication_date>
-      <news:title>Mophie Juice Pack Extreme pentru iPhone 18 Pro: Baterie și Stand</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-08-pixel-11-pro-xl-price-drop/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T21:05:00+00:00</news:publication_date>
-      <news:title>Pixel 11 Pro XL gets massive price cut in US market</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-08-pixel-11-pro-xl-price-drop/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T21:05:00+00:00</news:publication_date>
-      <news:title>Pixel 11 Pro XL primește o reducere majoră de preț în SUA</news:title>
     </news:news>
   </url>
 </urlset>
