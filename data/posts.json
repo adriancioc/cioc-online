@@ -888,6 +888,40 @@
     ]
   },
   {
+    "slug": "2026-12-10-google-updates-pixel-launcher-search",
+    "slug_ro": "google-actualizeaza-pixel-launcher-search",
+    "url": "https://9to5google.com/2026/12/10/pixel-google-search-bar/",
+    "category": "TECH",
+    "virality_score": 7,
+    "focus_keyword_ro": "Pixel Launcher search bar",
+    "focus_keyword_en": "Pixel Launcher search bar",
+    "title_ro": "Google modernizează bara de căutare din Pixel Launcher",
+    "title_en": "Google modernizes the Pixel Launcher search bar",
+    "summary": "Google is rolling out a pill-shaped design for the Pixel Launcher search bar, aligning it with the broader Android search experience.",
+    "summary_ro": "Google introduce un design tip pilulă pentru bara de căutare din Pixel Launcher, aliniind interfața cu restul ecosistemului Android.",
+    "summary_en": "Google is rolling out a pill-shaped design for the Pixel Launcher search bar, aligning it with the broader Android search experience.",
+    "body_ro": "<h2>O schimbare vizuală necesară pentru Pixel Launcher</h2><p>Google a început să implementeze o actualizare vizuală pentru bara de căutare din Pixel Launcher, interfața pe care o accesezi imediat ce atingi bara de căutare din partea de jos a ecranului principal pe telefoanele Pixel. Această modificare, deși subtilă, aduce un suflu nou unei interfețe care părea blocată în limbaje de design mai vechi.</p><h2>Design modernizat tip pilulă</h2><p>Până acum, bara de căutare folosea un design minimalist, marcat doar de o linie inferioară care separa câmpul de text de rezultate. Această abordare a fost înlocuită cu un container în formă de pilulă, o alegere estetică ce aliniază experiența de căutare cu restul suprafețelor din aplicația Google și din sistemul de operare Android. Elementele funcționale precum meniul „plus”, inputul vocal și Google Lens rămân neschimbate în această iterație.</p><h2>Impactul asupra experienței utilizatorului</h2><p>Această actualizare nu se limitează doar la ecranul principal, ci este vizibilă și atunci când efectuezi o căutare direct din aplicația Google sau din widget-ul de căutare dedicat. Un aspect interesant este eliminarea rândului de sugestii de aplicații în anumite contexte, oferind un aspect mai aerisit. Totuși, utilizatorii care sperau la revenirea funcționalității avansate de căutare locală a dispozitivului, care a fost înlocuită anul trecut pentru a uniformiza experiența cu AI Mode, vor fi dezamăgiți. Această schimbare actuală se concentrează strict pe estetică, nu pe funcționalitate.</p><h2>Disponibilitate limitată</h2><p>În acest moment, noua interfață este observată doar în canalul beta al aplicației Google și pare a fi limitată exclusiv la dispozitivele Pixel. Nu există încă semne că acest design ar fi fost extins către alte telefoane Android, precum cele din seria Samsung Galaxy. Rămâne de văzut dacă Google va decide să extindă acest design la nivelul întregului ecosistem Android sau dacă va rămâne o particularitate a experienței Pixel. Pentru utilizatorii care doresc să testeze noutățile imediat, înscrierea în programul beta al aplicației Google rămâne singura cale oficială de a vedea aceste modificări înainte de lansarea generală.</p>",
+    "body_en": "<h2>A visual refresh for Pixel Launcher</h2><p>Google has started rolling out a visual update to the search bar within the Pixel Launcher, the interface that appears when you tap the search bar at the bottom of your Pixel's home screen. This update, while subtle, brings a much-needed modernization to an interface that had begun to look dated compared to newer Android design standards.</p><h2>Moving to a pill-shaped container</h2><p>The previous design featured a containerless \"Ask Google\" bar with only a bottom line to separate the text field from the results. This has now been replaced with a pill-shaped container, consistent with other search surfaces across the Google app and the wider Android ecosystem. The functional elements, including the plus menu, voice input, and Google Lens, remain unchanged in this rollout.</p><h2>Consistency across Android</h2><p>This visual update is also appearing when performing searches within the Google app or the home screen search widget, which also removes the row of app suggestions. While this provides a more uniform look, it does not address the desire of many power users for the return of the original device-specific search functionality that was replaced last year to prioritize AI Mode. The current update is purely aesthetic, aiming for visual consistency rather than functional expansion.</p><h2>Limited beta availability</h2><p>Currently, this modernization is appearing in the Google app beta channel. It is not yet widely rolled out, and it has not been spotted on non-Pixel devices such as Samsung smartphones. This suggests that Google is keeping the update within the Pixel ecosystem for the time being. Whether this design will eventually become the standard across all Android devices remains to be seen, but for now, it serves as a small, incremental step in refining the Google search experience on its own hardware.</p>",
+    "highlights_ro": [
+      "Google a început să actualizeze vizual bara de căutare din Pixel Launcher.",
+      "Designul vechi, liniar, este înlocuit cu un container tip pilulă, similar cu cel din aplicația Google.",
+      "Modificarea este prezentă momentan doar în versiunea beta a aplicației Google pe telefoanele Pixel."
+    ],
+    "highlights_en": [
+      "Google is updating the visual interface of the Pixel Launcher search bar.",
+      "The old linear design is replaced by a modern pill-shaped container.",
+      "The update is currently rolling out to the Google app beta channel on Pixel devices."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-10T17:34:43+00:00",
+    "source_names": [
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-10-google-updates-pixel-launcher-search_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-10-gemini-new-connected-apps",
     "slug_ro": "gemini-integreaza-aplicatii-noi",
     "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
