@@ -103,6 +103,41 @@
     ]
   },
   {
+    "slug": "2026-12-10-pixel-camera-update-android-17-beta",
+    "slug_ro": "actualizare-pixel-camera-si-android-17",
+    "url": "https://9to5google.com/2026/12/10/android-17-qpr3-beta-5-1-pixel/",
+    "category": "APLICAȚII",
+    "virality_score": 7,
+    "focus_keyword_ro": "actualizare Pixel Camera",
+    "focus_keyword_en": "Pixel Camera 11.3 update",
+    "title_ro": "Update Pixel Camera 11.3 și Android 17 QPR3 Beta 5.1",
+    "title_en": "Pixel Camera 11.3 and Android 17 QPR3 Beta 5.1 Released",
+    "summary": "Google rolls out Pixel Camera 11.3 with new slider controls and Android 17 QPR3 Beta 5.1 for Pixel devices. Check out the latest changes.",
+    "summary_ro": "Google lansează Pixel Camera 11.3 cu controale noi și Android 17 QPR3 Beta 5.1. Află ce s-a schimbat pe dispozitivele Pixel.",
+    "summary_en": "Google rolls out Pixel Camera 11.3 with new slider controls and Android 17 QPR3 Beta 5.1 for Pixel devices. Check out the latest changes.",
+    "body_ro": "<h2>Noutăți pentru utilizatorii de telefoane Pixel</h2><p>Google continuă să rafineze experiența software pe dispozitivele sale, lansând simultan o actualizare majoră pentru aplicația Pixel Camera și un patch de stabilitate pentru programul Android 17 Beta. Aceste schimbări vizează atât posesorii de modele noi, cât și pe cei care utilizează terminale mai vechi, oferind un control mai granular asupra funcțiilor foto.</p><h2>Pixel Camera 11.3: Control sporit pentru toată lumea</h2><p>Cea mai vizibilă schimbare vine prin actualizarea Pixel Camera la versiunea 11.3. Această iterație, care a debutat inițial pe seria Pixel 11, ajunge acum pe o gamă mult mai largă de dispozitive. Utilizatorii pot acum să își personalizeze interfața camerei prin noul meniu de <strong>Quick access controls</strong>. Acesta permite rearanjarea glisoarelor pentru balansul de alb, expunere și umbre, oferind o precizie mult mai mare în timpul fotografierii.</p><p>În plus, setările camerei includ acum o opțiune de <strong>Launch mode</strong>, care permite selectarea modului implicit (Foto sau Video) atunci când aplicația este deschisă prin scurtătura de dublă apăsare a butonului de pornire. De asemenea, Google a integrat vizibilitatea pentru <strong>Content Credentials</strong>, un sistem care marchează automat dacă o fotografie a fost editată prin unelte AI sau non-AI, asigurând transparența conținutului generat.</p><h2>Android 17 QPR3 Beta 5.1: Stabilitate înainte de toate</h2><p>Pe partea de sistem de operare, Google a lansat Android 17 QPR3 Beta 5.1. Deși compania a început deja testarea pentru Android 18, acest patch pentru versiunea 17 se concentrează exclusiv pe <strong>stabilitatea generală</strong> și performanța sistemului. Nu au fost anunțate funcții noi majore, însă update-ul este esențial pentru cei care participă la programul beta și doresc să evite bug-urile acumulate în versiunile anterioare.</p><p>Actualizarea este disponibilă pentru o gamă vastă de dispozitive, începând cu Pixel 6a și până la cele mai recente modele din seria 11. Utilizatorii pot verifica disponibilitatea prin meniul de setări al sistemului, iar pentru cei care doresc să evite așteptarea OTA, Google oferă în continuare posibilitatea de a instala manual imaginile de sistem.</p><h2>Ce trebuie să reții</h2><p>Aceste actualizări subliniază angajamentul Google de a menține funcționalitățile software la zi pe dispozitivele Pixel, chiar și pe măsură ce ciclul de viață al anumitor modele avansează. Dacă folosești un telefon Pixel, verifică magazinul Google Play pentru actualizarea aplicației Camera și secțiunea de setări pentru noul patch de sistem.</p>",
+    "body_en": "<h2>New Software Updates for Pixel Users</h2><p>Google is continuing to refine the software experience on its devices, simultaneously releasing a significant update for the Pixel Camera app and a stability patch for the Android 17 Beta program. These changes target both new and older Pixel models, providing users with more granular control over their photography tools and system performance.</p><h2>Pixel Camera 11.3: Enhanced Control for Everyone</h2><p>The most notable change comes with the update to Pixel Camera version 11.3. Originally debuting on the Pixel 11 series, this update is now reaching a wider range of devices. Users can now customize their camera interface through the new <strong>Quick access controls</strong> menu. This allows for the rearrangement of sliders for white balance, exposure, and shadows, providing much higher precision during shooting.</p><p>Furthermore, camera settings now include a <strong>Launch mode</strong> option, allowing users to select the default mode (Photo or Video) when opening the app via the power button double-tap shortcut. Google has also integrated visibility for <strong>Content Credentials</strong>, a system that automatically tags whether a photo was edited using AI or non-AI tools, ensuring transparency for generated content.</p><h2>Android 17 QPR3 Beta 5.1: Stability First</h2><p>On the operating system side, Google has released Android 17 QPR3 Beta 5.1. While the company has already begun testing for Android 18, this patch for version 17 focuses exclusively on <strong>general stability</strong> and system performance. No major new features were announced, but the update is essential for those participating in the beta program who wish to avoid bugs accumulated in previous versions.</p><p>The update is available for a wide range of devices, starting from the Pixel 6a up to the latest Pixel 11 series models. Users can check for availability through the system settings menu, and for those who wish to avoid waiting for the OTA, Google continues to provide the option to manually install system images.</p><h2>Key Takeaways</h2><p>These updates highlight Google's commitment to keeping software features up to date on Pixel devices, even as the lifecycle of certain models progresses. If you are using a Pixel phone, check the Google Play Store for the camera app update and your system settings for the latest OS patch.</p>",
+    "highlights_ro": [
+      "Google a lansat Pixel Camera 11.3 pentru modelele mai vechi, aducând controale rapide personalizabile.",
+      "Android 17 QPR3 Beta 5.1 este disponibil acum pentru seria Pixel, concentrându-se pe stabilitatea generală.",
+      "Noile funcții includ setări pentru modul de lansare al camerei și indicatori de Content Credentials."
+    ],
+    "highlights_en": [
+      "Google released Pixel Camera 11.3 to older models, adding customizable quick access controls.",
+      "Android 17 QPR3 Beta 5.1 is now rolling out to Pixel devices, focusing on system stability.",
+      "New features include camera launch mode settings and Content Credentials transparency."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-10T23:30:40+00:00",
+    "source_names": [
+      "9to5Google",
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-10-pixel-camera-update-android-17-beta_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-10-samsung-verizon-vran-intel-xeon",
     "slug_ro": "samsung-verizon-vran-intel-xeon",
     "url": "https://news.samsung.com/global/verizon-and-samsung-launch-sites-with-next-generation-vran",

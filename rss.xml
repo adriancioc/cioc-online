@@ -26,6 +26,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-11-new-indie-games-google-play_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Pixel Camera 11.3 and Android 17 QPR3 Beta 5.1 Released</title>
+    <link>https://cioc.online/en/posts/2026-12-10-pixel-camera-update-android-17-beta/</link>
+    <guid>https://cioc.online/en/posts/2026-12-10-pixel-camera-update-android-17-beta/</guid>
+    <description>Google rolls out Pixel Camera 11.3 with new slider controls and Android 17 QPR3 Beta 5.1 for Pixel devices. Check out the latest changes.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-10-pixel-camera-update-android-17-beta_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Samsung and Verizon Deploy Next-Gen 5G vRAN Powered by Intel Xeon</title>
     <link>https://cioc.online/en/posts/2026-12-10-samsung-verizon-vran-intel-xeon/</link>
     <guid>https://cioc.online/en/posts/2026-12-10-samsung-verizon-vran-intel-xeon/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-10-t-mobile-early-upgrade-iphone-us/</guid>
     <description>US carrier T-Mobile is launching paid add-on options allowing customers to upgrade to a new iPhone after just six months, with specific monthly fees.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-10-t-mobile-early-upgrade-iphone-us_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>YouTube Adds Support for Spatial 3D Videos From iPhone and Vision Pro</title>
-    <link>https://cioc.online/en/posts/2026-12-10-youtube-adds-spatial-video-support-iphone/</link>
-    <guid>https://cioc.online/en/posts/2026-12-10-youtube-adds-spatial-video-support-iphone/</guid>
-    <description>YouTube now officially supports uploading 3D spatial videos recorded on iPhone and Apple Vision Pro in MV-HEVC format. Here is what you need to know.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-10-youtube-adds-spatial-video-support-iphone_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
