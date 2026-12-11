@@ -1,5 +1,43 @@
 [
   {
+    "slug": "2026-12-11-run-ios-on-android-app",
+    "slug_ro": "ruleaza-ios-pe-android-aplicatie",
+    "url": "https://www.androidauthority.com/idroid-run-ios-on-android-3745743/",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "ruleaza iOS pe Android",
+    "focus_keyword_en": "run iOS on Android",
+    "title_ro": "Cum poți rula iOS pe telefonul tău Android fără root",
+    "title_en": "How to run iOS on your Android phone without root",
+    "summary": "Discover the new iDroid open-source project that lets you run iOS directly on your Android device as a simple app, no root required.",
+    "summary_ro": "Află cum proiectul open-source iDroid îți permite să rulezi iOS direct pe Android ca o aplicație simplă, fără root sau modificări complexe.",
+    "summary_en": "Discover the new iDroid open-source project that lets you run iOS directly on your Android device as a simple app, no root required.",
+    "body_ro": "<h2>O nouă eră pentru entuziaștii tech</h2><p>Până recent, ideea de a rula iOS pe un dispozitiv Android era un coșmar tehnic, rezervat doar celor care doreau să experimenteze cu emulatoare complexe sau să modifice profund sistemul de operare. Totul s-a schimbat odată cu lansarea proiectului open-source <strong>iDroid</strong>, care abordează problema dintr-o perspectivă inedită.</p><h2>Cum funcționează iDroid</h2><p>Spre deosebire de emulatoarele tradiționale care consumă enorm de multe resurse pentru a simula hardware-ul, iDroid folosește un program numit <strong>ikernel</strong>. Acesta execută codul iOS direct pe procesorul dispozitivului tău Android. Rezultatul este o experiență surprinzător de fluidă, care îți permite să comuți între Android și iOS la fel de ușor cum ai schimba între două aplicații obișnuite.</p><p>Proiectul suportă grafică accelerată hardware până la 120FPS, acces la internet, descărcarea de aplicații din ecosistemul Apple și integrare completă cu senzorii telefonului tău, inclusiv camera foto, giroscopul și magnetometrul.</p><h2>Cerințe și instalare</h2><p>Pentru a testa iDroid, nu ai nevoie de root sau de proceduri complicate de flash. Totuși, există câteva cerințe hardware stricte pentru a asigura o funcționare corectă:</p><ul><li><strong>RAM:</strong> Minim 8GB de memorie RAM.</li><li><strong>Stocare:</strong> Cel puțin 50GB spațiu liber pentru firmware și instalare.</li><li><strong>Setări:</strong> Activarea opțiunilor de dezvoltator și dezactivarea restricțiilor pentru procesele copil (Disable child process restrictions).</li></ul><p>După ce descarci cea mai recentă versiune de pe GitHub, aplicația va descărca firmware-ul necesar, care ocupă aproximativ 10.8GB. Prima pornire poate dura aproximativ un minut, însă pornirile ulterioare sunt semnificativ mai rapide.</p><h2>Merită efortul?</h2><p>Dacă ești un entuziast care dorește să exploreze aplicații exclusive iOS sau pur și simplu vrei să vezi limitele hardware-ului tău actual, iDroid este un proiect fascinant. Deși încă se află într-o fază de dezvoltare și poate prezenta mici imperfecțiuni, capacitatea de a rula un sistem de operare complet diferit ca o simplă aplicație este o realizare tehnică remarcabilă.</p>",
+    "body_en": "<h2>A new era for tech enthusiasts</h2><p>Until recently, the idea of running iOS on an Android device was a technical nightmare, reserved only for those willing to experiment with complex emulators or deep system modifications. Everything has changed with the launch of the <strong>iDroid</strong> open-source project, which approaches the problem from a fresh perspective.</p><h2>How iDroid works</h2><p>Unlike traditional emulators that consume massive resources to simulate hardware, iDroid uses a program called <strong>ikernel</strong>. This executes iOS code directly on your Android device's processor. The result is a surprisingly fluid experience that allows you to switch between Android and iOS as easily as you would switch between any two standard apps.</p><p>The project supports hardware-accelerated graphics up to 120FPS, internet access, downloading apps from the Apple ecosystem, and full integration with your phone's sensors, including the camera, gyroscope, and magnetometer.</p><h2>Requirements and installation</h2><p>To test iDroid, you don't need root or complicated flashing procedures. However, there are strict hardware requirements to ensure proper functionality:</p><ul><li><strong>RAM:</strong> At least 8GB of RAM.</li><li><strong>Storage:</strong> At least 50GB of free space for firmware and installation.</li><li><strong>Settings:</strong> Enabling developer options and disabling child process restrictions under system settings.</li></ul><p>Once you download the latest version from GitHub, the app will download the necessary firmware, which takes up approximately 10.8GB. The first boot may take about a minute, but subsequent starts are significantly faster.</p><h2>Is it worth it?</h2><p>If you are an enthusiast who wants to explore iOS-exclusive apps or simply want to push the limits of your current hardware, iDroid is a fascinating project. Although it is still in development and may have minor rough edges, the ability to run a completely different operating system as a simple app is a remarkable technical achievement.</p>",
+    "highlights_ro": [
+      "Proiectul iDroid permite rularea iOS pe Android prin simpla instalare a unui APK.",
+      "Necesită minim 8GB RAM și 50GB spațiu liber, folosind un nucleu personalizat numit ikernel.",
+      "Aplicația oferă acces la cameră, senzori și gesturi, integrându-se nativ cu hardware-ul telefonului."
+    ],
+    "highlights_en": [
+      "The iDroid project allows running iOS on Android by simply installing an APK.",
+      "Requires at least 8GB of RAM and 50GB of free storage, using a custom program called ikernel.",
+      "The app supports camera access, sensors, and gestures, integrating natively with your phone hardware."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-11T18:28:02+00:00",
+    "source_names": [
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-11-run-ios-on-android-app_1.jpg",
+      "assets/images/2026-12-11-run-ios-on-android-app_2.jpg",
+      "assets/images/2026-12-11-run-ios-on-android-app_3.jpg",
+      "assets/images/2026-12-11-run-ios-on-android-app_4.jpg",
+      "assets/images/2026-12-11-run-ios-on-android-app_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-11-iphone-duo-stock-update-holidays",
     "slug_ro": "iphone-duo-stocuri-disponibile-craciun",
     "url": "https://www.gsmarena.com/new_iphone_duo_ad_arrives_as_the_foldable_gets_easier_to_buy_before_the_holidays-news-75865.php",

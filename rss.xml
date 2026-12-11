@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>How to run iOS on your Android phone without root</title>
+    <link>https://cioc.online/en/posts/2026-12-11-run-ios-on-android-app/</link>
+    <guid>https://cioc.online/en/posts/2026-12-11-run-ios-on-android-app/</guid>
+    <description>Discover the new iDroid open-source project that lets you run iOS directly on your Android device as a simple app, no root required.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-11-run-ios-on-android-app_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple iPhone Duo: Supply Improves Ahead of the Holidays</title>
     <link>https://cioc.online/en/posts/2026-12-11-iphone-duo-stock-update-holidays/</link>
     <guid>https://cioc.online/en/posts/2026-12-11-iphone-duo-stock-update-holidays/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-10-apple-releases-homeview-software-update-27/</guid>
     <description>Apple has officially released the HomeView 27.3 software update for smart home devices. Learn what is new and how to install the update.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-10-apple-releases-homeview-software-update-27_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Critical Palo Alto Firewall Vulnerability: Patch Now</title>
-    <link>https://cioc.online/en/posts/2026-12-10-critical-palo-alto-firewall-vulnerability/</link>
-    <guid>https://cioc.online/en/posts/2026-12-10-critical-palo-alto-firewall-vulnerability/</guid>
-    <description>Palo Alto Networks confirms active exploitation of a critical PAN-OS vulnerability. Learn how to secure your infrastructure immediately.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-10-critical-palo-alto-firewall-vulnerability_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
