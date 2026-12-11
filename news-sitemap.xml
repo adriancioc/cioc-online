@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-11-ios-27-2-messages-tips/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:37:41+00:00</news:publication_date>
+      <news:title>How to customize iOS 27.2 Suggested Actions in Messages</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-11-ios-27-2-messages-tips/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T15:37:41+00:00</news:publication_date>
+      <news:title>Cum personalizezi funcția Suggested Actions din iOS 27.2</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-11-5-hidden-ipad-tips-mini-laptop/</loc>
     <news:news>
       <news:publication>
@@ -1341,248 +1363,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T16:59:29+00:00</news:publication_date>
       <news:title>Apple lansează un nou wallpaper pentru iPhone și Mac</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-most-downloaded-apple-apps-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T16:22:23+00:00</news:publication_date>
-      <news:title>Apple reveals the most downloaded apps of 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-most-downloaded-apple-apps-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T16:22:23+00:00</news:publication_date>
-      <news:title>Apple dezvăluie topul celor mai descărcate aplicații din 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-samsung-galaxy-s27-128gb-return/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T16:17:40+00:00</news:publication_date>
-      <news:title>Samsung Galaxy S27: The 128GB Return</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-samsung-galaxy-s27-128gb-return/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T16:17:40+00:00</news:publication_date>
-      <news:title>Samsung Galaxy S27: Revenire controversată la 128GB</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-openai-mazda-ai-automotive-design/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T16:00:00+00:00</news:publication_date>
-      <news:title>OpenAI and Mazda Revolutionize Automotive Design with AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-openai-mazda-ai-automotive-design/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T16:00:00+00:00</news:publication_date>
-      <news:title>OpenAI și Mazda revoluționează designul auto cu ajutorul AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-airpods-pro-3-amazon-deal-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T15:18:52+00:00</news:publication_date>
-      <news:title>AirPods Pro 3 Amazon Deal: What You Need to Know</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-airpods-pro-3-amazon-deal-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T15:18:52+00:00</news:publication_date>
-      <news:title>Reducere AirPods Pro 3 pe Amazon: Oportunitate pentru SUA</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-social-engineering-attacks-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T15:01:11+00:00</news:publication_date>
-      <news:title>Social Engineering in 2026: Why We Can No Longer Trust Our Senses</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-social-engineering-attacks-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T15:01:11+00:00</news:publication_date>
-      <news:title>Ingineria socială în 2026: De ce nu mai putem avea încredere în voce</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-samsung-galaxy-s26-defence-edition-military/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T14:55:20+00:00</news:publication_date>
-      <news:title>Samsung Galaxy S26 Defence Edition: The Military Smartphone</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-samsung-galaxy-s26-defence-edition-military/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T14:55:20+00:00</news:publication_date>
-      <news:title>Samsung Galaxy S26 Defence Edition: Telefonul militar interzis</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-kodak-slidetag-e-ink-tracker/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T14:35:55+00:00</news:publication_date>
-      <news:title>Kodak SlideTag: E-Ink Tracker for Photos and Location</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-kodak-slidetag-e-ink-tracker/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T14:35:55+00:00</news:publication_date>
-      <news:title>Kodak SlideTag: Tracker cu ecran E-Ink pentru poze și localizare</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-google-launches-gemini-minis-ai-agents/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T14:30:00+00:00</news:publication_date>
-      <news:title>Google Launches Gemini Minis: Your New AI Coworkers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-google-launches-gemini-minis-ai-agents/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T14:30:00+00:00</news:publication_date>
-      <news:title>Google lansează Gemini Minis: noii tăi colegi de muncă AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-google-launches-gemini-agent-for-business/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T14:30:00+00:00</news:publication_date>
-      <news:title>Google launches Gemini agent for business globally</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-google-launches-gemini-agent-for-business/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T14:30:00+00:00</news:publication_date>
-      <news:title>Google lansează agentul Gemini pentru business la nivel global</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-samsung-galaxy-s26-defence-edition/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T14:23:02+00:00</news:publication_date>
-      <news:title>Samsung Unveils Galaxy S26 Defence Edition for Armed Forces</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-samsung-galaxy-s26-defence-edition/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T14:23:02+00:00</news:publication_date>
-      <news:title>Samsung lansează Galaxy S26 Defence Edition pentru armată</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-android-18-beta-1-features/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T13:55:26+00:00</news:publication_date>
-      <news:title>Android 18 Beta 1: New Lock Screen Editor and NFC Security</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-android-18-beta-1-features/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T13:55:26+00:00</news:publication_date>
-      <news:title>Android 18 Beta 1: Interfață nouă și securitate NFC avansată</news:title>
     </news:news>
   </url>
 </urlset>

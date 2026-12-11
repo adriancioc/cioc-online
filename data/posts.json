@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-11-ios-27-2-messages-tips",
+    "slug_ro": "ios-27-2-mesaje-inteligente",
+    "url": "https://9to5mac.com/2026/12/11/ios-27-2s-clever-new-messages-feature-can-be-tailored-to-your-needs/",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "iOS 27.2 Suggested Actions",
+    "focus_keyword_en": "iOS 27.2 Suggested Actions",
+    "title_ro": "Cum personalizezi funcția Suggested Actions din iOS 27.2",
+    "title_en": "How to customize iOS 27.2 Suggested Actions in Messages",
+    "summary": "Learn how to manage the new Suggested Actions feature in iOS 27.2 Messages to streamline your workflow and control your notifications.",
+    "summary_ro": "Află cum să activezi sau să dezactivezi funcția Suggested Actions din Messages în iOS 27.2 pentru un control mai bun asupra notificărilor tale.",
+    "summary_en": "Learn how to manage the new Suggested Actions feature in iOS 27.2 Messages to streamline your workflow and control your notifications.",
+    "body_ro": "<h2>O nouă funcție inteligentă în Messages</h2><p>Apple a lansat recent iOS 27.2, aducând o îmbunătățire discretă, dar extrem de utilă pentru utilizatorii aplicației Messages. Funcția, numită <strong>Suggested Actions</strong>, analizează conținutul conversațiilor tale pentru a identifica informații acționabile, cum ar fi evenimente pentru calendar sau sarcini de tip 'to-do'.</p><p>Această funcție este integrată direct sub mesajul relevant, permițându-ți să transformi un simplu text într-o acțiune cu o singură atingere. Designul este unul minimalist, astfel încât interfața aplicației să nu devină aglomerată sau confuză.</p><h2>Control total asupra sugestiilor</h2><p>Ceea ce face ca această funcție să fie cu adevărat interesantă este nivelul de control oferit utilizatorului. Apple nu a impus acest sistem ca pe ceva obligatoriu, ci a oferit o granularitate surprinzătoare în setări. Dacă simți că anumite sugestii nu sunt relevante pentru fluxul tău de lucru, le poți gestiona individual.</p><p>Pentru a accesa aceste opțiuni, trebuie să mergi în <strong>Settings > Apps > Messages > Suggested Actions</strong>. Acolo vei găsi cinci categorii distincte de sugestii care pot fi activate sau dezactivate în funcție de preferințele tale. Implicit, toate cele cinci opțiuni sunt active după actualizarea la iOS 27.2.</p><h2>Cerințe de sistem și Apple Intelligence</h2><p>Este important de menționat că această funcție este susținută de <strong>Apple Intelligence</strong>. Prin urmare, pentru a beneficia de Suggested Actions, vei avea nevoie de un model de iPhone compatibil cu tehnologiile AI ale Apple. Dacă deții un dispozitiv mai vechi care nu suportă aceste funcții, opțiunea nu va fi disponibilă în meniul de setări.</p><p>Deși unii utilizatori ar putea prefera să dezactiveze aceste sugestii pentru a menține o interfață cât mai curată, pentru majoritatea, funcția reprezintă un pas înainte în productivitate. Capacitatea de a adăuga rapid un eveniment în calendar fără a părăsi conversația economisește timp prețios în utilizarea zilnică a telefonului.</p><p>Tu ai început să folosești noile sugestii din Messages sau preferi să păstrezi aplicația cât mai simplă? Controlul oferit de Apple este un exemplu bun de cum ar trebui implementate funcțiile bazate pe AI: utile, dar complet opționale.</p>",
+    "body_en": "<h2>A smarter way to handle messages</h2><p>Apple has recently rolled out iOS 27.2, introducing a subtle yet highly effective feature for the Messages app called <strong>Suggested Actions</strong>. This tool leverages Apple Intelligence to scan your incoming messages for actionable data, such as event details or tasks that require a reminder.</p><p>Whenever the system detects such information, it automatically displays a small, unobtrusive action button right below the message. This allows you to perform tasks like adding an event to your calendar with a single tap, keeping the interface clean while significantly boosting your efficiency.</p><h2>Granular control in Settings</h2><p>What sets this feature apart is the level of control Apple provides. Users are not forced to accept all suggestions; instead, the company has included a high level of customization. You can easily toggle different types of suggestions based on your personal needs.</p><p>To manage these, navigate to <strong>Settings > Apps > Messages > Suggested Actions</strong>. Within this menu, you will find five different categories of suggestions that can be enabled or disabled individually. By default, all five are enabled, but you can tailor the experience to suit your specific workflow.</p><h2>Requirements and compatibility</h2><p>It is worth noting that <strong>Suggested Actions</strong> are powered by Apple Intelligence. Consequently, this feature is only available on iPhone models that support Apple's AI suite. If your device is not compatible with Apple Intelligence, you will not see these options in your settings.</p><p>While some users may prefer to turn off these features to maintain a distraction-free environment, many will find the added convenience of quick-action buttons to be a welcome change. It simplifies the process of managing your schedule directly from your conversations.</p><p>Have you been using the new Messages feature in iOS 27.2? The ability to choose exactly what the AI suggests is a refreshing approach to software design, ensuring that technology works for you, not the other way around.</p>",
+    "highlights_ro": [
+      "iOS 27.2 introduce funcția 'Suggested Actions' în aplicația Messages.",
+      "Aceasta detectează automat evenimente sau sarcini și oferă scurtături rapide prin Apple Intelligence.",
+      "Poți personaliza sau dezactiva complet aceste sugestii direct din meniul de setări al aplicației."
+    ],
+    "highlights_en": [
+      "iOS 27.2 adds a new 'Suggested Actions' feature to the Messages app.",
+      "It uses Apple Intelligence to turn messages into calendar events or reminders.",
+      "Users can toggle specific suggestion types on or off in the Settings menu."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-11T15:37:41+00:00",
+    "source_names": [
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-11-ios-27-2-messages-tips_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-11-5-hidden-ipad-tips-mini-laptop",
     "slug_ro": "5-trucuri-ipad-mini-laptop",
     "url": "https://cioc.online/evergreen/tip-ipad-multitasking-gestures",
