@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-11-switchbot-hub-4-apple-home-control",
+    "slug_ro": "switchbot-hub-4-control-fizic-apple",
+    "url": "https://9to5mac.com/2026/12/11/switchbot-hub-4-gives-apple-home-a-knob-buttons-and-a-screen/",
+    "category": "GADGETURI",
+    "virality_score": 7,
+    "focus_keyword_ro": "SwitchBot Hub 4",
+    "focus_keyword_en": "SwitchBot Hub 4",
+    "title_ro": "SwitchBot Hub 4: Control fizic și ecran pentru Apple Home",
+    "title_en": "SwitchBot Hub 4: Physical Controls for Apple Home",
+    "summary": "SwitchBot Hub 4 adds physical buttons, a rotary knob, and a screen to Apple Home via Matter. Discover how it bridges your smart home devices.",
+    "summary_ro": "SwitchBot Hub 4 aduce butoane fizice, un buton rotativ și ecran pentru ecosistemul Apple Home prin Matter. Află cum funcționează și ce limite are.",
+    "summary_en": "SwitchBot Hub 4 adds physical buttons, a rotary knob, and a screen to Apple Home via Matter. Discover how it bridges your smart home devices.",
+    "body_ro": "<h2>Control fizic pentru o casă inteligentă</h2><p>Ecosistemul Apple Home este extrem de capabil, dar suferă adesea la capitolul interacțiune fizică. Majoritatea utilizatorilor sunt nevoiți să apeleze la Siri sau la aplicația Home pentru cele mai simple sarcini. SwitchBot Hub 4 schimbă această paradigmă, transformând un simplu bridge într-o consolă de control.</p><p>Noul hub nu este doar o punte de legătură, ci un dispozitiv cu ecran color, patru butoane programabile și un buton rotativ. Acestea permit ajustarea luminozității, controlul volumului sau activarea scenariilor fără a atinge telefonul.</p><h2>Integrare Matter și limitări</h2><p>SwitchBot Hub 4 acționează ca un bridge Matter 1.3, permițând dispozitivelor SwitchBot să apară direct în aplicația Home. Totuși, există o limitare importantă: deși hub-ul poate gestiona 120 de dispozitive Bluetooth în aplicația proprie, doar 30 pot fi expuse simultan către Apple Home via Matter.</p><p>Pentru utilizatorii cu un ecosistem extins, acest lucru înseamnă că trebuie să prioritizeze dispozitivele esențiale. De asemenea, este necesară prezența unui HomePod sau Apple TV pentru a menține funcționalitatea de hub local, creând o arhitectură de tip „hub în hub” care poate părea redundantă pentru unii utilizatori.</p><h2>Funcții avansate și control IR</h2><p>Unul dintre cele mai mari avantaje ale acestui hub este blasterul infraroșu integrat. Acesta suportă peste 100.000 de modele de aparate (aer condiționat, televizoare, proiectoare), permițând controlul local chiar și atunci când rețeaua Wi-Fi este offline. În plus, SwitchBot a introdus „Hello Kata”, un asistent vocal propriu care permite comenzi complexe, cum ar fi activarea unei scene de curățenie pentru aspiratoarele robot.</p><p>Dispozitivul include și senzori de mișcare, temperatură și umiditate, care pot fi folosiți în automatizările Apple Home pentru a declanșa acțiuni, cum ar fi pornirea unui ventilator când temperatura din cameră crește. SwitchBot Hub 4 reușește să fie mai mult decât un simplu accesoriu de conectivitate, oferind o interfață tactilă necesară într-o casă modernă.</p>",
+    "body_en": "<h2>Bringing Physical Control to Smart Homes</h2><p>Apple Home is powerful, but it often lacks intuitive physical interaction. Most users rely on Siri or the Home app for basic tasks. The SwitchBot Hub 4 changes this by turning a standard bridge into a dedicated control console.</p><p>The new hub features a color display, four shortcut buttons, and a rotary knob. These allow users to adjust lighting brightness, volume, or trigger scenes without reaching for their phone or using voice commands.</p><h2>Matter Integration and Capacity</h2><p>SwitchBot Hub 4 functions as a Matter 1.3 bridge, allowing SwitchBot devices to appear directly in the Apple Home app. However, there is a notable limitation: while the hub can manage 120 Bluetooth devices in the SwitchBot app, only 30 can be exposed to Apple Home via Matter at any given time.</p><p>For power users, this means prioritizing which devices are essential for the Apple ecosystem. It is also important to note that a HomePod or Apple TV is still required as your primary home hub, creating a tiered architecture that might seem complex for casual users.</p><h2>Advanced Features and IR Control</h2><p>A standout feature is the built-in infrared blaster, which supports over 100,000 appliance models, including air conditioners and TVs. These IR controls work locally, even if your network goes offline. Additionally, SwitchBot has introduced \"Hello Kata,\" a proprietary voice assistant for complex commands, such as triggering cleaning sessions for robot vacuums.</p><p>The hub also includes built-in motion, temperature, and humidity sensors, which can be utilized in Apple Home automations to trigger actions like turning on a fan when a room gets too warm. By combining physical controls with a robust Matter bridge, the SwitchBot Hub 4 offers a versatile solution for those looking to enhance their smart home setup.</p>",
+    "highlights_ro": [
+      "SwitchBot Hub 4 integrează butoane fizice, un ecran color și un buton rotativ pentru controlul dispozitivelor smart.",
+      "Dispozitivul funcționează ca bridge Matter 1.3 pentru până la 30 de accesorii SwitchBot în Apple Home.",
+      "Oferă control local prin infraroșu pentru peste 100.000 de aparate, independent de conexiunea la internet."
+    ],
+    "highlights_en": [
+      "SwitchBot Hub 4 features physical buttons, a color screen, and a rotary knob for smart home control.",
+      "It acts as a Matter 1.3 bridge, exposing up to 30 SwitchBot devices to Apple Home.",
+      "Includes an IR blaster for local control of over 100k appliances, independent of internet connectivity."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-11T19:13:14+00:00",
+    "source_names": [
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-11-switchbot-hub-4-apple-home-control_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-11-openai-introduces-gpt-6-3-astra",
     "slug_ro": "openai-lanseaza-gpt-6-3-astra",
     "url": "https://openai.com/index/introducing-gpt-6-3-astra",
