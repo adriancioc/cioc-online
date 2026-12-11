@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-11-pixel-11-pro-phone-of-the/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T12:00:56+00:00</news:publication_date>
+      <news:title>Google Pixel 11 Pro is the Phone of the Year 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-11-pixel-11-pro-phone-of-the/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T12:00:56+00:00</news:publication_date>
+      <news:title>Google Pixel 11 Pro este telefonul anului 2026</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-11-ai-assistant-instinct-expands/</loc>
     <news:news>
       <news:publication>
