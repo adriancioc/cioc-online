@@ -34,6 +34,42 @@
     ]
   },
   {
+    "slug": "2026-12-11-persistent-iphone-spyware-detected",
+    "slug_ro": "spyware-persistent-pe-iphone",
+    "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "spyware iPhone",
+    "focus_keyword_en": "persistent iPhone spyware",
+    "title_ro": "Spyware periculos pe iPhone: Rezistă la restart și update-uri",
+    "title_en": "New iPhone Spyware Survives Reboots and iOS Updates",
+    "summary": "A sophisticated spyware targeting iPhones has been discovered, capable of persisting through device reboots and iOS system updates.",
+    "summary_ro": "Un nou tip de spyware a compromis iPhone-ul unui lider politic, demonstrând capacitatea de a supraviețui repornirilor și actualizărilor iOS.",
+    "summary_en": "A sophisticated spyware targeting iPhones has been discovered, capable of persisting through device reboots and iOS system updates.",
+    "body_ro": "<h2>O amenințare persistentă pentru utilizatorii de iPhone</h2><p>Securitatea dispozitivelor mobile a primit o lovitură dură după ce Citizen Lab a raportat că iPhone-ul lui Natthaphong Ruengpanyawut, liderul opoziției din Thailanda, a fost ținta unui atac sofisticat. Dispozitivul a fost compromis de cel puțin cinci ori într-un interval de doar patru luni, folosind un spyware dezvoltat de compania Paragon.</p><p>Ceea ce face acest incident extrem de îngrijorător nu este doar frecvența atacurilor, ci natura tehnică a software-ului utilizat. Spre deosebire de malware-ul convențional care este șters odată cu repornirea sistemului, acest spyware a fost conceput să rămână activ în memoria dispozitivului, supraviețuind atât restart-urilor, cât și actualizărilor de sistem iOS.</p><h2>Cum funcționează acest spyware</h2><p>Conform analizei efectuate de experții de la Universitatea din Toronto, codul malițios vizează în mod specific extragerea de date sensibile, inclusiv mesaje private. Capacitatea de a persista după un update iOS indică utilizarea unor vulnerabilități de tip zero-day sau a unor metode avansate de injectare care reușesc să ocolească mecanismele de protecție ale Apple.</p><p>Această tehnică de persistență este un semn distinctiv al instrumentelor de spionaj de stat, concepute pentru a menține accesul la dispozitivul victimei pe termen lung, indiferent de măsurile de igienă digitală pe care utilizatorul le-ar putea lua, cum ar fi repornirea telefonului.</p><h2>Ce înseamnă acest lucru pentru utilizatorii obișnuiți</h2><p>Deși atacurile de acest calibru sunt de obicei direcționate către figuri politice, jurnaliști sau activiști, ele demonstrează că nicio platformă nu este invulnerabilă. Faptul că un spyware poate supraviețui actualizărilor iOS ridică semne de întrebare serioase privind eficiența măsurilor curente de securitate.</p><p>Pentru utilizatorii obișnuiți, lecția principală este că securitatea digitală nu mai depinde doar de instalarea ultimului update. Deși actualizările rămân esențiale, atacurile de tip \"zero-click\" sau cele care vizează persistența în sistem pot trece neobservate luni de zile. Monitorizarea comportamentului neobișnuit al bateriei, consumul excesiv de date mobile sau încălzirea inexplicabilă a telefonului rămân indicatori de bază pentru o posibilă compromitere.</p><p>Citizen Lab continuă investigațiile pentru a identifica dacă acest spyware a fost utilizat și împotriva altor ținte la nivel global, subliniind necesitatea unei transparențe mai mari din partea companiilor care dezvoltă astfel de tehnologii de supraveghere.</p>",
+    "body_en": "<h2>A persistent threat to iPhone security</h2><p>Mobile security has faced a significant challenge after Citizen Lab reported that the iPhone of Thai opposition leader Natthaphong Ruengpanyawut was compromised at least five times within four months. The attacks utilized sophisticated spyware developed by the company Paragon.</p><p>The most alarming aspect of this incident is the technical capability of the spyware. Unlike conventional malware that is typically cleared upon a device restart, this software was specifically engineered to remain active, surviving both system reboots and official iOS updates. This level of persistence makes it exceptionally difficult for users to detect or remove the threat.</p><h2>The mechanics of the attack</h2><p>According to the University of Toronto's Citizen Lab, the malware is designed to exfiltrate sensitive data, including private messages. The ability to survive iOS updates suggests the use of advanced exploitation techniques that bypass Apple's security sandboxing and system integrity protections.</p><p>Such persistence is a hallmark of state-grade surveillance tools, intended to maintain long-term access to a target's device. By remaining embedded in the system, the spyware ensures that even if a user attempts to clear the device by restarting it, the malicious code re-establishes its foothold.</p><h2>Implications for mobile security</h2><p>While these high-end attacks are typically aimed at political figures, journalists, and activists, they highlight that no platform is immune to targeted exploitation. The fact that spyware can survive iOS updates raises serious questions about the current state of mobile security measures.</p><p>For the average user, the primary takeaway is that digital security is no longer just about installing the latest software patch. While updates are vital, zero-click or highly persistent attacks can remain undetected for months. Users should remain vigilant for signs of compromise, such as unexplained battery drain, excessive mobile data usage, or the device becoming unusually hot during idle states.</p><p>Citizen Lab is continuing its investigation to determine if this spyware has been deployed against other targets globally, emphasizing the urgent need for greater transparency and regulation regarding the development and sale of such surveillance technologies.</p>",
+    "highlights_ro": [
+      "iPhone-ul liderului opoziției din Thailanda a fost compromis de 5 ori prin spyware creat de Paragon.",
+      "Codul malițios este capabil să persiste chiar și după repornirea dispozitivului sau instalarea actualizărilor iOS.",
+      "Citizen Lab avertizează că acest tip de atac reprezintă o evoluție critică în tehnologia de supraveghere mobilă."
+    ],
+    "highlights_en": [
+      "The iPhone of a Thai opposition leader was hacked five times using Paragon-developed spyware.",
+      "The malware is designed to persist on the device even after restarts and iOS software updates.",
+      "Citizen Lab warns that this level of persistence represents a major escalation in mobile surveillance capabilities."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-11T07:19:57+00:00",
+    "source_names": [
+      "The Hacker News"
+    ],
+    "images": [
+      "assets/images/2026-12-11-persistent-iphone-spyware-detected_1.jpg",
+      "assets/images/2026-12-11-persistent-iphone-spyware-detected_2.jpg",
+      "assets/images/2026-12-11-persistent-iphone-spyware-detected_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-11-huawei-freebuds-7-global-launch",
     "slug_ro": "huawei-freebuds-7-lansare-globala",
     "url": "https://www.gsmarena.com/huawei_freebuds_7_go_global_alongside_new_colors_for_freeclip_2_and_freeclip_2s-news-75839.php",
