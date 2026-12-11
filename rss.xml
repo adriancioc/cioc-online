@@ -19,6 +19,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-11-apple-airport-router-future_1.jpg" medium="image" />
   </item>
   <item>
+    <title>WhatsApp tests sending media in original quality</title>
+    <link>https://cioc.online/en/posts/2026-12-11-whatsapp-original-quality-media/</link>
+    <guid>https://cioc.online/en/posts/2026-12-11-whatsapp-original-quality-media/</guid>
+    <description>WhatsApp is testing a new feature on Android beta that allows users to send photos and videos in original quality without compression.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-11-whatsapp-original-quality-media_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>5 Hidden iPad Gestures and Tips to Turn It Into a Mini-Laptop</title>
     <link>https://cioc.online/en/posts/2026-12-11-5-hidden-ipad-tips-mini-laptop/</link>
     <guid>https://cioc.online/en/posts/2026-12-11-5-hidden-ipad-tips-mini-laptop/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-10-google-updates-pixel-launcher-search/</guid>
     <description>Google is rolling out a pill-shaped design for the Pixel Launcher search bar, aligning it with the broader Android search experience.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-10-google-updates-pixel-launcher-search_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google Gemini gets major productivity boost with new app integrations</title>
-    <link>https://cioc.online/en/posts/2026-12-10-gemini-new-connected-apps/</link>
-    <guid>https://cioc.online/en/posts/2026-12-10-gemini-new-connected-apps/</guid>
-    <description>Google Gemini now supports over 70 connected apps, including Any.do, Calm, and upcoming Apple Health integration. Here is how it works.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-10-gemini-new-connected-apps_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

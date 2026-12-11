@@ -68,6 +68,40 @@
     ]
   },
   {
+    "slug": "2026-12-11-whatsapp-original-quality-media",
+    "slug_ro": "whatsapp-calitate-originala-media",
+    "url": "https://www.gsmarena.com/whatsapp_original_quality_media_uploads_android_beta_users-news-75869.php",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "WhatsApp calitate originală",
+    "focus_keyword_en": "WhatsApp original quality media",
+    "title_ro": "WhatsApp testează trimiterea fișierelor media la calitate originală",
+    "title_en": "WhatsApp tests sending media in original quality",
+    "summary": "WhatsApp is testing a new feature on Android beta that allows users to send photos and videos in original quality without compression.",
+    "summary_ro": "WhatsApp introduce opțiunea de a trimite fotografii și videoclipuri la calitate originală, fără compresie, pentru utilizatorii de Android.",
+    "summary_en": "WhatsApp is testing a new feature on Android beta that allows users to send photos and videos in original quality without compression.",
+    "body_ro": "<h2>WhatsApp renunță la compresia agresivă pentru fișierele media</h2><p>Utilizatorii WhatsApp au fost nevoiți ani la rând să recurgă la trucuri pentru a trimite fotografii sau videoclipuri la rezoluție maximă. De cele mai multe ori, soluția era trimiterea fișierelor sub formă de document, un proces care rupe fluxul conversației. Recent, în versiunea beta 2.26.49.4 pentru Android, a fost descoperită o funcție mult așteptată: trimiterea media la calitate originală.</p><h2>Cum funcționează noua opțiune</h2><p>Noua setare permite utilizatorilor să aleagă calitatea media înainte de a trimite fișierele. Spre deosebire de opțiunile actuale de \"Standard\" sau \"HD\", care aplică o compresie pentru a economisi date și spațiu pe servere, opțiunea de \"Original quality\" păstrează fișierul intact. Aceste fișiere vor purta eticheta \"Max\" în fereastra de chat, oferind destinatarului certitudinea că primește materialul la rezoluția și calitatea capturată inițial.</p><h2>Limitări și disponibilitate</h2><p>Deși vestea este excelentă, există câteva mențiuni importante. În prezent, această funcționalitate pare a fi rezervată abonaților WhatsApp Plus. Mai mult, chiar și cu această opțiune activată, WhatsApp continuă să aplice anumite limite de dimensiune și rezoluție pentru a preveni abuzurile. De asemenea, procesul de trimitere poate dura mai mult, având în vedere că fișierele nu mai sunt comprimate înainte de upload.</p><h2>De ce contează pentru utilizatori</h2><p>Pentru creatorii de conținut sau pentru cei care doresc să partajeze amintiri foto-video fără a pierde din detalii, această schimbare este esențială. WhatsApp se aliniază astfel cu alte platforme de mesagerie care oferă deja acest standard de mult timp. Rămâne de văzut dacă Meta va decide să extindă această funcție către toți utilizatorii gratuit sau dacă va rămâne un beneficiu exclusiv pentru segmentul premium al aplicației. Până atunci, metoda trimiterii ca document rămâne singura alternativă viabilă pentru majoritatea utilizatorilor.</p>",
+    "body_en": "<h2>WhatsApp finally addresses media compression</h2><p>For years, WhatsApp users have relied on workarounds to send photos and videos without the platform's heavy compression. Sending media as documents has been the standard \"hack\" to preserve quality, but it often feels clunky. Now, in beta version 2.26.49.4 for Android, a more native solution is being tested: the ability to send media in \"Original quality\".</p><h2>The \"Max\" label for high-fidelity media</h2><p>The new feature allows users to set their default upload quality to \"Original quality\" or select it on a per-file basis. Files sent this way are marked with a \"Max\" label in the chat, signaling to the recipient that the file has not been compressed. This is a significant step forward for a platform that has historically prioritized data efficiency over image fidelity.</p><h2>Subscription-based access</h2><p>While the feature is a welcome addition, it is currently tied to WhatsApp Plus subscriptions. This indicates that Meta is positioning high-quality media sharing as a premium feature rather than a standard utility for all users. Furthermore, even with the \"Original quality\" setting enabled, the app still enforces certain file size and resolution caps to maintain server stability.</p><h2>The impact on daily messaging</h2><p>This update is a direct response to the growing demand for better media handling in messaging apps. By allowing users to bypass compression, WhatsApp is becoming a more viable tool for professional and creative collaboration. However, the requirement of a subscription may frustrate casual users who expected this to be a standard feature. We will continue to monitor if this rolls out to the broader user base or if it remains locked behind the paywall.</p>",
+    "highlights_ro": [
+      "WhatsApp testează în versiunea beta pentru Android trimiterea fișierelor media la calitate originală.",
+      "Funcția este disponibilă momentan doar pentru abonații WhatsApp Plus, marcând fișierele cu eticheta 'Max'.",
+      "Utilizatorii pot alege să trimită media fără compresie, evitând astfel workaround-ul clasic de a trimite pozele ca document."
+    ],
+    "highlights_en": [
+      "WhatsApp is testing an 'Original quality' media upload option in the latest Android beta.",
+      "The feature is currently limited to WhatsApp Plus subscribers and labels files with a 'Max' tag.",
+      "This change aims to eliminate the need for sending media as documents to preserve quality."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-11T15:01:02+00:00",
+    "source_names": [
+      "GSMArena"
+    ],
+    "images": [
+      "assets/images/2026-12-11-whatsapp-original-quality-media_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-11-5-hidden-ipad-tips-mini-laptop",
     "slug_ro": "5-trucuri-ipad-mini-laptop",
     "url": "https://cioc.online/evergreen/tip-ipad-multitasking-gestures",
