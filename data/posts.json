@@ -178,6 +178,43 @@
     ]
   },
   {
+    "slug": "2026-12-11-critical-fl-studio-security-flaw",
+    "slug_ro": "vulnerabilitate-critica-fl-studio-update",
+    "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+    "category": "SECURITATE",
+    "virality_score": 8,
+    "focus_keyword_ro": "FL Studio vulnerabilitate",
+    "focus_keyword_en": "FL Studio security flaw",
+    "title_ro": "Vulnerabilitate critică în FL Studio: Update obligatoriu acum",
+    "title_en": "Critical FL Studio Security Flaw: Update Immediately",
+    "summary": "Image-Line urges all FL Studio users to update to version 2026.2 to fix a critical code execution flaw found in all previous versions.",
+    "summary_ro": "Image-Line avertizează utilizatorii FL Studio să facă update urgent pentru a remedia o breșă de securitate ce permite execuția de cod malițios.",
+    "summary_en": "Image-Line urges all FL Studio users to update to version 2026.2 to fix a critical code execution flaw found in all previous versions.",
+    "body_ro": "<h2>Update de urgență pentru utilizatorii FL Studio</h2><p>Dacă ești producător muzical și folosești FL Studio, este momentul să verifici versiunea pe care o rulezi. Compania belgiană Image-Line a emis un avertisment de securitate critic pentru celebrul software DAW (Digital Audio Workstation), îndemnând toți utilizatorii să instaleze cea mai recentă versiune disponibilă.</p><h2>Ce s-a întâmplat exact?</h2><p>Problema identificată este o vulnerabilitate de tip „code execution” (execuție de cod la distanță). Aceasta permite unui atacator să ruleze cod malițios pe computerul tău în momentul în care deschizi un fișier de proiect FL Studio (.flp sau .zip) special creat pentru a exploata această breșă. Practic, un fișier care pare un proiect muzical obișnuit poate prelua controlul asupra sistemului tău.</p><p>Vulnerabilitatea a fost localizată în parserul de bitmap-uri, o componentă partajată pe care FL Studio și diverse plugin-uri incluse, precum BeepMap sau Harmor, o utilizează pentru încărcarea imaginilor. Această eroare a fost descoperită prin analiză asistată de inteligență artificială, demonstrând încă o dată cât de ușor pot fi identificate breșe în software-ul vechi cu noile instrumente disponibile.</p><h2>Impactul și măsurile luate</h2><p>Această breșă afectează o gamă imensă de versiuni, începând de la vechiul FruityLoops 2.7 și până la FL Studio 2026.1. Image-Line a confirmat că, deși în principiu a fost întotdeauna posibil ca un fișier extern să facă ceva neașteptat, abia spre finalul anului 2026 au fost observate primele dovezi ale exploatării acestui tip de fișiere malițioase.</p><p>Ca măsură de precauție extremă, compania a decis să oprească distribuția tuturor instalatoarelor pentru versiunile anterioare lui 2026.2. Deși versiunile deja instalate pe computerul tău vor continua să funcționeze, dezvoltatorii recomandă insistent trecerea la varianta 2026.2 pentru a închide vulnerabilitatea.</p><h2>Cum să te protejezi</h2><p>Singura metodă sigură de a elimina riscul este actualizarea la FL Studio 2026.2. Această actualizare este gratuită pentru toți utilizatorii licențiați, conform politicii „Lifetime Free Updates” a celor de la Image-Line, dar și pentru cei care utilizează versiunea de test. Nu mai descărca și nu mai folosi instalatoare vechi, chiar dacă le ai salvate în arhivele tale personale. Siguranța sistemului tău depinde de rularea unei versiuni patch-uite.</p>",
+    "body_en": "<h2>Urgent Security Update for FL Studio Users</h2><p>If you are a music producer using FL Studio, you need to check your software version immediately. The Belgian software company Image-Line has issued a critical security advisory for its popular Digital Audio Workstation (DAW), urging all users to update their software to the latest release to patch a significant vulnerability.</p><h2>The Nature of the Flaw</h2><p>The vulnerability is a code execution flaw that allows an attacker to run arbitrary code on a user's machine. This happens when a user opens a specially crafted project file (.flp or .zip) designed to exploit the bug. Essentially, a file that appears to be a standard music project can compromise your computer's security as soon as it is opened within the application.</p><p>The bug resides in the shared bitmap parser used by FL Studio and several of its plugins, including Harmor and BeepMap, to load images. Image-Line stated that this flaw was identified through AI-assisted analysis, highlighting how modern tools are making it easier to discover and exploit vulnerabilities in legacy software components.</p><h2>Scope and Company Response</h2><p>The flaw affects a massive range of versions, spanning from the legacy FruityLoops 2.7 all the way up to FL Studio 2026.1. Image-Line noted that while it has always been theoretically possible for third-party project files to perform unexpected actions, they had not seen evidence of malicious exploitation until late 2026.</p><p>In response to the discovery, Image-Line has taken the drastic step of halting the distribution of all installers for versions prior to 2026.2. While existing installations of older versions will continue to function, the company strongly discourages their use and urges users to transition to the patched version.</p><h2>How to Stay Secure</h2><p>The only effective way to mitigate this risk is to update to FL Studio 2026.2. Under Image-Line's \"Lifetime Free Updates\" policy, this update is free for all licensed users, as well as those using the trial version. You should stop using or distributing older installers, even if you have them saved locally. Protecting your workstation requires running the latest, patched software version to ensure that malicious project files cannot trigger unauthorized code execution on your host machine.</p>",
+    "highlights_ro": [
+      "O breșă de securitate permite execuția de cod malițios prin fișiere de proiect modificate.",
+      "Afectează toate versiunile software-ului de la FruityLoops 2.7 până la FL Studio 2026.1.",
+      "Actualizează imediat la versiunea 2026.2 pentru a elimina riscul de compromitere a sistemului."
+    ],
+    "highlights_en": [
+      "A security flaw allows malicious code execution via specially crafted project files.",
+      "The issue impacts every version from FruityLoops 2.7 through FL Studio 2026.1.",
+      "Users must update to version 2026.2 immediately to secure their workstations."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-11T17:30:58+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-11-critical-fl-studio-security-flaw_1.jpg",
+      "assets/images/2026-12-11-critical-fl-studio-security-flaw_2.jpg",
+      "assets/images/2026-12-11-critical-fl-studio-security-flaw_3.jpg",
+      "assets/images/2026-12-11-critical-fl-studio-security-flaw_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-11-10-years-google-health-ai",
     "slug_ro": "10-ani-google-ai-sanatate",
     "url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",

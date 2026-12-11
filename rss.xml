@@ -40,6 +40,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-11-iphone-duo-stock-update-holidays_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Critical FL Studio Security Flaw: Update Immediately</title>
+    <link>https://cioc.online/en/posts/2026-12-11-critical-fl-studio-security-flaw/</link>
+    <guid>https://cioc.online/en/posts/2026-12-11-critical-fl-studio-security-flaw/</guid>
+    <description>Image-Line urges all FL Studio users to update to version 2026.2 to fix a critical code execution flaw found in all previous versions.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-11-critical-fl-studio-security-flaw_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>10 Years of Google Health AI Research: A Decade in Review</title>
     <link>https://cioc.online/en/posts/2026-12-11-10-years-google-health-ai/</link>
     <guid>https://cioc.online/en/posts/2026-12-11-10-years-google-health-ai/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-10-iphone-duo-survives-million-folds/</guid>
     <description>The iPhone Duo has surpassed 1 million folds in a stress test. Discover how the hinge held up and what this means for long-term durability.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-10-iphone-duo-survives-million-folds_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>iPhone 20 Pro: Apple&#x27;s Radical Strategy Shift Leaked</title>
-    <link>https://cioc.online/en/posts/2026-12-10-iphone-20-pro-rumors-strategy-shift/</link>
-    <guid>https://cioc.online/en/posts/2026-12-10-iphone-20-pro-rumors-strategy-shift/</guid>
-    <description>Apple may launch four iPhone 20 Pro models in 2027. Discover how these rumors could completely reshape the future of the iPhone lineup.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-10-iphone-20-pro-rumors-strategy-shift_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
