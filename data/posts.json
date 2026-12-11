@@ -207,6 +207,45 @@
     ]
   },
   {
+    "slug": "2026-12-10-turntag-malware-targets-industrial-systems",
+    "slug_ro": "malware-turntag-ataca-sisteme-industriale",
+    "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "malware TurnTag",
+    "focus_keyword_en": "TurnTag malware",
+    "title_ro": "TurnTag: Malware-ul care sabotează sistemele de apă și utilități",
+    "title_en": "TurnTag: New Malware Sabotaging Water Utilities and Industrial Systems",
+    "summary": "TurnTag malware is targeting Rockwell Automation controllers in critical infrastructure. Learn how this threat manipulates industrial settings.",
+    "summary_ro": "Un nou malware industrial numit TurnTag atacă controlerele Rockwell Automation. Află cum sunt manipulate infrastructurile critice de apă.",
+    "summary_en": "TurnTag malware is targeting Rockwell Automation controllers in critical infrastructure. Learn how this threat manipulates industrial settings.",
+    "body_ro": "<h2>O nouă amenințare pentru infrastructura critică</h2><p>Securitatea infrastructurii critice a fost din nou pusă la încercare de un malware industrial periculos, botezat <strong>TurnTag</strong>. Această amenințare vizează direct controlerele logice programabile (PLC) produse de Rockwell Automation, echipamente utilizate pe scară largă în sectorul apei, petrolului și gazelor, precum și în unități de producție.</p><h2>Cum funcționează TurnTag</h2><p>TurnTag este un instrument bazat pe limbajul Python, descris de cercetătorii de la Dragos ca fiind o soluție de „joasă sofisticare”, dar extrem de eficientă prin prisma modului în care este utilizată. Malware-ul nu necesită exploatarea unor vulnerabilități complexe sau furtul de credențiale. În schimb, acesta utilizează biblioteca open-source Pylogic pentru a comunica direct cu echipamentele prin protocoalele EtherNet/IP și CIP.</p><p>Odată ce obține acces la un controler expus la internet, TurnTag înregistrează setările originale, apoi suprascrie variabilele (tag-urile) cu valori predefinite. Această acțiune permite atacatorilor să modifice parametrii industriali în timp real.</p><h2>Impactul asupra utilităților</h2><p>Campania a vizat peste 2.000 de controlere în 24 de țări, cu un accent major pe Statele Unite. Peste 100 de utilități de apă au suferit modificări neautorizate, printre care:</p><ul><li>Pornirea forțată a pompelor și a valvelor.</li><li>Dezactivarea sau modificarea limitelor de alarmă.</li><li>Generarea de alarme false pentru a induce în eroare operatorii.</li><li>Oprirea forțată a proceselor critice.</li></ul><p>Cercetătorii consideră că multe dintre aceste acțiuni au fost experimentale, atacatorii încercând să înțeleagă limitele sistemelor prin tatonare, ceea ce subliniază un risc major pentru siguranța publică.</p><h2>Lecții pentru securitatea industrială</h2><p>Cazul TurnTag este un semnal de alarmă pentru orice companie care menține echipamente industriale conectate direct la internet. Faptul că un instrument simplu poate cauza perturbări la scară largă arată că segmentarea rețelelor și izolarea sistemelor de control (OT) de rețelele IT publice nu mai sunt opționale, ci vitale. Protejarea acestor active necesită o monitorizare strictă și eliminarea accesului direct din exterior pentru orice PLC care gestionează procese critice.</p>",
+    "body_en": "<h2>A New Threat to Critical Infrastructure</h2><p>The security of critical infrastructure has been tested once again by a dangerous industrial malware dubbed <strong>TurnTag</strong>. This threat directly targets programmable logic controllers (PLCs) manufactured by Rockwell Automation, equipment widely used in the water, oil and gas, and manufacturing sectors.</p><h2>How TurnTag Operates</h2><p>TurnTag is a Python-based tool described by researchers at Dragos as a \"low-sophistication\" solution, yet highly effective in its deployment. The malware does not require the exploitation of complex vulnerabilities or credential theft. Instead, it uses the open-source Pylogic library to communicate directly with equipment via EtherNet/IP and CIP protocols.</p><p>Once it gains access to an internet-exposed controller, TurnTag records the original settings and then overwrites variables (tags) with hardcoded values. This action allows attackers to manipulate industrial parameters in real-time.</p><h2>Impact on Utilities</h2><p>The campaign targeted over 2,000 controllers across 24 countries, with a major focus on the United States. More than 100 water utilities suffered unauthorized modifications, including:</p><ul><li>Forced starting of pumps and valves.</li><li>Disabling or modifying alarm limits.</li><li>Generating false alarms to mislead operators.</li><li>Forced shutdown of critical processes.</li></ul><p>Researchers believe many of these actions were experimental, as attackers attempted to understand system limits through trial and error, highlighting a significant risk to public safety.</p><h2>Lessons for Industrial Security</h2><p>The TurnTag case serves as a wake-up call for any company maintaining industrial equipment connected directly to the internet. The fact that a simple tool can cause large-scale disruption proves that network segmentation and isolating operational technology (OT) systems from public IT networks are no longer optional, but vital. Protecting these assets requires strict monitoring and the removal of direct external access for any PLC managing critical processes.</p>",
+    "highlights_ro": [
+      "Un nou malware numit TurnTag vizează controlerele industriale Rockwell Automation expuse la internet.",
+      "Peste 100 de utilități de apă din SUA au fost afectate prin modificarea alarmelor și a setărilor de operare.",
+      "Atacul demonstrează vulnerabilitatea critică a echipamentelor industriale conectate direct la rețeaua publică."
+    ],
+    "highlights_en": [
+      "A new malware called TurnTag is targeting internet-exposed Rockwell Automation industrial controllers.",
+      "Over 100 U.S. water utilities were impacted by unauthorized changes to alarm and operational settings.",
+      "The attack highlights the critical vulnerability of industrial equipment connected directly to the public internet."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-10T21:38:10+00:00",
+    "source_names": [
+      "BleepingComputer",
+      "The Hacker News"
+    ],
+    "images": [
+      "assets/images/2026-12-10-turntag-malware-targets-industrial-systems_1.jpg",
+      "assets/images/2026-12-10-turntag-malware-targets-industrial-systems_2.jpg",
+      "assets/images/2026-12-10-turntag-malware-targets-industrial-systems_3.jpg",
+      "assets/images/2026-12-10-turntag-malware-targets-industrial-systems_4.jpg",
+      "assets/images/2026-12-10-turntag-malware-targets-industrial-systems_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-10-iphone-duo-survives-million-folds",
     "slug_ro": "iphone-duo-rezista-un-milion-plieri",
     "url": "https://www.macrumors.com/2026/12/10/iphone-duo-1-million-folds/",

@@ -47,6 +47,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-10-playstation-5-stock-shortages-update_1.jpg" medium="image" />
   </item>
   <item>
+    <title>TurnTag: New Malware Sabotaging Water Utilities and Industrial Systems</title>
+    <link>https://cioc.online/en/posts/2026-12-10-turntag-malware-targets-industrial-systems/</link>
+    <guid>https://cioc.online/en/posts/2026-12-10-turntag-malware-targets-industrial-systems/</guid>
+    <description>TurnTag malware is targeting Rockwell Automation controllers in critical infrastructure. Learn how this threat manipulates industrial settings.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-10-turntag-malware-targets-industrial-systems_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>iPhone Duo Hits 1 Million Folds: Does It Actually Last?</title>
     <link>https://cioc.online/en/posts/2026-12-10-iphone-duo-survives-million-folds/</link>
     <guid>https://cioc.online/en/posts/2026-12-10-iphone-duo-survives-million-folds/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-10-youtube-adds-spatial-video-support-iphone/</guid>
     <description>YouTube now officially supports uploading 3D spatial videos recorded on iPhone and Apple Vision Pro in MV-HEVC format. Here is what you need to know.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-10-youtube-adds-spatial-video-support-iphone_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Nvidia Finally Releases Reflex 2 to Cut Latency on RTX GPUs</title>
-    <link>https://cioc.online/en/posts/2026-12-10-nvidia-releases-reflex-2/</link>
-    <guid>https://cioc.online/en/posts/2026-12-10-nvidia-releases-reflex-2/</guid>
-    <description>Nvidia officially launches Reflex 2 featuring Frame Warp technology to drastically reduce gaming latency across RTX graphics cards.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-10-nvidia-releases-reflex-2_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

@@ -134,6 +134,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-10-turntag-malware-targets-industrial-systems/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T21:38:10+00:00</news:publication_date>
+      <news:title>TurnTag: New Malware Sabotaging Water Utilities and Industrial Systems</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-10-turntag-malware-targets-industrial-systems/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T21:38:10+00:00</news:publication_date>
+      <news:title>TurnTag: Malware-ul care sabotează sistemele de apă și utilități</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-10-iphone-duo-survives-million-folds/</loc>
     <news:news>
       <news:publication>
