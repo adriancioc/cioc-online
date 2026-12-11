@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-11-samsung-smart-home-savings-us",
+    "slug_ro": "samsung-smart-home-savings-sua",
+    "url": "https://news.samsung.com/global/samsung-expands-smart-home-savings-to-42-us-states",
+    "category": "GADGETURI",
+    "virality_score": 4,
+    "focus_keyword_ro": "Samsung Smart Home Savings",
+    "focus_keyword_en": "Samsung Smart Home Savings",
+    "title_ro": "Samsung extinde programul Smart Home Savings în 42 de state din SUA",
+    "title_en": "Samsung expands Smart Home Savings to 42 US states",
+    "summary": "Samsung expands its Smart Home Savings service, developed with HSB, to 42 US states. Here is how the smart home insurance program works.",
+    "summary_ro": "Samsung extinde serviciul Smart Home Savings, dezvoltat cu HSB, în 42 de state americane. Află ce presupune acest program de asigurări pentru locuințe.",
+    "summary_en": "Samsung expands its Smart Home Savings service, developed with HSB, to 42 US states. Here is how the smart home insurance program works.",
+    "body_ro": "<h2>O nouă etapă pentru ecosistemul SmartThings</h2><p>Samsung Electronics a anunțat oficial extinderea serviciului Smart Home Savings, o inițiativă dezvoltată în parteneriat cu Hartford Steam Boiler (HSB), acoperind acum 42 de state din Statele Unite ale Americii. După o perioadă de testare desfășurată inițial în Florida și Tennessee, compania a reușit să includă încă 40 de state în rețeaua sa de asigurări inteligente.</p><p>Acest serviciu, prezentat pentru prima dată în cadrul CES 2026, reprezintă o schimbare de paradigmă în modul în care utilizatorii interacționează cu asigurătorii. Prin intermediul ecosistemului SmartThings, dispozitivele conectate din locuință pot comunica direct cu furnizorii de asigurări, oferind date care pot duce la scăderea primelor de asigurare pentru proprietari.</p><h2>Cum funcționează integrarea cu HSB</h2><p>Conceptul din spatele Smart Home Savings este simplu: utilizatorii care își monitorizează locuința prin senzori și dispozitive compatibile SmartThings pot primi beneficii financiare. HSB utilizează datele colectate pentru a evalua riscurile în timp real, cum ar fi scurgerile de apă sau problemele la sistemele de încălzire, reducând astfel probabilitatea unor daune majore.</p><p>Această colaborare subliniază dorința Samsung de a transforma platforma SmartThings dintr-un simplu hub de control al gadgeturilor într-un instrument utilitar complex, capabil să genereze economii directe pentru utilizatori. Totuși, programul rămâne strict limitat la piața americană, fiind dependent de reglementările specifice ale companiilor de asigurări din fiecare stat.</p><h2>Viitorul asigurărilor inteligente</h2><p>Deși tehnologia este disponibilă doar în SUA, modelul de business reprezintă un indicator clar pentru viitorul pieței globale. Integrarea senzorilor IoT cu polițele de asigurare ar putea deveni un standard în următorii ani, oferind un avantaj competitiv atât pentru producători, cât și pentru asigurători.</p><p>Pentru utilizatorii din România, acest anunț rămâne de interes informativ, evidențiind direcția în care se îndreaptă ecosistemele smart home. În prezent, nu există planuri anunțate pentru lansarea unor servicii similare în Europa, din cauza fragmentării legislative și a diferențelor majore în piața asigurărilor de locuințe între Uniunea Europeană și Statele Unite.</p>",
+    "body_en": "<h2>A new phase for the SmartThings ecosystem</h2><p>Samsung Electronics has officially announced the expansion of its Smart Home Savings service, an initiative developed in partnership with Hartford Steam Boiler (HSB), now covering 42 states across the United States. Following an initial pilot program in Florida and Tennessee, the company has successfully added 40 more states to its insurance network.</p><p>This service, first introduced at CES 2026, represents a paradigm shift in how users interact with insurers. Through the SmartThings ecosystem, connected home devices can communicate directly with insurance providers, offering data that can lead to lower insurance premiums for homeowners.</p><h2>How the HSB integration works</h2><p>The concept behind Smart Home Savings is straightforward: users who monitor their homes using compatible SmartThings sensors and devices can receive financial benefits. HSB uses the collected data to assess risks in real-time, such as water leaks or heating system issues, thereby reducing the likelihood of major property damage.</p><p>This collaboration highlights Samsung's drive to transform the SmartThings platform from a simple gadget control hub into a complex utility tool capable of generating direct savings for users. However, the program remains strictly limited to the US market, as it depends on the specific regulations of insurance companies in each state.</p><h2>The future of smart insurance</h2><p>Although the technology is currently available only in the US, the business model serves as a clear indicator of the future of the global market. Integrating IoT sensors with insurance policies could become a standard in the coming years, offering a competitive advantage for both manufacturers and insurers.</p><p>For users outside the US, this announcement remains of informative interest, highlighting the direction in which smart home ecosystems are heading. Currently, there are no announced plans for launching similar services in Europe due to legislative fragmentation and major differences in the home insurance market between the European Union and the United States.</p>",
+    "highlights_ro": [
+      "Samsung a extins serviciul Smart Home Savings în 42 de state din SUA.",
+      "Programul este realizat în colaborare cu Hartford Steam Boiler (HSB).",
+      "Serviciul oferă reduceri la asigurări prin monitorizarea dispozitivelor conectate."
+    ],
+    "highlights_en": [
+      "Samsung expands Smart Home Savings to 42 US states.",
+      "The service is developed in partnership with Hartford Steam Boiler (HSB).",
+      "It uses SmartThings data to potentially lower home insurance premiums."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-11T08:00:00+00:00",
+    "source_names": [
+      "Samsung Newsroom"
+    ],
+    "images": [
+      "assets/images/2026-12-11-samsung-smart-home-savings-us_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-10-samsung-verizon-vran-intel-xeon",
     "slug_ro": "samsung-verizon-vran-intel-xeon",
     "url": "https://news.samsung.com/global/verizon-and-samsung-launch-sites-with-next-generation-vran",
