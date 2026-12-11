@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-11-iphone-duo-stock-update-holidays/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:41:02+00:00</news:publication_date>
+      <news:title>Apple iPhone Duo: Supply Improves Ahead of the Holidays</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-11-iphone-duo-stock-update-holidays/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:41:02+00:00</news:publication_date>
+      <news:title>Apple iPhone Duo: Stocurile se îmbunătățesc înainte de Crăciun</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-11-ios-27-2-messages-tips/</loc>
     <news:news>
       <news:publication>
@@ -1253,94 +1275,6 @@
       </news:publication>
       <news:publication_date>2026-12-09T21:26:45+00:00</news:publication_date>
       <news:title>Google Gemini devine a doua cea mai descărcată aplicație pe iPhone</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-inside-apples-grenoble-technology-center/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T20:17:22+00:00</news:publication_date>
-      <news:title>Inside Apple&#x27;s Secret Grenoble Technology Center R&amp;D Lab</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-inside-apples-grenoble-technology-center/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T20:17:22+00:00</news:publication_date>
-      <news:title>Apple deschide porțile centrului secret de cercetare din Grenoble</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-clickfix-ai-attack-steals-data/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T20:11:08+00:00</news:publication_date>
-      <news:title>New ClickFix Attack Uses AI Agents to Steal Sensitive Data</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-clickfix-ai-attack-steals-data/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T20:11:08+00:00</news:publication_date>
-      <news:title>Atac periculos ClickFix: Cum este folosit AI pentru furtul de date</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-anker-140w-charger-display/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T19:30:00+00:00</news:publication_date>
-      <news:title>Anker 140W Charger: Power Management with a Color Display</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-anker-140w-charger-display/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T19:30:00+00:00</news:publication_date>
-      <news:title>Anker 140W: Încărcătorul cu ecran color care îți monitorizează gadgeturile</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-cloudflare-ceo-bitcoin-security-clash/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T18:20:18+00:00</news:publication_date>
-      <news:title>Cloudflare CEO Sparks Crypto War Over Bitcoin Security</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-cloudflare-ceo-bitcoin-security-clash/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T18:20:18+00:00</news:publication_date>
-      <news:title>Război pe X: CEO-ul Cloudflare atacă securitatea Bitcoin</news:title>
     </news:news>
   </url>
 </urlset>
