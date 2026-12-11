@@ -19,6 +19,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-11-iphone-duo-stock-update-holidays_1.jpg" medium="image" />
   </item>
   <item>
+    <title>10 Years of Google Health AI Research: A Decade in Review</title>
+    <link>https://cioc.online/en/posts/2026-12-11-10-years-google-health-ai/</link>
+    <guid>https://cioc.online/en/posts/2026-12-11-10-years-google-health-ai/</guid>
+    <description>Google marks a decade of peer-reviewed health AI research. We analyze the shift from task-specific models to generalist AI and the future of clinical testing.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-11-10-years-google-health-ai_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>How to customize iOS 27.2 Suggested Actions in Messages</title>
     <link>https://cioc.online/en/posts/2026-12-11-ios-27-2-messages-tips/</link>
     <guid>https://cioc.online/en/posts/2026-12-11-ios-27-2-messages-tips/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-10-apple-homeview-27-3-update-features/</guid>
     <description>Apple has released HomeView 27.3. Discover the new Soundscapes app, third-party AI support, and Siri bug fixes in this latest smart home update.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-10-apple-homeview-27-3-update-features_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple Releases HomeView 27.3 Software Update for Smart Home</title>
-    <link>https://cioc.online/en/posts/2026-12-10-apple-releases-homeview-software-update-27/</link>
-    <guid>https://cioc.online/en/posts/2026-12-10-apple-releases-homeview-software-update-27/</guid>
-    <description>Apple has officially released the HomeView 27.3 software update for smart home devices. Learn what is new and how to install the update.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-10-apple-releases-homeview-software-update-27_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

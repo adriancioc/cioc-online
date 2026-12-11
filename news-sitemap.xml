@@ -46,6 +46,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-11-10-years-google-health-ai/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:00:00+00:00</news:publication_date>
+      <news:title>10 Years of Google Health AI Research: A Decade in Review</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-11-10-years-google-health-ai/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T17:00:00+00:00</news:publication_date>
+      <news:title>10 ani de cercetare Google în AI pentru sănătate: Ce am învățat</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-11-ios-27-2-messages-tips/</loc>
     <news:news>
       <news:publication>

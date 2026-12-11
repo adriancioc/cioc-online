@@ -75,6 +75,42 @@
     ]
   },
   {
+    "slug": "2026-12-11-10-years-google-health-ai",
+    "slug_ro": "10-ani-google-ai-sanatate",
+    "url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",
+    "category": "AI",
+    "virality_score": 6,
+    "focus_keyword_ro": "Google AI sănătate",
+    "focus_keyword_en": "Google health AI research",
+    "title_ro": "10 ani de cercetare Google în AI pentru sănătate: Ce am învățat",
+    "title_en": "10 Years of Google Health AI Research: A Decade in Review",
+    "summary": "Google marks a decade of peer-reviewed health AI research. We analyze the shift from task-specific models to generalist AI and the future of clinical testing.",
+    "summary_ro": "Google marchează un deceniu de cercetare AI în medicină. Analizăm tranziția de la algoritmi specifici la modele generale și viitorul testării clinice.",
+    "summary_en": "Google marks a decade of peer-reviewed health AI research. We analyze the shift from task-specific models to generalist AI and the future of clinical testing.",
+    "body_ro": "<h2>Un deceniu de AI în medicină</h2><p>Google a marcat recent zece ani de la publicarea lucrării sale de referință în jurnalul JAMA, care demonstra utilizarea deep learning-ului pentru detectarea retinopatiei diabetice. Acest moment a fost punctul de plecare pentru o călătorie de un deceniu în care gigantul tech a încercat să valideze științific utilizarea inteligenței artificiale în domeniul sănătății.</p><p>De-a lungul acestor zece ani, Google a publicat peste 300 de studii peer-reviewed, acoperind totul, de la detectarea timpurie a bolilor până la modele medicale generaliste. Strategia companiei a fost una de transparență, punând metodologiile și limitările algoritmilor direct în fața comunității medicale, în loc să promită soluții miraculoase din exterior.</p><h2>De la modele specifice la inteligență generală</h2><p>Evoluția cercetării Google este vizibilă în trecerea de la modelele care făceau un singur lucru foarte bine (task-specific deep learning) la modelele de cercetare generaliste capabile să gestioneze sarcini multiple fără a fi nevoie de reantrenare. Această schimbare a fost susținută de progrese precum Med-PaLM, care a atins performanțe remarcabile la testele de licențiere medicală.</p><p>Totuși, Google subliniază că un algoritm care obține rezultate bune pe un set de date static este foarte diferit de un instrument care îmbunătățește îngrijirea reală a unui pacient. Această „prăpastie translațională” rămâne principala provocare pentru următorul deceniu de inovație.</p><h2>Provocările viitorului: Siguranța și validarea</h2><p>Dacă ultimul deceniu a fost despre demonstrarea rigorii științifice, următorul deceniu va pune la încercare disciplina în fața unor capacități AI care avansează rapid. Google pune accent pe necesitatea unor „huse de testare” sigure, care să facă trecerea de la simulări controlate la evaluări clinice prospective în lumea reală.</p><p>Compania colaborează deja cu parteneri clinici pentru studii randomizate la nivel național, evaluând modul în care AI-ul poate sprijini medicii în îngrijirea virtuală. Obiectivul final, conform echipei Google Health, nu este ca tehnologia să fie eroul, ci ca aceasta să sprijine pacienții și medicii în reducerea erorilor și îmbunătățirea accesului la îngrijire medicală.</p>",
+    "body_en": "<h2>A Decade of AI in Medicine</h2><p>Google recently marked ten years since the publication of its landmark JAMA paper, which demonstrated the use of deep learning to detect diabetic retinopathy. This milestone served as the starting point for a decade-long journey in which the tech giant has sought to scientifically validate the use of artificial intelligence in the healthcare sector.</p><p>Throughout these ten years, Google has published over 300 peer-reviewed studies, covering everything from early disease detection to generalist medical models. The company's strategy has been one of transparency, placing the methodologies and limitations of its algorithms directly in front of the medical community, rather than promising miraculous solutions from the outside.</p><h2>From Specific Models to General Intelligence</h2><p>The evolution of Google's research is visible in the shift from models that did one thing very well (task-specific deep learning) to generalist research models capable of handling multiple tasks without needing retraining. This shift has been supported by breakthroughs like Med-PaLM, which achieved remarkable performance on medical licensing exam-style questions.</p><p>However, Google emphasizes that an algorithm scoring well on a static benchmark is very different from a tool that improves real patient care. This \"translational gap\" remains the primary challenge for the next decade of innovation.</p><h2>Future Challenges: Safety and Validation</h2><p>If the last decade was about demonstrating scientific rigor, the next decade will test that discipline as AI capabilities advance rapidly. Google is focusing on the need for safe testing harnesses that move from controlled simulations to prospective clinical evaluations in the real world.</p><p>The company is already collaborating with clinical partners on nationwide randomized studies, evaluating how AI can support clinicians in virtual care. The ultimate goal, according to the Google Health team, is not for technology to be the hero, but for it to support patients and clinicians in reducing errors and improving access to medical care.</p>",
+    "highlights_ro": [
+      "Google aniversează 10 ani de la prima lucrare majoră în AI medical (detectarea retinopatiei diabetice).",
+      "Peste 300 de publicații peer-reviewed au fost lansate, trecând de la modele task-specific la modele generaliste.",
+      "Viitorul se concentrează pe testarea clinică riguroasă și integrarea agenților AI în fluxurile de lucru medicale."
+    ],
+    "highlights_en": [
+      "Google celebrates 10 years since its landmark paper on diabetic retinopathy detection.",
+      "Over 300 peer-reviewed publications have been released, evolving from task-specific to generalist models.",
+      "The future focuses on rigorous clinical testing and integrating agentic AI into medical workflows."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-11T17:00:00+00:00",
+    "source_names": [
+      "Google The Keyword"
+    ],
+    "images": [
+      "assets/images/2026-12-11-10-years-google-health-ai_1.jpg",
+      "assets/images/2026-12-11-10-years-google-health-ai_2.jpg",
+      "assets/images/2026-12-11-10-years-google-health-ai_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-11-ios-27-2-messages-tips",
     "slug_ro": "ios-27-2-mesaje-inteligente",
     "url": "https://9to5mac.com/2026/12/11/ios-27-2s-clever-new-messages-feature-can-be-tailored-to-your-needs/",
