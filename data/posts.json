@@ -452,6 +452,41 @@
     ]
   },
   {
+    "slug": "2026-12-10-google-gemini-launches-topic-plugins",
+    "slug_ro": "google-gemini-lanseaza-plugin-uri-tematice",
+    "url": "https://www.androidauthority.com/gemini-app-plugins-launch-3745300/",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Google Gemini plugin-uri",
+    "focus_keyword_en": "Google Gemini plugins",
+    "title_ro": "Google Gemini primește plugin-uri tematice pentru productivitate",
+    "title_en": "Google Gemini Launches Topic-Based Plugins",
+    "summary": "Google introduces topic-based plugins in Gemini to boost productivity and travel planning. Learn how to use them with the @ mention feature.",
+    "summary_ro": "Google introduce plugin-uri tematice în Gemini pentru a eficientiza munca, călătoriile și afacerile. Află cum funcționează noile unelte.",
+    "summary_en": "Google introduces topic-based plugins in Gemini to boost productivity and travel planning. Learn how to use them with the @ mention feature.",
+    "body_ro": "<h2>O nouă eră pentru Gemini</h2><p>Google continuă să extindă capabilitățile asistentului său AI, Gemini, printr-o actualizare care schimbă modul în care utilizatorii accesează informații specializate. Noile plugin-uri tematice sunt concepute pentru a transforma Gemini dintr-un simplu chatbot într-un instrument de lucru complex, capabil să gestioneze sarcini specifice din domenii precum productivitatea, călătoriile și afacerile.</p><p>Această abordare modulară permite utilizatorilor să instaleze pachete de &quot;Connected Apps&quot; și abilități care se concentrează pe nevoi concrete. În loc să cauți manual informații în diverse aplicații, Gemini devine punctul central de comandă pentru fluxul tău de lucru.</p><h2>Cum funcționează plugin-urile</h2><p>Esența acestei actualizări constă în simplitatea utilizării. Odată ce un plugin este activat, acesta poate fi apelat direct în fereastra de chat folosind simbolul @. De exemplu, dacă ai nevoie de informații despre zboruri sau rezervări, plugin-ul dedicat călătoriilor va interoga direct serviciile conectate pentru a-ți oferi date precise, fără a părăsi interfața Gemini.</p><p>Această integrare elimină fricțiunea dintre aplicații și AI, oferind un răspuns contextual mult mai rapid. Google a confirmat că aceste plugin-uri sunt disponibile atât pentru utilizatorii cu conturi personale, cât și pentru clienții Workspace, acoperind o gamă largă de nevoi profesionale și educaționale.</p><h2>Cine poate beneficia de această funcție</h2><p>Actualizarea este disponibilă începând de astăzi pentru o bază largă de utilizatori. Aceasta include clienții Google Workspace, abonații Workspace Individual și posesorii de conturi Google personale. Există totuși o condiție de vârstă: utilizatorii cu conturi personale trebuie să aibă cel puțin 18 ani pentru a accesa aceste funcționalități avansate.</p><p>Această mișcare plasează Google într-o poziție competitivă față de alte platforme AI care încearcă să integreze ecosisteme externe. Prin gruparea aplicațiilor în plugin-uri tematice, Google reușește să creeze un mediu de lucru mai organizat și mai eficient, reducând timpul pierdut cu comutarea între ferestre sau tab-uri diferite.</p><p>Pe măsură ce ecosistemul de plugin-uri va crește, ne putem aștepta la o integrare și mai profundă cu serviciile pe care le folosim zilnic, transformând Gemini într-un asistent personal cu adevărat indispensabil pentru gestionarea sarcinilor complexe.</p>",
+    "body_en": "<h2>A New Chapter for Gemini</h2><p>Google is expanding the capabilities of its Gemini AI assistant with a significant update that changes how users interact with specialized information. The new topic-based plugins are designed to turn Gemini from a general chatbot into a complex productivity tool, capable of handling specific tasks across business, travel, and education sectors.</p><p>This modular approach allows users to install bundles of Connected Apps and skills focused on specific needs. Instead of manually searching through various platforms, Gemini now acts as a central command hub for your daily workflow, streamlining the process of gathering data and executing tasks.</p><h2>How the Plugins Work</h2><p>The core of this update lies in its simplicity. Once a plugin is enabled, it can be triggered directly within the chat interface using an @ mention. For instance, if you are planning a trip, the travel-focused plugin will query connected services to provide real-time data, such as flight status or hotel availability, without you ever needing to leave the Gemini interface.</p><p>This integration removes the friction between different apps and the AI, providing a much faster, context-aware experience. Google has confirmed that these plugins are available for both personal Google accounts and Workspace customers, ensuring that both casual users and professionals can benefit from the increased efficiency.</p><h2>Who Can Access the New Features</h2><p>The update is rolling out globally starting today. It includes Google Workspace customers, Workspace Individual subscribers, and users with personal Google accounts. There is a requirement for personal account holders: you must be 18 years or older to access these advanced plugin features.</p><p>This strategy places Google in a strong position against other AI platforms that are struggling to integrate external ecosystems effectively. By grouping apps into thematic plugins, Google creates a more organized and efficient environment, significantly reducing the time spent switching between different tabs or applications.</p><p>As the plugin ecosystem continues to grow, we can expect even deeper integration with the services we use daily. This evolution is transforming Gemini into a truly indispensable personal assistant, capable of managing complex tasks with minimal user input, setting a new standard for AI-driven productivity.</p>",
+    "highlights_ro": [
+      "Google a lansat plugin-uri tematice pentru aplicația Gemini.",
+      "Acestea grupează aplicații conectate și funcții specifice pentru productivitate, călătorii și business.",
+      "Utilizatorii pot activa plugin-urile rapid folosind mențiunea @ în chat."
+    ],
+    "highlights_en": [
+      "Google has launched topic-based plugins for the Gemini app.",
+      "These bundles integrate connected apps and skills for productivity, travel, and business.",
+      "Users can trigger these plugins instantly using an @ mention in the chat."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-10T18:16:04+00:00",
+    "source_names": [
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-10-google-gemini-launches-topic-plugins_1.jpg",
+      "assets/images/2026-12-10-google-gemini-launches-topic-plugins_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-10-gemini-new-connected-apps",
     "slug_ro": "gemini-integreaza-aplicatii-noi",
     "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",

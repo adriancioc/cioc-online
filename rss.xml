@@ -96,6 +96,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-10-critical-palo-alto-firewall-vulnerability_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Google Gemini Launches Topic-Based Plugins</title>
+    <link>https://cioc.online/en/posts/2026-12-10-google-gemini-launches-topic-plugins/</link>
+    <guid>https://cioc.online/en/posts/2026-12-10-google-gemini-launches-topic-plugins/</guid>
+    <description>Google introduces topic-based plugins in Gemini to boost productivity and travel planning. Learn how to use them with the @ mention feature.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-10-google-gemini-launches-topic-plugins_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Google Gemini gets major productivity boost with new app integrations</title>
     <link>https://cioc.online/en/posts/2026-12-10-gemini-new-connected-apps/</link>
     <guid>https://cioc.online/en/posts/2026-12-10-gemini-new-connected-apps/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-10-e-boda-the-vibe-500-arena/</guid>
     <description>We test the E-Boda The Vibe 500 Arena, a massive 550W portable party speaker with IPX6 water resistance, RGB lighting, and deep bass performance.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-10-e-boda-the-vibe-500-arena_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Cyberattacks target critical CVSS 10.0 flaws right after patching</title>
-    <link>https://cioc.online/en/posts/2026-12-10-cyberattacks-target-critical-ivanti-microsoft-sap/</link>
-    <guid>https://cioc.online/en/posts/2026-12-10-cyberattacks-target-critical-ivanti-microsoft-sap/</guid>
-    <description>Active exploitation detected targeting critical CVSS 10.0 vulnerabilities in Ivanti ITSM, Microsoft ASP.NET, and SAP following emergency security patches.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-10-cyberattacks-target-critical-ivanti-microsoft-sap_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
