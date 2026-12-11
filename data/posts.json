@@ -34,6 +34,40 @@
     ]
   },
   {
+    "slug": "2026-12-11-apple-airport-router-future",
+    "slug_ro": "viitorul-routerelor-apple-airport",
+    "url": "https://www.macrumors.com/2026/12/11/will-apple-bring-back-airport-routers/",
+    "category": "GADGETURI",
+    "virality_score": 5,
+    "focus_keyword_ro": "Apple AirPort router",
+    "focus_keyword_en": "Apple AirPort router",
+    "title_ro": "Se va întoarce Apple pe piața routerelor Wi-Fi?",
+    "title_en": "Will Apple Ever Release Wi-Fi Routers Again?",
+    "summary": "Apple discontinued its AirPort line in 2018. We analyze if there is any real chance for the company to return to the Wi-Fi router market.",
+    "summary_ro": "Apple a abandonat gama AirPort în 2018. Analizăm dacă există șanse reale ca gigantul din Cupertino să revină pe piața routerelor Wi-Fi.",
+    "summary_en": "Apple discontinued its AirPort line in 2018. We analyze if there is any real chance for the company to return to the Wi-Fi router market.",
+    "body_ro": "<h2>O istorie a conectivității Apple</h2><p>Timp de aproape două decenii, Apple a oferit utilizatorilor o alternativă elegantă la routerele standard prin gama AirPort. De la modelul compact AirPort Express, la performantul AirPort Extreme și până la Time Capsule, care integra stocare pentru backup-uri, aceste dispozitive au definit ecosistemul Apple pentru mulți utilizatori. Totuși, în 2018, compania a decis să oprească producția, lăsând piața în mâinile producătorilor specializați.</p><h2>Cipul N1: O oportunitate ratată?</h2><p>Recent, introducerea cipului N1 în seria iPhone 17 a readus în discuție capacitățile Apple în domeniul wireless. Acest cip proprietar suportă Wi-Fi 7, Bluetooth 6 și protocolul Thread, tehnologii esențiale pentru o casă inteligentă modernă. Teoretic, Apple ar avea acum tehnologia necesară pentru a crea un router de ultimă generație care să se integreze perfect cu ecosistemul său. Totuși, ingineria nu este singurul factor în ecuație.</p><h2>Semnele clare ale abandonului</h2><p>În ciuda posibilităților tehnice, realitatea software indică o direcție opusă. Odată cu lansarea macOS Golden Gate și iOS 27, Apple a început eliminarea aplicației AirPort Utility. Mai mult, suportul pentru Time Capsule în Time Machine a fost eliminat, forțând utilizatorii să caute soluții alternative pentru backup-urile lor. Aceste decizii sugerează că Apple nu doar că nu plănuiește o revenire, dar dorește să curețe sistemele de operare de orice urmă a acestor produse.</p><h2>Concluzia pentru utilizatori</h2><p>Pentru cei care încă speră la un router Apple, perspectivele sunt sumbre. Compania pare să se concentreze pe integrarea funcțiilor de rețea direct în dispozitivele mobile și pe parteneriate cu producători terți pentru standardele de casă inteligentă. Dacă ești în căutarea unei soluții de rețea avansate, piața actuală oferă alternative mult mai performante și flexibile decât ar fi putut oferi un eventual succesor AirPort.</p>",
+    "body_en": "<h2>A Legacy of Apple Connectivity</h2><p>For nearly two decades, Apple provided users with an elegant alternative to standard routers through its AirPort base stations. From the compact AirPort Express to the high-end AirPort Extreme and the Time Capsule, these devices were staples of the Apple ecosystem. However, in 2018, the company made the strategic decision to discontinue the line, leaving the market to specialized networking manufacturers.</p><h2>The N1 Chip: A Missed Opportunity?</h2><p>The recent introduction of the N1 chip in the iPhone 17 series has reignited discussions about Apple's wireless capabilities. This custom silicon supports Wi-Fi 7, Bluetooth 6, and Thread, which are essential technologies for the modern smart home. Theoretically, Apple now possesses the in-house technology to build a state-of-the-art router that would integrate seamlessly with its devices. However, engineering capability is only one part of the business strategy.</p><h2>Clear Signs of Abandonment</h2><p>Despite the technical potential, current software trends point in the opposite direction. With the release of macOS Golden Gate and iOS 27, Apple has begun phasing out the AirPort Utility app. Furthermore, support for AirPort Time Capsule in Time Machine has been dropped, forcing users to rely on unofficial workarounds for their backups. These moves suggest that Apple is not only uninterested in a comeback but is actively purging legacy networking support from its operating systems.</p><h2>The Bottom Line for Users</h2><p>For those still hoping for a new Apple router, the outlook is bleak. The company appears focused on integrating networking features directly into mobile devices and relying on third-party partnerships for smart home standards. If you are looking for advanced networking solutions, the current market offers far more performance and flexibility than any potential AirPort successor would likely provide.</p>",
+    "highlights_ro": [
+      "Apple a scos din uz gama de routere AirPort în 2018.",
+      "Deși Apple deține acum cipul N1 cu Wi-Fi 7, suportul software pentru AirPort dispare din noile versiuni de macOS și iOS.",
+      "Nu există semnale oficiale care să indice o revenire a Apple în segmentul de networking pentru acasă."
+    ],
+    "highlights_en": [
+      "Apple discontinued the AirPort router line back in 2018.",
+      "Despite owning the N1 chip with Wi-Fi 7, Apple is removing AirPort software support from macOS and iOS.",
+      "There are no signs suggesting a comeback for Apple in the home networking market."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-11T15:32:28+00:00",
+    "source_names": [
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-11-apple-airport-router-future_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-11-5-hidden-ipad-tips-mini-laptop",
     "slug_ro": "5-trucuri-ipad-mini-laptop",
     "url": "https://cioc.online/evergreen/tip-ipad-multitasking-gestures",
