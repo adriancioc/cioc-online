@@ -12,6 +12,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-11-pixel-11-pro-phone-of-the_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Qualcomm Firewheel: The AI Coprocessor Redefining Smartphones</title>
+    <link>https://cioc.online/en/posts/2026-12-11-qualcomm-firewheel-ai-coprocessor-xiaomi/</link>
+    <guid>https://cioc.online/en/posts/2026-12-11-qualcomm-firewheel-ai-coprocessor-xiaomi/</guid>
+    <description>Qualcomm is developing the Firewheel AI coprocessor, with Xiaomi set to be the first manufacturer to integrate it into its flagship devices.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-11-qualcomm-firewheel-ai-coprocessor-xiaomi_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>AI Assistant Instinct Expands With Own App and New Platforms</title>
     <link>https://cioc.online/en/posts/2026-12-11-ai-assistant-instinct-expands/</link>
     <guid>https://cioc.online/en/posts/2026-12-11-ai-assistant-instinct-expands/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-10-xiaomi-watch-6-1200mah-battery/</guid>
     <description>Xiaomi Watch 6 launches with a record-breaking 1200mAh battery and EMG gesture control. Check out the new AI glasses from Xiaomi as well.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-10-xiaomi-watch-6-1200mah-battery_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Nvidia might relaunch GeForce RTX 3070 Ti in 2027</title>
-    <link>https://cioc.online/en/posts/2026-12-10-nvidia-relaunching-rtx-3070-ti/</link>
-    <guid>https://cioc.online/en/posts/2026-12-10-nvidia-relaunching-rtx-3070-ti/</guid>
-    <description>Nvidia is reportedly planning to relaunch the GeForce RTX 3070 Ti. Find out why this older GPU is returning and if it makes sense for gamers in 2027.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-10-nvidia-relaunching-rtx-3070-ti_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
