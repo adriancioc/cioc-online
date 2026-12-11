@@ -24,6 +24,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-11-new-indie-games-google-play/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T03:00:00+00:00</news:publication_date>
+      <news:title>New indie games arrive on Google Play: Dispatch and REPLACED</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-11-new-indie-games-google-play/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T03:00:00+00:00</news:publication_date>
+      <news:title>Jocuri indie noi pe Google Play: Dispatch și REPLACED</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-10-samsung-verizon-vran-intel-xeon/</loc>
     <news:news>
       <news:publication>
