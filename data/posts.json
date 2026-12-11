@@ -460,6 +460,42 @@
     ]
   },
   {
+    "slug": "2026-12-10-nvidia-retains-ownership-ai-servers",
+    "slug_ro": "nvidia-preia-controlul-serverelor-ai",
+    "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "Nvidia control cipuri AI",
+    "focus_keyword_en": "Nvidia AI chip control",
+    "title_ro": "Nvidia preia controlul total: Serverele AI nu vor mai fi vândute",
+    "title_en": "Nvidia to Retain Ownership of AI Servers to Stop Smuggling",
+    "summary": "Nvidia is changing its business model to prevent AI chip smuggling to China by retaining ownership of its cloud systems and enforcing strict monitoring.",
+    "summary_ro": "Nvidia schimbă strategia pentru a opri contrabanda cu cipuri AI: va păstra proprietatea asupra sistemelor cloud pentru a monitoriza utilizatorii.",
+    "summary_en": "Nvidia is changing its business model to prevent AI chip smuggling to China by retaining ownership of its cloud systems and enforcing strict monitoring.",
+    "body_ro": "<h2>O schimbare radicală de strategie pentru Nvidia</h2><p>Într-o mișcare fără precedent, Nvidia a anunțat că va adopta un nou model de business pentru a combate contrabanda cu cipuri AI. CEO-ul Jensen Huang a declarat în fața Comisiei de Informații a Camerei Reprezentanților din SUA că Nvidia va păstra dreptul de proprietate asupra sistemelor informatice furnizate către furnizorii cloud regionali. Această decizie vine ca răspuns la îngrijorările tot mai mari privind securitatea națională și utilizarea neautorizată a tehnologiilor avansate.</p><h2>Control total asupra infrastructurii</h2><p>Până în prezent, Nvidia livra componente hardware către diverse centre de date, pierzând controlul asupra acestora odată cu vânzarea. Noul model de „conformitate end-to-end” schimbă regulile jocului. Nvidia va livra sisteme complete și va monitoriza locația și utilizatorii fiecărui echipament. Mai mult, compania va efectua inspecții fizice periodice pentru a se asigura că hardware-ul nu este redirecționat către entități sancționate.</p><h2>Software-ul Fleet și monitorizarea activității</h2><p>Pe lângă păstrarea proprietății, Nvidia va impune utilizarea software-ului de monitorizare Fleet pentru toți clienții non-SUA. Acest program open-source urmărește activitatea GPU-urilor după implementare, oferind Nvidia vizibilitate în timp real asupra modului în care sunt utilizate resursele de calcul. Această măsură este menită să prevină situații precum cea a furnizorului Megaspeed, suspectat că a facilitat accesul Chinei la cipuri Blackwell, interzise la export.</p><h2>Impactul asupra securității globale</h2><p>Această strategie este un răspuns direct la scandalurile recente și la presiunile politice. Jensen Huang a recunoscut că complexitatea lanțului de aprovizionare a permis anterior ocolirea controalelor, însă a subliniat că „un furnizor cloud nu poate revinde sisteme pe care nu le deține”. Prin limitarea accesului la noile cipuri Vera Rubin exclusiv sub acest cadru de monitorizare, Nvidia încearcă să recâștige încrederea autorităților americane și să securizeze tehnologia care definește viitorul inteligenței artificiale.</p>",
+    "body_en": "<h2>A Radical Shift in Nvidia’s Business Model</h2><p>In an unprecedented move, Nvidia has announced a major shift in its business strategy to combat AI chip smuggling. CEO Jensen Huang stated before the US House Intelligence Committee that the company will retain ownership of the computer systems it supplies to regional cloud providers. This decision comes in response to growing concerns regarding national security and the unauthorized diversion of high-end AI hardware.</p><h2>Total Infrastructure Control</h2><p>Historically, Nvidia sold hardware components to various data centers, effectively losing control over the equipment after the sale. The new \"end-to-end compliance\" model changes this dynamic. Nvidia will now deliver complete systems and monitor the location and usage of every piece of hardware. Furthermore, the company will conduct physical inspections to ensure that equipment is not being redirected to sanctioned entities.</p><h2>Fleet Software and Activity Monitoring</h2><p>Beyond retaining ownership, Nvidia will mandate the use of its Fleet intelligence software for all non-US customers. This open-source monitoring program tracks GPU activity post-deployment, providing Nvidia with real-time visibility into how its computing resources are being utilized. This measure is designed to prevent incidents similar to the Megaspeed case, where the firm was suspected of facilitating access to restricted Blackwell chips.</p><h2>Impact on Global Security</h2><p>This strategy is a direct response to recent scandals and political pressure. Jensen Huang acknowledged that the complexity of the supply chain previously allowed for the evasion of export controls, but emphasized that \"a cloud provider cannot resell systems it does not own.\" By limiting access to the new Vera Rubin chips exclusively under this monitoring framework, Nvidia is attempting to regain the trust of US authorities and secure the technology that defines the future of artificial intelligence.</p>",
+    "highlights_ro": [
+      "Nvidia va păstra proprietatea asupra sistemelor AI livrate furnizorilor cloud regionali.",
+      "Măsura vizează stoparea contrabandei cu cipuri către China și îmbunătățirea securității naționale.",
+      "Nvidia va implementa inspecții fizice și software de monitorizare pentru a verifica fiecare utilizator final."
+    ],
+    "highlights_en": [
+      "Nvidia will retain ownership of AI systems supplied to regional cloud providers.",
+      "The move aims to stop chip smuggling to China and ensure national security compliance.",
+      "Nvidia will implement physical inspections and mandatory monitoring software for all end-users."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-10T21:28:16+00:00",
+    "source_names": [
+      "The Verge",
+      "TechCrunch"
+    ],
+    "images": [
+      "assets/images/2026-12-10-nvidia-retains-ownership-ai-servers_1.jpg",
+      "assets/images/2026-12-10-nvidia-retains-ownership-ai-servers_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-10-iphone-duo-survives-million-folds",
     "slug_ro": "iphone-duo-rezista-un-milion-plieri",
     "url": "https://www.macrumors.com/2026/12/10/iphone-duo-1-million-folds/",

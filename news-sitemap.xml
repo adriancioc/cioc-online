@@ -288,6 +288,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-10-nvidia-retains-ownership-ai-servers/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T21:28:16+00:00</news:publication_date>
+      <news:title>Nvidia to Retain Ownership of AI Servers to Stop Smuggling</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-10-nvidia-retains-ownership-ai-servers/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T21:28:16+00:00</news:publication_date>
+      <news:title>Nvidia preia controlul total: Serverele AI nu vor mai fi vândute</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-10-iphone-duo-survives-million-folds/</loc>
     <news:news>
       <news:publication>
