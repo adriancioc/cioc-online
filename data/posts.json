@@ -740,6 +740,41 @@
     ]
   },
   {
+    "slug": "2026-12-10-gemini-chrome-update-skills",
+    "slug_ro": "gemini-chrome-update-skills",
+    "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Gemini in Chrome",
+    "focus_keyword_en": "Gemini in Chrome",
+    "title_ro": "Gemini în Chrome: Trei funcții noi pentru productivitate",
+    "title_en": "Gemini in Chrome: Three New Productivity Features",
+    "summary": "Google introduces three major updates to Gemini in Chrome, simplifying repetitive tasks through enhanced Skills capabilities.",
+    "summary_ro": "Google aduce trei actualizări majore pentru Gemini în Chrome, facilitând automatizarea sarcinilor repetitive prin Skills.",
+    "summary_en": "Google introduces three major updates to Gemini in Chrome, simplifying repetitive tasks through enhanced Skills capabilities.",
+    "body_ro": "<h2>Gemini în Chrome devine mai inteligent</h2><p>Google a anunțat o serie de actualizări importante pentru Gemini în Chrome, menite să simplifice modul în care utilizatorii interacționează cu browserul pentru sarcini repetitive. Funcția Skills, introdusă anterior pentru a ajuta la rezumarea cercetărilor sau compararea produselor, primește acum capacități extinse de personalizare și automatizare.</p><h2>Fișiere de referință și creare prin chat</h2><p>Cea mai notabilă schimbare este posibilitatea de a adăuga fișiere de referință direct în cadrul unui skill. Până acum, instrucțiunile complexe erau greu de gestionat printr-un simplu prompt. Acum, poți atașa documente care conțin stiluri de scriere, restricții alimentare sau ghiduri de brand, iar Gemini va utiliza aceste date pentru a oferi rezultate mult mai precise.</p><p>În plus, procesul de creare a devenit conversațional. Nu mai este nevoie de configurări tehnice complicate; poți pur și simplu să discuți cu Gemini în Chrome pentru a construi un nou skill. Asistentul îți va pune întrebări de clarificare pe parcurs, asigurându-se că rezultatul final corespunde exact nevoilor tale.</p><h2>Automatizarea sarcinilor</h2><p>Google introduce și aplicarea automată a skill-urilor. Gemini poate acum să identifice când un skill salvat este relevant pentru pagina pe care o vizualizezi și să îl aplice fără a fi nevoie de o comandă manuală. De exemplu, dacă ai un skill pentru redactarea emailurilor bazat pe stilul tău personal, acesta va fi activat automat atunci când începi să scrii un mesaj.</p><p>Pentru a menține controlul, utilizatorii pot activa sau dezactiva această funcție pentru fiecare skill în parte. De asemenea, pentru acțiuni sensibile, cum ar fi trimiterea unui email sau adăugarea unui eveniment în calendar, Gemini va solicita întotdeauna confirmarea ta înainte de a finaliza sarcina.</p><h2>Securitate și disponibilitate</h2><p>Securitatea rămâne o prioritate pentru Google. Înainte ca orice skill să fie salvat, acesta este scanat prin VirusTotal pentru a detecta comportamente malițioase, cum ar fi injectarea de prompt-uri sau link-uri către site-uri de phishing. Actualizările sunt deja în curs de lansare pentru utilizatorii de Chrome desktop, indiferent de regiunea sau limba setată, atâta timp cât acestea sunt suportate de Gemini în browser.</p>",
+    "body_en": "<h2>Gemini in Chrome gets smarter</h2><p>Google has announced a series of important updates for Gemini in Chrome, designed to simplify how users interact with the browser for repetitive tasks. The Skills feature, previously introduced to help with research summarization or product comparisons, now receives expanded customization and automation capabilities.</p><h2>Reference files and chat-based creation</h2><p>The most notable change is the ability to add reference files directly within a skill. Previously, complex instructions were difficult to manage through a simple prompt. Now, you can attach documents containing writing styles, dietary restrictions, or brand guidelines, and Gemini will use this data to provide much more accurate results.</p><p>Furthermore, the creation process has become conversational. There is no need for complicated technical configurations; you can simply chat with Gemini in Chrome to build a new skill. The assistant will ask you clarifying questions along the way, ensuring the final result matches your exact needs.</p><h2>Task automation</h2><p>Google is also introducing automatic skill application. Gemini can now identify when a saved skill is relevant to the page you are viewing and apply it without the need for a manual command. For example, if you have a skill for drafting emails based on your personal style, it will be automatically activated when you start writing a message.</p><p>To maintain control, users can toggle this feature on or off for each skill individually. Also, for sensitive actions, such as sending an email or adding a calendar event, Gemini will always ask for your confirmation before finalizing the task.</p><h2>Security and availability</h2><p>Security remains a priority for Google. Before any skill is saved, it is scanned by VirusTotal to detect malicious behavior, such as prompt injection or links to phishing sites. The updates are currently rolling out to Chrome desktop users in all regions and languages supported by Gemini in the browser.</p>",
+    "highlights_ro": [
+      "Google a lansat trei actualizări pentru funcția Skills din Gemini în Chrome.",
+      "Utilizatorii pot adăuga fișiere de referință, pot crea skill-uri prin chat și beneficiază de aplicare automată.",
+      "Securitatea este asigurată prin scanarea VirusTotal a fiecărui skill creat."
+    ],
+    "highlights_en": [
+      "Google launched three updates for the Skills feature in Gemini in Chrome.",
+      "Users can now add reference files, build skills via chat, and use automatic skill application.",
+      "Security is maintained via VirusTotal scanning for all created skills."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-10T18:00:00+00:00",
+    "source_names": [
+      "Google The Keyword"
+    ],
+    "images": [
+      "assets/images/2026-12-10-gemini-chrome-update-skills_1.jpg",
+      "assets/images/2026-12-10-gemini-chrome-update-skills_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-10-gemini-new-connected-apps",
     "slug_ro": "gemini-integreaza-aplicatii-noi",
     "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
