@@ -38,6 +38,40 @@
     ]
   },
   {
+    "slug": "2026-12-11-iphone-duo-foldable-case-fix",
+    "slug_ro": "solutie-huse-telefoane-pliabile",
+    "url": "https://9to5google.com/2026/12/11/the-iphone-duo-may-have-fixed-foldable-cases-and-i-hope-android-phones-take-note/",
+    "category": "GADGETURI",
+    "virality_score": 7,
+    "focus_keyword_ro": "huse telefoane pliabile",
+    "focus_keyword_en": "foldable phone cases",
+    "title_ro": "O setare ascunsă pe iPhone Duo ar putea salva husele pliabile",
+    "title_en": "iPhone Duo hidden setting might fix foldable phone cases",
+    "summary": "A hidden software feature on the iPhone Duo creates space for better foldable phone cases. Could this be the fix Android manufacturers need?",
+    "summary_ro": "O funcție software inedită pe iPhone Duo permite un design mai bun pentru husele telefoanelor pliabile. Află cum funcționează și de ce contează.",
+    "summary_en": "A hidden software feature on the iPhone Duo creates space for better foldable phone cases. Could this be the fix Android manufacturers need?",
+    "body_ro": "<h2>O problemă veche, o soluție software neașteptată</h2><p>Husele pentru telefoanele pliabile au fost întotdeauna un compromis. De la modelele subțiri care se rup ușor, până la cele care necesită adeziv inestetic, utilizatorii au avut puține opțiuni cu adevărat premium. Recent, o descoperire legată de iPhone Duo ar putea schimba complet acest peisaj, oferind o soluție software pentru o problemă hardware persistentă.</p><h2>Cum funcționează \"shift left edge\"</h2><p>Problema principală a huselor pentru telefoane pliabile de tip carte a fost mereu lipsa spațiului pe partea balamalei. Producătorul de accesorii Dbrand s-a confruntat ani la rând cu huse care se crăpau din cauza presiunii exercitate pe marginea ecranului exterior. Soluția a venit dintr-o setare ascunsă în meniul iPhone Duo: \"shift left edge\". Aceasta mută întregul conținut al ecranului cu 1.4mm spre dreapta, eliberând spațiul necesar pentru ca husa să aibă o margine mai robustă în dreptul balamalei.</p><h2>De ce ar trebui să adopte Android această idee</h2><p>Deși această setare este specifică iPhone Duo, există speranța ca producătorii de telefoane Android să preia ideea. Telefoanele pliabile de tip carte sunt extrem de înghesuite, iar fiecare milimetru contează. Totuși, implementarea unei astfel de funcții nu este lipsită de riscuri. Experții avertizează că mutarea conținutului ecranului ar putea interfera cu elementele de interfață, iar pe telefoanele foarte înguste, pierderea a 1.4mm din spațiul util ar putea fi mai degrabă un dezavantaj decât un beneficiu.</p><h2>Viitorul accesoriilor pentru pliabile</h2><p>Această abordare demonstrează că uneori, pentru a rezolva problemele de hardware, nu ai nevoie de materiale mai scumpe, ci de o mai bună colaborare între software și designul fizic. Dacă această metodă se dovedește a fi fiabilă pe termen lung, am putea vedea în sfârșit huse pentru pliabile care nu se mai rup după câteva luni de utilizare. Rămâne de văzut dacă marii producători de Android vor fi dispuși să sacrifice puțin din spațiul de afișare pentru a oferi utilizatorilor accesorii mai durabile și mai bine gândite.</p>",
+    "body_en": "<h2>A long-standing issue meets a clever software fix</h2><p>Foldable phone cases have long been a source of frustration for enthusiasts. From flimsy materials that break within weeks to adhesive-heavy designs that ruin the phone's aesthetic, the market has lacked a truly robust solution. A recent discovery regarding the iPhone Duo's software might finally provide the answer to these persistent hardware problems.</p><h2>The \"shift left edge\" feature explained</h2><p>The core issue with book-style foldable cases has always been the lack of clearance near the hinge. Accessory maker Dbrand has struggled for years with cases cracking due to the immense leverage required on the cover screen side. The solution, hidden deep within the iPhone Duo's settings, is a feature called \"shift left edge.\" By shifting the entire display 1.4mm to the right, the phone creates just enough physical space for a reinforced lip on the case's hinge side.</p><h2>Could Android follow suit?</h2><p>While this feature is currently unique to the iPhone Duo, there is a strong argument for Android manufacturers to adopt a similar approach. Foldable devices are notoriously tight on space, and manufacturers are constantly fighting for every millimeter. However, this isn't a silver bullet. Critics point out that shifting the display could interfere with on-screen elements, and for narrower foldables, losing 1.4mm of screen real estate might negatively impact the user experience.</p><h2>Redefining hardware-software synergy</h2><p>This development highlights a shift in how we approach accessory design. Instead of relying solely on material science, manufacturers are looking at how software can facilitate better hardware design. If this method proves successful in preventing case failures, it could set a new standard for the industry. Whether or not Android OEMs will prioritize case durability over absolute screen real estate remains the big question for the future of foldable devices.</p>",
+    "highlights_ro": [
+      "O setare software pe iPhone Duo mută ecranul cu 1.4mm pentru a face loc huselor.",
+      "Această schimbare elimină stresul mecanic care ducea la crăparea huselor Dbrand.",
+      "Producătorii de telefoane Android ar putea adopta această soluție pentru a îmbunătăți experiența utilizatorilor."
+    ],
+    "highlights_en": [
+      "A software setting on the iPhone Duo shifts the display by 1.4mm to accommodate case hinges.",
+      "This design change aims to prevent the common cracking issues seen in foldable cases.",
+      "Android manufacturers are being urged to consider similar software-hardware integration."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-11T18:13:00+00:00",
+    "source_names": [
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-11-iphone-duo-foldable-case-fix_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-11-iphone-duo-stock-update-holidays",
     "slug_ro": "iphone-duo-stocuri-disponibile-craciun",
     "url": "https://www.gsmarena.com/new_iphone_duo_ad_arrives_as_the_foldable_gets_easier_to_buy_before_the_holidays-news-75865.php",
