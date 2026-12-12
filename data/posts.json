@@ -421,6 +421,44 @@
     ]
   },
   {
+    "slug": "2026-12-11-ryanair-fbi-data-breaches",
+    "slug_ro": "brese-securitate-ryanair-fbi",
+    "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "breșă securitate Ryanair",
+    "focus_keyword_en": "Ryanair data breach",
+    "title_ro": "Breșe masive de securitate: Ryanair și FBI sub atac cibernetic",
+    "title_en": "Major Security Breaches: Ryanair and FBI Targeted by Hackers",
+    "summary": "A major data breach at Ryanair exposed 500,000 passengers, while the FBI faces allegations of covering up cyberattacks on its sensitive databases.",
+    "summary_ro": "Află cum o breșă la Ryanair a expus 500.000 de pasageri și ce date critice au fost furate din bazele de date FBI în urma unor atacuri cibernetice recente.",
+    "summary_en": "A major data breach at Ryanair exposed 500,000 passengers, while the FBI faces allegations of covering up cyberattacks on its sensitive databases.",
+    "body_ro": "<h2>Atac cibernetic major asupra Ryanair</h2><p>Compania aeriană Ryanair a notificat recent aproximativ 500.000 de pasageri cu privire la o breșă de securitate care a avut loc la furnizorul lor extern de plăți, APEXX. Incidentul, detectat în jurul datei de 3 decembrie 2026, a permis unor terți neautorizați să acceseze baza de date a procesatorului. Din fericire, compania a precizat că sistemele interne Ryanair nu au fost compromise, iar informațiile bancare ale clienților au rămas în siguranță.</p><p>Totuși, datele expuse includ nume, informații de contact și referințe de rezervare. Ryanair a suspendat temporar procesarea plăților prin APEXX și a restricționat modificările online ale rezervărilor pentru a preveni orice intervenție neautorizată. Pasagerii sunt sfătuiți să fie extrem de vigilenți în fața tentativelor de phishing, deoarece atacatorii ar putea folosi detaliile de zbor pentru a crea mesaje credibile.</p><h2>FBI, vizat de hackeri și acuzații de mușamalizare</h2><p>În paralel, situația securității cibernetice la nivel guvernamental a escaladat. Un atac asupra portalului de recrutare al FBI a dus la furtul datelor personale a cel puțin 100.000 de persoane, inclusiv fișiere de securitate ale unor oficiali de rang înalt. Grupul de hackeri ShinyHunters a revendicat atacul, exploatând o vulnerabilitate nepatchuită a serverului.</p><p>Mai mult, un membru al Congresului SUA a acuzat conducerea FBI de mușamalizarea unui al doilea incident, petrecut în noiembrie, care a vizat Centrul Național de Informații Criminalistice (NCIC). Această bază de date conține peste 18 milioane de înregistrări și este utilizată de forțele de ordine. Acuzațiile sugerează că directorul FBI ar fi ordonat personalului să evite documentarea scrisă a breșei, declanșând o investigație parlamentară.</p><h2>Riscurile pentru utilizatorii obișnuiți</h2><p>Aceste incidente demonstrează că nici cele mai mari organizații nu sunt imune la atacuri. Pentru utilizatori, principala lecție rămâne prudența. În cazul Ryanair, atacatorii pot folosi datele de zbor pentru a trimite mesaje personalizate, cerând plăți suplimentare sau confirmări de date. Este esențial să nu accesați link-uri din mesaje nesolicitate și să verificați întotdeauna sursa comunicărilor.</p><p>Securitatea datelor personale a devenit o provocare globală, iar dependența de furnizori terți, așa cum a fost cazul Ryanair, reprezintă veriga slabă în lanțul de protecție. Indiferent dacă este vorba de o companie aeriană sau de o agenție guvernamentală, expunerea datelor personale poate duce la fraude pe termen lung, motiv pentru care monitorizarea activității conturilor și utilizarea autentificării în doi pași sunt măsuri obligatorii în contextul actual.</p>",
+    "body_en": "<h2>Ryanair hit by third-party data breach</h2><p>Irish airline Ryanair has disclosed a significant data breach involving its third-party payment processor, APEXX. The incident, which occurred around December 3, 2026, resulted in the exposure of personal information for approximately 500,000 passengers. Ryanair was quick to clarify that its own IT systems remained secure and that no payment card information was compromised during the attack.</p><p>The exposed data includes passenger names, contact details, and flight booking references. As a precautionary measure, Ryanair has suspended payment processing through APEXX and disabled certain online booking modification features to prevent unauthorized changes to reservations. The airline has warned customers to be wary of targeted phishing attempts, as attackers may use the stolen booking information to craft highly convincing fraudulent communications.</p><h2>FBI faces cyberattacks and cover-up allegations</h2><p>Simultaneously, the U.S. Federal Bureau of Investigation is dealing with a major security crisis. A cyberattack on the FBI’s career portal allowed hackers from the ShinyHunters group to steal personal information belonging to at least 100,000 individuals, including security clearance files for White House staff and federal judges. The breach was made possible by an unpatched vulnerability in the bureau's website.</p><p>Beyond the initial breach, a senior U.S. lawmaker has accused the FBI director of attempting to cover up a second, more sensitive incident in November. This second breach reportedly targeted the National Crime Information Center (NCIC), a database containing over 18 million records used by law enforcement agencies. Allegations suggest that instructions were given to avoid documenting the investigation into this breach in writing, sparking a formal congressional inquiry.</p><h2>The broader impact on data security</h2><p>These events serve as a stark reminder of the fragile state of digital security. For the average consumer, the Ryanair incident highlights the risks associated with third-party vendors. Even when a primary company maintains strong security, a breach at a partner can lead to the exposure of sensitive personal data. This emphasizes the need for companies to strictly audit the security practices of every service provider they integrate.</p><p>The FBI breaches, on the other hand, raise serious questions about the resilience of government infrastructure. When sensitive databases containing millions of records are left vulnerable, the potential for identity theft and espionage is immense. As these groups continue to exploit unpatched systems, the importance of proactive security monitoring and robust data encryption cannot be overstated. Users should remain vigilant, monitor their accounts for suspicious activity, and always treat unexpected communications with extreme skepticism.</p>",
+    "highlights_ro": [
+      "Ryanair a confirmat o breșă la un furnizor terț, APEXX, care a expus datele a 500.000 de pasageri.",
+      "FBI se confruntă cu acuzații de mușamalizare după ce hackeri au accesat datele a 100.000 de persoane și baza de date NCIC.",
+      "Atacurile subliniază vulnerabilitatea critică a sistemelor terțe și a portalurilor guvernamentale în fața grupurilor de hackeri."
+    ],
+    "highlights_en": [
+      "Ryanair confirmed a third-party breach at payment provider APEXX, exposing 500,000 passengers' booking details.",
+      "The FBI is under fire after hackers stole 100,000 personnel records and allegedly accessed the NCIC database.",
+      "Both incidents highlight critical vulnerabilities in third-party services and government cyber infrastructure."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-11T20:16:48+00:00",
+    "source_names": [
+      "BleepingComputer",
+      "TechCrunch"
+    ],
+    "images": [
+      "assets/images/2026-12-11-ryanair-fbi-data-breaches_1.jpg",
+      "assets/images/2026-12-11-ryanair-fbi-data-breaches_2.jpg",
+      "assets/images/2026-12-11-ryanair-fbi-data-breaches_3.jpg",
+      "assets/images/2026-12-11-ryanair-fbi-data-breaches_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-11-2026-tech-gift-guide",
     "slug_ro": "ghid-cadouri-tech-2026",
     "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
