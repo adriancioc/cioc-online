@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-12-new-apple-watch-apps/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T16:02:49+00:00</news:publication_date>
+      <news:title>Three New Apple Watch Apps: Claude, Grok, and Life360</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-12-new-apple-watch-apps/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T16:02:49+00:00</news:publication_date>
+      <news:title>Trei aplicații noi pentru Apple Watch: Claude, Grok și Life360</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-12-sony-wh-1000xm6-vs-bose-qc/</loc>
     <news:news>
       <news:publication>
@@ -1297,226 +1319,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T18:16:04+00:00</news:publication_date>
       <news:title>Google Gemini primește plugin-uri tematice pentru productivitate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-gemini-chrome-update-skills/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T18:00:00+00:00</news:publication_date>
-      <news:title>Gemini in Chrome: Three New Productivity Features</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-gemini-chrome-update-skills/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T18:00:00+00:00</news:publication_date>
-      <news:title>Gemini în Chrome: Trei funcții noi pentru productivitate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-google-updates-pixel-launcher-search/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T17:34:43+00:00</news:publication_date>
-      <news:title>Google modernizes the Pixel Launcher search bar</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-google-updates-pixel-launcher-search/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T17:34:43+00:00</news:publication_date>
-      <news:title>Google modernizează bara de căutare din Pixel Launcher</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-google-playground-ai-global-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T17:00:00+00:00</news:publication_date>
-      <news:title>Google Playground AI Expands Globally to 30+ Countries</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-google-playground-ai-global-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T17:00:00+00:00</news:publication_date>
-      <news:title>Google Playground AI se extinde global: jocuri create prin text</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-gemini-new-connected-apps/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T17:00:00+00:00</news:publication_date>
-      <news:title>Google Gemini gets major productivity boost with new app integrations</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-gemini-new-connected-apps/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T17:00:00+00:00</news:publication_date>
-      <news:title>Google Gemini devine hub-ul tău central: noi integrări și Apple Health</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-holiday-tech-deals-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T16:52:33+00:00</news:publication_date>
-      <news:title>Holiday Tech Deals: Pixel Watch 5 and Galaxy Watch 9</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-holiday-tech-deals-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T16:52:33+00:00</news:publication_date>
-      <news:title>Reduceri de sezon: Oferte la Pixel Watch 5 și Galaxy Watch 9</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-apple-managed-financing-restricted-mode-iphone/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T16:50:15+00:00</news:publication_date>
-      <news:title>Apple Introduces Managed Financing That Disables iPhone Apps on Missed…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-apple-managed-financing-restricted-mode-iphone/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T16:50:15+00:00</news:publication_date>
-      <news:title>Apple lansează Managed Financing: iPhone-ul blochează aplicațiile la…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-apple-and-google-holiday-deals-amazon/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T16:34:45+00:00</news:publication_date>
-      <news:title>Major Apple and Google Hardware Discounts Land on Amazon</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-apple-and-google-holiday-deals-amazon/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T16:34:45+00:00</news:publication_date>
-      <news:title>Reduceri masive la dispozitive Apple și Google pe Amazon</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-xiaomi-watch-6-1200mah-battery/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T16:32:02+00:00</news:publication_date>
-      <news:title>Xiaomi Watch 6 Debuts with Massive 1200mAh Battery</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-xiaomi-watch-6-1200mah-battery/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T16:32:02+00:00</news:publication_date>
-      <news:title>Xiaomi Watch 6: Baterie de 1200mAh și control prin gesturi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-nvidia-relaunching-rtx-3070-ti/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T15:26:37+00:00</news:publication_date>
-      <news:title>Nvidia might relaunch GeForce RTX 3070 Ti in 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-nvidia-relaunching-rtx-3070-ti/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T15:26:37+00:00</news:publication_date>
-      <news:title>Nvidia ar putea relansa GeForce RTX 3070 Ti în 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-openai-resources-human-rights-defenders/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T14:00:00+00:00</news:publication_date>
-      <news:title>OpenAI Launches Resources for Human Rights Defenders</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-openai-resources-human-rights-defenders/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T14:00:00+00:00</news:publication_date>
-      <news:title>OpenAI lansează resurse dedicate apărătorilor drepturilor omului</news:title>
     </news:news>
   </url>
 </urlset>

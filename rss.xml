@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Three New Apple Watch Apps: Claude, Grok, and Life360</title>
+    <link>https://cioc.online/en/posts/2026-12-12-new-apple-watch-apps/</link>
+    <guid>https://cioc.online/en/posts/2026-12-12-new-apple-watch-apps/</guid>
+    <description>Apple Watch gets three major app launches in December: Claude, Grok, and Life360. Discover how they work and what they bring to users.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-12-new-apple-watch-apps_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Sony WH-1000XM6 vs Bose QuietComfort Ultra: 2026 Showdown</title>
     <link>https://cioc.online/en/posts/2026-12-12-sony-wh-1000xm6-vs-bose-qc/</link>
     <guid>https://cioc.online/en/posts/2026-12-12-sony-wh-1000xm6-vs-bose-qc/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-11-whatsapp-original-quality-media/</guid>
     <description>WhatsApp is testing a new feature on Android beta that allows users to send photos and videos in original quality without compression.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-11-whatsapp-original-quality-media_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google Wallet tightens security for NFC payments</title>
-    <link>https://cioc.online/en/posts/2026-12-11-google-wallet-tightens-nfc-security/</link>
-    <guid>https://cioc.online/en/posts/2026-12-11-google-wallet-tightens-nfc-security/</guid>
-    <description>Google Wallet is enforcing stricter biometric authentication for contactless payments. Learn how this update impacts your daily transactions.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-11-google-wallet-tightens-nfc-security_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
