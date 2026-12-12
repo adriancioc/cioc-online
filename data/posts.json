@@ -893,6 +893,40 @@
     ]
   },
   {
+    "slug": "2026-12-11-cdc-updates-measles-death-toll",
+    "slug_ro": "cdc-corecteaza-cifrele-deceselor-rujeola",
+    "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "decese rujeola CDC",
+    "focus_keyword_en": "CDC measles death toll",
+    "title_ro": "CDC raportează corect decesele de rujeolă după presiuni politice",
+    "title_en": "CDC corrects measles death toll after political interference",
+    "summary": "The CDC has updated its 2026 measles death count to 17, correcting previous data deletions ordered by Robert F. Kennedy Jr.",
+    "summary_ro": "CDC actualizează bilanțul deceselor cauzate de rujeolă în 2026, după ce datele au fost anterior modificate nejustificat de Robert F. Kennedy Jr.",
+    "summary_en": "The CDC has updated its 2026 measles death count to 17, correcting previous data deletions ordered by Robert F. Kennedy Jr.",
+    "body_ro": "<h2>O schimbare necesară pentru transparența datelor</h2><p>Centrul pentru Controlul și Prevenirea Bolilor (CDC) din SUA a anunțat o actualizare majoră a bilanțului deceselor cauzate de rujeolă în anul 2026. Instituția raportează acum 17 decese, o cifră care aliniază datele federale cu rapoartele furnizate de departamentele de sănătate publică ale statelor americane. Această corecție vine după o perioadă marcată de controverse, în care datele oficiale au fost modificate prin ordinul secretarului sănătății, Robert F. Kennedy Jr.</p><h2>Definiția clinică a decesului prin rujeolă</h2><p>Până în prezent, absența unei definiții standardizate a permis interpretări subiective care au afectat acuratețea statisticilor. Noua definiție adoptată de Consiliul Epidemiologilor de Stat și Teritoriali (CSTE) stabilește clar criteriile: un deces este considerat asociat rujeolei dacă pacientul a fost testat pozitiv, a prezentat simptome și a intrat în contact cu un caz confirmat, sau a murit în termen de 30 de zile de la infecție din cauza unor complicații documentate.</p><p>Această standardizare elimină posibilitatea ca oficialii să elimine arbitrar decese din evidențele oficiale, așa cum s-a întâmplat în cursul acestui an. Directorul CDC, Erica Schwartz, a subliniat importanța acestui standard pentru a asigura o monitorizare transparentă a focarelor active.</p><h2>Impactul asupra sănătății publice</h2><p>Dincolo de cifre, situația subliniază importanța integrității datelor în gestionarea crizelor sanitare. În timp ce CDC a raportat 7.828 de cazuri de rujeolă în 2026, o creștere de 885 de cazuri față de săptămâna anterioară, accentul pus pe raportarea corectă este esențial pentru mobilizarea resurselor de prevenție. Deși comunicatul oficial al CDC a evitat menționarea directă a vaccinului MMR, organizațiile partenere precum CSTE continuă să recomande imunizarea ca singură metodă eficientă de protecție împotriva complicațiilor grave și a deceselor evitabile.</p><p>Această revenire la raportarea bazată pe dovezi este un pas crucial pentru restabilirea încrederii în instituțiile de sănătate publică, într-un moment în care numărul total de cazuri la nivel național continuă să crească alarmant.</p>",
+    "body_en": "<h2>Restoring data integrity at the CDC</h2><p>The US Centers for Disease Control and Prevention (CDC) has officially updated its measles death toll for 2026, now reporting 17 deaths. This figure aligns federal data with reports from state health departments, marking a significant reversal after months of controversy surrounding the agency's reporting practices under Health Secretary Robert F. Kennedy Jr.</p><h2>Standardizing the definition of a measles death</h2><p>The discrepancy in reporting was largely attributed to the lack of a unified national definition for what constitutes a measles-associated death. To rectify this, the Council of State and Territorial Epidemiologists (CSTE) developed a standardized clinical criterion. Under these new guidelines, a death is classified as measles-associated if the individual tested positive for the virus, showed symptoms after contact with a confirmed case, or died within 30 days of infection due to documented complications.</p><p>This move effectively prevents the unilateral deletion of data that occurred earlier this year, when officials questioned the validity of state-reported deaths without providing evidence. CDC Director Erica Schwartz noted that implementing this common standard is vital for transparency and effective outbreak management.</p><h2>The ongoing measles outbreak</h2><p>The update comes as the national case count continues to climb, reaching 7,828 cases for 2026—an increase of 885 cases in just one week. While the CDC's latest press release focused on the reporting methodology, public health experts continue to emphasize that accurate data is essential for mobilizing prevention efforts.</p><p>Although the agency's recent statement did not explicitly advocate for the MMR vaccine, the CSTE and other health organizations maintain that vaccination remains the primary defense against the severe outcomes associated with the virus. The implementation of this standardized definition is a necessary step toward restoring the accuracy of federal health data and ensuring that the true toll of the current outbreaks is understood by the public and policymakers alike.</p>",
+    "highlights_ro": [
+      "CDC a recunoscut oficial 17 decese cauzate de rujeolă în 2026, corectând bilanțul anterior de 13.",
+      "Modificarea a survenit după adoptarea unei definiții clinice standardizate la nivel național pentru decesele asociate rujeolei.",
+      "Transparența datelor a fost restabilită după ce, anterior, oficialii au eliminat nejustificat cazuri din raportările federale."
+    ],
+    "highlights_en": [
+      "The CDC now reports 17 measles deaths for 2026, up from the previously reported 13.",
+      "A new standardized national definition for measles-associated deaths has been implemented to ensure data accuracy.",
+      "The move follows controversy over the removal of state-reported data from federal records earlier this year."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-11T19:49:32+00:00",
+    "source_names": [
+      "Ars Technica"
+    ],
+    "images": [
+      "assets/images/2026-12-11-cdc-updates-measles-death-toll_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-11-switchbot-hub-4-apple-home-control",
     "slug_ro": "switchbot-hub-4-control-fizic-apple",
     "url": "https://9to5mac.com/2026/12/11/switchbot-hub-4-gives-apple-home-a-knob-buttons-and-a-screen/",
