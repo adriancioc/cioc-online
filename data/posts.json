@@ -1642,6 +1642,40 @@
     ]
   },
   {
+    "slug": "2026-12-11-whatsapp-gets-autonomous-muse-ai",
+    "slug_ro": "whatsapp-primeste-muse-ai-autonom",
+    "url": "https://zonait.ro/whatsapp-muse-ai/",
+    "category": "APLICAȚII",
+    "virality_score": 9,
+    "focus_keyword_ro": "WhatsApp Muse AI",
+    "focus_keyword_en": "WhatsApp Muse AI",
+    "title_ro": "WhatsApp devine autonom: Muse AI va răspunde la mesaje în locul tău",
+    "title_en": "WhatsApp goes autonomous: Muse AI will reply to messages for you",
+    "summary": "Meta is bringing autonomous Muse AI features to WhatsApp. Learn how the assistant will handle messages, groups, and tasks on your behalf.",
+    "summary_ro": "Meta extinde funcțiile Muse AI pe WhatsApp. Află cum asistentul va putea trimite mesaje, crea grupuri și gestiona conversațiile în mod autonom.",
+    "summary_en": "Meta is bringing autonomous Muse AI features to WhatsApp. Learn how the assistant will handle messages, groups, and tasks on your behalf.",
+    "body_ro": "<h2>Revoluția AI ajunge în WhatsApp</h2><p>Meta pregătește o schimbare majoră pentru WhatsApp, transformând asistentul Muse AI dintr-un simplu chatbot într-un agent autonom capabil să gestioneze conversațiile în locul tău. Această mișcare face parte din strategia Meta de a monetiza investițiile masive în inteligența artificială, oferind utilizatorilor un ajutor digital care nu doar comunică, ci și execută sarcini concrete.</p><h2>Ce va putea face Muse AI pentru tine</h2><p>Conform informațiilor recente, Muse AI va primi permisiuni extinse pentru a interacționa cu aplicația ta de mesagerie. Printre funcțiile cheie se numără:</p><ul><li><strong>Gestionarea mesajelor:</strong> AI-ul va putea identifica mesajele necitite și va genera răspunsuri pe baza indicațiilor tale sumare.</li><li><strong>Administrarea grupurilor:</strong> Muse AI va putea crea grupuri noi, seta subiecte și adăuga participanți în mod automat.</li><li><strong>Organizare și curățenie:</strong> Agentul va putea crea sondaje în chaturi și va avea capacitatea de a șterge fișiere media în bloc, pe baza unor criterii specifice.</li><li><strong>Integrare cu Calendarul:</strong> Dacă acorzi permisiunile necesare, AI-ul va putea crea evenimente WhatsApp direct din conversațiile existente.</li></ul><h2>Cine va beneficia de aceste funcții?</h2><p>Deși Meta nu a anunțat o dată oficială de lansare, este aproape cert că aceste capabilități avansate vor fi rezervate abonaților Muse AI. Strategia este clară: WhatsApp reprezintă baza de utilizatori cea mai numeroasă a companiei, iar transformarea acestui serviciu într-un asistent personal complet este metoda principală prin care Meta speră să amortizeze costurile imense de dezvoltare a inteligenței artificiale.</p><p>Testele inițiale vor fi cel mai probabil limitate la versiunea WhatsApp Beta și la utilizatorii vorbitori de limba engleză. Cu toate acestea, având în vedere ritmul alert al dezvoltărilor Meta, lansarea globală ar putea avea loc mai repede decât ne-am aștepta. Rămâne de văzut cât de confortabili vor fi utilizatorii cu ideea de a lăsa un algoritm să le gestioneze viața socială digitală și dacă beneficiile de productivitate vor justifica costul abonamentului.</p>",
+    "body_en": "<h2>The AI revolution hits WhatsApp</h2><p>Meta is preparing a major shift for WhatsApp, transforming the Muse AI assistant from a simple chatbot into an autonomous agent capable of managing conversations on your behalf. This move is part of Meta's strategy to monetize its massive investments in artificial intelligence, providing users with a digital helper that doesn't just talk, but executes concrete tasks.</p><h2>What Muse AI will do for you</h2><p>According to recent reports, Muse AI will receive extended permissions to interact with your messaging app. Key features include:</p><ul><li><strong>Message management:</strong> The AI will be able to identify unread messages and generate responses based on your brief instructions.</li><li><strong>Group administration:</strong> Muse AI will be able to create new groups, set topics, and add participants automatically.</li><li><strong>Organization and cleanup:</strong> The agent will be able to create polls in chats and will have the ability to bulk-delete media files based on specific criteria.</li><li><strong>Calendar integration:</strong> If you grant the necessary permissions, the AI will be able to create WhatsApp events directly from existing conversations.</li></ul><h2>Who will benefit from these features?</h2><p>While Meta has not announced an official release date, it is almost certain that these advanced capabilities will be reserved for Muse AI subscribers. The strategy is clear: WhatsApp represents the company's largest user base, and transforming this service into a complete personal assistant is the primary way Meta hopes to recoup the immense costs of AI development.</p><p>Initial testing will likely be limited to the WhatsApp Beta version and English-speaking users. However, given the rapid pace of Meta's developments, a global rollout could happen sooner than expected. It remains to be seen how comfortable users will be with the idea of letting an algorithm manage their digital social life and whether the productivity benefits will justify the subscription cost.</p>",
+    "highlights_ro": [
+      "Meta integrează Muse AI în WhatsApp pentru a automatiza gestionarea mesajelor și a grupurilor.",
+      "Funcțiile includ răspunsuri automate, crearea de sondaje, gestionarea evenimentelor și curățarea fișierelor media.",
+      "Aceste capabilități avansate vor fi cel mai probabil rezervate abonaților serviciului Muse AI."
+    ],
+    "highlights_en": [
+      "Meta is integrating Muse AI into WhatsApp to automate message management and group tasks.",
+      "Features include automated replies, poll creation, event scheduling, and media cleanup.",
+      "These advanced capabilities are expected to be exclusive to Muse AI subscribers."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-11T08:55:48+00:00",
+    "source_names": [
+      "Zona IT"
+    ],
+    "images": [
+      "assets/images/2026-12-11-whatsapp-gets-autonomous-muse-ai_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-11-samsung-smart-home-savings-us",
     "slug_ro": "samsung-smart-home-savings-sua",
     "url": "https://news.samsung.com/global/samsung-expands-smart-home-savings-to-42-us-states",
