@@ -1322,6 +1322,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-10-google-playground-ai-global-launch/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T17:00:00+00:00</news:publication_date>
+      <news:title>Google Playground AI Expands Globally to 30+ Countries</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-10-google-playground-ai-global-launch/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10T17:00:00+00:00</news:publication_date>
+      <news:title>Google Playground AI se extinde global: jocuri create prin text</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-10-gemini-new-connected-apps/</loc>
     <news:news>
       <news:publication>
