@@ -530,6 +530,41 @@
     ]
   },
   {
+    "slug": "2026-12-11-iphone-21-privacy-island-rumor",
+    "slug_ro": "iphone-21-privacy-island-zvon",
+    "url": "https://www.macrumors.com/2026/12/11/iphone-21-could-feature-privacy-island/",
+    "category": "TELEFOANE",
+    "virality_score": 8,
+    "focus_keyword_ro": "iPhone 21 Privacy Island",
+    "focus_keyword_en": "iPhone 21 Privacy Island",
+    "title_ro": "iPhone 21 ar putea primi o funcție Privacy Island pentru ecran",
+    "title_en": "iPhone 21 Rumored to Feature Privacy Island Display Tech",
+    "summary": "The upcoming iPhone 21 might introduce a Privacy Island feature to hide Dynamic Island content from side-angle viewers.",
+    "summary_ro": "Viitorul iPhone 21 ar putea introduce o zonă de confidențialitate în Dynamic Island care ascunde notificările privirilor indiscrete din lateral.",
+    "summary_en": "The upcoming iPhone 21 might introduce a Privacy Island feature to hide Dynamic Island content from side-angle viewers.",
+    "body_ro": "<h2>Confidențialitate avansată pe iPhone 21</h2><p>Viitorul iPhone 21 ar putea aduce o schimbare majoră în modul în care interacționăm cu Dynamic Island. Conform unor informații recente distribuite de leaker-ul Ice Universe, Apple lucrează la o funcție numită Privacy Island, menită să protejeze conținutul afișat în partea de sus a ecranului de privirile curioase ale celor din jur.</p><h2>Cum ar funcționa Privacy Island</h2><p>Conceptul prezentat arată cum Dynamic Island poate deveni invizibilă sau neagră atunci când ecranul este privit dintr-un unghi lateral, în timp ce restul interfeței rămâne perfect vizibil. Această tehnologie ar permite utilizatorilor să verifice notificările sau Live Activities fără a expune informații sensibile persoanelor aflate în imediata apropiere.</p><p>Această abordare tehnică ar restricționa unghiul de vizualizare al Dynamic Island independent de restul ecranului. Este o soluție elegantă pentru cei care primesc frecvent notificări private în locuri publice, cum ar fi în transportul în comun sau la birou.</p><h2>Comparația cu tehnologia existentă</h2><p>Nu este o idee complet nouă în industria smartphone-urilor. Samsung oferă deja o capabilitate similară numită Privacy Display pe modelul Galaxy S26 Ultra. Această funcție limitează vizibilitatea din unghiuri laterale și poate fi configurată să se activeze doar pentru ferestrele de notificare, protejând totodată ecranele de introducere a parolelor.</p><p>Apple a explorat anterior tehnologii de confidențialitate pentru ecrane prin diverse brevete care vizează unghiuri de vizualizare ajustabile. Deși implementarea pe iPhone 21 rămâne la stadiul de zvon, direcția în care se îndreaptă producătorii este clară: protecția datelor personale nu mai ține doar de software, ci devine o componentă hardware integrată în display.</p><h2>Ce urmează pentru Apple</h2><p>Dincolo de iPhone, analiștii de la Omdia au prognozat anterior că și laptopurile MacBook ar putea adopta ecrane cu tehnologie de confidențialitate până în anul 2029. Dacă Apple reușește să miniaturizeze și să eficientizeze această tehnologie pentru Dynamic Island, iPhone 21 ar putea deveni unul dintre cele mai sigure telefoane din punct de vedere al vizualizării conținutului privat.</p><p>Rămâne de văzut dacă această funcție va ajunge pe modelul final sau dacă Apple va alege o altă metodă de implementare. Până atunci, utilizatorii pot doar să speculeze asupra modului în care acest Privacy Island va schimba utilizarea zilnică a dispozitivului.</p>",
+    "body_en": "<h2>Advanced Privacy on iPhone 21</h2><p>The upcoming iPhone 21 could bring a major change to how we interact with the Dynamic Island. According to recent information shared by leaker Ice Universe, Apple is working on a feature called Privacy Island, designed to protect content displayed at the top of the screen from prying eyes.</p><h2>How Privacy Island Works</h2><p>The concept shows how the Dynamic Island can become invisible or black when the screen is viewed from a side angle, while the rest of the interface remains perfectly visible. This technology would allow users to check notifications or Live Activities without exposing sensitive information to people sitting nearby.</p><p>This technical approach would restrict the viewing angle of the Dynamic Island independently of the rest of the display. It is an elegant solution for those who frequently receive private notifications in public spaces, such as on public transport or at the office.</p><h2>Comparison with Existing Tech</h2><p>This is not an entirely new idea in the smartphone industry. Samsung already offers a similar capability called Privacy Display on the Galaxy S26 Ultra. This feature restricts visibility from side angles and can be configured to activate only for notification pop-ups, while also protecting password entry screens.</p><p>Apple has previously explored privacy display technologies through various patents covering adjustable viewing angles. Although the implementation on the iPhone 21 remains a rumor, the direction in which manufacturers are heading is clear: personal data protection is no longer just about software, but is becoming hardware integrated into the display.</p><h2>What's Next for Apple</h2><p>Beyond the iPhone, analysts at Omdia have previously forecasted that MacBooks could also adopt privacy screen technology by 2029. If Apple manages to miniaturize and streamline this technology for the Dynamic Island, the iPhone 21 could become one of the most secure phones in terms of private content viewing.</p><p>It remains to be seen if this feature will make it to the final model or if Apple will choose a different implementation method. Until then, users can only speculate on how this Privacy Island will change daily device usage.</p>",
+    "highlights_ro": [
+      "Un nou zvon sugerează că iPhone 21 va include o zonă de confidențialitate în Dynamic Island.",
+      "Tehnologia ar limita unghiul de vizualizare pentru notificări și activități live, similar cu Privacy Display de la Samsung.",
+      "Apple explorează de ani de zile ecrane cu unghiuri de vizualizare ajustabile prin brevete."
+    ],
+    "highlights_en": [
+      "New rumors suggest the iPhone 21 will feature a privacy area within the Dynamic Island.",
+      "The tech restricts viewing angles for notifications and live activities, similar to Samsung's Privacy Display.",
+      "Apple has been researching adjustable viewing angle screen technology for years."
+    ],
+    "story_type": "rumor_leak",
+    "published_at": "2026-12-11T12:56:53+00:00",
+    "source_names": [
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-11-iphone-21-privacy-island-rumor_1.jpg",
+      "assets/images/2026-12-11-iphone-21-privacy-island-rumor_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-11-pixel-11-pro-phone-of-the",
     "slug_ro": "pixel-11-pro-telefonul-anului-2026",
     "url": "https://www.androidauthority.com/best-phone-2026-editors-choice-android-authority-3743273/",

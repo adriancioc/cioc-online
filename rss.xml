@@ -110,6 +110,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-11-iphone-duo-durability-test-results_1.jpg" medium="image" />
   </item>
   <item>
+    <title>iPhone 21 Rumored to Feature Privacy Island Display Tech</title>
+    <link>https://cioc.online/en/posts/2026-12-11-iphone-21-privacy-island-rumor/</link>
+    <guid>https://cioc.online/en/posts/2026-12-11-iphone-21-privacy-island-rumor/</guid>
+    <description>The upcoming iPhone 21 might introduce a Privacy Island feature to hide Dynamic Island content from side-angle viewers.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-11-iphone-21-privacy-island-rumor_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Google Pixel 11 Pro is the Phone of the Year 2026</title>
     <link>https://cioc.online/en/posts/2026-12-11-pixel-11-pro-phone-of-the/</link>
     <guid>https://cioc.online/en/posts/2026-12-11-pixel-11-pro-phone-of-the/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-10-turntag-malware-targets-industrial-systems/</guid>
     <description>TurnTag malware is targeting Rockwell Automation controllers in critical infrastructure. Learn how this threat manipulates industrial settings.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-10-turntag-malware-targets-industrial-systems_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple Rumors: macOS 27.3, iOS AI, and New Materials</title>
-    <link>https://cioc.online/en/posts/2026-12-10-apple-rumors-macos-ios-future/</link>
-    <guid>https://cioc.online/en/posts/2026-12-10-apple-rumors-macos-ios-future/</guid>
-    <description>We analyze the latest rumors regarding macOS 27.3, the future of AI on iOS, and Apple&#x27;s development of new sustainable materials for accessories.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-10-apple-rumors-macos-ios-future_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
