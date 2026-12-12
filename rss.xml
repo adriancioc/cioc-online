@@ -19,6 +19,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-11-why-apple-kept-airpods-eq-simple_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Urgent firmware update for MECOOL devices to remove malware</title>
+    <link>https://cioc.online/en/posts/2026-12-11-mecool-malware-firmware-update/</link>
+    <guid>https://cioc.online/en/posts/2026-12-11-mecool-malware-firmware-update/</guid>
+    <description>MECOOL has released a firmware update to remove a dangerous botnet malware that turned millions of Android TV boxes into a criminal network.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-11-mecool-malware-firmware-update_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>2026 Tech Gift Guide: Top Picks and Gadget Trends</title>
     <link>https://cioc.online/en/posts/2026-12-11-2026-tech-gift-guide/</link>
     <guid>https://cioc.online/en/posts/2026-12-11-2026-tech-gift-guide/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-10-android-app-game-deals-december/</guid>
     <description>Check out the latest Android app and game deals on the Google Play Store. Save on premium titles like Star Wars KOTOR and Ace Attorney today.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-10-android-app-game-deals-december_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>PlayStation 5 Stock Shortages: The Reality of Current Availability</title>
-    <link>https://cioc.online/en/posts/2026-12-10-playstation-5-stock-shortages-update/</link>
-    <guid>https://cioc.online/en/posts/2026-12-10-playstation-5-stock-shortages-update/</guid>
-    <description>PlayStation 5 remains difficult to find in stock. We analyze the factors behind the ongoing console shortages and the impact of high-demand games.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-10-playstation-5-stock-shortages-update_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

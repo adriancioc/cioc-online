@@ -69,6 +69,40 @@
     ]
   },
   {
+    "slug": "2026-12-11-mecool-malware-firmware-update",
+    "slug_ro": "mecool-update-securitate-malware",
+    "url": "https://www.androidauthority.com/android-tv-box-maker-firmware-update-3745805/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "securitate Android TV",
+    "focus_keyword_en": "Android TV security update",
+    "title_ro": "Update urgent pentru dispozitivele MECOOL: Elimină malware-ul",
+    "title_en": "Urgent firmware update for MECOOL devices to remove malware",
+    "summary": "MECOOL has released a firmware update to remove a dangerous botnet malware that turned millions of Android TV boxes into a criminal network.",
+    "summary_ro": "Producătorul MECOOL a lansat un update de firmware pentru a elimina un malware periculos care a transformat milioane de TV box-uri într-un botnet.",
+    "summary_en": "MECOOL has released a firmware update to remove a dangerous botnet malware that turned millions of Android TV boxes into a criminal network.",
+    "body_ro": "<h2>Update de securitate critic pentru utilizatorii MECOOL</h2><p>Dacă deții un dispozitiv de streaming de la MECOOL, este timpul să verifici setările sistemului. Producătorul a lansat recent un update de firmware menit să elimine un malware de tip botnet care a compromis milioane de unități la nivel global. Această măsură vine după ce Google a expus o vulnerabilitate majoră care a transformat set-top box-urile în instrumente pentru activități ilegale.</p><h2>Ce trebuie să știi despre noul firmware</h2><p>Update-ul vizează mai multe modele populare, printre care KM2 Plus, KM2, KM7 Plus, MEgo1 4K, KM9 PRO Max și KM2 PLUS Deluxe. Deși MECOOL a evitat să numească explicit malware-ul în notele de lansare, natura update-ului confirmă gravitatea situației. Procesul de instalare forțează o resetare completă la setările din fabrică, ceea ce înseamnă că toate aplicațiile și datele stocate local vor fi șterse definitiv.</p><p>Este important de menționat că, în cazul modelului KM2 Plus Deluxe, utilizatorii au raportat probleme de conectivitate Wi-Fi după instalare. Producătorul recomandă utilizarea unei conexiuni prin cablu Ethernet până la remedierea bug-ului printr-un update viitor.</p><h2>Cine este responsabil pentru această breșă?</h2><p>Investigația Google a scos la iveală un adevăr șocant: nu a fost vorba despre un atac extern, ci despre o acțiune deliberată. Videostrong Technology Co., producătorul din spatele brandului MECOOL, a fost acuzat că a dezvoltat și implementat intenționat un backdoor pentru câștiguri financiare, vânzând acces la dispozitivele utilizatorilor către entități criminale.</p><p>Deși Google a reușit să oprească botnet-ul la nivel de infrastructură, singura metodă prin care utilizatorii pot elimina complet codul malițios de pe hardware-ul lor este instalarea acestui firmware oficial. Dacă nu te simți în siguranță folosind în continuare aceste dispozitive, piața oferă alternative verificate de la producători precum Xiaomi sau soluții dedicate de la Google.</p>",
+    "body_en": "<h2>Critical security update for MECOOL users</h2><p>If you own a MECOOL streaming device, it is time to check your system settings. The manufacturer has released a firmware update designed to remove a botnet malware that compromised millions of units globally. This action follows a major investigation by Google, which exposed a vulnerability that turned set-top boxes into tools for illegal activities.</p><h2>What you need to know about the new firmware</h2><p>The update covers several popular models, including the KM2 Plus, KM2, KM7 Plus, MEgo1 4K, KM9 PRO Max, and KM2 PLUS Deluxe. While MECOOL did not explicitly name the malware in its release notes, the nature of the update confirms the severity of the situation. The installation process triggers a full factory reset, meaning all apps and local data will be permanently wiped.</p><p>It is important to note that for the KM2 Plus Deluxe model, users have reported Wi-Fi connectivity issues following the update. The manufacturer recommends using a wired Ethernet connection until a future patch resolves the bug.</p><h2>Who is responsible for the breach?</h2><p>Google's investigation revealed a shocking truth: this was not an external hack, but a deliberate action. Videostrong Technology Co., the manufacturer behind the MECOOL brand, has been accused of intentionally developing and deploying a backdoor for financial gain, selling access to user devices to criminal entities.</p><p>Although Google has already shut down the botnet at the infrastructure level, the only way for users to completely remove the malicious code from their hardware is to install this official firmware. If you no longer feel comfortable using these devices, the market offers verified alternatives from manufacturers like Xiaomi or dedicated solutions from Google.</p>",
+    "highlights_ro": [
+      "MECOOL a lansat un update de firmware pentru a curăța dispozitivele de un malware de tip botnet.",
+      "Update-ul resetează dispozitivele la setările din fabrică, ștergând toate datele și aplicațiile utilizatorilor.",
+      "Google a identificat producătorul Videostrong ca fiind responsabil pentru instalarea intenționată a backdoor-ului."
+    ],
+    "highlights_en": [
+      "MECOOL released a firmware update to remove botnet malware from various streaming boxes.",
+      "The update triggers a factory reset, wiping all user data and installed applications.",
+      "Google identified the manufacturer, Videostrong, as the source of the intentional backdoor."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-11T20:49:38+00:00",
+    "source_names": [
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-11-mecool-malware-firmware-update_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-11-2026-tech-gift-guide",
     "slug_ro": "ghid-cadouri-tech-2026",
     "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
