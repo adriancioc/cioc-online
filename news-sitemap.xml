@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-11-why-apple-kept-airpods-eq-simple/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T21:01:33+00:00</news:publication_date>
+      <news:title>Why Apple kept the new AirPods Custom EQ so simple</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-11-why-apple-kept-airpods-eq-simple/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T21:01:33+00:00</news:publication_date>
+      <news:title>De ce Apple a păstrat Custom EQ pe AirPods atât de simplu</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-11-2026-tech-gift-guide/</loc>
     <news:news>
       <news:publication>
@@ -1297,182 +1319,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T05:07:57+00:00</news:publication_date>
       <news:title>Google actualizează interfața Gemini pe Android și iPhone</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-essential-iphone-messages-features/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T00:55:59+00:00</news:publication_date>
-      <news:title>5 iMessage features on iPhone that simplify your digital life</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-essential-iphone-messages-features/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T00:55:59+00:00</news:publication_date>
-      <news:title>5 funcții iMessage pe iPhone care îți simplifică viața digitală</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-gemini-lab-best-buy-retail-spaces/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T00:35:26+00:00</news:publication_date>
-      <news:title>Google and Best Buy launch physical Gemini Lab spaces</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-gemini-lab-best-buy-retail-spaces/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T00:35:26+00:00</news:publication_date>
-      <news:title>Google și Best Buy lansează spațiile fizice Gemini Lab</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-ios-27-3-new-features/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T00:21:41+00:00</news:publication_date>
-      <news:title>iOS 27.3: Major Update Brings New AI Features to iPhone</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-ios-27-3-new-features/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T00:21:41+00:00</news:publication_date>
-      <news:title>iOS 27.3: Ce aduce nou actualizarea majoră pentru iPhone</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-pixel-camera-11-3-update-slider/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T00:10:00+00:00</news:publication_date>
-      <news:title>Pixel Camera 11.3 Update Rolls Out with Redesigned Viewfinder Sliders</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-pixel-camera-11-3-update-slider/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T00:10:00+00:00</news:publication_date>
-      <news:title>Pixel Camera 11.3 aduce controale manuale noi și setări de lansare</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-google-updates-gemini-notebook-gemini-4/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T23:00:00+00:00</news:publication_date>
-      <news:title>Google Updates Gemini Notebook with Gemini 4 Models</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-google-updates-gemini-notebook-gemini-4/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T23:00:00+00:00</news:publication_date>
-      <news:title>Google actualizează Gemini Notebook cu noile modele Gemini 4</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-google-gemini-4-ai-ultra-coding/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T22:30:00+00:00</news:publication_date>
-      <news:title>Google Brings Gemini 4 to Third-Party AI Coding Agents</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-google-gemini-4-ai-ultra-coding/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T22:30:00+00:00</news:publication_date>
-      <news:title>Google aduce Gemini 4 în medii terțe de programare</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-apple-maps-look-around-uk/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T22:22:32+00:00</news:publication_date>
-      <news:title>Apple Maps Look Around Now Available Across the United Kingdom</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-apple-maps-look-around-uk/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T22:22:32+00:00</news:publication_date>
-      <news:title>Apple Maps Look Around este acum disponibil în tot Regatul Unit</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-09-gemini-beats-siri-on-iphone/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T21:26:45+00:00</news:publication_date>
-      <news:title>Google Gemini becomes second most downloaded app on iPhone</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-09-gemini-beats-siri-on-iphone/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09T21:26:45+00:00</news:publication_date>
-      <news:title>Google Gemini devine a doua cea mai descărcată aplicație pe iPhone</news:title>
     </news:news>
   </url>
 </urlset>

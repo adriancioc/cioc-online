@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-11-why-apple-kept-airpods-eq-simple",
+    "slug_ro": "de-ce-este-simpla-egalizarea-airpods",
+    "url": "https://9to5mac.com/2026/12/11/apple-explains-why-the-new-custom-eq-feature-on-airpods-is-so-simple/",
+    "category": "GADGETURI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Custom EQ AirPods",
+    "focus_keyword_en": "Custom EQ AirPods",
+    "title_ro": "De ce Apple a păstrat Custom EQ pe AirPods atât de simplu",
+    "title_en": "Why Apple kept the new AirPods Custom EQ so simple",
+    "summary": "Apple explains the design philosophy behind the new Custom EQ feature for AirPods, prioritizing simplicity over complex audio settings.",
+    "summary_ro": "Apple explică filosofia din spatele funcției Custom EQ pentru AirPods: simplitate în loc de setări complexe pentru utilizatori.",
+    "summary_en": "Apple explains the design philosophy behind the new Custom EQ feature for AirPods, prioritizing simplicity over complex audio settings.",
+    "body_ro": "<h2>Filosofia Apple din spatele sunetului AirPods</h2><p>Odată cu lansarea iOS 27, Apple a adus în sfârșit o funcție cerută de mult timp de fanii AirPods: <strong>Custom EQ</strong>. Aceasta permite utilizatorilor să ajusteze frecvențele înalte, medii și joase direct din setările căștilor. Totuși, mulți au observat că interfața este surprinzător de minimalistă. Într-un interviu recent, echipa de inginerie Apple a explicat de ce au ales această abordare.</p><h2>Metafora bucătăriei: De ce mai puțin înseamnă mai mult</h2><p>Andy Greenwood, inginer acustician la Apple, a folosit o analogie culinară pentru a explica decizia. El compară egalizatorul cu sarea: un element fundamental în gătit, dar care nu ar trebui să necesite intervenția constantă a consumatorului. Apple își dorește ca „felul de mâncare” – adică profilul sonor – să fie perfect condimentat direct din fabrică, fără ca utilizatorul să fie nevoit să intervină.</p><p>Această abordare reflectă dorința companiei de a fi „administratori” ai intenției artistice a creatorilor de muzică. Apple nu dorește ca utilizatorii să devină experți în procesarea sunetului pentru a obține o experiență audio de calitate.</p><h2>Automatizarea ca standard de aur</h2><p>Ashish Raj Kumar, manager de produs senior, a subliniat că majoritatea muncii grele are loc în fundal, automat. Simplitatea este semnătura AirPods, iar funcția Custom EQ a fost creată pentru a oferi control doar celor care au preferințe stilistice foarte specifice, fără a complica experiența pentru utilizatorul obișnuit.</p><p>În ceea ce privește cererile pentru presetări pe genuri muzicale sau opțiuni de salvare a mai multor profiluri, feedback-ul primit de Apple sugerează că utilizatorii de AirPods nu își doresc aceste funcții. Ei preferă un sistem care „pur și simplu funcționează” fără a necesita configurări tehnice elaborate.</p><h2>Dispozitive compatibile</h2><p>Funcția este disponibilă în secțiunea AirPods din aplicația Configurări pentru toate modelele echipate cu cipul H2. Aceasta include:</p><ul><li>AirPods Pro 2 și AirPods Pro 3</li><li>AirPods 4 și AirPods 5</li><li>AirPods Max 2</li></ul><p>Această decizie subliniază încă o dată prioritățile Apple: un echilibru între controlul utilizatorului și experiența „out-of-the-box” pe care brandul a cultivat-o de-a lungul anilor.</p>",
+    "body_en": "<h2>The philosophy behind AirPods sound</h2><p>With the release of iOS 27, Apple finally introduced a long-awaited feature for AirPods users: <strong>Custom EQ</strong>. It allows users to adjust highs, mids, and lows directly from the settings. However, the implementation is intentionally minimalist. In a recent interview, Apple’s engineering team explained why they chose this path.</p><h2>The kitchen metaphor: Why less is more</h2><p>Apple acoustic engineer Andy Greenwood used a culinary analogy to explain the design. He compares EQs to salt: a fundamental building block of sound processing that shouldn't require constant user intervention. Apple aims to serve the \"dish\" perfectly seasoned right out of the kitchen, rather than relying on users to season it themselves.</p><p>This approach reflects Apple's desire to act as stewards of artistic intent. The company deliberately avoided adding overly elaborate customization options, as they do not want to force users to become audio experts just to enjoy their music.</p><h2>Automatic processing as the gold standard</h2><p>Ashish Raj Kumar, a senior product manager at Apple, noted that most of the heavy lifting is done automatically under the hood. Simplicity is a hallmark of the AirPods experience. The Custom EQ feature is available for those with specific style preferences, but it is not designed to be a complex mixing board.</p><p>Regarding requests for genre-specific presets or the ability to save multiple EQ profiles, Greenwood stated that user feedback suggests this is not what AirPods users actually want. They prefer a system that works seamlessly without requiring deep technical configuration.</p><h2>Supported devices</h2><p>The feature is available in the AirPods section of the Settings app for all models equipped with the H2 chip, including:</p><ul><li>AirPods Pro 2 and AirPods Pro 3</li><li>AirPods 4 and AirPods 5</li><li>AirPods Max 2</li></ul><p>This design decision reinforces Apple's commitment to balancing user control with the seamless, high-quality audio experience that the brand has built its reputation on.</p>",
+    "highlights_ro": [
+      "Apple a introdus Custom EQ în iOS 27 pentru AirPods cu cip H2.",
+      "Inginerii susțin că simplitatea este intenționată, comparând EQ-ul cu sarea în bucătărie.",
+      "Utilizatorii nu vor presetări complexe, ci un sunet optimizat automat din fabrică."
+    ],
+    "highlights_en": [
+      "Apple introduced Custom EQ in iOS 27 for H2-powered AirPods.",
+      "Engineers compare EQ to salt in cooking, aiming for a perfect sound out of the box.",
+      "User feedback indicates no desire for complex genre presets or manual saving."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-11T21:01:33+00:00",
+    "source_names": [
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-11-why-apple-kept-airpods-eq-simple_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-11-2026-tech-gift-guide",
     "slug_ro": "ghid-cadouri-tech-2026",
     "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
