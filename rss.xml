@@ -12,6 +12,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-12-why-ai-films-lack-human-heart_1.jpg" medium="image" />
   </item>
   <item>
+    <title>HashiCorp Confirms Security Breach in HCP Terraform</title>
+    <link>https://cioc.online/en/posts/2026-12-12-hashicorp-terraform-security-breach/</link>
+    <guid>https://cioc.online/en/posts/2026-12-12-hashicorp-terraform-security-breach/</guid>
+    <description>HashiCorp confirms a security breach affecting HCP Terraform. Learn about the impact and what users need to do to secure their infrastructure.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-12-hashicorp-terraform-security-breach_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>vivo S70 Flagship Edition: 8000mAh Battery and Snapdragon Power</title>
     <link>https://cioc.online/en/posts/2026-12-12-vivo-s70-flagship-specs-revealed/</link>
     <guid>https://cioc.online/en/posts/2026-12-12-vivo-s70-flagship-specs-revealed/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-11-iphone-21-privacy-island-rumor/</guid>
     <description>The upcoming iPhone 21 might introduce a Privacy Island feature to hide Dynamic Island content from side-angle viewers.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-11-iphone-21-privacy-island-rumor_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google Pixel 11 Pro is the Phone of the Year 2026</title>
-    <link>https://cioc.online/en/posts/2026-12-11-pixel-11-pro-phone-of-the/</link>
-    <guid>https://cioc.online/en/posts/2026-12-11-pixel-11-pro-phone-of-the/</guid>
-    <description>Android Authority has named the Google Pixel 11 Pro the best smartphone of 2026, highlighting its superior user experience over raw specs.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-11-pixel-11-pro-phone-of-the_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
