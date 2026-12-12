@@ -46,6 +46,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-12-how-to-reduce-youtube-data-usage/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T13:00:02+00:00</news:publication_date>
+      <news:title>How to Reduce YouTube Mobile Data Usage: A Practical Test</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-12-how-to-reduce-youtube-data-usage/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T13:00:02+00:00</news:publication_date>
+      <news:title>Cum să reduci consumul de date mobile pe YouTube: Test practic</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-12-turnkey-space-programs/</loc>
     <news:news>
       <news:publication>
@@ -1187,138 +1209,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T20:49:22+00:00</news:publication_date>
       <news:title>iPhone 20 Pro: Apple pregătește o schimbare radicală de strategie</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-urgent-microsoft-cisco-patches/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T20:18:19+00:00</news:publication_date>
-      <news:title>Emergency Patches for Microsoft IIS and Cisco: Update Now</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-urgent-microsoft-cisco-patches/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T20:18:19+00:00</news:publication_date>
-      <news:title>Patch-uri critice pentru Microsoft IIS și Cisco: Updatează acum</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-fitbit-air-december-2026-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T19:55:00+00:00</news:publication_date>
-      <news:title>Fitbit Air December 2026 Update: Pickleball and Better Stats</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-fitbit-air-december-2026-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T19:55:00+00:00</news:publication_date>
-      <news:title>Update Fitbit Air: Pickleball și precizie mai bună a caloriilor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-apple-homeview-27-3-update-features/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T18:20:23+00:00</news:publication_date>
-      <news:title>Apple releases HomeView 27.3 with new AI and Soundscapes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-apple-homeview-27-3-update-features/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T18:20:23+00:00</news:publication_date>
-      <news:title>Apple lansează HomeView 27.3: Soundscapes și AI pentru smart home</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-apple-releases-homeview-software-update-27/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T18:18:30+00:00</news:publication_date>
-      <news:title>Apple Releases HomeView 27.3 Software Update for Smart Home</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-apple-releases-homeview-software-update-27/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T18:18:30+00:00</news:publication_date>
-      <news:title>Apple a lansat actualizarea HomeView 27.3 pentru smart home</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-critical-palo-alto-firewall-vulnerability/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T18:18:28+00:00</news:publication_date>
-      <news:title>Critical Palo Alto Firewall Vulnerability: Patch Now</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-critical-palo-alto-firewall-vulnerability/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T18:18:28+00:00</news:publication_date>
-      <news:title>Vulnerabilitate critică în firewall-urile Palo Alto: Update urgent</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-google-gemini-launches-topic-plugins/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T18:16:04+00:00</news:publication_date>
-      <news:title>Google Gemini Launches Topic-Based Plugins</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-google-gemini-launches-topic-plugins/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T18:16:04+00:00</news:publication_date>
-      <news:title>Google Gemini primește plugin-uri tematice pentru productivitate</news:title>
     </news:news>
   </url>
 </urlset>

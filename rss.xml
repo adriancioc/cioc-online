@@ -19,6 +19,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-12-sony-wh-1000xm6-vs-bose-qc_1.jpg" medium="image" />
   </item>
   <item>
+    <title>How to Reduce YouTube Mobile Data Usage: A Practical Test</title>
+    <link>https://cioc.online/en/posts/2026-12-12-how-to-reduce-youtube-data-usage/</link>
+    <guid>https://cioc.online/en/posts/2026-12-12-how-to-reduce-youtube-data-usage/</guid>
+    <description>I tested YouTube&#x27;s data usage across resolutions and found why the &#x27;Data Saver&#x27; isn&#x27;t always reliable. Here is how to save your mobile data.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-12-how-to-reduce-youtube-data-usage_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Turnkey Space Programs: How Nations Buy Orbital Capabilities</title>
     <link>https://cioc.online/en/posts/2026-12-12-turnkey-space-programs/</link>
     <guid>https://cioc.online/en/posts/2026-12-12-turnkey-space-programs/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-11-telecom-enterprise-security-blind-spot/</guid>
     <description>Mobile networks are critical production systems, yet enterprises treat them as commodities. Discover the ignored security risks.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-11-telecom-enterprise-security-blind-spot_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>WhatsApp tests sending media in original quality</title>
-    <link>https://cioc.online/en/posts/2026-12-11-whatsapp-original-quality-media/</link>
-    <guid>https://cioc.online/en/posts/2026-12-11-whatsapp-original-quality-media/</guid>
-    <description>WhatsApp is testing a new feature on Android beta that allows users to send photos and videos in original quality without compression.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-11-whatsapp-original-quality-media_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

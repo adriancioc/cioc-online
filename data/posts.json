@@ -69,6 +69,44 @@
     ]
   },
   {
+    "slug": "2026-12-12-how-to-reduce-youtube-data-usage",
+    "slug_ro": "cum-sa-reduci-consumul-date-youtube",
+    "url": "https://www.androidauthority.com/youtube-mobile-data-usage-3745189/",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "consum date youtube",
+    "focus_keyword_en": "reduce youtube data usage",
+    "title_ro": "Cum să reduci consumul de date mobile pe YouTube: Test practic",
+    "title_en": "How to Reduce YouTube Mobile Data Usage: A Practical Test",
+    "summary": "I tested YouTube's data usage across resolutions and found why the 'Data Saver' isn't always reliable. Here is how to save your mobile data.",
+    "summary_ro": "Am testat cât consumă YouTube în funcție de rezoluție și de ce setarea 'Data Saver' nu este mereu soluția ideală. Află cum să economisești date.",
+    "summary_en": "I tested YouTube's data usage across resolutions and found why the 'Data Saver' isn't always reliable. Here is how to save your mobile data.",
+    "body_ro": "<h2>De ce YouTube îți consumă traficul de date mai repede decât crezi</h2><p>Toți am trecut prin situația în care traficul de date mobile se epuizează mult mai repede decât ne-am așteptat. YouTube este, de cele mai multe ori, principalul vinovat. Am analizat consumul real de date al aplicației pentru a vedea ce setări contează cu adevărat și cum poți evita facturile mari sau limitările de viteză.</p><h2>Rezoluția: Inamicul numărul unu al traficului tău</h2><p>Testele au demonstrat că saltul de la 1080p la 2K sau 4K aduce o creștere masivă a consumului de date, fără a oferi o claritate vizibilă pe ecranele telefoanelor. În timp ce 1080p este suficient pentru majoritatea ecranelor FHD, trecerea la 4K poate consuma de opt ori mai mult trafic. Pe un ecran de telefon, diferența este aproape imperceptibilă, dar impactul asupra pachetului tău de date este devastator.</p><h2>Mitul funcției 'Data Saver'</h2><p>Mulți utilizatori se bazează pe funcția nativă de economisire a datelor din YouTube. Totuși, testele arată că aceasta este inconsistentă. Uneori reduce consumul cu 30%, alteori poate consuma mai mult decât setările standard. Mai mult, aceasta funcționează doar dacă lași calitatea pe 'Auto'. Dacă selectezi manual o rezoluție, funcția este complet ignorată.</p><h2>Strategii eficiente pentru economisire</h2><ul><li><strong>Descarcă conținutul pe Wi-Fi:</strong> Dacă știi că vei fi pe drum, descarcă playlist-urile preferate când ești conectat la o rețea stabilă.</li><li><strong>Limitează manual rezoluția:</strong> Nu lăsa aplicația pe 'Auto'. Setează manual 1080p sau chiar 720p pentru conținutul de tip podcast sau interviuri.</li><li><strong>Folosește modul audio:</strong> Pentru clipurile unde vizualul nu este esențial, poți economisi masiv prin limitarea streaming-ului video.</li></ul><p>Concluzia este simplă: nu te baza pe automatizări. Controlul manual asupra rezoluției rămâne cea mai sigură metodă de a păstra traficul de date sub control fără a sacrifica experiența de vizionare.</p>",
+    "body_en": "<h2>Why YouTube is draining your mobile data faster than you think</h2><p>We have all been in a situation where our mobile data runs out much faster than expected. YouTube is often the primary culprit. I analyzed the app's real-world data consumption to see which settings actually matter and how you can avoid high data bills or speed throttling.</p><h2>Resolution: The enemy of your data plan</h2><p>Tests have shown that jumping from 1080p to 2K or 4K brings a massive increase in data consumption without providing any real visual clarity on smartphone screens. While 1080p is sufficient for most FHD displays, switching to 4K can consume eight times as much data. On a phone screen, the difference is almost imperceptible, but the impact on your data plan is devastating.</p><h2>The 'Data Saver' myth</h2><p>Many users rely on YouTube's native data-saving feature. However, tests show that it is inconsistent. Sometimes it reduces consumption by 30%, other times it can consume more than standard settings. Furthermore, it only works if you leave the quality on 'Auto'. If you manually select a resolution, the feature is completely ignored.</p><h2>Effective strategies for saving data</h2><ul><li><strong>Download content over Wi-Fi:</strong> If you know you will be on the go, download your favorite playlists when connected to a stable network.</li><li><strong>Manually limit resolution:</strong> Do not leave the app on 'Auto'. Manually set 1080p or even 720p for content like podcasts or interviews.</li><li><strong>Use audio-only modes:</strong> For videos where visuals are not essential, you can save massive amounts of data by limiting video streaming.</li></ul><p>The conclusion is simple: do not rely on automation. Manual control over resolution remains the safest way to keep data usage in check without sacrificing your viewing experience.</p>",
+    "highlights_ro": [
+      "Testele arată că rezoluțiile 2K și 4K consumă de până la 8 ori mai multe date decât 1080p, fără un beneficiu vizual real pe ecrane mobile.",
+      "Funcția 'Data Saver' din YouTube este inconsistentă și funcționează doar pe setarea 'Auto', fiind ușor de suprascris manual.",
+      "Cea mai eficientă metodă rămâne descărcarea conținutului pe Wi-Fi și limitarea manuală a rezoluției la 1080p sau 720p."
+    ],
+    "highlights_en": [
+      "Testing reveals that 2K and 4K resolutions consume up to 8x more data than 1080p with no real visual benefit on mobile screens.",
+      "The built-in 'Data Saver' feature is inconsistent and only works on 'Auto' settings, being easily overridden by manual choices.",
+      "The most effective method remains downloading content over Wi-Fi and manually capping resolution to 1080p or 720p."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-12T13:00:02+00:00",
+    "source_names": [
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-12-how-to-reduce-youtube-data-usage_1.jpg",
+      "assets/images/2026-12-12-how-to-reduce-youtube-data-usage_2.jpg",
+      "assets/images/2026-12-12-how-to-reduce-youtube-data-usage_3.jpg",
+      "assets/images/2026-12-12-how-to-reduce-youtube-data-usage_4.jpg",
+      "assets/images/2026-12-12-how-to-reduce-youtube-data-usage_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-12-turnkey-space-programs",
     "slug_ro": "programe-spatiale-la-cheie",
     "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
