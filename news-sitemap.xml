@@ -398,6 +398,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-11-google-wallet-tightens-nfc-security/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T14:45:51+00:00</news:publication_date>
+      <news:title>Google Wallet tightens security for NFC payments</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-11-google-wallet-tightens-nfc-security/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T14:45:51+00:00</news:publication_date>
+      <news:title>Google Wallet schimbă regulile pentru plățile contactless</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-11-iphone-air-3-reportedly-cancelled/</loc>
     <news:news>
       <news:publication>
