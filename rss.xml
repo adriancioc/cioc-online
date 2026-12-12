@@ -12,6 +12,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-12-samsung-galaxy-s26-price-drop_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Ledger Urges Users to Move Funds Due to Critical Vulnerability</title>
+    <link>https://cioc.online/en/posts/2026-12-12-ledger-taproot-vulnerability-funds/</link>
+    <guid>https://cioc.online/en/posts/2026-12-12-ledger-taproot-vulnerability-funds/</guid>
+    <description>Ledger users with Taproot addresses are urged to move funds immediately due to a critical signing vulnerability in older Bitcoin app versions.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-12-ledger-taproot-vulnerability-funds_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>PayPal Added as Pay Later Option in Apple Pay</title>
     <link>https://cioc.online/en/posts/2026-12-12-paypal-integrated-into-apple-pay/</link>
     <guid>https://cioc.online/en/posts/2026-12-12-paypal-integrated-into-apple-pay/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-11-nano-banana-3-ai-trends-2026/</guid>
     <description>Google introduces Nano Banana 3, its most precise image model yet. Explore the 14 most popular AI creative trends that defined 2026.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-11-nano-banana-3-ai-trends-2026_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>10 Years of Google Health AI Research: A Decade in Review</title>
-    <link>https://cioc.online/en/posts/2026-12-11-10-years-google-health-ai/</link>
-    <guid>https://cioc.online/en/posts/2026-12-11-10-years-google-health-ai/</guid>
-    <description>Google marks a decade of peer-reviewed health AI research. We analyze the shift from task-specific models to generalist AI and the future of clinical testing.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-11-10-years-google-health-ai_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
