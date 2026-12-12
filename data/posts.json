@@ -1,5 +1,43 @@
 [
   {
+    "slug": "2026-12-12-paypal-integrated-into-apple-pay",
+    "slug_ro": "paypal-integrat-in-apple-pay",
+    "url": "https://www.macrumors.com/2026/12/12/paypal-pay-later-via-apple-pay/",
+    "category": "TECH",
+    "virality_score": 5,
+    "focus_keyword_ro": "PayPal Apple Pay",
+    "focus_keyword_en": "PayPal Apple Pay",
+    "title_ro": "PayPal devine opțiune de plată în Apple Pay pentru utilizatorii SUA",
+    "title_en": "PayPal Added as Pay Later Option in Apple Pay",
+    "summary": "PayPal is now a buy-now-pay-later option within Apple Pay for US users. Here is how the new integration works for online and in-store purchases.",
+    "summary_ro": "PayPal se alătură serviciilor de tip buy-now-pay-later în Apple Pay. Află cum funcționează noua integrare pentru utilizatorii din SUA.",
+    "summary_en": "PayPal is now a buy-now-pay-later option within Apple Pay for US users. Here is how the new integration works for online and in-store purchases.",
+    "body_ro": "<h2>O nouă schimbare în ecosistemul plăților Apple</h2><p>Apple continuă să își diversifice opțiunile de plată pentru utilizatorii săi, anunțând integrarea serviciului PayPal în cadrul Apple Pay. Această mișcare vine după ce compania a decis să renunțe la propriul serviciu de tip buy-now-pay-later, Apple Pay Later, în cursul anului 2024, orientându-se către parteneriate cu furnizori externi consacrați.</p><h2>Cum funcționează integrarea PayPal</h2><p>Utilizatorii eligibili din Statele Unite pot acum să selecteze PayPal ca metodă de plată atunci când finalizează tranzacții online sau în aplicații pe iPhone și iPad. Opțiunile includ binecunoscutele funcții PayPal: <strong>Pay in 4</strong>, care permite împărțirea costului în patru tranșe, sau planuri de plată lunare pentru achiziții mai mari.</p><p>Pentru plățile efectuate în magazinele fizice, procesul implică utilizarea aplicației Wallet. Utilizatorii trebuie să adauge opțiunea de plată prin PayPal, generând un card virtual de unică folosință care rămâne activ timp de 24 de ore pentru tranzacția respectivă.</p><h2>Contextul strategiei Apple</h2><p>Această integrare nu este una izolată. Apple a început deja să colaboreze cu jucători importanți din industria financiară, precum Klarna, Affirm și Synchrony. Strategia este clară: Apple preferă să ofere o platformă deschisă pentru servicii financiare terțe, în loc să gestioneze intern riscurile și reglementările complexe asociate creditării directe.</p><p>Deși funcționalitatea este disponibilă momentan doar pentru clienții din SUA, ea subliniază direcția în care se îndreaptă portofelul digital Apple. Utilizatorii care preferă flexibilitatea oferită de PayPal au acum un motiv în plus să utilizeze Apple Pay ca metodă principală de plată, indiferent de tipul tranzacției.</p><p>Este important de menționat că disponibilitatea acestor servicii rămâne strict dependentă de regiune și de acordurile locale pe care PayPal le are cu instituțiile financiare. Pentru utilizatorii din România, accesul la astfel de funcții prin Apple Pay rămâne, pentru moment, limitat, având în vedere că ecosistemul de plăți locale diferă semnificativ de cel american.</p>",
+    "body_en": "<h2>Expanding Payment Flexibility in Apple Pay</h2><p>Apple has officially expanded its payment ecosystem by integrating PayPal as a buy-now-pay-later option. This development follows Apple's decision to sunset its internal service, Apple Pay Later, in 2024, in favor of a more flexible, partner-driven model that leverages established financial services.</p><h2>How the PayPal Integration Works</h2><p>Eligible customers in the United States can now see PayPal as an option when checking out online or within apps on their iPhone and iPad. By selecting 'Other Cards & Pay Later Options,' users can access PayPal’s <strong>Pay in 4</strong> service or opt for monthly financing plans for larger purchases.</p><p>For in-store shopping, the process is handled through the Apple Wallet app. By selecting PayPal as the payment source, the system generates a single-use virtual card that remains valid for 24 hours. This allows users to tap their iPhone at terminals while still utilizing PayPal's credit features.</p><h2>The Shift in Apple's Financial Strategy</h2><p>PayPal joins a growing list of partners, including Klarna, Affirm, and Synchrony, that are now integrated into the Apple Pay experience. By offloading the credit and risk management to these third-party providers, Apple is focusing on maintaining a seamless user interface while providing the financial flexibility that modern consumers demand.</p><p>While this rollout is currently limited to the United States, it represents a significant shift in how Apple manages its digital wallet. Instead of competing directly with fintech giants, Apple is positioning itself as the central hub for various payment methods. For international users, the availability of these features will depend on local regulatory environments and specific agreements between PayPal and regional financial institutions.</p><p>This move highlights the ongoing evolution of mobile payments, where the convenience of the digital wallet is increasingly combined with the credit flexibility of traditional and modern financial services.</p>",
+    "highlights_ro": [
+      "PayPal a introdus opțiuni de plată eșalonată în Apple Pay pentru utilizatorii din SUA.",
+      "Utilizatorii pot accesa 'Pay in 4' sau plăți lunare direct din portofelul digital.",
+      "Apple a renunțat la serviciul propriu în 2024, preferând parteneriate cu terți precum Klarna sau PayPal."
+    ],
+    "highlights_en": [
+      "PayPal has launched its Pay Later features within Apple Pay for eligible US customers.",
+      "Users can now choose 'Pay in 4' or monthly installments directly at checkout.",
+      "Apple continues to expand third-party partnerships after discontinuing its own service in 2024."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-12T16:55:53+00:00",
+    "source_names": [
+      "MacRumors",
+      "9to5Mac",
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-12-paypal-integrated-into-apple-pay_1.jpg",
+      "assets/images/2026-12-12-paypal-integrated-into-apple-pay_2.jpg",
+      "assets/images/2026-12-12-paypal-integrated-into-apple-pay_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-12-new-apple-watch-apps",
     "slug_ro": "noi-aplicatii-ai-apple-watch",
     "url": "https://9to5mac.com/2026/12/12/new-apple-watch-apps-december-2026/",

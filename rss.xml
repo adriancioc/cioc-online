@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>PayPal Added as Pay Later Option in Apple Pay</title>
+    <link>https://cioc.online/en/posts/2026-12-12-paypal-integrated-into-apple-pay/</link>
+    <guid>https://cioc.online/en/posts/2026-12-12-paypal-integrated-into-apple-pay/</guid>
+    <description>PayPal is now a buy-now-pay-later option within Apple Pay for US users. Here is how the new integration works for online and in-store purchases.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-12-paypal-integrated-into-apple-pay_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Three New Apple Watch Apps: Claude, Grok, and Life360</title>
     <link>https://cioc.online/en/posts/2026-12-12-new-apple-watch-apps/</link>
     <guid>https://cioc.online/en/posts/2026-12-12-new-apple-watch-apps/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-11-apple-airport-router-future/</guid>
     <description>Apple discontinued its AirPort line in 2018. We analyze if there is any real chance for the company to return to the Wi-Fi router market.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-11-apple-airport-router-future_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Telecom is a major enterprise security blind spot</title>
-    <link>https://cioc.online/en/posts/2026-12-11-telecom-enterprise-security-blind-spot/</link>
-    <guid>https://cioc.online/en/posts/2026-12-11-telecom-enterprise-security-blind-spot/</guid>
-    <description>Mobile networks are critical production systems, yet enterprises treat them as commodities. Discover the ignored security risks.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-11-telecom-enterprise-security-blind-spot_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
