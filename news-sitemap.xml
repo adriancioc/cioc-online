@@ -90,6 +90,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-11-samsung-galaxy-z-fold9-battery-design/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T22:59:02+00:00</news:publication_date>
+      <news:title>Samsung Galaxy Z Fold9: Bigger Battery and Thinner Design</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-11-samsung-galaxy-z-fold9-battery-design/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T22:59:02+00:00</news:publication_date>
+      <news:title>Samsung Galaxy Z Fold9: Baterie mai mare și design mai subțire</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-11-why-apple-kept-airpods-eq-simple/</loc>
     <news:news>
       <news:publication>
