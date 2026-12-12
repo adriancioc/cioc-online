@@ -171,6 +171,43 @@
     ]
   },
   {
+    "slug": "2026-12-11-android-auto-redesign-beta-launch",
+    "slug_ro": "android-auto-redesign-beta-lansare",
+    "url": "https://www.androidauthority.com/android-auto-redesign-highlights-detailed-3745790/",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "Android Auto redesign",
+    "focus_keyword_en": "Android Auto redesign",
+    "title_ro": "Android Auto primește un redesign major: Tot ce trebuie să știi",
+    "title_en": "Android Auto gets a major redesign: Everything you need to know",
+    "summary": "Google has launched the Cielo redesign for Android Auto in beta. Learn about the new features and how to join the beta program today.",
+    "summary_ro": "Google a lansat redesign-ul Cielo pentru Android Auto în versiune beta. Află ce noutăți aduce și cum poți accesa noul program beta chiar acum.",
+    "summary_en": "Google has launched the Cielo redesign for Android Auto in beta. Learn about the new features and how to join the beta program today.",
+    "body_ro": "<h2>O nouă interfață pentru șoferi</h2><p>Google a dat startul unei schimbări vizuale importante pentru Android Auto. Redesign-ul cunoscut sub numele de cod „Cielo”, prezentat inițial în cadrul conferinței I/O, a început să ajungă pe ecranele utilizatorilor înscriși în programul beta. Această actualizare aduce o estetică modernă și o organizare mai eficientă a informațiilor în timpul condusului.</p><h2>Cerințe tehnice și limitări</h2><p>Pentru a accesa noua interfață, Google a impus câteva condiții clare. Utilizatorii trebuie să aibă instalată versiunea 16.2 a aplicației Android Auto și să ruleze pe un dispozitiv cu Android 14 sau o versiune mai recentă. Un aspect esențial de reținut este că, în acest moment, experiența este optimizată exclusiv pentru vehiculele dotate cu ecran tactil. Sistemele care utilizează controllere rotative sau alte metode de interacțiune non-tactile nu sunt încă suportate.</p><h2>Ce lipsește din acest update</h2><p>Deși entuziasmul este mare, utilizatorii trebuie să știe că funcționalitatea mult așteptată a widget-urilor nu este prezentă în această primă fază a lansării beta. Deși codul sursă sugerează că ar putea fi necesar Android 17 pentru o implementare completă, în prezent, acestea rămân indisponibile. Google se concentrează în acest stadiu pe feedback-ul legat de lizibilitate, colțurile rotunjite ale elementelor de interfață și modul de afișare pe diferite dimensiuni de ecran.</p><h2>Acces nelimitat la programul beta</h2><p>O veste excelentă pentru comunitate este deschiderea programului beta. Dacă până acum accesul era restricționat din cauza numărului limitat de locuri, Google a eliminat acest plafon. Oricine dorește să testeze noua interfață o poate face direct prin intermediul Google Play Store, fără a mai aștepta eliberarea unui loc în grup. Această mișcare indică faptul că Google dorește o testare extinsă înainte de lansarea versiunii stabile pentru toți utilizatorii la nivel global.</p>",
+    "body_en": "<h2>A fresh interface for drivers</h2><p>Google has begun a significant visual overhaul for Android Auto. The redesign, codenamed \"Cielo\" and first previewed at Google I/O, is now reaching users enrolled in the beta program. This update introduces a modern aesthetic and a more efficient organization of information, aimed at improving the driving experience.</p><h2>Technical requirements and limitations</h2><p>To access the new interface, Google has set specific requirements. Users must have version 16.2 of the Android Auto app installed and be running Android 14 or higher. A crucial detail is that the experience is currently optimized exclusively for vehicles equipped with touchscreens. Systems relying on rotary controllers or other non-touch input methods are not yet supported.</p><h2>What is missing from this update</h2><p>While the excitement is high, users should note that the highly anticipated widget functionality is not present in this initial beta rollout. Although code suggests that Android 17 might be required for full implementation, widgets are currently unavailable. Google is focusing this stage on gathering feedback regarding readability, rounded corners, and display fit across various screen sizes.</p><h2>Unlimited access to the beta program</h2><p>Great news for the community is the opening of the beta program. Previously restricted by a limited number of spots, Google has now removed the cap. Anyone interested in testing the new interface can do so directly via the Google Play Store without waiting for a spot to open. This move indicates that Google is seeking extensive testing before the stable version is released to all users globally.</p>",
+    "highlights_ro": [
+      "Google a început lansarea redesign-ului major Cielo pentru Android Auto în versiune beta.",
+      "Update-ul necesită versiunea 16.2 a aplicației și Android 14 sau mai nou, fiind limitat momentan la ecrane tactile.",
+      "Programul beta este acum deschis fără limită de utilizatori, permițând testarea noii interfețe tuturor celor interesați."
+    ],
+    "highlights_en": [
+      "Google has started rolling out the major Cielo redesign for Android Auto in beta.",
+      "The update requires app version 16.2 and Android 14+, currently limited to touchscreen vehicles.",
+      "The beta program is now open to everyone with no user cap, allowing all users to test the new interface."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-11T20:47:27+00:00",
+    "source_names": [
+      "Android Authority",
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-11-android-auto-redesign-beta-launch_1.jpg",
+      "assets/images/2026-12-11-android-auto-redesign-beta-launch_2.jpg",
+      "assets/images/2026-12-11-android-auto-redesign-beta-launch_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-11-macos-archive-utility-cleanup-trick",
     "slug_ro": "setare-macos-curata-folder-downloads",
     "url": "https://9to5mac.com/2026/12/11/this-one-macos-setting-has-made-my-downloads-folder-much-less-cluttered/",
