@@ -19,6 +19,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-12-hashicorp-terraform-security-breach_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Critical Windows 11 Bug Breaks Bluetooth Hands-Free Calls</title>
+    <link>https://cioc.online/en/posts/2026-12-12-windows-11-bluetooth-call-bug/</link>
+    <guid>https://cioc.online/en/posts/2026-12-12-windows-11-bluetooth-call-bug/</guid>
+    <description>The December KB5135566 update is causing Bluetooth hands-free issues on Windows 11. Here is what you need to know about the fix.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-12-windows-11-bluetooth-call-bug_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>vivo S70 Flagship Edition: 8000mAh Battery and Snapdragon Power</title>
     <link>https://cioc.online/en/posts/2026-12-12-vivo-s70-flagship-specs-revealed/</link>
     <guid>https://cioc.online/en/posts/2026-12-12-vivo-s70-flagship-specs-revealed/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-11-iphone-duo-durability-test-results/</guid>
     <description>New durability tests show the iPhone Duo screen survives 1 million folds, but the hinge mechanism shows significant signs of wear over time.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-11-iphone-duo-durability-test-results_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>iPhone 21 Rumored to Feature Privacy Island Display Tech</title>
-    <link>https://cioc.online/en/posts/2026-12-11-iphone-21-privacy-island-rumor/</link>
-    <guid>https://cioc.online/en/posts/2026-12-11-iphone-21-privacy-island-rumor/</guid>
-    <description>The upcoming iPhone 21 might introduce a Privacy Island feature to hide Dynamic Island content from side-angle viewers.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-11-iphone-21-privacy-island-rumor_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

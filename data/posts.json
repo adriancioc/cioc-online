@@ -70,6 +70,40 @@
     ]
   },
   {
+    "slug": "2026-12-12-windows-11-bluetooth-call-bug",
+    "slug_ro": "bug-windows-11-apeluri-bluetooth",
+    "url": "https://zonait.ro/windows-11-kb5135566-bluetooth-hands-free/",
+    "category": "SECURITATE",
+    "virality_score": 8,
+    "focus_keyword_ro": "bug Windows 11 Bluetooth",
+    "focus_keyword_en": "Windows 11 Bluetooth bug",
+    "title_ro": "Bug critic în Windows 11: Apelurile Bluetooth nu mai funcționează",
+    "title_en": "Critical Windows 11 Bug Breaks Bluetooth Hands-Free Calls",
+    "summary": "The December KB5135566 update is causing Bluetooth hands-free issues on Windows 11. Here is what you need to know about the fix.",
+    "summary_ro": "Actualizarea KB5135566 din decembrie blochează funcția Hands-Free pe Windows 11. Află ce dispozitive sunt afectate și cum poți remedia problema.",
+    "summary_en": "The December KB5135566 update is causing Bluetooth hands-free issues on Windows 11. Here is what you need to know about the fix.",
+    "body_ro": "<h2>Probleme de conectivitate Bluetooth după actualizarea din decembrie</h2><p>Utilizatorii de Windows 11 se confruntă cu o problemă neașteptată după instalarea actualizării de securitate KB5135566 din decembrie 2026. Aceasta afectează direct funcționalitatea Bluetooth Hands-Free Profile (HFP), împiedicând efectuarea sau preluarea apelurilor prin intermediul căștilor sau sistemelor audio conectate la PC.</p><p>Deși dispozitivele se pot asocia în continuare cu sistemul de operare, profilul necesar pentru apeluri nu mai este activat corect. Această eroare impactează direct aplicații precum Microsoft Phone Link, unde utilizatorii raportează dispariția tastaturii numerice sau imposibilitatea de a stabili o conexiune stabilă cu telefonul mobil, fie că este vorba de Android sau iPhone.</p><h2>Ce funcționalități sunt afectate concret</h2><p>Conform informațiilor transmise de Microsoft, problema este limitată strict la partea de apelare hands-free. Alte funcții esențiale ale aplicației Phone Link, cum ar fi sincronizarea notificărilor sau trimiterea mesajelor text, continuă să funcționeze în parametri normali. Totuși, pentru cei care folosesc PC-ul ca hub principal pentru conferințe sau apeluri telefonice, situația este una deranjantă.</p><ul><li><strong>Dispozitive afectate:</strong> Căști Bluetooth cu microfon, sisteme hands-free auto și difuzoare externe.</li><li><strong>Erori raportate:</strong> Mesaje de tipul „Nu ne-am putut conecta la dispozitivul mobil” și absența profilului audio în setările de sunet.</li><li><strong>Impact:</strong> Imposibilitatea de a utiliza microfonul și difuzorul extern pentru apeluri vocale prin PC.</li></ul><h2>Soluții și pași de urmat</h2><p>Microsoft a confirmat că echipele de ingineri lucrează deja la un patch de remediere care va fi distribuit printr-o actualizare viitoare. De asemenea, o actualizare specifică pentru aplicația Phone Link este în curs de testare pentru a restabili funcționalitatea de apelare.</p><p>Dacă ești un utilizator obișnuit, cea mai sigură metodă este să aștepți lansarea patch-ului oficial prin Windows Update. Pentru administratorii IT care gestionează flote de calculatoare și au nevoie de o soluție imediată, Microsoft recomandă contactarea echipei de asistență tehnică pentru a primi un remediu temporar specific mediului de lucru. Această abordare este necesară deoarece, în prezent, nu există o metodă de configurare simplă pentru utilizatorii finali care să rezolve conflictul creat de actualizarea KB5135566.</p>",
+    "body_en": "<h2>Bluetooth connectivity issues after December update</h2><p>Windows 11 users are reporting significant connectivity issues following the installation of the December 2026 security update, KB5135566. The bug directly impacts the Bluetooth Hands-Free Profile (HFP), preventing users from making or receiving calls through headsets or external audio systems connected to their computers.</p><p>While devices can still successfully pair with the operating system, the profile required for call functionality is not being initialized correctly. This error is particularly noticeable in applications like Microsoft Phone Link, where users have reported the disappearance of the dial pad or persistent errors stating that the system could not connect to the mobile device, regardless of whether they are using Android or iPhone.</p><h2>What exactly is affected</h2><p>Microsoft has confirmed that the issue is restricted to the hands-free calling functionality. Other core features of the Phone Link app, such as notification syncing and text messaging, remain fully operational. However, for users who rely on their PC as a primary communication hub for meetings or calls, this bug creates a significant disruption in daily workflows.</p><ul><li><strong>Affected devices:</strong> Bluetooth headsets with microphones, car hands-free systems, and external speakers.</li><li><strong>Reported errors:</strong> Connection failures in Phone Link and the absence of the audio profile in sound settings.</li><li><strong>Impact:</strong> Inability to use microphones and external speakers for voice calls via Windows.</li></ul><h2>Workarounds and next steps</h2><p>Microsoft has confirmed that their engineering teams are already working on a fix that will be distributed via a future update. Additionally, a specific update for the Phone Link app is currently in testing to restore the Bluetooth calling functionality.</p><p>For the average user, the recommended course of action is to wait for the official patch to be pushed through Windows Update. For IT administrators managing enterprise environments who require an immediate solution, Microsoft advises contacting their support team to obtain a temporary workaround. This is currently the only viable path, as there is no simple configuration change available to end-users to resolve the conflict introduced by the KB5135566 update.</p>",
+    "highlights_ro": [
+      "Actualizarea KB5135566 din decembrie 2026 cauzează erori la apelurile hands-free prin Bluetooth.",
+      "Utilizatorii pot asocia dispozitivele, dar microfonul și difuzorul pentru apeluri nu sunt recunoscute corect.",
+      "Microsoft lucrează la un patch, iar administratorii IT pot solicita soluții temporare prin asistența oficială."
+    ],
+    "highlights_en": [
+      "The December 2026 KB5135566 security update breaks Bluetooth Hands-Free Profile functionality.",
+      "Users can pair devices, but audio input and output for calls are failing in apps like Phone Link.",
+      "Microsoft is testing a patch, while IT admins can contact support for temporary workarounds."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-12T08:00:00+00:00",
+    "source_names": [
+      "Zona IT"
+    ],
+    "images": [
+      "assets/images/2026-12-12-windows-11-bluetooth-call-bug_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-12-vivo-s70-flagship-specs-revealed",
     "slug_ro": "vivo-s70-flagship-specificatii-cheie",
     "url": "https://www.gsmarena.com/vivo_s70_flagship_editions_key_specs_confirmed_ahead_of_launch-news-75878.php",
