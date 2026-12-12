@@ -1104,6 +1104,43 @@
     ]
   },
   {
+    "slug": "2026-12-11-gpt-6-cyber-mozilla-firefox-security",
+    "slug_ro": "gpt-6-cyber-mozilla-firefox-securitate",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "GPT-6 Cyber Firefox",
+    "focus_keyword_en": "GPT-6 Cyber Firefox",
+    "title_ro": "GPT-6 Cyber a descoperit 146 de vulnerabilități în Firefox",
+    "title_en": "GPT-6 Cyber found 146 vulnerabilities in Firefox",
+    "summary": "Mozilla used GPT-6 Cyber to identify 146 bugs in Firefox, including 17 high-severity issues, in just three weeks of automated testing.",
+    "summary_ro": "Mozilla a folosit GPT-6 Cyber pentru a identifica 146 de bug-uri în Firefox, inclusiv 17 critice, în doar trei săptămâni de testare intensă.",
+    "summary_en": "Mozilla used GPT-6 Cyber to identify 146 bugs in Firefox, including 17 high-severity issues, in just three weeks of automated testing.",
+    "body_ro": "<h2>Revoluția AI în securitatea browserelor</h2><p>Mozilla a făcut un pas major în securitatea cibernetică prin utilizarea modelului GPT-6 Cyber. Într-un test recent, desfășurat pe parcursul a doar trei săptămâni, acest sistem bazat pe inteligență artificială a reușit să identifice 146 de bug-uri în codul sursă al browserului Firefox. Dintre acestea, 17 au fost clasificate ca având o severitate ridicată, reprezentând riscuri potențiale pentru utilizatori.</p><h2>Cum funcționează agentul de securitate</h2><p>Sistemul nu este doar un simplu scaner, ci un flux de lucru agentic complex. Acesta inspectează codul sursă, testează vulnerabilitățile suspectate folosind instrumentele de fuzzing ale Mozilla și generează automat cazuri de testare reproductibile. Mai mult, GPT-6 Cyber propune soluții pentru remedierea problemelor găsite, care sunt ulterior verificate de inginerii umani ai Mozilla înainte de a fi integrate în codebase-ul oficial.</p><h2>Eficiență sporită și protecție proactivă</h2><p>Această abordare a schimbat modul în care Mozilla gestionează amenințările. În afară de descoperirea unor noi vulnerabilități, GPT-6 Cyber a fost utilizat pentru a analiza riscurile unor bug-uri deja cunoscute, demonstrând că unele probleme considerate anterior ca fiind de risc scăzut erau, de fapt, critice. Această capacitate de prioritizare permite echipei să întărească defensiva browserului acolo unde contează cel mai mult.</p><h2>Viitorul securității digitale</h2><p>Colaborarea cu OpenAI a demonstrat deja rezultate concrete, Mozilla reușind să repare vulnerabilități critice chiar înainte de competiția de hacking Pwn2Own din 2026. Niciun atacator nu a reușit să compromită Firefox în cadrul evenimentului, un succes atribuit parțial acestor scanări avansate. Mozilla continuă să rafineze acest sistem, cu scopul final de a face vulnerabilitățile de browser extrem de greu de găsit, protejând astfel milioanele de utilizatori la nivel global.</p>",
+    "body_en": "<h2>AI Revolution in Browser Security</h2><p>Mozilla has taken a major step in cybersecurity by leveraging the GPT-6 Cyber model. In a recent test conducted over just three weeks, this AI-based system managed to identify 146 bugs in the Firefox source code. Of these, 17 were classified as high-severity, representing potential risks to users worldwide.</p><h2>How the Security Agent Works</h2><p>The system is not just a simple scanner but a complex agentic workflow. It inspects the source code, tests suspected vulnerabilities using Mozilla's fuzzing tools, and automatically generates reproducible test cases. Furthermore, GPT-6 Cyber proposes patches for the identified issues, which are then verified by Mozilla's human engineers before being merged into the official codebase.</p><h2>Increased Efficiency and Proactive Protection</h2><p>This approach has changed how Mozilla manages threats. Beyond discovering new vulnerabilities, GPT-6 Cyber has been used to analyze the risks of previously known bugs, revealing that some issues once considered low-risk were actually critical. This prioritization capability allows the team to strengthen the browser's defenses where it matters most.</p><h2>The Future of Digital Security</h2><p>The collaboration with OpenAI has already yielded concrete results, with Mozilla successfully patching critical vulnerabilities just before the 2026 Pwn2Own hacking competition. No attacker managed to compromise Firefox during the event, a success partially attributed to these advanced scans. Mozilla continues to refine this system, aiming to make browser security bugs extremely difficult to find, thereby protecting millions of users globally.</p>",
+    "highlights_ro": [
+      "Mozilla a integrat GPT-6 Cyber într-un flux de lucru automatizat pentru securitatea browserului.",
+      "Au fost identificate 146 de vulnerabilități în trei săptămâni, dintre care 17 sunt de severitate ridicată.",
+      "Sistemul nu doar găsește bug-uri, ci propune și patch-uri, accelerând procesul de remediere."
+    ],
+    "highlights_en": [
+      "Mozilla integrated GPT-6 Cyber into an automated security workflow.",
+      "146 vulnerabilities were identified in three weeks, including 17 high-severity bugs.",
+      "The system identifies bugs and suggests patches, significantly accelerating security fixes."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-11T00:00:00+00:00",
+    "source_names": [
+      "OpenAI News"
+    ],
+    "images": [
+      "assets/images/2026-12-11-gpt-6-cyber-mozilla-firefox-security_1.jpg",
+      "assets/images/2026-12-11-gpt-6-cyber-mozilla-firefox-security_2.jpg",
+      "assets/images/2026-12-11-gpt-6-cyber-mozilla-firefox-security_3.jpg",
+      "assets/images/2026-12-11-gpt-6-cyber-mozilla-firefox-security_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-10-pixel-camera-update-android-17-beta",
     "slug_ro": "actualizare-pixel-camera-si-android-17",
     "url": "https://9to5google.com/2026/12/10/android-17-qpr3-beta-5-1-pixel/",
