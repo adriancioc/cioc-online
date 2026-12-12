@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>vivo S70 Flagship Edition: 8000mAh Battery and Snapdragon Power</title>
+    <link>https://cioc.online/en/posts/2026-12-12-vivo-s70-flagship-specs-revealed/</link>
+    <guid>https://cioc.online/en/posts/2026-12-12-vivo-s70-flagship-specs-revealed/</guid>
+    <description>vivo confirms key specs for the S70 Flagship Edition: Snapdragon 8s Gen 4, massive 8000mAh battery, and ultrasonic fingerprint scanner.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-12-vivo-s70-flagship-specs-revealed_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Why Apple kept the new AirPods Custom EQ so simple</title>
     <link>https://cioc.online/en/posts/2026-12-11-why-apple-kept-airpods-eq-simple/</link>
     <guid>https://cioc.online/en/posts/2026-12-11-why-apple-kept-airpods-eq-simple/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-10-playstation-5-stock-shortages-update/</guid>
     <description>PlayStation 5 remains difficult to find in stock. We analyze the factors behind the ongoing console shortages and the impact of high-demand games.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-10-playstation-5-stock-shortages-update_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>TurnTag: New Malware Sabotaging Water Utilities and Industrial Systems</title>
-    <link>https://cioc.online/en/posts/2026-12-10-turntag-malware-targets-industrial-systems/</link>
-    <guid>https://cioc.online/en/posts/2026-12-10-turntag-malware-targets-industrial-systems/</guid>
-    <description>TurnTag malware is targeting Rockwell Automation controllers in critical infrastructure. Learn how this threat manipulates industrial settings.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-10-turntag-malware-targets-industrial-systems_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-12-vivo-s70-flagship-specs-revealed/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T03:31:02+00:00</news:publication_date>
+      <news:title>vivo S70 Flagship Edition: 8000mAh Battery and Snapdragon Power</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-12-vivo-s70-flagship-specs-revealed/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T03:31:02+00:00</news:publication_date>
+      <news:title>vivo S70 Flagship Edition: Baterie de 8000mAh și procesor Snapdragon</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-11-why-apple-kept-airpods-eq-simple/</loc>
     <news:news>
       <news:publication>
