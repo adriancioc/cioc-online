@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Samsung Galaxy S26 Price Drop in the US</title>
+    <link>https://cioc.online/en/posts/2026-12-12-samsung-galaxy-s26-price-drop/</link>
+    <guid>https://cioc.online/en/posts/2026-12-12-samsung-galaxy-s26-price-drop/</guid>
+    <description>The Samsung Galaxy S26 sees a new price drop at Walmart. We analyze the deal and how it stacks up against the iPhone 18 Pro in performance tests.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-12-samsung-galaxy-s26-price-drop_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>PayPal Added as Pay Later Option in Apple Pay</title>
     <link>https://cioc.online/en/posts/2026-12-12-paypal-integrated-into-apple-pay/</link>
     <guid>https://cioc.online/en/posts/2026-12-12-paypal-integrated-into-apple-pay/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-11-10-years-google-health-ai/</guid>
     <description>Google marks a decade of peer-reviewed health AI research. We analyze the shift from task-specific models to generalist AI and the future of clinical testing.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-11-10-years-google-health-ai_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>How to customize iOS 27.2 Suggested Actions in Messages</title>
-    <link>https://cioc.online/en/posts/2026-12-11-ios-27-2-messages-tips/</link>
-    <guid>https://cioc.online/en/posts/2026-12-11-ios-27-2-messages-tips/</guid>
-    <description>Learn how to manage the new Suggested Actions feature in iOS 27.2 Messages to streamline your workflow and control your notifications.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-11-ios-27-2-messages-tips_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-12-samsung-galaxy-s26-price-drop",
+    "slug_ro": "reducere-samsung-galaxy-s26-walmart",
+    "url": "https://www.gsmarena.com/the_samsung_galaxy_s26_is_down_to_705-news-75883.php",
+    "category": "TELEFOANE",
+    "virality_score": 5,
+    "focus_keyword_ro": "Samsung Galaxy S26 pret",
+    "focus_keyword_en": "Samsung Galaxy S26 price",
+    "title_ro": "Samsung Galaxy S26: Reducere de preț în SUA",
+    "title_en": "Samsung Galaxy S26 Price Drop in the US",
+    "summary": "The Samsung Galaxy S26 sees a new price drop at Walmart. We analyze the deal and how it stacks up against the iPhone 18 Pro in performance tests.",
+    "summary_ro": "Samsung Galaxy S26 a atins un nou prag de preț în SUA prin Walmart. Analizăm oferta și cum se compară cu iPhone 18 Pro în testele de performanță.",
+    "summary_en": "The Samsung Galaxy S26 sees a new price drop at Walmart. We analyze the deal and how it stacks up against the iPhone 18 Pro in performance tests.",
+    "body_ro": "<h2>O nouă scădere de preț pentru Galaxy S26</h2><p>Piața de smartphone-uri din SUA continuă să ofere surprize pentru cei care urmăresc ofertele de sezon. Samsung Galaxy S26, modelul de bază, a înregistrat o nouă scădere de preț, ajungând la pragul de 705 USD pentru versiunea cu 256GB stocare. Această ofertă vine prin intermediul retailerului Walmart, marcând o diferență considerabilă față de prețurile afișate de alți mari retaileri precum Amazon sau chiar magazinul oficial Samsung.</p><h2>Situația stocurilor și a prețurilor</h2><p>În timp ce Walmart a reușit să coboare prețul pentru varianta de 256GB, stocurile pentru modelul de 512GB sunt inexistente în acest moment la retailerul menționat. Cei care caută capacitatea superioară de stocare sunt direcționați către Amazon, unde prețul este semnificativ mai ridicat, situându-se în jurul valorii de 950 USD. Această discrepanță subliniază importanța verificării multiplelor surse înainte de achiziție, mai ales în perioadele de reduceri post-Black Friday.</p><h2>Comparație directă: Galaxy S26 vs. iPhone 18 Pro</h2><p>Dincolo de preț, Galaxy S26 rămâne un dispozitiv competitiv în segmentul compact. Telefonul se remarcă printr-o greutate de doar 167g, fiind considerabil mai ușor decât iPhone 18 Pro, care cântărește 211g. De asemenea, profilul de 7.2mm al lui S26 îl face mai subțire decât rivalul de la Apple, care măsoară 8.8mm.</p><p>În testele de utilizare, ambele terminale oferă performanțe solide, însă există diferențe notabile în ceea ce privește eficiența energetică. iPhone 18 Pro a obținut un scor de utilizare activă de 16:44 ore, depășind ușor cele 15:20 ore înregistrate de Galaxy S26. În ceea ce privește viteza de încărcare, ambele dispozitive au nevoie de puțin peste o oră pentru o încărcare completă, ceea ce plasează telefoanele pe o linie de egalitate în acest aspect tehnic.</p><h2>Concluzii pentru utilizatori</h2><p>Alegerea între aceste două dispozitive rămâne, în ultimă instanță, o chestiune de preferință pentru ecosistemul software. One UI oferă o experiență Android personalizabilă, în timp ce iOS rămâne fidel simplității și integrării strânse cu restul produselor Apple. Deși reducerile de preț din SUA sunt atractive, utilizatorii din România trebuie să ia în calcul costurile de import și lipsa garanției locale pentru produsele achiziționate din afara Uniunii Europene.</p>",
+    "body_en": "<h2>A new price drop for the Galaxy S26</h2><p>The US smartphone market continues to offer surprises for those tracking seasonal deals. The Samsung Galaxy S26, the base model, has seen a new price drop, reaching the $705 mark for the 256GB storage version. This offer comes through the retailer Walmart, marking a significant difference compared to the prices listed by other major retailers like Amazon or even the official Samsung store.</p><h2>Stock and pricing situation</h2><p>While Walmart has managed to lower the price for the 256GB variant, stocks for the 512GB model are currently non-existent at the aforementioned retailer. Those looking for higher storage capacity are directed to Amazon, where the price is significantly higher, hovering around $950. This discrepancy highlights the importance of checking multiple sources before purchasing, especially during post-Black Friday sale periods.</p><h2>Direct comparison: Galaxy S26 vs. iPhone 18 Pro</h2><p>Beyond the price, the Galaxy S26 remains a competitive device in the compact segment. The phone stands out with a weight of just 167g, being significantly lighter than the iPhone 18 Pro, which weighs 211g. Also, the 7.2mm profile of the S26 makes it thinner than the Apple rival, which measures 8.8mm.</p><p>In usage tests, both handsets offer solid performance, but there are notable differences regarding energy efficiency. The iPhone 18 Pro achieved an active usage score of 16:44 hours, slightly outperforming the 15:20 hours recorded by the Galaxy S26. Regarding charging speed, both devices require just over an hour for a full charge, placing the phones on equal footing in this technical aspect.</p><h2>Conclusions for users</h2><p>Choosing between these two devices ultimately remains a matter of preference for the software ecosystem. One UI offers a customizable Android experience, while iOS remains faithful to simplicity and tight integration with other Apple products. While US price cuts are attractive, users outside the US must consider import costs and the lack of local warranty for products purchased from international retailers.</p>",
+    "highlights_ro": [
+      "Samsung Galaxy S26 (256GB) a scăzut la 705 USD pe Walmart.",
+      "Modelul de 512GB rămâne mai scump, fiind disponibil pe Amazon la 950 USD.",
+      "S26 este mai ușor și mai subțire decât iPhone 18 Pro, dar Apple câștigă la autonomia bateriei."
+    ],
+    "highlights_en": [
+      "Samsung Galaxy S26 (256GB) dropped to $705 at Walmart.",
+      "The 512GB model is still priced higher, available on Amazon for $950.",
+      "S26 is lighter and thinner than the iPhone 18 Pro, but Apple leads in battery life."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-12T19:32:02+00:00",
+    "source_names": [
+      "GSMArena"
+    ],
+    "images": [
+      "assets/images/2026-12-12-samsung-galaxy-s26-price-drop_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-12-paypal-integrated-into-apple-pay",
     "slug_ro": "paypal-integrat-in-apple-pay",
     "url": "https://www.macrumors.com/2026/12/12/paypal-pay-later-via-apple-pay/",
