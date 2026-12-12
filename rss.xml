@@ -33,6 +33,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-11-mecool-malware-firmware-update_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Clean up your macOS Downloads folder with this simple setting</title>
+    <link>https://cioc.online/en/posts/2026-12-11-macos-archive-utility-cleanup-trick/</link>
+    <guid>https://cioc.online/en/posts/2026-12-11-macos-archive-utility-cleanup-trick/</guid>
+    <description>Learn how to configure macOS Archive Utility to automatically delete archives after extraction and keep your Downloads folder organized.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-11-macos-archive-utility-cleanup-trick_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>2026 Tech Gift Guide: Top Picks and Gadget Trends</title>
     <link>https://cioc.online/en/posts/2026-12-11-2026-tech-gift-guide/</link>
     <guid>https://cioc.online/en/posts/2026-12-11-2026-tech-gift-guide/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-11-persistent-iphone-spyware-detected/</guid>
     <description>A sophisticated spyware targeting iPhones has been discovered, capable of persisting through device reboots and iOS system updates.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-11-persistent-iphone-spyware-detected_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Major Breach at US Cyber Command: Pentagon Under Cyber Attack</title>
-    <link>https://cioc.online/en/posts/2026-12-11-major-breach-us-cyber-command/</link>
-    <guid>https://cioc.online/en/posts/2026-12-11-major-breach-us-cyber-command/</guid>
-    <description>US Cyber Command and the Pentagon have been targeted by recent cyber attacks. Learn about the compromised systems and the broader security implications.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-11-major-breach-us-cyber-command_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

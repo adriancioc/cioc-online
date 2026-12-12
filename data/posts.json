@@ -137,6 +137,40 @@
     ]
   },
   {
+    "slug": "2026-12-11-macos-archive-utility-cleanup-trick",
+    "slug_ro": "setare-macos-curata-folder-downloads",
+    "url": "https://9to5mac.com/2026/12/11/this-one-macos-setting-has-made-my-downloads-folder-much-less-cluttered/",
+    "category": "TECH",
+    "virality_score": 7,
+    "focus_keyword_ro": "setare macOS Archive Utility",
+    "focus_keyword_en": "macOS Archive Utility settings",
+    "title_ro": "Cum să scapi de fișierele inutile în folderul Downloads pe macOS",
+    "title_en": "Clean up your macOS Downloads folder with this simple setting",
+    "summary": "Learn how to configure macOS Archive Utility to automatically delete archives after extraction and keep your Downloads folder organized.",
+    "summary_ro": "Învață cum să configurezi Archive Utility pe macOS pentru a șterge automat arhivele după dezarhivare și a păstra folderul Downloads curat.",
+    "summary_en": "Learn how to configure macOS Archive Utility to automatically delete archives after extraction and keep your Downloads folder organized.",
+    "body_ro": "<h2>De ce folderul tău Downloads este mereu plin?</h2><p>Dacă lucrezi zilnic cu fișiere descărcate, probabil te-ai obișnuit cu un folder Downloads plin de arhive .zip sau .dmg pe care le-ai dezarhivat deja. De cele mai multe ori, după ce extragem conținutul, uităm să ștergem fișierul sursă, iar acesta ocupă spațiu inutil pe disc și creează dezordine.</p><p>MacOS are un utilitar nativ numit <strong>Archive Utility</strong> care se ocupă de gestionarea acestor fișiere în fundal. Deși majoritatea utilizatorilor nu interacționează niciodată direct cu această aplicație, ea ascunde o setare extrem de utilă care îți poate schimba radical fluxul de lucru.</p><h2>Cum accesezi setările Archive Utility</h2><p>Pentru a găsi această opțiune, nu trebuie să cauți prin setările complexe ale sistemului. Urmează acești pași simpli:</p><ul><li>Deschide Spotlight apăsând <strong>Command + Space</strong>.</li><li>Scrie <strong>Archive Utility</strong> și deschide aplicația.</li><li>Odată deschisă, apasă <strong>Command + ,</strong> (virgulă) pentru a accesa fereastra de setări.</li></ul><p>Aici vei observa că setarea implicită este „leave archive alone” (lasă arhiva în pace). Aceasta este opțiunea sigură aleasă de Apple pentru a preveni ștergerea accidentală a fișierelor, dar nu este neapărat cea mai eficientă pentru utilizatorii care vor ordine.</p><h2>Automatizează curățenia pe Mac</h2><p>În meniul de setări, poți modifica comportamentul aplicației după ce o arhivă a fost extrasă cu succes. Ai la dispoziție mai multe opțiuni, printre care mutarea arhivei la <strong>Trash</strong> (Coșul de gunoi) sau ștergerea ei definitivă.</p><p>Recomandarea este să alegi mutarea automată la Coșul de gunoi. În acest fel, dacă din greșeală ai nevoie de arhiva originală, o poți recupera rapid, dar în restul timpului, folderul tău Downloads va rămâne curat și organizat fără niciun efort suplimentar din partea ta.</p><p>Această mică schimbare, deși pare banală, elimină nevoia de a face curățenie manuală periodică. După ce activezi această setare, vei observa că spațiul de stocare este utilizat mai eficient, iar fișierele importante sunt mult mai ușor de identificat în mediul digital aglomerat de astăzi.</p>",
+    "body_en": "<h2>Why your Downloads folder is always a mess</h2><p>If you work with downloaded files daily, you are likely familiar with a Downloads folder filled with .zip or .dmg files that you have already extracted. Most of the time, after we extract the contents, we forget to delete the source file, which takes up unnecessary disk space and creates clutter.</p><p>macOS has a native utility called <strong>Archive Utility</strong> that handles these files in the background. Although most users never interact with this app directly, it hides an extremely useful setting that can radically change your workflow.</p><h2>How to access Archive Utility settings</h2><p>To find this option, you don't need to dig through complex system settings. Follow these simple steps:</p><ul><li>Open Spotlight by pressing <strong>Command + Space</strong>.</li><li>Type <strong>Archive Utility</strong> and open the app.</li><li>Once open, press <strong>Command + ,</strong> (comma) to access the settings window.</li></ul><p>Here you will notice that the default setting is \"leave archive alone.\" This is the safe option chosen by Apple to prevent accidental file deletion, but it is not necessarily the most efficient for users who want order.</p><h2>Automate your Mac cleanup</h2><p>In the settings menu, you can change the app's behavior after an archive has been successfully extracted. You have several options, including moving the archive to the <strong>Trash</strong> or deleting it outright.</p><p>The recommendation is to choose to automatically move the archive to the Trash. This way, if you accidentally need the original archive, you can recover it quickly, but otherwise, your Downloads folder will remain clean and organized without any extra effort on your part.</p><p>This small change, while seemingly trivial, eliminates the need for manual periodic cleanup. Once you enable this setting, you will notice that storage space is used more efficiently, and important files are much easier to identify in today's cluttered digital environment.</p>",
+    "highlights_ro": [
+      "Folderul Downloads devine rapid aglomerat cu arhive de care nu mai ai nevoie după extragere.",
+      "Archive Utility, utilitarul nativ macOS, are o setare ascunsă pentru gestionarea automată a acestor fișiere.",
+      "Poți configura sistemul să trimită automat arhivele la gunoi imediat după ce le-ai dezarhivat."
+    ],
+    "highlights_en": [
+      "The Downloads folder often gets cluttered with redundant archive files after extraction.",
+      "macOS has a built-in Archive Utility with a hidden setting to manage these files automatically.",
+      "You can configure the system to move archives to the Trash immediately after decompressing."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-11T20:36:55+00:00",
+    "source_names": [
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-11-macos-archive-utility-cleanup-trick_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-11-2026-tech-gift-guide",
     "slug_ro": "ghid-cadouri-tech-2026",
     "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",

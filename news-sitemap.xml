@@ -90,6 +90,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-11-macos-archive-utility-cleanup-trick/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T20:36:55+00:00</news:publication_date>
+      <news:title>Clean up your macOS Downloads folder with this simple setting</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-11-macos-archive-utility-cleanup-trick/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T20:36:55+00:00</news:publication_date>
+      <news:title>Cum să scapi de fișierele inutile în folderul Downloads pe macOS</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-11-2026-tech-gift-guide/</loc>
     <news:news>
       <news:publication>
@@ -1429,94 +1451,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T10:48:22+00:00</news:publication_date>
       <news:title>YouTube adaugă suport pentru clipuri 3D spațiale de pe iPhone</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-nvidia-releases-reflex-2/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T10:00:00+00:00</news:publication_date>
-      <news:title>Nvidia Finally Releases Reflex 2 to Cut Latency on RTX GPUs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-nvidia-releases-reflex-2/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T10:00:00+00:00</news:publication_date>
-      <news:title>Nvidia lansează Reflex 2: Reducere drastică a latenței pentru plăcile RTX</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-e-boda-the-vibe-500-arena/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T08:06:44+00:00</news:publication_date>
-      <news:title>E-Boda The Vibe 500 Arena Review: Massive Party Speaker</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-e-boda-the-vibe-500-arena/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T08:06:44+00:00</news:publication_date>
-      <news:title>E-Boda The Vibe 500 Arena: Recenzie boxa portabila de petrecere</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-cyberattacks-target-critical-ivanti-microsoft-sap/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T06:41:22+00:00</news:publication_date>
-      <news:title>Cyberattacks target critical CVSS 10.0 flaws right after patching</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-cyberattacks-target-critical-ivanti-microsoft-sap/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T06:41:22+00:00</news:publication_date>
-      <news:title>Atacuri cibernetice masive: Flaw-uri CVSS 10.0 vânate imediat după…</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-google-updates-gemini-interface-android-iphone/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:07:57+00:00</news:publication_date>
-      <news:title>Google updates Gemini interface on Android and iPhone</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-google-updates-gemini-interface-android-iphone/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T05:07:57+00:00</news:publication_date>
-      <news:title>Google actualizează interfața Gemini pe Android și iPhone</news:title>
     </news:news>
   </url>
 </urlset>
