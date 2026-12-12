@@ -500,6 +500,40 @@
     ]
   },
   {
+    "slug": "2026-12-11-telecom-enterprise-security-blind-spot",
+    "slug_ro": "telecom-vulnerabilitati-securitate-enterprise",
+    "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+    "category": "SECURITATE",
+    "virality_score": 6,
+    "focus_keyword_ro": "securitate telecom enterprise",
+    "focus_keyword_en": "enterprise telecom security",
+    "title_ro": "Telecom-ul este o verigă slabă în securitatea enterprise",
+    "title_en": "Telecom is a major enterprise security blind spot",
+    "summary": "Mobile networks are critical production systems, yet enterprises treat them as commodities. Discover the ignored security risks.",
+    "summary_ro": "Rețelele mobile sunt sisteme de producție critice, dar companiile le tratează ca pe mărfuri. Află riscurile de securitate ignorate.",
+    "summary_en": "Mobile networks are critical production systems, yet enterprises treat them as commodities. Discover the ignored security risks.",
+    "body_ro": "<h2>Telecom-ul: Veriga slabă din securitatea enterprise</h2><p>Majoritatea companiilor își securizează riguros CRM-ul, identitatea digitală și infrastructura cloud. Totuși, există un sistem critic pe care organizațiile îl tratează adesea ca pe o simplă marfă: rețeaua mobilă. În realitate, telecom-ul este un sistem de producție complex care transportă apelurile, mesajele și datele angajaților, fiind adesea punctul de intrare pentru atacuri sofisticate.</p><h2>De ce MDM-ul nu este suficient</h2><p>Multe companii investesc în soluții de Mobile Device Management (MDM) sau Unified Endpoint Management (UEM). Acestea securizează dispozitivul, dar nu și rețeaua pe care acesta o accesează. Operatorul de telefonie controlează identitatea, iar autentificarea prin SMS (OTP) rămâne standardul, deși este vulnerabilă la atacuri de tip SIM swap. În acest scenariu, atacatorii preiau numărul de telefon al victimei, primind astfel codurile de acces necesare pentru a compromite conturi bancare sau platforme critice.</p><h2>Vulnerabilități invizibile și atacuri zero-click</h2><p>Spre deosebire de traficul Wi-Fi, traficul celular poate ocoli VPN-urile, lăsând dispozitivele expuse. Atacurile de tip zero-click, precum cele observate recent pe iPhone, pot infecta telefoanele fără nicio interacțiune din partea utilizatorului. Acestea exploatează vulnerabilități în parserele de mesaje sau decodoarele de imagini, fiind extrem de greu de detectat prin instrumentele standard de securitate.</p><h2>Riscurile protocoalelor SS7 și Diameter</h2><p>Infrastructura globală de telecomunicații se bazează pe protocoale precum SS7 și Diameter, proiectate în era în care încrederea între operatori era implicită. Astăzi, un atacator care reușește să pară un operator legitim poate intercepta mesaje, localiza utilizatori sau redirecționa coduri de autentificare. Rapoarte recente confirmă că aceste breșe structurale sunt folosite activ în campanii de spionaj și recunoaștere cibernetică la nivel înalt.</p><h2>Concluzii pentru organizații</h2><p>Companiile trebuie să înceteze să mai privească serviciile mobile ca pe un utilitar pasiv. Este necesară o abordare de tip \"Zero Trust\" și pentru infrastructura de telecomunicații. Monitorizarea traficului de rețea, adoptarea unor metode de autentificare hardware în locul SMS-ului și conștientizarea riscurilor asociate cu protocoalele de semnalizare sunt pași esențiali pentru a închide această breșă majoră de securitate.</p>",
+    "body_en": "<h2>Telecom: The Hidden Weak Link in Enterprise Security</h2><p>Most enterprises rigorously secure their CRM, identity providers, and cloud infrastructure. Yet, there is one critical system that organizations often treat as a mere commodity: the mobile network. In reality, telecom is a complex production system that carries employee calls, texts, and data, often serving as the primary entry point for sophisticated cyberattacks.</p><h2>Why MDM is Not Enough</h2><p>Many companies invest heavily in Mobile Device Management (MDM) or Unified Endpoint Management (UEM) platforms. These tools secure the device, but they do not secure the network the device relies on. The carrier controls identity, and SMS-based two-factor authentication (OTP) remains the industry standard, despite being highly vulnerable to SIM swapping. In such attacks, bad actors take control of a victim's phone number, gaining access to banking credentials and critical corporate platforms.</p><h2>Invisible Threats and Zero-Click Attacks</h2><p>Unlike Wi-Fi traffic, cellular traffic can often bypass VPNs, leaving devices exposed. Zero-click attacks, such as those recently documented on iPhones, can infect devices without any user interaction. These attacks exploit vulnerabilities in message parsers or image decoders, making them nearly invisible to standard cybersecurity tools. Because these attacks occur at the network level, they often leave no trace on the device itself.</p><h2>The Risks of SS7 and Diameter Protocols</h2><p>Global telecommunications infrastructure relies on legacy protocols like SS7 and Diameter, designed in an era where trust between operators was implicit. Today, an attacker who successfully masquerades as a legitimate operator can intercept messages, track user locations, or redirect authentication codes. Recent reports confirm that these structural vulnerabilities are actively being exploited in high-level cyber espionage and reconnaissance campaigns.</p><h2>Strategic Recommendations for Organizations</h2><p>Enterprises must stop viewing mobile services as a passive utility. Adopting a \"Zero Trust\" approach to telecommunications infrastructure is now mandatory. Monitoring network traffic, moving away from SMS-based authentication in favor of hardware keys, and acknowledging the risks associated with signaling protocols are essential steps to closing this major security blind spot.</p>",
+    "highlights_ro": [
+      "Rețelele mobile sunt esențiale pentru afaceri, dar rămân în afara controlului direct al echipelor de securitate IT.",
+      "Atacurile de tip SIM swap, zero-click și vulnerabilitățile SS7/Diameter expun datele critice ale companiilor.",
+      "Companiile trebuie să trateze telecom-ul ca pe un sistem de producție, nu doar ca pe un serviciu de bază."
+    ],
+    "highlights_en": [
+      "Mobile networks are essential for business but remain outside the direct control of enterprise security teams.",
+      "SIM swaps, zero-click attacks, and SS7/Diameter vulnerabilities expose critical corporate data.",
+      "Organizations must treat telecom as a production system, not just a basic service."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-11T15:01:11+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-11-telecom-enterprise-security-blind-spot_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-11-whatsapp-original-quality-media",
     "slug_ro": "whatsapp-calitate-originala-media",
     "url": "https://www.gsmarena.com/whatsapp_original_quality_media_uploads_android_beta_users-news-75869.php",

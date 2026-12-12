@@ -103,6 +103,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-11-apple-airport-router-future_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Telecom is a major enterprise security blind spot</title>
+    <link>https://cioc.online/en/posts/2026-12-11-telecom-enterprise-security-blind-spot/</link>
+    <guid>https://cioc.online/en/posts/2026-12-11-telecom-enterprise-security-blind-spot/</guid>
+    <description>Mobile networks are critical production systems, yet enterprises treat them as commodities. Discover the ignored security risks.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-11-telecom-enterprise-security-blind-spot_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>WhatsApp tests sending media in original quality</title>
     <link>https://cioc.online/en/posts/2026-12-11-whatsapp-original-quality-media/</link>
     <guid>https://cioc.online/en/posts/2026-12-11-whatsapp-original-quality-media/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-10-pixel-camera-update-android-17-beta/</guid>
     <description>Google rolls out Pixel Camera 11.3 with new slider controls and Android 17 QPR3 Beta 5.1 for Pixel devices. Check out the latest changes.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-10-pixel-camera-update-android-17-beta_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Samsung and Verizon Deploy Next-Gen 5G vRAN Powered by Intel Xeon</title>
-    <link>https://cioc.online/en/posts/2026-12-10-samsung-verizon-vran-intel-xeon/</link>
-    <guid>https://cioc.online/en/posts/2026-12-10-samsung-verizon-vran-intel-xeon/</guid>
-    <description>Verizon and Samsung launch commercial 5G vRAN sites featuring Intel Xeon 6 processors, boosting network capacity and enabling edge AI.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-10-samsung-verizon-vran-intel-xeon_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
