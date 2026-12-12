@@ -12,6 +12,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-12-vivo-s70-flagship-specs-revealed_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Google SynthID Now Checks C2PA Metadata for AI Content</title>
+    <link>https://cioc.online/en/posts/2026-12-11-google-synthid-now-checks-c2pa/</link>
+    <guid>https://cioc.online/en/posts/2026-12-11-google-synthid-now-checks-c2pa/</guid>
+    <description>Google updates SynthID to support C2PA metadata, providing transparency into editing history and the origins of AI-generated media.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-11-google-synthid-now-checks-c2pa_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Why Apple kept the new AirPods Custom EQ so simple</title>
     <link>https://cioc.online/en/posts/2026-12-11-why-apple-kept-airpods-eq-simple/</link>
     <guid>https://cioc.online/en/posts/2026-12-11-why-apple-kept-airpods-eq-simple/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-11-new-indie-games-google-play/</guid>
     <description>Google brings award-winning indie games to Play. Discover the new titles available for Android and PC and the Buy Once, Play Anywhere feature.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-11-new-indie-games-google-play_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Pixel Camera 11.3 and Android 17 QPR3 Beta 5.1 Released</title>
-    <link>https://cioc.online/en/posts/2026-12-10-pixel-camera-update-android-17-beta/</link>
-    <guid>https://cioc.online/en/posts/2026-12-10-pixel-camera-update-android-17-beta/</guid>
-    <description>Google rolls out Pixel Camera 11.3 with new slider controls and Android 17 QPR3 Beta 5.1 for Pixel devices. Check out the latest changes.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-10-pixel-camera-update-android-17-beta_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

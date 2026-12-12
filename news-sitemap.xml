@@ -24,6 +24,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-11-google-synthid-now-checks-c2pa/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T23:13:05+00:00</news:publication_date>
+      <news:title>Google SynthID Now Checks C2PA Metadata for AI Content</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-11-google-synthid-now-checks-c2pa/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T23:13:05+00:00</news:publication_date>
+      <news:title>Google SynthID detectează acum metadate C2PA pentru conținut AI</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-11-why-apple-kept-airpods-eq-simple/</loc>
     <news:news>
       <news:publication>
