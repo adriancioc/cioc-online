@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-12-why-ai-films-lack-human-heart/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T12:00:00+00:00</news:publication_date>
+      <news:title>Why AI-Generated Films Lack the Heart of Traditional Fan Movies</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-12-why-ai-films-lack-human-heart/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T12:00:00+00:00</news:publication_date>
+      <news:title>De ce filmele generate cu AI nu au farmecul producțiilor clasice</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-12-vivo-s70-flagship-specs-revealed/</loc>
     <news:news>
       <news:publication>
@@ -1297,160 +1319,6 @@
       </news:publication>
       <news:publication_date>2026-12-10T13:30:04.100774+00:00</news:publication_date>
       <news:title>iPad Mini OLED vs iPad Air în 2026: Care tabletă merită?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-chatgpt-outage-and-dotmail-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T12:15:11+00:00</news:publication_date>
-      <news:title>ChatGPT hit by major outage as OpenAI launches Dotmail</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-chatgpt-outage-and-dotmail-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T12:15:11+00:00</news:publication_date>
-      <news:title>ChatGPT a suferit o pană majoră, iar OpenAI lansează Dotmail</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-xiaomi-18-live-images-and-specs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T12:02:02+00:00</news:publication_date>
-      <news:title>Xiaomi 18: Live Images and Specs Ahead of Official Launch</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-xiaomi-18-live-images-and-specs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T12:02:02+00:00</news:publication_date>
-      <news:title>Xiaomi 18: Imagini reale și specificații înainte de lansare</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-openai-privacy-policy-australia-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T12:00:00+00:00</news:publication_date>
-      <news:title>OpenAI Updates Privacy Information for Australian Users</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-openai-privacy-policy-australia-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T12:00:00+00:00</news:publication_date>
-      <news:title>OpenAI actualizează politicile de confidențialitate pentru Australia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-how-to-photograph-a-data-center/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T12:00:00+00:00</news:publication_date>
-      <news:title>Capturing the massive expansion of AI data centers through the lens</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-how-to-photograph-a-data-center/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T12:00:00+00:00</news:publication_date>
-      <news:title>Cum arată expansiunea centrelor de date AI văzută prin obiectiv</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-apple-curved-flat-iphone-pro-2027/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T11:55:12+00:00</news:publication_date>
-      <news:title>Apple Could Sell Both Curved and Flat iPhone Pro Models in 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-apple-curved-flat-iphone-pro-2027/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T11:55:12+00:00</news:publication_date>
-      <news:title>Apple ar putea lansa modele iPhone Pro curbate și plate în 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-t-mobile-early-upgrade-iphone-us/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T11:53:37+00:00</news:publication_date>
-      <news:title>T-Mobile introduces early iPhone upgrade options in the US</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-t-mobile-early-upgrade-iphone-us/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T11:53:37+00:00</news:publication_date>
-      <news:title>T-Mobile lansează opțiuni de upgrade anticipat pentru iPhone în SUA</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-youtube-adds-spatial-video-support-iphone/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T10:48:22+00:00</news:publication_date>
-      <news:title>YouTube Adds Support for Spatial 3D Videos From iPhone and Vision Pro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-youtube-adds-spatial-video-support-iphone/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T10:48:22+00:00</news:publication_date>
-      <news:title>YouTube adaugă suport pentru clipuri 3D spațiale de pe iPhone</news:title>
     </news:news>
   </url>
 </urlset>
