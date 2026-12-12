@@ -12,6 +12,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-12-samsung-galaxy-s26-price-drop_1.jpg" medium="image" />
   </item>
   <item>
+    <title>EVE Online Data Breach Exposes Real-World Identities</title>
+    <link>https://cioc.online/en/posts/2026-12-12-eve-online-data-breach-identities/</link>
+    <guid>https://cioc.online/en/posts/2026-12-12-eve-online-data-breach-identities/</guid>
+    <description>Fenris Creations confirms a data breach in EVE Online. Learn how player real-world identities and personal data were exposed in the incident.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-12-eve-online-data-breach-identities_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Ledger Urges Users to Move Funds Due to Critical Vulnerability</title>
     <link>https://cioc.online/en/posts/2026-12-12-ledger-taproot-vulnerability-funds/</link>
     <guid>https://cioc.online/en/posts/2026-12-12-ledger-taproot-vulnerability-funds/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-11-critical-fl-studio-security-flaw/</guid>
     <description>Image-Line urges all FL Studio users to update to version 2026.2 to fix a critical code execution flaw found in all previous versions.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-11-critical-fl-studio-security-flaw_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google launches Nano Banana 3: Top 14 AI trends of 2026</title>
-    <link>https://cioc.online/en/posts/2026-12-11-nano-banana-3-ai-trends-2026/</link>
-    <guid>https://cioc.online/en/posts/2026-12-11-nano-banana-3-ai-trends-2026/</guid>
-    <description>Google introduces Nano Banana 3, its most precise image model yet. Explore the 14 most popular AI creative trends that defined 2026.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-11-nano-banana-3-ai-trends-2026_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

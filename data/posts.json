@@ -34,6 +34,42 @@
     ]
   },
   {
+    "slug": "2026-12-12-eve-online-data-breach-identities",
+    "slug_ro": "breasa-securitate-eve-online-identitati",
+    "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "breșă securitate EVE Online",
+    "focus_keyword_en": "EVE Online data breach",
+    "title_ro": "Breșă de securitate în EVE Online: Identități reale expuse",
+    "title_en": "EVE Online Data Breach Exposes Real-World Identities",
+    "summary": "Fenris Creations confirms a data breach in EVE Online. Learn how player real-world identities and personal data were exposed in the incident.",
+    "summary_ro": "Fenris Creations confirmă o breșă de securitate în EVE Online. Află cum au fost expuse identitățile reale și datele personale ale jucătorilor.",
+    "summary_en": "Fenris Creations confirms a data breach in EVE Online. Learn how player real-world identities and personal data were exposed in the incident.",
+    "body_ro": "<h2>O breșă majoră afectează comunitatea EVE Online</h2><p>Dezvoltatorul jocului EVE Online, Fenris Creations (cunoscut anterior sub numele de CCP Games), a emis o notificare oficială privind o breșă de securitate serioasă. Un atacator a reușit să obțină acces la credențialele interne ale serviciului de autentificare, expunând datele sensibile ale jucătorilor.</p><h2>Ce date au fost compromise</h2><p>Incidentul a avut loc pe 5 decembrie, fiind descoperit de companie pe 9 decembrie. Deși parolele și informațiile de plată au rămas în siguranță, atacatorii au sustras un set de date care permite corelarea identităților din joc cu cele din viața reală. Printre informațiile expuse se numără:</p><ul><li>Adrese de email și nume de utilizator</li><li>Numele reale ale jucătorilor</li><li>Datele de naștere</li><li>Corelarea exactă între personajele din joc și identitatea reală</li></ul><h2>Impactul asupra universului EVE Online</h2><p>EVE Online nu este doar un joc, ci o simulare complexă de politică și economie unde anonimatul este o resursă strategică. Mulți jucători folosesc personaje secundare, cunoscute sub numele de „alts”, pentru spionaj, infiltrare sau tranzacții comerciale neutre. Această breșă distruge ani de investiții în menținerea acestor identități separate.</p><p>Jucătorii se tem acum că dezvăluirea acestor legături ar putea duce la hărțuire în viața reală sau la compromiterea operațiunilor strategice din cadrul alianțelor. Deși nu există dovezi că datele au fost publicate, riscul de extorcare rămâne o preocupare majoră pentru întreaga comunitate.</p><h2>Ce trebuie să facă jucătorii</h2><p>Fenris Creations a revocat accesul atacatorului și a schimbat credențialele compromise. Totuși, răul a fost făcut. Jucătorii sunt sfătuiți să fie extrem de vigilenți în privința tentativelor de phishing care ar putea folosi datele expuse pentru a obține acces la alte conturi online. În acest moment, securitatea contului tău depinde de vigilența personală și de utilizarea autentificării în doi pași pentru orice serviciu conectat la adresa de email utilizată în joc.</p>",
+    "body_en": "<h2>Major Security Breach Hits EVE Online</h2><p>EVE Online developer Fenris Creations, formerly known as CCP Games, has issued an official notification regarding a significant data breach. A threat actor managed to obtain internal credentials for the game's login service, exposing sensitive player data to potential exploitation.</p><h2>What Data Was Compromised</h2><p>The incident occurred on December 5 and was discovered by the company on December 9. While passwords and payment information were not accessed, the stolen data set allows for the direct linking of in-game characters to real-world identities. The exposed information includes:</p><ul><li>Email addresses and account usernames</li><li>Full real names of players</li><li>Dates of birth</li><li>Direct mapping of characters to specific accounts</li></ul><h2>The Impact on the EVE Online Universe</h2><p>EVE Online is a complex simulation of politics and economics where anonymity is a strategic asset. Many players utilize alternate characters, or 'alts,' for espionage, infiltration, or neutral trade. This breach effectively destroys years of effort invested in keeping these identities separate.</p><p>Players are now concerned that revealing these connections could lead to real-world harassment or the compromise of strategic operations within major alliances. While there is currently no evidence that the data has been publicly released, the threat of extortion remains a significant concern for the entire gaming community.</p><h2>What Players Should Do</h2><p>Fenris Creations has revoked the attacker's access and replaced the compromised credentials. However, the exposure has already occurred. Players are advised to be extremely vigilant regarding phishing attempts that may leverage this stolen data to gain access to other online accounts. At this stage, your account security depends on personal vigilance and the use of two-factor authentication for any services linked to your gaming email address.</p>",
+    "highlights_ro": [
+      "Un atacator a accesat datele EVE Online folosind credențiale compromise.",
+      "Au fost expuse nume reale, date de naștere, adrese de email și legături între conturi.",
+      "Anonimatul personajelor secundare (alts) a fost complet compromis."
+    ],
+    "highlights_en": [
+      "A threat actor accessed EVE Online data using compromised internal credentials.",
+      "Real names, birth dates, emails, and account links were exposed.",
+      "The anonymity of player alternate characters (alts) is now compromised."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-12T17:50:56+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-12-eve-online-data-breach-identities_1.jpg",
+      "assets/images/2026-12-12-eve-online-data-breach-identities_2.jpg",
+      "assets/images/2026-12-12-eve-online-data-breach-identities_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-12-ledger-taproot-vulnerability-funds",
     "slug_ro": "ledger-vulnerabilitate-taproot-fonduri",
     "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",

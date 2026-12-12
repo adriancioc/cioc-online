@@ -24,6 +24,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-12-eve-online-data-breach-identities/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:50:56+00:00</news:publication_date>
+      <news:title>EVE Online Data Breach Exposes Real-World Identities</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-12-eve-online-data-breach-identities/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T17:50:56+00:00</news:publication_date>
+      <news:title>Breșă de securitate în EVE Online: Identități reale expuse</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-12-ledger-taproot-vulnerability-funds/</loc>
     <news:news>
       <news:publication>
