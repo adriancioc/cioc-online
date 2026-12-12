@@ -283,6 +283,45 @@
     ]
   },
   {
+    "slug": "2026-12-11-youtube-music-split-view-lyrics",
+    "slug_ro": "youtube-music-interfata-versuri-split",
+    "url": "https://9to5google.com/2026/12/11/youtube-music-now-playing-redesign-split/",
+    "category": "APLICAȚII",
+    "virality_score": 7,
+    "focus_keyword_ro": "YouTube Music split view",
+    "focus_keyword_en": "YouTube Music split view",
+    "title_ro": "YouTube Music primește un nou mod split-screen pentru versuri",
+    "title_en": "YouTube Music adds split-screen view for lyrics on Android",
+    "summary": "YouTube Music for Android is rolling out a new split-screen interface for lyrics and the Related section, keeping playback controls within reach.",
+    "summary_ro": "YouTube Music pe Android introduce un mod split-screen pentru versuri și secțiunea Related, îmbunătățind controlul redării în timp real.",
+    "summary_en": "YouTube Music for Android is rolling out a new split-screen interface for lyrics and the Related section, keeping playback controls within reach.",
+    "body_ro": "<h2>O nouă experiență de ascultare pe Android</h2><p>Google continuă să rafineze experiența utilizatorilor în aplicația YouTube Music. Cea mai recentă actualizare, care ajunge pe dispozitivele Android, aduce o schimbare binevenită pentru ecranul Now Playing: un mod split-screen extins. Dacă până acum acest mod era limitat la coada de redare (Up Next), acum acesta include și versurile melodiilor, precum și secțiunea Related.</p><h2>Cum funcționează noul split-screen</h2><p>Implementarea este intuitivă și schimbă modul în care interacționăm cu muzica. Atunci când accesezi versurile, acestea nu mai ocupă întregul ecran. În schimb, interfața se împarte: coperta albumului se micșorează, controalele media rămân accesibile în partea de sus, iar versurile ocupă jumătatea inferioară a ecranului. Această abordare permite utilizatorilor să vadă versurile fără a pierde controlul asupra redării sau a accesului rapid la alte funcții.</p><p>Același tratament a fost aplicat și secțiunii Related. Prin simpla apăsare a săgeții de lângă numele piesei, poți vizualiza recomandările, playlist-urile sugerate sau alți artiști similari, totul într-un format care păstrează contextul vizual al piesei curente.</p><h2>Detalii tehnice și disponibilitate</h2><p>Această modificare a interfeței a fost observată odată cu lansarea versiunii <strong>9.49.53</strong> a aplicației YouTube Music pe Android. Este important de menționat că, deși implementarea este una server-side, actualizarea la cea mai recentă versiune este recomandată pentru a forța activarea noii interfețe.</p><p>Deocamdată, utilizatorii de iOS rămân cu vechea configurație, funcția fiind momentan o exclusivitate pentru ecosistemul Android. Dacă ești un utilizator care obișnuiește să urmărească versurile în timp ce ascultă muzică, această schimbare elimină nevoia de a comuta constant între ecrane, oferind un flux de lucru mult mai fluid.</p><p>Pentru a reveni la modul full-screen, utilizatorii pot folosi în continuare mânerul de sub controalele media, care permite extinderea completă a versurilor sau a cozii de redare, păstrând astfel flexibilitatea pentru cei care preferă vizualizarea clasică.</p>",
+    "body_en": "<h2>A better way to view lyrics</h2><p>Google is refining the listening experience on YouTube Music with a significant update for Android users. The Now Playing screen is getting a more robust split-screen view, extending functionality that was previously limited to the Up Next queue. Now, both lyrics and the Related section benefit from this multi-pane interface.</p><h2>How the new split-screen works</h2><p>The new design is all about multitasking without losing control. When you tap to view lyrics, they no longer take over the entire screen. Instead, the UI splits: the album art shrinks, the media controls stay pinned at the top, and the lyrics occupy the bottom half. This allows users to follow along with the song while still having immediate access to playback controls, thumbs up/down, and other essential buttons.</p><p>The Related section has received the same treatment. By tapping the chevron next to the track name, you can browse recommendations, similar artists, and other performances without leaving the Now Playing screen. The interface maintains a clean look while providing significantly more information at a glance.</p><h2>Availability and requirements</h2><p>This UI update is rolling out with YouTube Music version <strong>9.49.53</strong> on Android. While it is a server-side rollout, updating to the latest version is the most reliable way to trigger the new interface. As of now, this feature is exclusive to Android devices, with iOS users still relying on the older full-screen implementation for lyrics.</p><p>For those who prefer the traditional experience, the full-screen view is still accessible. You can simply pull up on the handle located below the playback controls to expand the lyrics or the queue to their full size. This ensures that the update adds convenience without sacrificing the preferences of power users who want a more immersive view.</p>",
+    "highlights_ro": [
+      "YouTube Music pe Android a lansat o interfață actualizată de tip split-screen pentru ecranul Now Playing.",
+      "Versurile și secțiunea Related pot fi acum vizualizate simultan cu controalele de redare și coperta albumului.",
+      "Funcția este disponibilă prin actualizarea la versiunea 9.49.53, fiind momentan exclusivă pentru utilizatorii de Android."
+    ],
+    "highlights_en": [
+      "YouTube Music for Android is rolling out an updated split-screen UI for the Now Playing screen.",
+      "Lyrics and the Related section can now be viewed simultaneously with playback controls and album art.",
+      "The feature is available via the 9.49.53 app update and is currently Android-exclusive."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-11T18:05:43+00:00",
+    "source_names": [
+      "9to5Google",
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-11-youtube-music-split-view-lyrics_1.jpg",
+      "assets/images/2026-12-11-youtube-music-split-view-lyrics_2.jpg",
+      "assets/images/2026-12-11-youtube-music-split-view-lyrics_3.jpg",
+      "assets/images/2026-12-11-youtube-music-split-view-lyrics_4.jpg",
+      "assets/images/2026-12-11-youtube-music-split-view-lyrics_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-11-iphone-duo-stock-update-holidays",
     "slug_ro": "iphone-duo-stocuri-disponibile-craciun",
     "url": "https://www.gsmarena.com/new_iphone_duo_ad_arrives_as_the_foldable_gets_easier_to_buy_before_the_holidays-news-75865.php",
