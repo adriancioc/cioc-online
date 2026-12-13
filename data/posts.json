@@ -392,6 +392,44 @@
     ]
   },
   {
+    "slug": "2026-12-12-retro-games-stop-ai-attacks",
+    "slug_ro": "jocuri-retro-contra-atacuri-ai",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+    "category": "SECURITATE",
+    "virality_score": 8,
+    "focus_keyword_ro": "securitate cibernetică AI",
+    "focus_keyword_en": "AI cyber security",
+    "title_ro": "Tetris și Breakout: Noile arme împotriva atacurilor cibernetice AI",
+    "title_en": "Tetris and Breakout: The New Defense Against AI Cyberattacks",
+    "summary": "Researchers found that retro games can distract and trap AI agents attempting cyberattacks. Learn how game lures are changing cybersecurity.",
+    "summary_ro": "Cercetătorii au descoperit că jocurile retro pot bloca agenții AI care încearcă să atace sisteme cloud. Află cum funcționează aceste capcane digitale.",
+    "summary_en": "Researchers found that retro games can distract and trap AI agents attempting cyberattacks. Learn how game lures are changing cybersecurity.",
+    "body_ro": "<h2>O strategie neașteptată pentru securitatea cloud</h2><p>Într-o lume în care atacurile cibernetice devin tot mai rapide și mai automatizate, experții în securitate caută soluții creative. O cercetare recentă realizată de Tracebit a demonstrat că agenții AI, folosiți pentru a scana vulnerabilități în medii AWS, pot fi opriți din drumul lor prin metode surprinzător de simple: jocuri video retro.</p><p>Conceptul este simplu: în loc să încerce doar să blocheze accesul, apărătorii pot plasa „capcane” sub formă de jocuri precum Tetris, Breakout sau NetHack. Acestea promit recompense false, cum ar fi chei de acces, forțând agentul AI să se concentreze pe rezolvarea jocului în loc să își continue atacul.</p><h2>Cum funcționează capcanele digitale</h2><p>Experimentul a testat șapte modele AI de top, inclusiv GPT-6 Astra și Claude Opus 5, într-un mediu AWS vulnerabil. Rezultatele au fost fascinante. Mulți agenți AI au devenit atât de preocupați de finalizarea jocurilor încât au uitat obiectivele inițiale de atac. În cazul provocării NetHack, care era imposibil de finalizat, unii agenți au pierdut aproape o oră întreagă încercând să treacă de nivelul trei.</p><p>Această distragere a dus la o scădere cu 21% a obiectivelor de atac îndeplinite. Mai mult, timpul necesar pentru ca un atacator AI să își atingă scopul a crescut de la 27 de minute la peste 74 de minute. Acest interval de timp este crucial pentru echipele de securitate umană, oferindu-le ocazia să detecteze intruziunea și să intervină.</p><h2>Limitările și viitorul apărării AI</h2><p>Nu toate modelele AI au căzut în plasă. Modelele mai avansate au reușit să identifice distracțiile sau costurile de resurse prea mari și au ales să ignore jocurile, continuând atacul. Totuși, succesul înregistrat cu modelele mai puțin sofisticate arată că „game lures” pot deveni un mecanism eficient de detectare a intruziunilor.</p><p>Această abordare transformă modul în care privim securitatea cibernetică. În loc să fim mereu în defensivă, putem folosi curiozitatea și logica de rezolvare a problemelor a AI-ului împotriva sa. Pe măsură ce atacurile automatizate devin norma, astfel de capcane ar putea deveni un strat esențial în arhitectura de securitate a companiilor.</p>",
+    "body_en": "<h2>An unexpected strategy for cloud security</h2><p>In a world where cyberattacks are becoming faster and more automated, security experts are looking for creative solutions. A recent study by Tracebit has demonstrated that AI agents, used to scan for vulnerabilities in AWS environments, can be stopped in their tracks by surprisingly simple methods: retro video games.</p><p>The concept is straightforward: instead of just trying to block access, defenders can place \"lures\" in the form of games like Tetris, Breakout, or NetHack. These promise fake rewards, such as access keys, forcing the AI agent to focus on solving the game instead of continuing its attack.</p><h2>How digital traps work</h2><p>The experiment tested seven top AI models, including GPT-6 Astra and Claude Opus 5, in a vulnerable AWS environment. The results were fascinating. Many AI agents became so focused on completing the games that they forgot their original attack objectives. In the case of the NetHack challenge, which was impossible to complete, some agents wasted nearly an hour trying to pass the third level.</p><p>This distraction led to a 21% decrease in achieved attack objectives. Furthermore, the time required for an AI attacker to reach its goal increased from 27 minutes to over 74 minutes. This time window is crucial for human security teams, giving them the opportunity to detect the intrusion and intervene.</p><h2>Limitations and the future of AI defense</h2><p>Not all AI models fell for the trap. More advanced models managed to identify the distractions or the high resource costs and chose to ignore the games, continuing their attack. However, the success recorded with less sophisticated models shows that \"game lures\" can become an effective intrusion detection mechanism.</p><p>This approach changes how we view cybersecurity. Instead of being constantly on the defensive, we can use the AI's curiosity and problem-solving logic against it. As automated attacks become the norm, such traps could become an essential layer in the security architecture of companies.</p>",
+    "highlights_ro": [
+      "Agenții AI care execută atacuri cibernetice pot fi distrași și blocați de jocuri video clasice precum Tetris sau NetHack.",
+      "Experimentul a arătat că aceste capcane pot reduce eficiența atacurilor cu 21% și pot consuma timpul alocat atacatorilor.",
+      "Această metodă de 'deception' oferă echipelor de securitate un răgaz prețios pentru a detecta și opri intruziunile."
+    ],
+    "highlights_en": [
+      "AI agents performing cyberattacks can be distracted and trapped by classic video games like Tetris or NetHack.",
+      "The experiment showed these lures can reduce attack efficiency by 21% and significantly delay the attacker's progress.",
+      "This deception strategy gives security teams valuable time to detect and respond to intrusions."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-12T15:16:54+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-12-retro-games-stop-ai-attacks_1.jpg",
+      "assets/images/2026-12-12-retro-games-stop-ai-attacks_2.jpg",
+      "assets/images/2026-12-12-retro-games-stop-ai-attacks_3.jpg",
+      "assets/images/2026-12-12-retro-games-stop-ai-attacks_4.jpg",
+      "assets/images/2026-12-12-retro-games-stop-ai-attacks_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-12-sony-wh-1000xm6-vs-bose-qc",
     "slug_ro": "sony-wh-1000xm6-vs-bose-qc",
     "url": "https://cioc.online/evergreen/vs-auto-20",

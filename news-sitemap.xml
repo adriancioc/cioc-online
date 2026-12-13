@@ -244,6 +244,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-12-retro-games-stop-ai-attacks/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T15:16:54+00:00</news:publication_date>
+      <news:title>Tetris and Breakout: The New Defense Against AI Cyberattacks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-12-retro-games-stop-ai-attacks/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T15:16:54+00:00</news:publication_date>
+      <news:title>Tetris și Breakout: Noile arme împotriva atacurilor cibernetice AI</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-12-sony-wh-1000xm6-vs-bose-qc/</loc>
     <news:news>
       <news:publication>
