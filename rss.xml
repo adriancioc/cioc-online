@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Top 3 Tech News of the Week: One UI 9.5 and iOS 27.3</title>
+    <link>https://cioc.online/en/posts/2026-12-13-top-3-tech-news-december-2026/</link>
+    <guid>https://cioc.online/en/posts/2026-12-13-top-3-tech-news-december-2026/</guid>
+    <description>Catch up on the biggest tech stories of the week including Samsung One UI 9.5 updates and the upcoming iOS 27.3 launch.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-13-top-3-tech-news-december-2026_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>How AI Uses Climate Data to Predict Disease Outbreaks</title>
     <link>https://cioc.online/en/posts/2026-12-13-ai-predicting-disease-outbreaks/</link>
     <guid>https://cioc.online/en/posts/2026-12-13-ai-predicting-disease-outbreaks/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-12-why-ai-films-lack-human-heart/</guid>
     <description>We analyze the &#x27;Desi Batman&#x27; phenomenon and why AI-generated content struggles to match the charm and ingenuity of traditional fan-made projects.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-12-why-ai-films-lack-human-heart_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>HashiCorp Confirms Security Breach in HCP Terraform</title>
-    <link>https://cioc.online/en/posts/2026-12-12-hashicorp-terraform-security-breach/</link>
-    <guid>https://cioc.online/en/posts/2026-12-12-hashicorp-terraform-security-breach/</guid>
-    <description>HashiCorp confirms a security breach affecting HCP Terraform. Learn about the impact and what users need to do to secure their infrastructure.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-12-hashicorp-terraform-security-breach_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

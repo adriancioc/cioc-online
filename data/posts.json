@@ -1,5 +1,41 @@
 [
   {
+    "slug": "2026-12-13-top-3-tech-news-december-2026",
+    "slug_ro": "top-3-stiri-tech-saptamana-decembrie",
+    "url": "https://cioc.online/evergreen/weekly-recap-2026-w50",
+    "category": "APLICAȚII",
+    "virality_score": 9,
+    "focus_keyword_ro": "știri tech săptămâna",
+    "focus_keyword_en": "weekly tech news",
+    "title_ro": "Top 3 Știri Tech ale Săptămânii: One UI 9.5 și iOS 27.3",
+    "title_en": "Top 3 Tech News of the Week: One UI 9.5 and iOS 27.3",
+    "summary": "Catch up on the biggest tech stories of the week including Samsung One UI 9.5 updates and the upcoming iOS 27.3 launch.",
+    "summary_ro": "Află cele mai importante noutăți tech ale săptămânii: Samsung One UI 9.5 aduce funcții noi, iar iOS 27.3 schimbă modul în care folosim Apple Fitness+.",
+    "summary_en": "Catch up on the biggest tech stories of the week including Samsung One UI 9.5 updates and the upcoming iOS 27.3 launch.",
+    "body_ro": "<h2>Samsung One UI 9.5: Inovație și funcționalitate</h2><p>Săptămâna aceasta, Samsung a surprins piața cu lansarea firmware-ului One UI 9.5. Cea mai discutată funcție este integrarea nativă a înregistrării apelurilor pe WhatsApp, o cerință veche a utilizatorilor care acum devine realitate fără aplicații terțe. Mai mult, Samsung a preluat elemente de design inspirate din Dynamic Island, oferind o interfață mai dinamică pentru notificări și activități în fundal.</p><h2>iOS 27.3: Apple Fitness+ primește un boost</h2><p>Apple nu a rămas mai prejos și a anunțat lansarea iOS 27.3 pentru săptămâna viitoare. Accentul cade pe Apple Fitness+, care primește algoritmi avansați pentru monitorizarea ritmului cardiac și a performanței în timp real. Utilizatorii care doresc să își îmbunătățească rutina de exerciții vor găsi aceste actualizări extrem de valoroase.</p><h2>Ce înseamnă aceste schimbări pentru tine?</h2><p>Industria tech în 2026 se concentrează pe eficiență. Atât Samsung, cât și Apple, încearcă să elimine nevoia de aplicații suplimentare, integrând totul direct în sistemul de operare. Pentru utilizatorul din România, acest lucru înseamnă o experiență mai fluidă și mai sigură, reducând riscurile asociate cu instalarea de software necunoscut.</p><ul><li>Samsung One UI 9.5: Focus pe productivitate.</li><li>iOS 27.3: Focus pe sănătate și fitness.</li><li>Ecosistemele devin mai închise, dar mult mai performante.</li></ul>",
+    "body_en": "<h2>Samsung One UI 9.5: New Features Emerge</h2><p>This week, Samsung unveiled the One UI 9.5 firmware. The highlight is the native WhatsApp call recording feature, a long-awaited tool for power users. Additionally, the interface now includes elements reminiscent of the Dynamic Island, allowing for more fluid interaction with background tasks and notifications.</p><h2>iOS 27.3: Elevating Apple Fitness+</h2><p>Apple is set to release iOS 27.3 next week. The update focuses heavily on Apple Fitness+, introducing smarter workout tracking and better integration with health sensors. This is a clear move to keep users engaged within the Apple ecosystem through personalized data insights.</p><h2>The Bottom Line</h2><p>In 2026, the tech landscape is dominated by the battle for OS supremacy. By integrating features that were previously handled by third-party apps, tech giants are making their platforms more indispensable. For the average user, this means a more cohesive experience, though it also deepens the reliance on the primary ecosystem provider.</p><ul><li>Samsung's UI evolution prioritizes multitasking.</li><li>Apple's software updates aim for higher health engagement.</li><li>Software integration is the defining trend of 2026.</li></ul>",
+    "highlights_ro": [
+      "Samsung One UI 9.5 introduce funcții de înregistrare apeluri WhatsApp și elemente de interfață tip Dynamic Island.",
+      "iOS 27.3 vine cu îmbunătățiri majore pentru Apple Fitness+, oferind noi moduri de monitorizare a antrenamentelor.",
+      "Aceste actualizări marchează o schimbare de paradigmă în integrarea software-hardware pentru utilizatorii de flagship-uri."
+    ],
+    "highlights_en": [
+      "Samsung One UI 9.5 adds native WhatsApp call recording and Dynamic Island-style UI elements.",
+      "iOS 27.3 launches next week with significant enhancements for Apple Fitness+ tracking.",
+      "These updates reflect a broader industry trend toward deeper OS-level feature integration."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-13T13:30:05.015462+00:00",
+    "source_names": [
+      "cioc.online Editorial"
+    ],
+    "images": [
+      "assets/images/2026-12-13-top-3-tech-news-december-2026_1.jpg",
+      "assets/images/2026-12-13-top-3-tech-news-december-2026_2.jpg",
+      "assets/images/2026-12-13-top-3-tech-news-december-2026_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-13-ai-predicting-disease-outbreaks",
     "slug_ro": "ai-previne-epidemii-el-nino",
     "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
