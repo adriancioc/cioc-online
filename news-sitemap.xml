@@ -222,6 +222,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-12-weekly-tech-recommendations-installer/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T13:00:00+00:00</news:publication_date>
+      <news:title>Weekly Tech Recommendations: Apps, Gadgets, and Tools</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-12-weekly-tech-recommendations-installer/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T13:00:00+00:00</news:publication_date>
+      <news:title>Recomandări tech: Aplicații, gadgeturi și noutăți de urmărit</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-12-turnkey-space-programs/</loc>
     <news:news>
       <news:publication>
@@ -1143,270 +1165,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T07:04:46+00:00</news:publication_date>
       <news:title>Breach major la US Cyber Command: Pentagonul sub asediu cibernetic</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-huawei-freebuds-7-global-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T03:02:02+00:00</news:publication_date>
-      <news:title>Huawei FreeBuds 7 Global Launch and New FreeClip 2 Colors</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-huawei-freebuds-7-global-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T03:02:02+00:00</news:publication_date>
-      <news:title>Huawei FreeBuds 7 și noi culori pentru FreeClip 2: Detalii oficiale</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-new-indie-games-google-play/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T03:00:00+00:00</news:publication_date>
-      <news:title>New indie games arrive on Google Play: Dispatch and REPLACED</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-new-indie-games-google-play/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T03:00:00+00:00</news:publication_date>
-      <news:title>Jocuri indie noi pe Google Play: Dispatch și REPLACED</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-gpt-6-cyber-mozilla-firefox-security/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T00:00:00+00:00</news:publication_date>
-      <news:title>GPT-6 Cyber found 146 vulnerabilities in Firefox</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-gpt-6-cyber-mozilla-firefox-security/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T00:00:00+00:00</news:publication_date>
-      <news:title>GPT-6 Cyber a descoperit 146 de vulnerabilități în Firefox</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-pixel-camera-update-android-17-beta/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T23:30:40+00:00</news:publication_date>
-      <news:title>Pixel Camera 11.3 and Android 17 QPR3 Beta 5.1 Released</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-pixel-camera-update-android-17-beta/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T23:30:40+00:00</news:publication_date>
-      <news:title>Update Pixel Camera 11.3 și Android 17 QPR3 Beta 5.1</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-samsung-verizon-vran-intel-xeon/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T23:00:00+00:00</news:publication_date>
-      <news:title>Samsung and Verizon Deploy Next-Gen 5G vRAN Powered by Intel Xeon</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-samsung-verizon-vran-intel-xeon/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T23:00:00+00:00</news:publication_date>
-      <news:title>Samsung și Verizon lansează rețele 5G de nouă generație cu Intel</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-android-app-game-deals-december/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T22:09:13+00:00</news:publication_date>
-      <news:title>Best Android App and Game Deals: Star Wars, Ace Attorney, and More</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-android-app-game-deals-december/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T22:09:13+00:00</news:publication_date>
-      <news:title>Reduceri și jocuri gratuite pe Android: Ce merită instalat acum</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-playstation-5-stock-shortages-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T21:57:50+00:00</news:publication_date>
-      <news:title>PlayStation 5 Stock Shortages: The Reality of Current Availability</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-playstation-5-stock-shortages-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T21:57:50+00:00</news:publication_date>
-      <news:title>Stocuri limitate de PlayStation 5: Ce se întâmplă cu consola Sony</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-turntag-malware-targets-industrial-systems/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T21:38:10+00:00</news:publication_date>
-      <news:title>TurnTag: New Malware Sabotaging Water Utilities and Industrial Systems</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-turntag-malware-targets-industrial-systems/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T21:38:10+00:00</news:publication_date>
-      <news:title>TurnTag: Malware-ul care sabotează sistemele de apă și utilități</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-apple-rumors-macos-ios-future/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T21:33:20+00:00</news:publication_date>
-      <news:title>Apple Rumors: macOS 27.3, iOS AI, and New Materials</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-apple-rumors-macos-ios-future/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T21:33:20+00:00</news:publication_date>
-      <news:title>Noi zvonuri Apple: macOS 27.3, AI în iOS și materiale noi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-nvidia-retains-ownership-ai-servers/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T21:28:16+00:00</news:publication_date>
-      <news:title>Nvidia to Retain Ownership of AI Servers to Stop Smuggling</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-nvidia-retains-ownership-ai-servers/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T21:28:16+00:00</news:publication_date>
-      <news:title>Nvidia preia controlul total: Serverele AI nu vor mai fi vândute</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-iphone-duo-survives-million-folds/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T21:16:53+00:00</news:publication_date>
-      <news:title>iPhone Duo Hits 1 Million Folds: Does It Actually Last?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-iphone-duo-survives-million-folds/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T21:16:53+00:00</news:publication_date>
-      <news:title>iPhone Duo atinge pragul de 1 milion de plieri: Rezistă sau nu?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-10-iphone-20-pro-rumors-strategy-shift/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T20:49:22+00:00</news:publication_date>
-      <news:title>iPhone 20 Pro: Apple&#x27;s Radical Strategy Shift Leaked</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-10-iphone-20-pro-rumors-strategy-shift/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-10T20:49:22+00:00</news:publication_date>
-      <news:title>iPhone 20 Pro: Apple pregătește o schimbare radicală de strategie</news:title>
     </news:news>
   </url>
 </urlset>

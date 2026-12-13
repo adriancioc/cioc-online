@@ -75,6 +75,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-12-how-to-reduce-youtube-data-usage_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Weekly Tech Recommendations: Apps, Gadgets, and Tools</title>
+    <link>https://cioc.online/en/posts/2026-12-12-weekly-tech-recommendations-installer/</link>
+    <guid>https://cioc.online/en/posts/2026-12-12-weekly-tech-recommendations-installer/</guid>
+    <description>Explore the latest tech recommendations including new email apps, retro gaming gadgets, and productivity tools for your digital workspace.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-12-weekly-tech-recommendations-installer_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Turnkey Space Programs: How Nations Buy Orbital Capabilities</title>
     <link>https://cioc.online/en/posts/2026-12-12-turnkey-space-programs/</link>
     <guid>https://cioc.online/en/posts/2026-12-12-turnkey-space-programs/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-11-run-ios-on-android-app/</guid>
     <description>Discover the new iDroid open-source project that lets you run iOS directly on your Android device as a simple app, no root required.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-11-run-ios-on-android-app_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>iPhone Duo hidden setting might fix foldable phone cases</title>
-    <link>https://cioc.online/en/posts/2026-12-11-iphone-duo-foldable-case-fix/</link>
-    <guid>https://cioc.online/en/posts/2026-12-11-iphone-duo-foldable-case-fix/</guid>
-    <description>A hidden software feature on the iPhone Duo creates space for better foldable phone cases. Could this be the fix Android manufacturers need?</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-11-iphone-duo-foldable-case-fix_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
