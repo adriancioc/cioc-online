@@ -1674,6 +1674,41 @@
     ]
   },
   {
+    "slug": "2026-12-11-android-18-wireless-charging-standard",
+    "slug_ro": "android-18-standard-incarcare-wireless",
+    "url": "https://www.androidauthority.com/android-18-beta-1-wireless-charging-hal-apk-teardown-3745638/",
+    "category": "TECH",
+    "virality_score": 7,
+    "focus_keyword_ro": "Android 18 incarcare wireless",
+    "focus_keyword_en": "Android 18 wireless charging",
+    "title_ro": "Android 18 pregătește un standard universal pentru încărcarea wireless",
+    "title_en": "Android 18 aims for a universal wireless charging standard",
+    "summary": "Google is developing a new HAL in Android 18 to standardize wireless charging communication between phones and chargers. Here is what we know.",
+    "summary_ro": "Google lucrează la un nou standard în Android 18 care va permite telefoanelor să comunice mai bine cu încărcătoarele wireless. Află ce se schimbă.",
+    "summary_en": "Google is developing a new HAL in Android 18 to standardize wireless charging communication between phones and chargers. Here is what we know.",
+    "body_ro": "<h2>O nouă eră pentru încărcarea wireless pe Android</h2><p>Încărcarea wireless a fost mult timp un domeniu fragmentat în ecosistemul Android. Deși majoritatea telefoanelor moderne suportă acest standard, experiența utilizatorului variază drastic de la un producător la altul. Google pare să fi identificat această problemă și lucrează la o soluție integrată în viitorul Android 18.</p><p>În codul sursă al versiunii Android 18 Beta 1, a fost descoperit un nou strat de abstractizare hardware, denumit <strong>android.hardware.wireless_power</strong>. Acesta acționează ca un intermediar între sistemul de operare și hardware-ul de încărcare al telefonului, oferind un limbaj comun pentru comunicarea cu încărcătoarele Qi.</p><h2>Ce informații va putea citi telefonul tău</h2><p>Noul standard propus de Google nu se rezumă doar la a porni sau opri curentul. Codul sugerează că Android va putea extrage date detaliate despre încărcătorul utilizat. Printre acestea se numără:</p><ul><li>Producătorul și modelul încărcătorului wireless.</li><li>Versiunea standardului Qi suportată (inclusiv Qi2).</li><li>Puterea maximă pe care o poate livra dispozitivul.</li><li>Motivul pentru care încărcarea este limitată (supraîncălzire, obiecte străine detectate sau incompatibilitate).</li></ul><p>Această transparență ar putea pune capăt mesajelor vagi de tipul „încărcare lentă” și ar putea oferi utilizatorilor informații precise despre motivul pentru care telefonul nu atinge viteza optimă.</p><h2>Standardizarea funcțiilor avansate</h2><p>În prezent, funcții precum controlul ventilatoarelor de răcire integrate în standurile de încărcare sau gestionarea fluxurilor de date sunt implementate fragmentat, de cele mai multe ori doar în interfețele proprietare precum Pixel UI sau Samsung One UI. Prin integrarea acestor funcții direct în nucleul Android, Google dorește să ofere tuturor producătorilor un set de instrumente standard.</p><p>Mai mult, codul include referințe la „EDS” (Extended Data Stream), un canal de date care permite încărcătoarelor să transmită informații complexe către telefon. Deși aceste funcții sunt momentan inactive în versiunea Beta 1, ele reprezintă o fundație solidă pentru o experiență de încărcare wireless mult mai predictibilă și eficientă.</p><p>Deși Google nu a făcut un anunț oficial, direcția este clară: Android 18 vizează transformarea încărcării wireless dintr-o „cutie neagră” într-un sistem transparent, capabil să optimizeze performanța în funcție de accesoriul utilizat.</p>",
+    "body_en": "<h2>A new era for wireless charging on Android</h2><p>Wireless charging has long been a fragmented experience in the Android ecosystem. While most modern phones support the standard, user experience varies wildly between manufacturers. Google appears to have identified this issue and is working on a solution integrated into the upcoming Android 18.</p><p>Within the source code of Android 18 Beta 1, a new hardware abstraction layer (HAL) called <strong>android.hardware.wireless_power</strong> has been discovered. It acts as an intermediary between the operating system and the phone's charging hardware, providing a common language for communicating with Qi chargers.</p><h2>What your phone will be able to see</h2><p>The new standard proposed by Google is not just about turning power on or off. The code suggests that Android will be able to extract detailed data about the charger being used. This includes:</p><ul><li>The manufacturer and product model of the wireless charger.</li><li>The supported Qi version (including Qi2).</li><li>The maximum power the device can deliver.</li><li>The reason why charging is being throttled (overheating, foreign objects detected, or incompatibility).</li></ul><p>This transparency could put an end to vague \"slow charging\" messages and provide users with precise information about why their phone isn't hitting optimal speeds.</p><h2>Standardizing advanced features</h2><p>Currently, features like controlling built-in cooling fans in charging stands or managing data streams are implemented in a fragmented way, usually only within proprietary interfaces like Pixel UI or Samsung's One UI. By integrating these features directly into the Android core, Google aims to provide all manufacturers with a standard set of tools.</p><p>Furthermore, the code includes references to \"EDS\" (Extended Data Stream), a data channel that allows chargers to send complex information to the phone. Although these features are currently inactive in the Beta 1 release, they represent a solid foundation for a much more predictable and efficient wireless charging experience.</p><p>While Google has not made an official announcement, the direction is clear: Android 18 aims to transform wireless charging from a \"black box\" into a transparent system capable of optimizing performance based on the accessory being used.</p>",
+    "highlights_ro": [
+      "Android 18 Beta 1 introduce un nou strat de abstractizare hardware (HAL) pentru încărcarea wireless.",
+      "Sistemul va permite telefoanelor să identifice producătorul încărcătorului, puterea reală și eventualele erori.",
+      "Google vrea să transforme funcții care acum sunt exclusive Pixel în standarde integrate direct în Android."
+    ],
+    "highlights_en": [
+      "Android 18 Beta 1 introduces a new hardware abstraction layer (HAL) for wireless charging.",
+      "The system allows phones to identify charger manufacturers, power output, and specific charging errors.",
+      "Google aims to move exclusive features from Pixel UI into the core Android framework."
+    ],
+    "story_type": "rumor_leak",
+    "published_at": "2026-12-11T13:41:11+00:00",
+    "source_names": [
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-11-android-18-wireless-charging-standard_1.jpg",
+      "assets/images/2026-12-11-android-18-wireless-charging-standard_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-11-5-hidden-ipad-tips-mini-laptop",
     "slug_ro": "5-trucuri-ipad-mini-laptop",
     "url": "https://cioc.online/evergreen/tip-ipad-multitasking-gestures",
