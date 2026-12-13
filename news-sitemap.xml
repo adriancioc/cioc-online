@@ -24,6 +24,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-13-rivian-bets-big-on-ai/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T17:05:00+00:00</news:publication_date>
+      <news:title>Rivian Bets Big on AI: Autonomy and Robotaxis</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-13-rivian-bets-big-on-ai/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T17:05:00+00:00</news:publication_date>
+      <news:title>Rivian pariază totul pe AI: Autonomie avansată și robotaxiuri</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-13-apple-mac-roadmap-2027/</loc>
     <news:news>
       <news:publication>

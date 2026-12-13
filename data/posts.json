@@ -34,6 +34,40 @@
     ]
   },
   {
+    "slug": "2026-12-13-rivian-bets-big-on-ai",
+    "slug_ro": "rivian-pariaza-pe-autonomie-ai",
+    "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+    "category": "TECH",
+    "virality_score": 8,
+    "focus_keyword_ro": "Rivian autonomie AI",
+    "focus_keyword_en": "Rivian AI autonomy",
+    "title_ro": "Rivian pariază totul pe AI: Autonomie avansată și robotaxiuri",
+    "title_en": "Rivian Bets Big on AI: Autonomy and Robotaxis",
+    "summary": "Rivian makes major strides in Point to Point autonomy and confirms plans for robotaxis on the Uber network by 2028.",
+    "summary_ro": "Rivian face progrese majore în tehnologia de autonomie Point to Point și confirmă planurile pentru robotaxiuri pe rețeaua Uber până în 2028.",
+    "summary_en": "Rivian makes major strides in Point to Point autonomy and confirms plans for robotaxis on the Uber network by 2028.",
+    "body_ro": "<h2>Rivian accelerează tranziția către vehicule autonome</h2><p>Rivian a demonstrat recent progrese semnificative în cadrul evenimentului anual dedicat autonomiei și inteligenței artificiale. Compania renunță la abordările tradiționale bazate pe reguli stricte în favoarea unei strategii centrate pe AI, folosind un model de conducere de mari dimensiuni antrenat pe datele colectate de la mii de vehicule ale clienților.</p><p>Cea mai importantă noutate este funcția <strong>Point to Point</strong>. Aceasta permite vehiculului să navigheze autonom până la o destinație setată, gestionând singur virajele, semafoarele și intersecțiile complexe. Funcția va ajunge la primii utilizatori săptămâna viitoare, cu o lansare mai amplă programată pentru jumătatea anului 2027.</p><h2>Parteneriatul strategic cu Uber</h2><p>Miza este uriașă, iar succesul testelor recente a adus deja rezultate financiare concrete. Uber a confirmat deblocarea unei tranșe de 250 de milioane de dolari dintr-o investiție totală ce poate ajunge la 1,25 miliarde de dolari până în 2031. Acești bani sunt destinați dezvoltării unei flote de robotaxiuri.</p><p>Rivian nu vede sistemele de asistență pentru șofer și robotaxiurile ca fiind tehnologii separate. Din contră, compania consideră că actualele sisteme de asistență sunt calea directă către autonomia completă. Modelul D2, un robotaxi construit special pe platforma SUV-ului R2, este programat să debuteze comercial pe rețeaua Uber în 2028, vizând inițial orașe precum San Francisco și Miami.</p><h2>Integrarea AI în habitaclu</h2><p>Pe lângă conducerea autonomă, Rivian inovează și la nivelul experienței utilizatorului. Compania a anunțat integrarea modelelor de limbaj avansate, precum <strong>GPT-Live de la OpenAI</strong> și <strong>Claude de la Anthropic</strong>, direct în platforma software a vehiculelor. Această mișcare transformă asistentul vocal într-un instrument mult mai capabil, capabil să înțeleagă și să execute comenzi complexe în timp real.</p><p>Rămâne de văzut dacă Rivian va reuși să treacă cu succes de la sistemele actuale de asistență la autonomia totală fără intervenția șoferului. Totuși, progresele tehnologice și susținerea financiară din partea unor giganți precum Uber sugerează că producătorul american se află pe o traiectorie ascendentă, transformând promisiunile de ieri în realități tehnice pentru ziua de mâine.</p>",
+    "body_en": "<h2>Rivian accelerates the shift toward autonomous vehicles</h2><p>Rivian has demonstrated significant progress during its annual Autonomy & AI Day. The company is moving away from traditional rules-based approaches in favor of an AI-first strategy, utilizing a Large Driving Model trained on data collected from thousands of customer vehicles.</p><p>The most notable development is the <strong>Point to Point</strong> feature. This allows the vehicle to navigate to a set destination, handling turns, traffic lights, and complex intersections independently. The feature is rolling out to early-access customers next week, with a wider release planned for mid-2027.</p><h2>The strategic partnership with Uber</h2><p>The stakes are high, and recent test successes have already yielded concrete financial results. Uber has confirmed the unlocking of a $250 million tranche from a total investment that could reach $1.25 billion by 2031. These funds are dedicated to developing a fleet of robotaxis.</p><p>Rivian does not view driver-assistance systems and robotaxis as separate technological pursuits. Instead, the company sees current driver-assistance features as the direct path to full autonomy. The D2, a purpose-built robotaxi based on the R2 SUV platform, is scheduled to make its commercial debut on the Uber network in 2028, initially targeting cities like San Francisco and Miami.</p><h2>AI integration in the cockpit</h2><p>Beyond autonomous driving, Rivian is also innovating the user experience. The company announced the integration of advanced language models, such as <strong>OpenAI's GPT-Live</strong> and <strong>Anthropic's Claude</strong>, directly into its vehicle software platform. This move transforms the voice assistant into a much more capable tool, able to understand and execute complex commands in real-time.</p><p>Whether Rivian can successfully bridge the gap between current hands-off systems and full driverless autonomy remains an open question. However, the technological progress and financial backing from giants like Uber suggest that the American manufacturer is on an upward trajectory, turning yesterday's promises into the technical realities of tomorrow.</p>",
+    "highlights_ro": [
+      "Rivian lansează funcția de condus autonom Point to Point pentru clienții early-access.",
+      "Compania a deblocat o investiție de 250 milioane USD de la Uber după testele reușite.",
+      "Integrarea modelelor AI OpenAI și Anthropic va transforma asistentul vocal din vehicule."
+    ],
+    "highlights_en": [
+      "Rivian is rolling out its Point to Point autonomous driving feature to early-access customers.",
+      "The company unlocked a $250 million investment from Uber following successful autonomy tests.",
+      "New AI integrations with OpenAI and Anthropic will power the next generation of in-car assistants."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-13T17:05:00+00:00",
+    "source_names": [
+      "TechCrunch"
+    ],
+    "images": [
+      "assets/images/2026-12-13-rivian-bets-big-on-ai_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-13-apple-mac-roadmap-2027",
     "slug_ro": "planuri-apple-mac-2027",
     "url": "https://www.macrumors.com/2026/12/13/new-macs-next-year-report/",
