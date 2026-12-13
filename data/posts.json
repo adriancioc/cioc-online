@@ -1577,6 +1577,40 @@
     ]
   },
   {
+    "slug": "2026-12-11-quad-lock-mag-power-bank-launch",
+    "slug_ro": "baterie-externa-quad-lock-mag",
+    "url": "https://9to5google.com/2026/12/11/magsafe-accessories-are-too-easy-to-detach-but-this-quad-lock-power-bank-seems-to-fix-that/",
+    "category": "GADGETURI",
+    "virality_score": 6,
+    "focus_keyword_ro": "Quad Lock MAG power bank",
+    "focus_keyword_en": "Quad Lock MAG power bank",
+    "title_ro": "Quad Lock lansează o baterie externă cu sistem de blocare magnetic",
+    "title_en": "Quad Lock Launches Magnetic Locking Power Bank",
+    "summary": "Quad Lock introduces a 5000mAh power bank featuring their signature MAG locking system to prevent accidental detachment of magnetic chargers.",
+    "summary_ro": "Quad Lock a lansat o baterie externă de 5000mAh cu sistem de blocare MAG, rezolvând problema deconectării accidentale a accesoriilor MagSafe.",
+    "summary_en": "Quad Lock introduces a 5000mAh power bank featuring their signature MAG locking system to prevent accidental detachment of magnetic chargers.",
+    "body_ro": "<h2>O soluție pentru problemele MagSafe</h2><p>Majoritatea utilizatorilor de iPhone care folosesc baterii externe magnetice s-au confruntat cel puțin o dată cu problema deconectării accidentale a acestora în buzunar sau în geantă. Quad Lock, un brand cunoscut pentru suporturile sale extrem de sigure pentru biciclete și motociclete, a decis să aducă această fiabilitate și în zona bateriilor externe.</p><p>Noua baterie externă Quad Lock MAG, cu o capacitate de 5000mAh, integrează sistemul proprietar de blocare al companiei. Aceasta nu se bazează doar pe magneți, ci necesită o mișcare de rotire pentru a se fixa ferm pe carcasele compatibile, eliminând riscul ca bateria să alunece de pe spatele telefonului.</p><h2>Specificații tehnice și construcție</h2><p>Construită din aluminiu, bateria oferă o durabilitate superioară față de alternativele din plastic de pe piață. Aceasta dispune de ieșire duală USB-C, permițând încărcarea a două dispozitive simultan sau încărcarea simultană a bateriei și a telefonului. De asemenea, include un cablu scurt integrat, conceput să rămână stocat în corpul bateriei atunci când nu este utilizat.</p><ul><li>Capacitate: 5000mAh</li><li>Putere încărcare: 18W prin cablu</li><li>Material: Aluminiu durabil</li><li>Compatibilitate: Sistemul Quad Lock MAG și accesorii MagSafe standard</li></ul><h2>Limitări și ecosistem</h2><p>Deși este un accesoriu extrem de util pentru cei activi, există o limitare importantă: nu poți suprapune bateria pe un alt suport Quad Lock deja montat pe telefon. Totuși, carcasele Quad Lock rămân compatibile cu orice alt accesoriu MagSafe sau Qi2, oferind utilizatorilor flexibilitate maximă. Această baterie reprezintă o schimbare de paradigmă pentru cei care au nevoie de o conexiune fizică sigură, dincolo de simpla atracție magnetică.</p>",
+    "body_en": "<h2>A Solution for MagSafe Woes</h2><p>Most iPhone users who rely on magnetic power banks have experienced the frustration of their charger getting dislodged while inside a pocket or bag. Quad Lock, a brand famous for its rock-solid bicycle and motorcycle phone mounts, has decided to bring that same level of security to the power bank market.</p><p>The new Quad Lock MAG power bank, featuring a 5000mAh capacity, integrates the company's proprietary locking system. Unlike standard magnetic chargers that rely solely on magnets, this device requires a twist-to-lock motion to secure it firmly onto compatible cases, ensuring it stays in place regardless of movement.</p><h2>Technical Specs and Build</h2><p>Crafted from aluminum, the power bank offers significantly higher durability compared to the plastic alternatives flooding the market. It features dual USB-C output, allowing users to charge two devices at once or charge the power bank and phone simultaneously. It also includes a tiny, integrated cable that stores neatly inside the unit.</p><ul><li>Capacity: 5000mAh</li><li>Charging Power: 18W wired output</li><li>Material: Durable aluminum</li><li>Compatibility: Quad Lock MAG system and standard MagSafe/Qi2 accessories</li></ul><h2>Limitations and Ecosystem</h2><p>While this is a highly practical accessory for active users, there is one notable limitation: you cannot double-stack the power bank if your phone is already mounted onto another Quad Lock mount. However, Quad Lock cases remain fully compatible with standard MagSafe or Qi2 accessories, giving users the best of both worlds. This power bank marks a shift for those who prioritize a secure physical connection over simple magnetic attraction.</p>",
+    "highlights_ro": [
+      "Quad Lock a lansat o baterie externă de 5000mAh cu sistem de fixare MAG.",
+      "Dispozitivul oferă încărcare de 18W și rezolvă problema desprinderii accidentale a bateriilor MagSafe.",
+      "Construcția din aluminiu și sistemul de blocare oferă o alternativă robustă la accesoriile magnetice standard."
+    ],
+    "highlights_en": [
+      "Quad Lock launched a 5000mAh power bank with their MAG locking system.",
+      "It features 18W wired charging and solves the issue of magnetic accessories sliding off.",
+      "The aluminum build provides a durable alternative to standard magnetic power banks."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-11T19:38:54+00:00",
+    "source_names": [
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-11-quad-lock-mag-power-bank-launch_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-11-switchbot-hub-4-apple-home-control",
     "slug_ro": "switchbot-hub-4-control-fizic-apple",
     "url": "https://9to5mac.com/2026/12/11/switchbot-hub-4-gives-apple-home-a-knob-buttons-and-a-screen/",

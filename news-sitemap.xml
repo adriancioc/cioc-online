@@ -970,6 +970,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-11-quad-lock-mag-power-bank-launch/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T19:38:54+00:00</news:publication_date>
+      <news:title>Quad Lock Launches Magnetic Locking Power Bank</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-11-quad-lock-mag-power-bank-launch/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T19:38:54+00:00</news:publication_date>
+      <news:title>Quad Lock lansează o baterie externă cu sistem de blocare magnetic</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-11-switchbot-hub-4-apple-home-control/</loc>
     <news:news>
       <news:publication>
