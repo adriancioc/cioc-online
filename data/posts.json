@@ -39,6 +39,46 @@
     ]
   },
   {
+    "slug": "2026-12-12-android-auto-redesign-beta-features",
+    "slug_ro": "android-auto-redesign-beta-functii",
+    "url": "https://www.gsmarena.com/android_autos_new_redesign_is_available_in_a_limited_beta-news-75894.php",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "Android Auto redesign",
+    "focus_keyword_en": "Android Auto redesign",
+    "title_ro": "Android Auto primește un redesign major: ce aduce nou versiunea beta",
+    "title_en": "Android Auto gets a major redesign: what's new in the beta",
+    "summary": "Google is testing a major redesign for Android Auto. Learn about the Cielo interface, Light Mode, and Gemini integration for your car.",
+    "summary_ro": "Google testează un redesign major pentru Android Auto. Află ce noutăți aduce interfața Cielo, Light Mode și integrarea Gemini pentru mașina ta.",
+    "summary_en": "Google is testing a major redesign for Android Auto. Learn about the Cielo interface, Light Mode, and Gemini integration for your car.",
+    "body_ro": "<h2>O nouă față pentru Android Auto</h2><p>Google a început oficial testarea unui redesign major pentru Android Auto, cunoscut în mediul tech sub numele de cod Cielo. Această actualizare reprezintă cea mai mare schimbare de interfață din ultimii ani, trecând de la layout-ul tradițional cu ferestre fixe la un sistem bazat pe suprapuneri dinamice. Utilizatorii care doresc să testeze noutățile pot face acest lucru prin programul beta disponibil în Google Play Store, care nu mai are o limită de utilizatori.</p><h2>Suprapuneri și Material 3</h2><p>Cea mai vizibilă schimbare este modul în care aplicațiile interacționează pe ecran. În loc să împartă ecranul în ferestre rigide, noul sistem permite suprapunerea aplicațiilor. De exemplu, YouTube Music poate fi afișat peste Google Maps, iar interfața hărților se adaptează automat pentru a menține elementele critice vizibile. Totul este construit pe limbajul de design Material 3, oferind animații mai fluide, fonturi actualizate și culori care se sincronizează cu tema telefonului tău.</p><h2>Light Mode și Gemini</h2><p>După ani de zile în care utilizatorii au fost limitați la o temă întunecată, Android Auto introduce în sfârșit un mod luminos (Light Mode). Acesta poate fi activat manual sau automat, în funcție de senzorul de lumină al mașinii. De asemenea, asistentul Gemini a primit o atenție specială. Atunci când asistentul ascultă, o nouă formă de undă (waveform) apare pe ecran, oferind un feedback vizual clar fără a ocupa întreg spațiul de afișare, ceea ce reduce distragerea atenției în timpul condusului.</p><h2>Ce trebuie să știi înainte de instalare</h2><p>Deși entuziasmul este mare, există câteva limitări importante de care trebuie să ții cont:</p><ul><li><strong>Doar ecrane tactile:</strong> În acest moment, interfața nu suportă controlul prin rotițe sau alte sisteme non-touch.</li><li><strong>Lipsa widget-urilor:</strong> Deși au fost vehiculate zvonuri, widget-urile nu sunt încă disponibile în această versiune beta.</li><li><strong>Feedback necesar:</strong> Google solicită activ feedback privind lizibilitatea, colțurile rotunjite ale interfeței și modul în care aceasta se adaptează la diferite dimensiuni de ecrane auto.</li></ul><p>Această actualizare marchează un pas important către unificarea experienței Android între telefon și mașină, făcând sistemul de infotainment mai coerent și mai personalizabil.</p>",
+    "body_en": "<h2>A fresh look for Android Auto</h2><p>Google has officially begun testing a major redesign for Android Auto, internally referred to as Cielo. This update marks the most significant UI overhaul in years, moving away from the traditional fixed-window layout to a dynamic, overlay-based system. Users eager to test these changes can now join the beta program via the Google Play Store, which has removed its previous user capacity cap.</p><h2>Layering and Material 3</h2><p>The most noticeable change is how apps interact on the screen. Instead of splitting the display into rigid windows, the new system allows apps to overlay one another. For instance, YouTube Music can now sit on top of Google Maps, with the map interface dynamically adapting to keep critical elements visible. The entire UI is built on Material 3 design principles, featuring smoother animations, updated typography, and colors that pull directly from your phone's wallpaper.</p><h2>Light Mode and Gemini</h2><p>After years of being restricted to a dark-only environment, Android Auto is finally introducing a Light Mode. This can be toggled manually or set to trigger automatically based on your car's light sensor. Gemini has also received a visual upgrade. When the assistant is listening, a new waveform animation appears, providing clear visual feedback without taking over the entire screen, which helps minimize distractions while driving.</p><h2>Important considerations</h2><p>While the update brings exciting changes, there are several key limitations to keep in mind:</p><ul><li><strong>Touchscreen only:</strong> Currently, the new interface does not support rotary controllers or non-touch input methods.</li><li><strong>No widgets yet:</strong> Despite early speculation, widgets are not yet live in this initial beta rollout.</li><li><strong>Feedback loop:</strong> Google is actively seeking user feedback regarding readability, display fit for various screen shapes, and rounded corner alignment.</li></ul><p>This update represents a significant step toward unifying the Android experience between your phone and your vehicle, making the infotainment system more cohesive and personalized than ever before.</p>",
+    "highlights_ro": [
+      "Google a lansat un redesign major pentru Android Auto în varianta beta, axat pe interfața Cielo.",
+      "Noutățile includ Light Mode, suprapunerea aplicațiilor și o integrare vizuală nouă pentru Gemini.",
+      "Funcția este disponibilă doar pentru ecrane tactile și necesită înscrierea în programul beta din Play Store."
+    ],
+    "highlights_en": [
+      "Google has launched a major redesign for Android Auto in beta, focused on the Cielo interface.",
+      "New features include Light Mode, app layering, and a fresh visual integration for Gemini.",
+      "The update is currently limited to touchscreens and requires enrollment in the Play Store beta program."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-12T22:02:02+00:00",
+    "source_names": [
+      "GSMArena",
+      "9to5Google",
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-12-android-auto-redesign-beta-features_1.jpg",
+      "assets/images/2026-12-12-android-auto-redesign-beta-features_2.jpg",
+      "assets/images/2026-12-12-android-auto-redesign-beta-features_3.jpg",
+      "assets/images/2026-12-12-android-auto-redesign-beta-features_4.jpg",
+      "assets/images/2026-12-12-android-auto-redesign-beta-features_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-12-baseus-picogo-air-magsafe-review",
     "slug_ro": "baterie-magsafe-baseus-picogo-air",
     "url": "https://9to5mac.com/2026/12/12/baseus-picogo-air-magsafe-battery-bank-for-iphone-duo/",
