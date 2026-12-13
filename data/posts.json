@@ -1,5 +1,41 @@
 [
   {
+    "slug": "2026-12-13-ios-28-multitasking-revamp",
+    "slug_ro": "ios-28-multitasking-revamp",
+    "url": "https://www.macrumors.com/2026/12/13/ios-28-multitasking-revamp-rumor/",
+    "category": "TECH",
+    "virality_score": 8,
+    "focus_keyword_ro": "iOS 28 multitasking",
+    "focus_keyword_en": "iOS 28 multitasking",
+    "title_ro": "iOS 28 ar putea schimba radical multitasking-ul pe iPhone",
+    "title_en": "iOS 28 Rumored to Revamp iPhone Multitasking",
+    "summary": "Apple is reportedly working on a major multitasking rethink for iOS 28, focusing on larger iPhone screens and improved app switching.",
+    "summary_ro": "Apple lucrează la o regândire a sistemului de multitasking pentru iOS 28, vizând în special ecranele mari ale modelelor iPhone Pro și Duo.",
+    "summary_en": "Apple is reportedly working on a major multitasking rethink for iOS 28, focusing on larger iPhone screens and improved app switching.",
+    "body_ro": "<h2>O schimbare majoră pentru iOS 28</h2><p>Apple se pregătește să aducă modificări substanțiale sistemului de operare mobil, iar multitasking-ul se află în centrul atenției. Conform celor mai recente rapoarte, iOS 28 va include o regândire completă a modului în care utilizatorii gestionează mai multe aplicații simultan pe iPhone.</p><p>Deși detaliile tehnice sunt momentan limitate, sursele indică faptul că această schimbare este concepută pentru a profita de noile configurații hardware. Modelele cu ecrane mai mari, precum iPhone Duo și viitoarele iterații iPhone Pro, sunt principalii beneficiari ai acestei strategii de dezvoltare.</p><h2>De ce este necesară această actualizare?</h2><p>În prezent, iPhone Duo oferă o experiență de multitasking solidă, tratând ecranul interior ca pe două dispozitive distincte în modul landscape. Totuși, există un potențial neexploatat. Utilizatorii și analiștii au semnalat nevoia unor funcții mai avansate, precum un Picture-in-Picture îmbunătățit sau funcționalități de tip \"Slide Over\" similare cu cele de pe iPad.</p><p>Apple pare să dorească o convergență mai mare între sistemele sale de operare. Având în vedere că iPad-ul și Mac-ul dispun deja de opțiuni complexe, precum Stage Manager sau gestionarea ferestrelor, este logic ca iOS să adopte o abordare mai flexibilă pentru a susține productivitatea pe dispozitivele mobile de mari dimensiuni.</p><h2>Ce ne așteaptă la WWDC 2025?</h2><p>Dezvoltarea noilor funcții a început deja în interiorul companiei, iar acestea sunt așteptate să fie prezentate oficial în cadrul conferinței WWDC din luna iunie. Multitasking-ul și comutarea între aplicații vor fi piloni centrali ai prezentării software de anul viitor.</p><p>Rămâne de văzut dacă Apple va reuși să echilibreze complexitatea necesară utilizatorilor avansați cu simplitatea care a consacrat sistemul iOS. Cert este că, odată cu creșterea dimensiunilor ecranelor, modul în care interacționăm cu aplicațiile pe iPhone trebuie să evolueze pentru a nu irosi spațiul disponibil.</p><p>Această direcție strategică confirmă faptul că Apple nu mai privește iPhone-ul doar ca pe un telefon, ci ca pe un instrument de productivitate capabil să gestioneze sarcini complexe, similar cu un computer portabil.</p>",
+    "body_en": "<h2>A New Era for iPhone Multitasking</h2><p>Apple is reportedly gearing up for a significant shift in its mobile software strategy, with multitasking taking center stage. According to recent reports, iOS 28 will feature a comprehensive rethink of how users manage multiple applications on the iPhone.</p><p>While specific technical details remain scarce, the focus is clearly on leveraging new hardware capabilities. Devices with larger displays, such as the iPhone Duo and next-generation iPhone Pro models, are expected to be the primary beneficiaries of this upcoming software architecture.</p><h2>Addressing the Multitasking Gap</h2><p>Currently, the iPhone Duo offers a functional multitasking experience by essentially treating the inner display as two separate iPhone screens in landscape mode. However, there is significant room for growth. Industry observers have long pointed to the need for more advanced Picture-in-Picture capabilities and features like iPad-style \"Slide Over\" to truly unlock the potential of foldable and large-screen hardware.</p><p>It appears that Apple is aiming for greater synergy across its operating systems. With iPadOS and macOS already featuring sophisticated windowing and multitasking tools like Stage Manager, it is a natural progression for iOS to adopt more flexible workflows to enhance productivity on mobile devices.</p><h2>What to Expect at WWDC</h2><p>Internal development for next year's software updates is already well underway. Multitasking and app-switching enhancements are expected to be among the \"tentpole\" features showcased at Apple's Worldwide Developers Conference (WWDC) this coming June.</p><p>The challenge for Apple will be balancing the advanced capabilities required by power users with the intuitive simplicity that defines the iOS experience. As iPhone screens continue to grow, the way we interact with software must evolve to ensure that screen real estate is used efficiently.</p><p>This strategic pivot underscores Apple's broader vision for the iPhone: transforming it from a simple communication device into a versatile productivity powerhouse that bridges the gap between mobile and desktop computing.</p>",
+    "highlights_ro": [
+      "Mark Gurman raportează că Apple dezvoltă un sistem complet nou de multitasking pentru iOS 28.",
+      "Focusul principal este optimizarea experienței pentru iPhone Duo și viitoarele modele Pro cu ecrane mari.",
+      "Noile funcții de multitasking vor fi una dintre atracțiile principale ale conferinței WWDC din iunie."
+    ],
+    "highlights_en": [
+      "Mark Gurman reports that Apple is developing a major multitasking overhaul for iOS 28.",
+      "The update aims to optimize the experience for iPhone Duo and upcoming large-screen Pro models.",
+      "New multitasking features are expected to be a tentpole announcement at WWDC in June."
+    ],
+    "story_type": "rumor_leak",
+    "published_at": "2026-12-13T15:26:17+00:00",
+    "source_names": [
+      "MacRumors",
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-13-ios-28-multitasking-revamp_1.jpg",
+      "assets/images/2026-12-13-ios-28-multitasking-revamp_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-13-how-to-unplug-with-pixel-10",
     "slug_ro": "cum-sa-te-deconectezi-cu-pixel",
     "url": "https://9to5google.com/2026/12/13/google-pixel-vacation-mode/",
