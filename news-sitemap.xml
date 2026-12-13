@@ -68,6 +68,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-13-best-music-albums-of-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T15:30:00+00:00</news:publication_date>
+      <news:title>Top 20 Music Albums of 2026: Our Curated Selection</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-13-best-music-albums-of-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T15:30:00+00:00</news:publication_date>
+      <news:title>Top 20 albume muzicale ale anului 2026: Recomandările noastre</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-13-ios-28-multitasking-revamp/</loc>
     <news:news>
       <news:publication>
