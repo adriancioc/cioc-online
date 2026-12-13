@@ -33,6 +33,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-12-ledger-taproot-vulnerability-funds_1.jpg" medium="image" />
   </item>
   <item>
+    <title>AirPods 5 and Pro 3 Amazon Deals: Are They Worth It?</title>
+    <link>https://cioc.online/en/posts/2026-12-12-airpods-amazon-deals-analysis/</link>
+    <guid>https://cioc.online/en/posts/2026-12-12-airpods-amazon-deals-analysis/</guid>
+    <description>Amazon US is showing discounted prices for AirPods 5 and Pro 3. We analyze if these deals are actually worth the effort for international buyers.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-12-airpods-amazon-deals-analysis_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>PayPal Added as Pay Later Option in Apple Pay</title>
     <link>https://cioc.online/en/posts/2026-12-12-paypal-integrated-into-apple-pay/</link>
     <guid>https://cioc.online/en/posts/2026-12-12-paypal-integrated-into-apple-pay/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-11-switchbot-hub-4-apple-home-control/</guid>
     <description>SwitchBot Hub 4 adds physical buttons, a rotary knob, and a screen to Apple Home via Matter. Discover how it bridges your smart home devices.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-11-switchbot-hub-4-apple-home-control_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>OpenAI Introduces GPT-6.3 Astra: A New Frontier in AI</title>
-    <link>https://cioc.online/en/posts/2026-12-11-openai-introduces-gpt-6-3-astra/</link>
-    <guid>https://cioc.online/en/posts/2026-12-11-openai-introduces-gpt-6-3-astra/</guid>
-    <description>OpenAI launches GPT-6.3 Astra, a faster, more efficient flagship model with native audio and motion processing capabilities.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-11-openai-introduces-gpt-6-3-astra_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

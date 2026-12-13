@@ -90,6 +90,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-12-airpods-amazon-deals-analysis/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T16:58:00+00:00</news:publication_date>
+      <news:title>AirPods 5 and Pro 3 Amazon Deals: Are They Worth It?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-12-airpods-amazon-deals-analysis/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T16:58:00+00:00</news:publication_date>
+      <news:title>Reduceri AirPods 5 și Pro 3 pe Amazon: Merită atenția?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-12-paypal-integrated-into-apple-pay/</loc>
     <news:news>
       <news:publication>
