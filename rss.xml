@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Apple&#x27;s Mac Roadmap for 2027 Revealed</title>
+    <link>https://cioc.online/en/posts/2026-12-13-apple-mac-roadmap-2027/</link>
+    <guid>https://cioc.online/en/posts/2026-12-13-apple-mac-roadmap-2027/</guid>
+    <description>Apple plans new MacBook Neo, Air, and Pro models for 2027. Get the latest on M6 chip skips and the future of the Mac Studio.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-13-apple-mac-roadmap-2027_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>iOS 28 Rumored to Revamp iPhone Multitasking</title>
     <link>https://cioc.online/en/posts/2026-12-13-ios-28-multitasking-revamp/</link>
     <guid>https://cioc.online/en/posts/2026-12-13-ios-28-multitasking-revamp/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-12-how-to-reduce-youtube-data-usage/</guid>
     <description>I tested YouTube&#x27;s data usage across resolutions and found why the &#x27;Data Saver&#x27; isn&#x27;t always reliable. Here is how to save your mobile data.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-12-how-to-reduce-youtube-data-usage_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Weekly Tech Recommendations: Apps, Gadgets, and Tools</title>
-    <link>https://cioc.online/en/posts/2026-12-12-weekly-tech-recommendations-installer/</link>
-    <guid>https://cioc.online/en/posts/2026-12-12-weekly-tech-recommendations-installer/</guid>
-    <description>Explore the latest tech recommendations including new email apps, retro gaming gadgets, and productivity tools for your digital workspace.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-12-weekly-tech-recommendations-installer_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-13-apple-mac-roadmap-2027",
+    "slug_ro": "planuri-apple-mac-2027",
+    "url": "https://www.macrumors.com/2026/12/13/new-macs-next-year-report/",
+    "category": "TECH",
+    "virality_score": 9,
+    "focus_keyword_ro": "planuri Apple Mac 2027",
+    "focus_keyword_en": "Apple Mac roadmap 2027",
+    "title_ro": "Apple pregătește o nouă gamă de Mac-uri pentru 2027",
+    "title_en": "Apple's Mac Roadmap for 2027 Revealed",
+    "summary": "Apple plans new MacBook Neo, Air, and Pro models for 2027. Get the latest on M6 chip skips and the future of the Mac Studio.",
+    "summary_ro": "Apple plănuiește lansări noi pentru MacBook Neo, Air și Pro în 2027. Află ce se întâmplă cu cipurile M6 și viitorul Mac Studio.",
+    "summary_en": "Apple plans new MacBook Neo, Air, and Pro models for 2027. Get the latest on M6 chip skips and the future of the Mac Studio.",
+    "body_ro": "<h2>Apple pregătește o schimbare majoră de strategie pentru Mac</h2><p>Anul 2027 se anunță a fi unul de referință pentru ecosistemul Apple. Potrivit celor mai recente informații furnizate de Mark Gurman, gigantul din Cupertino lucrează intens la o nouă generație de laptopuri care va include modelele MacBook Neo, MacBook Air și MacBook Pro. Această mișcare indică o dorință clară de a menține ritmul inovației în segmentul portabilelor.</p><h2>Săritura peste generația M6</h2><p>Un detaliu surprinzător din raportul publicat este decizia Apple de a renunța la dezvoltarea variantelor M6 Pro, M6 Max și M6 Ultra. În schimb, compania pare să își concentreze resursele pe optimizarea arhitecturii pentru generațiile viitoare. Această strategie ar putea fi un semn că Apple dorește să facă un salt tehnologic mai mare, evitând iterațiile incrementale care nu aduc un plus semnificativ de performanță pentru utilizatorii profesioniști.</p><h2>Ce se întâmplă cu desktop-urile?</h2><p>Dacă laptopurile primesc atenție sporită, segmentul desktop rămâne sub semnul întrebării. Gurman sugerează că un nou Mac Studio nu va apărea mai devreme de 2028, deoarece lansarea cipului M7 Ultra este programată pentru acel an. În ceea ce privește iMac-ul și Mac mini-ul, rămâne neclar dacă acestea vor primi actualizări cu cipuri M7 anul viitor, ceea ce ar putea crea o fragmentare interesantă în gama de produse desktop.</p><h2>Impactul asupra utilizatorilor</h2><p>Pentru fanii Apple, aceste schimbări înseamnă că trebuie să își ajusteze așteptările. Dacă plănuiai o investiție majoră într-un Mac Studio, s-ar putea să fie mai înțelept să aștepți până în 2028 pentru o schimbare reală de generație. Pe de altă parte, noile MacBook-uri programate pentru 2027 promit să redefinească standardele de eficiență și putere, consolidând poziția Apple pe piața laptopurilor premium.</p>",
+    "body_en": "<h2>Apple's Strategic Shift for the Mac Lineup</h2><p>The year 2027 is shaping up to be a pivotal one for Apple's Mac ecosystem. According to the latest reports from Mark Gurman, Apple is actively developing a new generation of laptops, including the MacBook Neo, MacBook Air, and MacBook Pro. This move signals a clear commitment to maintaining momentum in the portable computing segment.</p><h2>Skipping the M6 Generation</h2><p>A surprising detail in the report is Apple's decision to potentially skip the M6 Pro, M6 Max, and M6 Ultra chips. Instead, the company appears to be focusing its resources on optimizing architecture for future generations. This strategy suggests that Apple is aiming for a more significant technological leap, avoiding incremental updates that do not provide substantial performance gains for professional users.</p><h2>The Future of Desktop Macs</h2><p>While laptops are receiving significant attention, the desktop segment remains uncertain. Gurman suggests that a new Mac Studio is unlikely to appear before 2028, as the M7 Ultra chip is not expected until then. As for the iMac and Mac mini, it remains unclear whether they will receive M7 chips next year, which could create an interesting fragmentation in the desktop product lineup.</p><h2>What This Means for Users</h2><p>For Apple enthusiasts, these changes mean it is time to adjust expectations. If you were planning a major investment in a Mac Studio, it might be wiser to wait until 2028 for a true generational shift. On the other hand, the new MacBooks scheduled for 2027 promise to redefine standards for efficiency and power, further solidifying Apple's position in the premium laptop market.</p>",
+    "highlights_ro": [
+      "Apple pregătește lansări noi pentru MacBook Neo, Air și Pro în 2027.",
+      "Compania ar putea sări peste generația M6 Pro/Max/Ultra în favoarea unor arhitecturi noi.",
+      "Mac Studio ar putea întârzia până în 2028 din cauza calendarului de lansare pentru cipurile M7."
+    ],
+    "highlights_en": [
+      "Apple is planning new MacBook Neo, Air, and Pro models for 2027.",
+      "The company may skip M6 Pro, Max, and Ultra chips for newer architectures.",
+      "Mac Studio updates are unlikely until 2028 due to the M7 chip timeline."
+    ],
+    "story_type": "rumor_leak",
+    "published_at": "2026-12-13T16:50:07+00:00",
+    "source_names": [
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-13-apple-mac-roadmap-2027_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-13-ios-28-multitasking-revamp",
     "slug_ro": "ios-28-multitasking-revamp",
     "url": "https://www.macrumors.com/2026/12/13/ios-28-multitasking-revamp-rumor/",

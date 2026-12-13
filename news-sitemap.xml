@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-13-apple-mac-roadmap-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T16:50:07+00:00</news:publication_date>
+      <news:title>Apple&#x27;s Mac Roadmap for 2027 Revealed</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-13-apple-mac-roadmap-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T16:50:07+00:00</news:publication_date>
+      <news:title>Apple pregătește o nouă gamă de Mac-uri pentru 2027</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-13-ios-28-multitasking-revamp/</loc>
     <news:news>
       <news:publication>
@@ -1187,116 +1209,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T18:05:43+00:00</news:publication_date>
       <news:title>YouTube Music primește un nou mod split-screen pentru versuri</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-iphone-duo-stock-update-holidays/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T17:41:02+00:00</news:publication_date>
-      <news:title>Apple iPhone Duo: Supply Improves Ahead of the Holidays</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-iphone-duo-stock-update-holidays/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T17:41:02+00:00</news:publication_date>
-      <news:title>Apple iPhone Duo: Stocurile se îmbunătățesc înainte de Crăciun</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-critical-fl-studio-security-flaw/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T17:30:58+00:00</news:publication_date>
-      <news:title>Critical FL Studio Security Flaw: Update Immediately</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-critical-fl-studio-security-flaw/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T17:30:58+00:00</news:publication_date>
-      <news:title>Vulnerabilitate critică în FL Studio: Update obligatoriu acum</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-nano-banana-3-ai-trends-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T17:00:00+00:00</news:publication_date>
-      <news:title>Google launches Nano Banana 3: Top 14 AI trends of 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-nano-banana-3-ai-trends-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T17:00:00+00:00</news:publication_date>
-      <news:title>Google lansează Nano Banana 3: Top 14 trenduri AI din 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-10-years-google-health-ai/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T17:00:00+00:00</news:publication_date>
-      <news:title>10 Years of Google Health AI Research: A Decade in Review</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-10-years-google-health-ai/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T17:00:00+00:00</news:publication_date>
-      <news:title>10 ani de cercetare Google în AI pentru sănătate: Ce am învățat</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-motorola-earbuds-with-cameras/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T16:59:34+00:00</news:publication_date>
-      <news:title>Motorola&#x27;s Next Earbuds Could Feature Built-in Cameras</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-motorola-earbuds-with-cameras/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T16:59:34+00:00</news:publication_date>
-      <news:title>Motorola pregătește căști cu camere video integrate pentru AI</news:title>
     </news:news>
   </url>
 </urlset>
