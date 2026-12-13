@@ -1073,6 +1073,45 @@
     ]
   },
   {
+    "slug": "2026-12-11-openai-launches-gpt-6-3-astra",
+    "slug_ro": "openai-lanseaza-gpt-6-3-astra",
+    "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
+    "category": "AI",
+    "virality_score": 10,
+    "focus_keyword_ro": "GPT-6.3 Astra",
+    "focus_keyword_en": "GPT-6.3 Astra",
+    "title_ro": "OpenAI lansează GPT-6.3 Astra: AI-ul care vede și aude tot",
+    "title_en": "OpenAI Launches GPT-6.3 Astra: The New AI Flagship",
+    "summary": "OpenAI introduces GPT-6.3 Astra, a new flagship model capable of native audio and video processing for complex engineering and design tasks.",
+    "summary_ro": "OpenAI a lansat GPT-6.3 Astra, noul model flagship capabil să proceseze audio și video nativ pentru sarcini complexe de inginerie și design.",
+    "summary_en": "OpenAI introduces GPT-6.3 Astra, a new flagship model capable of native audio and video processing for complex engineering and design tasks.",
+    "body_ro": "<h2>O nouă eră pentru ChatGPT: GPT-6.3 Astra</h2><p>OpenAI a anunțat oficial lansarea <strong>GPT-6.3 Astra</strong>, cel mai nou model flagship destinat sarcinilor complexe de programare, design vizual și analiză profesională. Această actualizare vine la scurt timp după versiunea 6.2, demonstrând ritmul accelerat de dezvoltare al companiei în domeniul inteligenței artificiale.</p><p>Cea mai importantă noutate este capacitatea modelului de a <strong>percepe sunetul și mișcarea video direct</strong>. Spre deosebire de versiunile anterioare, Astra tratează acum fluxurile audio și video ca pe niște tokeni, similar cu textul sau imaginile. Acest lucru îi permite să identifice tonul vocii, zgomotele de fundal și dinamica acțiunilor dintr-un clip, oferind un context mult mai bogat pentru utilizatori.</p><h2>Performanță și eficiență în coding</h2><p>În testele de benchmark, precum Terminal-Bench 4.1, GPT-6.3 Astra a depășit modele concurente precum Claude Fable 5.2 și Gemini 4 Neon. OpenAI subliniază eficiența costurilor, raportând un cost per sarcină mult mai mic față de alternativele actuale, ceea ce face modelul ideal pentru companiile care au nevoie de automatizări complexe.</p><p>O funcție nouă, numită <strong>persistent mode</strong>, a fost introdusă în Codex și Responses API. Aceasta permite modelului să lucreze asupra unei singure cerințe pentru perioade extinse, chiar și pentru mai mult de o zi, oferind rezultate mai precise în sarcini de inginerie software sau modelare financiară.</p><h2>Disponibilitate și siguranță</h2><p>GPT-6.3 Astra este disponibil începând de astăzi pentru utilizatorii ChatGPT Plus, Pro, Business, Edu și Enterprise. OpenAI a confirmat că prețurile pentru API rămân neschimbate: 8 dolari pentru input și 40 de dolari pentru output per milion de tokeni. De asemenea, utilizatorii plătiți beneficiază de o limită de utilizare de trei ori mai mare față de versiunea 6.2.</p><p>Siguranța rămâne o prioritate, OpenAI implementând evaluări stricte pentru riscurile cibernetice și biologice. Transcrierile audio și cadrele video sunt monitorizate pentru a preveni utilizarea abuzivă, modelul fiind clasificat ca având un nivel critic de siguranță în ceea ce privește securitatea cibernetică.</p>",
+    "body_en": "<h2>A New Era for ChatGPT: GPT-6.3 Astra</h2><p>OpenAI has officially announced the launch of <strong>GPT-6.3 Astra</strong>, its new flagship model designed for demanding coding, visual design, and professional work. This update arrives shortly after the 6.2 release, showcasing the company's rapid development pace in the AI field.</p><p>The most significant innovation is the model's ability to <strong>perceive sound and video motion directly</strong>. Unlike previous versions, Astra now treats audio and video streams as tokens, similar to text or images. This allows it to identify voice tone, background noise, and the dynamics of actions within a clip, providing a much richer context for users.</p><h2>Performance and Coding Efficiency</h2><p>In benchmark tests, such as Terminal-Bench 4.1, GPT-6.3 Astra outperformed competitors like Claude Fable 5.2 and Gemini 4 Neon. OpenAI highlights cost efficiency, reporting a significantly lower cost per task compared to current alternatives, making the model ideal for companies requiring complex automation.</p><p>A new feature called <strong>persistent mode</strong> has been introduced in Codex and the Responses API. This allows the model to work on a single request for extended periods, sometimes for more than a day, providing more accurate results for software engineering or financial modeling tasks.</p><h2>Availability and Safety</h2><p>GPT-6.3 Astra is available starting today for ChatGPT Plus, Pro, Business, Edu, and Enterprise users. OpenAI confirmed that API pricing remains unchanged at $8 for input and $40 for output per million tokens. Additionally, paid subscribers benefit from a 3x higher usage limit compared to the 6.2 version.</p><p>Safety remains a priority, with OpenAI implementing strict evaluations for cyber and biological risks. Audio transcripts and video frames are monitored to prevent misuse, with the model rated as having a critical safety level regarding cybersecurity.</p>",
+    "highlights_ro": [
+      "OpenAI a lansat GPT-6.3 Astra, un model AI mai rapid și mai inteligent, optimizat pentru sarcini complexe de programare și design.",
+      "Modelul procesează acum audio și video nativ ca tokeni, permițând înțelegerea tonului, a mișcării și a contextului vizual în timp real.",
+      "Utilizatorii Plus, Pro și Enterprise primesc o limită de utilizare de 3 ori mai mare, fără modificări de preț la nivelul API-ului."
+    ],
+    "highlights_en": [
+      "OpenAI has launched GPT-6.3 Astra, a faster and smarter model optimized for complex coding and professional design tasks.",
+      "The model now processes audio and video natively as tokens, allowing it to understand tone, motion, and visual context in real-time.",
+      "Plus, Pro, and Enterprise users get 3x higher usage limits, with no changes to API pricing."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-11T20:57:16+00:00",
+    "source_names": [
+      "MacRumors",
+      "9to5Mac",
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-11-openai-launches-gpt-6-3-astra_1.jpg",
+      "assets/images/2026-12-11-openai-launches-gpt-6-3-astra_2.jpg",
+      "assets/images/2026-12-11-openai-launches-gpt-6-3-astra_3.jpg",
+      "assets/images/2026-12-11-openai-launches-gpt-6-3-astra_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-11-mecool-malware-firmware-update",
     "slug_ro": "mecool-update-securitate-malware",
     "url": "https://www.androidauthority.com/android-tv-box-maker-firmware-update-3745805/",

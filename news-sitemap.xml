@@ -662,6 +662,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-11-openai-launches-gpt-6-3-astra/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T20:57:16+00:00</news:publication_date>
+      <news:title>OpenAI Launches GPT-6.3 Astra: The New AI Flagship</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-11-openai-launches-gpt-6-3-astra/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T20:57:16+00:00</news:publication_date>
+      <news:title>OpenAI lansează GPT-6.3 Astra: AI-ul care vede și aude tot</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-11-mecool-malware-firmware-update/</loc>
     <news:news>
       <news:publication>
@@ -1231,50 +1253,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T12:56:53+00:00</news:publication_date>
       <news:title>iPhone 21 ar putea primi o funcție Privacy Island pentru ecran</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-pixel-11-pro-phone-of-the/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T12:00:56+00:00</news:publication_date>
-      <news:title>Google Pixel 11 Pro is the Phone of the Year 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-pixel-11-pro-phone-of-the/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T12:00:56+00:00</news:publication_date>
-      <news:title>Google Pixel 11 Pro este telefonul anului 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-qualcomm-firewheel-ai-coprocessor-xiaomi/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T11:09:59+00:00</news:publication_date>
-      <news:title>Qualcomm Firewheel: The AI Coprocessor Redefining Smartphones</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-qualcomm-firewheel-ai-coprocessor-xiaomi/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T11:09:59+00:00</news:publication_date>
-      <news:title>Qualcomm Firewheel: Coprocesorul AI care va schimba telefoanele</news:title>
     </news:news>
   </url>
 </urlset>
