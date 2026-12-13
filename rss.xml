@@ -19,6 +19,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-12-baseus-picogo-air-magsafe-review_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Google Reportedly Pauses Work with AI Startup Mercor</title>
+    <link>https://cioc.online/en/posts/2026-12-12-google-pauses-mercor-ai-partnership/</link>
+    <guid>https://cioc.online/en/posts/2026-12-12-google-pauses-mercor-ai-partnership/</guid>
+    <description>Google has suspended its partnership with AI data labeling startup Mercor amid allegations of data sharing with Chinese AI firms.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-12-google-pauses-mercor-ai-partnership_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Samsung Galaxy S26 Price Drop in the US</title>
     <link>https://cioc.online/en/posts/2026-12-12-samsung-galaxy-s26-price-drop/</link>
     <guid>https://cioc.online/en/posts/2026-12-12-samsung-galaxy-s26-price-drop/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-11-macos-archive-utility-cleanup-trick/</guid>
     <description>Learn how to configure macOS Archive Utility to automatically delete archives after extraction and keep your Downloads folder organized.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-11-macos-archive-utility-cleanup-trick_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Major Security Breaches: Ryanair and FBI Targeted by Hackers</title>
-    <link>https://cioc.online/en/posts/2026-12-11-ryanair-fbi-data-breaches/</link>
-    <guid>https://cioc.online/en/posts/2026-12-11-ryanair-fbi-data-breaches/</guid>
-    <description>A major data breach at Ryanair exposed 500,000 passengers, while the FBI faces allegations of covering up cyberattacks on its sensitive databases.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-11-ryanair-fbi-data-breaches_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

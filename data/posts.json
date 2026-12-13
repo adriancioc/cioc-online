@@ -73,6 +73,40 @@
     ]
   },
   {
+    "slug": "2026-12-12-google-pauses-mercor-ai-partnership",
+    "slug_ro": "google-suspenda-colaborarea-mercor",
+    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Google Mercor AI",
+    "focus_keyword_en": "Google Mercor AI",
+    "title_ro": "Google ar fi suspendat colaborarea cu startup-ul AI Mercor",
+    "title_en": "Google Reportedly Pauses Work with AI Startup Mercor",
+    "summary": "Google has suspended its partnership with AI data labeling startup Mercor amid allegations of data sharing with Chinese AI firms.",
+    "summary_ro": "Google a oprit colaborarea cu Mercor, un startup de etichetare a datelor AI, în urma acuzațiilor privind transferul de tehnologie către companii chineze.",
+    "summary_en": "Google has suspended its partnership with AI data labeling startup Mercor amid allegations of data sharing with Chinese AI firms.",
+    "body_ro": "<h2>O decizie strategică în umbra controverselor AI</h2><p>Google a luat măsuri drastice, suspendând colaborarea cu Mercor, un startup specializat în etichetarea datelor pentru inteligența artificială. Această mișcare vine după săptămâni de presiune publică și acuzații grave care vizează modul în care Mercor gestionează datele sensibile, în special în contextul competiției globale dintre SUA și China.</p><p>Deși Google a refuzat să comenteze oficial situația, surse din industrie confirmă că parteneriatul a fost pus pe pauză. Această decizie atrage atenția asupra vulnerabilităților din lanțul de aprovizionare al modelelor AI, unde etichetarea datelor joacă un rol crucial în antrenarea sistemelor avansate.</p><h2>Acuzații de „distilare” și export de tehnologie</h2><p>Controversa a izbucnit după ce un competitor, Micro1, a publicat detalii despre cum companiile chineze ar reuși să recupereze decalajul față de SUA prin utilizarea acelorași furnizori de date. Mai mult, un cont anonim, pretinzând a fi un angajat Mercor, a susținut că startup-ul ar fi permis companiilor chineze să „distileze” modele americane, adică să le antreneze folosind rezultatele modelelor existente.</p><p>Brendan Foody, CEO-ul Mercor, a respins vehement aceste acuzații, declarând că politicile companiei interzic strict distilarea și că vânzările către piața din China reprezintă mai puțin de 1% din veniturile lor. Totuși, presiunea a fost suficientă pentru a determina startup-ul să anunțe recent că își va restrânge operațiunile în China.</p><h2>Reacția dură a industriei</h2><p>Reacțiile din ecosistemul AI nu au întârziat să apară. Alexandr Wang, figura centrală din spatele Scale AI, a comentat acid situația, subliniind gravitatea unei posibile scurgeri de date proprietare. Într-o industrie unde datele de antrenament sunt „noul aur”, colaborarea cu furnizori care ar putea exporta cunoștințe către națiuni adverse este considerată un risc major de securitate.</p><p>Această situație ridică semne de întrebare privind modul în care giganții tech precum Google își auditează partenerii. În timp ce Mercor încearcă să își curețe imaginea, incidentul servește drept avertisment pentru restul companiilor din sector: securitatea datelor și etica în antrenarea modelelor AI vor deveni puncte focale în următorii ani.</p>",
+    "body_en": "<h2>A Strategic Shift Amidst AI Controversies</h2><p>Google has reportedly taken significant action by suspending its work with Mercor, a startup specialized in data labeling for artificial intelligence. This move follows weeks of public pressure and serious allegations regarding how Mercor handles sensitive data, particularly in the context of the global AI race between the U.S. and China.</p><p>While Google has declined to comment officially on the report, industry sources confirm the partnership has been put on hold. This decision highlights the vulnerabilities within the AI supply chain, where data labeling plays a critical role in training advanced systems.</p><h2>Allegations of Model Distillation</h2><p>The controversy began after a competitor, Micro1, published details suggesting that Chinese AI companies were closing the gap with U.S. competitors by using the same data vendors. Furthermore, an anonymous account claiming to be a Mercor employee alleged that the startup allowed Chinese firms to \"distill\" U.S. models, essentially training their own systems using the outputs of existing proprietary models.</p><p>Mercor CEO Brendan Foody has vehemently denied these allegations, stating that the company has a strict policy against distillation and that sales to the Chinese market account for less than 1% of their revenue. Despite these denials, the pressure was sufficient to prompt the startup to announce that it is winding down its business operations in China.</p><h2>Industry Backlash</h2><p>Reactions from the AI ecosystem have been swift and harsh. Alexandr Wang, the key figure behind Scale AI, commented on the situation, emphasizing the severity of potential proprietary data leaks. In an industry where training data is considered the \"new gold,\" working with vendors that might export knowledge to adversarial nations is viewed as a major security risk.</p><p>This situation raises critical questions about how tech giants like Google audit their partners. As Mercor attempts to manage the fallout, the incident serves as a warning to the rest of the sector: data security and ethics in AI model training will become central points of scrutiny in the coming years.</p>",
+    "highlights_ro": [
+      "Google a suspendat parteneriatul cu startup-ul de etichetare a datelor Mercor.",
+      "Decizia vine pe fondul acuzațiilor că Mercor ar fi facilitat accesul companiilor chineze la modele AI americane.",
+      "Deși Mercor neagă acuzațiile, industria AI reacționează dur la posibila scurgere de date proprietare."
+    ],
+    "highlights_en": [
+      "Google has reportedly paused its partnership with AI data labeling startup Mercor.",
+      "The move follows allegations that Mercor helped Chinese firms access proprietary U.S. AI models.",
+      "Mercor denies the claims, but industry pressure regarding AI data security continues to mount."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-12T20:50:56+00:00",
+    "source_names": [
+      "TechCrunch"
+    ],
+    "images": [
+      "assets/images/2026-12-12-google-pauses-mercor-ai-partnership_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-12-samsung-galaxy-s26-price-drop",
     "slug_ro": "reducere-samsung-galaxy-s26-walmart",
     "url": "https://www.gsmarena.com/the_samsung_galaxy_s26_is_down_to_705-news-75883.php",
