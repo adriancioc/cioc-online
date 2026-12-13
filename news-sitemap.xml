@@ -24,6 +24,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-13-iphone-20-redesign-apple-watch-changes/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T16:20:00+00:00</news:publication_date>
+      <news:title>iPhone 20 and Apple Watch: Apple Plans Major Overhaul in 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-13-iphone-20-redesign-apple-watch-changes/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T16:20:00+00:00</news:publication_date>
+      <news:title>iPhone 20 și Apple Watch: Apple pregătește schimbări majore în 2027</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-13-ios-28-multitasking-revamp/</loc>
     <news:news>
       <news:publication>
@@ -1011,204 +1033,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T20:36:55+00:00</news:publication_date>
       <news:title>Cum să scapi de fișierele inutile în folderul Downloads pe macOS</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-ryanair-fbi-data-breaches/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T20:16:48+00:00</news:publication_date>
-      <news:title>Major Security Breaches: Ryanair and FBI Targeted by Hackers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-ryanair-fbi-data-breaches/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T20:16:48+00:00</news:publication_date>
-      <news:title>Breșe masive de securitate: Ryanair și FBI sub atac cibernetic</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-2026-tech-gift-guide/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T20:00:00+00:00</news:publication_date>
-      <news:title>2026 Tech Gift Guide: Top Picks and Gadget Trends</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-2026-tech-gift-guide/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T20:00:00+00:00</news:publication_date>
-      <news:title>Ghid de cadouri tech pentru 2026: Ce merită atenția ta</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-cdc-updates-measles-death-toll/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T19:49:32+00:00</news:publication_date>
-      <news:title>CDC corrects measles death toll after political interference</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-cdc-updates-measles-death-toll/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T19:49:32+00:00</news:publication_date>
-      <news:title>CDC raportează corect decesele de rujeolă după presiuni politice</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-quad-lock-mag-power-bank-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T19:38:54+00:00</news:publication_date>
-      <news:title>Quad Lock Launches Magnetic Locking Power Bank</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-quad-lock-mag-power-bank-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T19:38:54+00:00</news:publication_date>
-      <news:title>Quad Lock lansează o baterie externă cu sistem de blocare magnetic</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-switchbot-hub-4-apple-home-control/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T19:13:14+00:00</news:publication_date>
-      <news:title>SwitchBot Hub 4: Physical Controls for Apple Home</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-switchbot-hub-4-apple-home-control/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T19:13:14+00:00</news:publication_date>
-      <news:title>SwitchBot Hub 4: Control fizic și ecran pentru Apple Home</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-openai-introduces-gpt-6-3-astra/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T19:00:00+00:00</news:publication_date>
-      <news:title>OpenAI Introduces GPT-6.3 Astra: A New Frontier in AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-openai-introduces-gpt-6-3-astra/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T19:00:00+00:00</news:publication_date>
-      <news:title>OpenAI lansează GPT-6.3 Astra: Un nou standard în AI și inginerie</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-run-ios-on-android-app/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T18:28:02+00:00</news:publication_date>
-      <news:title>How to run iOS on your Android phone without root</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-run-ios-on-android-app/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T18:28:02+00:00</news:publication_date>
-      <news:title>Cum poți rula iOS pe telefonul tău Android fără root</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-iphone-duo-foldable-case-fix/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T18:13:00+00:00</news:publication_date>
-      <news:title>iPhone Duo hidden setting might fix foldable phone cases</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-iphone-duo-foldable-case-fix/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T18:13:00+00:00</news:publication_date>
-      <news:title>O setare ascunsă pe iPhone Duo ar putea salva husele pliabile</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-youtube-music-split-view-lyrics/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T18:05:43+00:00</news:publication_date>
-      <news:title>YouTube Music adds split-screen view for lyrics on Android</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-youtube-music-split-view-lyrics/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T18:05:43+00:00</news:publication_date>
-      <news:title>YouTube Music primește un nou mod split-screen pentru versuri</news:title>
     </news:news>
   </url>
 </urlset>
