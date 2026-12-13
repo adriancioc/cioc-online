@@ -178,6 +178,42 @@
     ]
   },
   {
+    "slug": "2026-12-13-cloudflare-stops-dns-belgium",
+    "slug_ro": "cloudflare-opreste-dns-belgia",
+    "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "Cloudflare 1.1.1.1 Belgia",
+    "focus_keyword_en": "Cloudflare 1.1.1.1 Belgium",
+    "title_ro": "Cloudflare închide DNS 1.1.1.1 în Belgia: Ce trebuie să știi",
+    "title_en": "Cloudflare Pulls 1.1.1.1 DNS Service in Belgium",
+    "summary": "Cloudflare is shutting down its 1.1.1.1 DNS service in Belgium on January 2 following a court order to block copyright-infringing websites.",
+    "summary_ro": "Cloudflare retrage serviciul DNS 1.1.1.1 din Belgia începând cu 2 ianuarie din cauza unor decizii judecătorești privind blocarea conținutului.",
+    "summary_en": "Cloudflare is shutting down its 1.1.1.1 DNS service in Belgium on January 2 following a court order to block copyright-infringing websites.",
+    "body_ro": "<h2>O decizie radicală pentru securitatea online</h2><p>Începând cu 2 ianuarie 2027, utilizatorii din Belgia nu vor mai putea accesa serviciul public DNS 1.1.1.1 oferit de Cloudflare. Compania a anunțat această măsură drastică în urma unui ordin judecătoresc emis de Tribunalul Comercial din Bruxelles, care impune blocarea accesului la site-uri ce încalcă drepturile de autor. Cloudflare a ales să retragă complet serviciul pentru a evita penalități financiare uriașe, care pot ajunge la 100.000 de euro pe zi.</p><h2>De ce a recurs Cloudflare la această măsură?</h2><p>Conflictul a pornit de la cererile unor deținători de drepturi media, precum DAZN și The 12th Player. Aceștia au solicitat instanței obligarea furnizorilor de DNS să blocheze domenii specifice. Cloudflare a argumentat constant că arhitectura unui resolver DNS public nu este concepută pentru cenzură sau blocare selectivă, deoarece acest lucru compromite integritatea și securitatea întregului sistem. În ciuda apelurilor depuse, compania se vede nevoită să părăsească piața belgiană pentru a nu acumula amenzi până la soluționarea definitivă a procesului.</p><h2>Impactul asupra utilizatorilor și dispozitivelor IoT</h2><p>Retragerea serviciului 1.1.1.1 nu afectează doar navigarea obișnuită. Există riscuri majore pentru infrastructura critică și dispozitivele IoT (routere, termostate, senzori) care au setările DNS configurate manual sau hardcodate. Multe dintre aceste echipamente ar putea deveni nefuncționale dacă furnizorii nu livrează actualizări de configurare în timp util. De asemenea, utilizatorii din afara Belgiei ar putea resimți probleme de conectivitate din cauza erorilor de geolocalizare IP.</p><h2>O problemă sistemică pentru internet</h2><p>Cloudflare nu este singura companie vizată. Google și Cisco au primit solicitări similare pentru serviciile lor DNS. Această situație amintește de cazul Quad9, care a fost forțat să își retragă serviciile din Franța în condiții similare. Această fragmentare a DNS-ului public ridică semne de întrebare serioase cu privire la viitorul internetului liber și la modul în care instanțele naționale înțeleg funcționarea tehnologiilor de rețea. Este un semnal de alarmă pentru toți utilizatorii care se bazează pe servicii DNS neutre pentru confidențialitate și viteză.</p>",
+    "body_en": "<h2>A drastic move for online infrastructure</h2><p>Starting January 2, 2027, users in Belgium will lose access to Cloudflare’s 1.1.1.1 public DNS resolver. The internet giant announced this withdrawal following a court order from the Commercial Court of Brussels, which demands the blocking of websites accused of copyright infringement. To avoid daily penalties of up to 100,000 euros, Cloudflare has decided that shutting down the service in the region is the only viable path forward while legal appeals remain pending.</p><h2>Why Cloudflare is exiting the market</h2><p>The legal battle stems from requests by rights holders DAZN and The 12th Player. They successfully argued that DNS providers should be forced to block access to specific domains. Cloudflare has consistently maintained that its public DNS resolver is not architected for content blocking, as such measures undermine the privacy, security, and integrity of the service. Despite challenging the mandate for over a year, the company is now forced to exit to prevent the accrual of massive fines.</p><h2>Consequences for users and IoT devices</h2><p>The impact of this shutdown goes beyond simple web browsing. Many IoT devices—including routers, smart thermostats, and sensors—often have DNS settings hardcoded by manufacturers. Without immediate configuration updates from these vendors, many of these devices will likely become inoperable. Furthermore, users outside of Belgium might experience intermittent disruptions due to IP geolocation inaccuracies resulting from the service withdrawal.</p><h2>A broader threat to the open internet</h2><p>Cloudflare is not the only target; Google and Cisco have faced similar demands for their public DNS services. This follows the precedent set by Quad9, which withdrew its services from France under similar circumstances. This trend of country-specific DNS blocking presents a significant challenge to the open internet. It highlights a growing disconnect between judicial mandates and the technical realities of global internet infrastructure, threatening the neutrality that users rely on for secure and private browsing.</p>",
+    "highlights_ro": [
+      "Cloudflare va opri serviciul DNS 1.1.1.1 în Belgia pe 2 ianuarie 2027.",
+      "Decizia vine după un ordin judecătoresc care obligă furnizorii să blocheze site-uri pirat.",
+      "Utilizatorii belgieni și dispozitivele IoT cu setări DNS hardcodate riscă întreruperi majore."
+    ],
+    "highlights_en": [
+      "Cloudflare will withdraw its 1.1.1.1 DNS resolver from Belgium on January 2, 2027.",
+      "The move follows a court order demanding the blocking of copyright-infringing sites.",
+      "IoT devices with hardcoded DNS settings may face connectivity issues after the shutdown."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-13T15:26:13+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-13-cloudflare-stops-dns-belgium_1.jpg",
+      "assets/images/2026-12-13-cloudflare-stops-dns-belgium_2.jpg",
+      "assets/images/2026-12-13-cloudflare-stops-dns-belgium_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-13-apple-watch-redesign-2027",
     "slug_ro": "apple-watch-redesign-2027",
     "url": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year/",

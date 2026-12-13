@@ -40,6 +40,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-13-ios-28-multitasking-revamp_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Cloudflare Pulls 1.1.1.1 DNS Service in Belgium</title>
+    <link>https://cioc.online/en/posts/2026-12-13-cloudflare-stops-dns-belgium/</link>
+    <guid>https://cioc.online/en/posts/2026-12-13-cloudflare-stops-dns-belgium/</guid>
+    <description>Cloudflare is shutting down its 1.1.1.1 DNS service in Belgium on January 2 following a court order to block copyright-infringing websites.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-13-cloudflare-stops-dns-belgium_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple planning major Apple Watch redesign for 2027</title>
     <link>https://cioc.online/en/posts/2026-12-13-apple-watch-redesign-2027/</link>
     <guid>https://cioc.online/en/posts/2026-12-13-apple-watch-redesign-2027/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-12-new-apple-watch-apps/</guid>
     <description>Apple Watch gets three major app launches in December: Claude, Grok, and Life360. Discover how they work and what they bring to users.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-12-new-apple-watch-apps_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Tetris and Breakout: The New Defense Against AI Cyberattacks</title>
-    <link>https://cioc.online/en/posts/2026-12-12-retro-games-stop-ai-attacks/</link>
-    <guid>https://cioc.online/en/posts/2026-12-12-retro-games-stop-ai-attacks/</guid>
-    <description>Researchers found that retro games can distract and trap AI agents attempting cyberattacks. Learn how game lures are changing cybersecurity.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-12-retro-games-stop-ai-attacks_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
