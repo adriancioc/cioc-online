@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-13-how-to-unplug-with-pixel-10/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T14:00:00+00:00</news:publication_date>
+      <news:title>How to Unplug with Google Pixel: Digital Wellbeing Tips</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-13-how-to-unplug-with-pixel-10/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T14:00:00+00:00</news:publication_date>
+      <news:title>Cum să te deconectezi cu Google Pixel: Trucuri de Digital Wellbeing</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-13-top-3-tech-news-december-2026/</loc>
     <news:news>
       <news:publication>
@@ -1253,160 +1275,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T16:59:34+00:00</news:publication_date>
       <news:title>Motorola pregătește căști cu camere video integrate pentru AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-ios-27-2-messages-tips/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T15:37:41+00:00</news:publication_date>
-      <news:title>How to customize iOS 27.2 Suggested Actions in Messages</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-ios-27-2-messages-tips/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T15:37:41+00:00</news:publication_date>
-      <news:title>Cum personalizezi funcția Suggested Actions din iOS 27.2</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-apple-airport-router-future/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T15:32:28+00:00</news:publication_date>
-      <news:title>Will Apple Ever Release Wi-Fi Routers Again?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-apple-airport-router-future/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T15:32:28+00:00</news:publication_date>
-      <news:title>Se va întoarce Apple pe piața routerelor Wi-Fi?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-telecom-enterprise-security-blind-spot/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T15:01:11+00:00</news:publication_date>
-      <news:title>Telecom is a major enterprise security blind spot</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-telecom-enterprise-security-blind-spot/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T15:01:11+00:00</news:publication_date>
-      <news:title>Telecom-ul este o verigă slabă în securitatea enterprise</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-whatsapp-original-quality-media/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T15:01:02+00:00</news:publication_date>
-      <news:title>WhatsApp tests sending media in original quality</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-whatsapp-original-quality-media/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T15:01:02+00:00</news:publication_date>
-      <news:title>WhatsApp testează trimiterea fișierelor media la calitate originală</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-google-wallet-tightens-nfc-security/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T14:45:51+00:00</news:publication_date>
-      <news:title>Google Wallet tightens security for NFC payments</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-google-wallet-tightens-nfc-security/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T14:45:51+00:00</news:publication_date>
-      <news:title>Google Wallet schimbă regulile pentru plățile contactless</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-iphone-air-3-reportedly-cancelled/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T14:02:53+00:00</news:publication_date>
-      <news:title>iPhone Air 3 Reportedly Missing From Apple&#x27;s Roadmap</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-iphone-air-3-reportedly-cancelled/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T14:02:53+00:00</news:publication_date>
-      <news:title>iPhone Air 3 ar putea fi anulat: Apple își schimbă strategia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-android-18-wireless-charging-standard/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T13:41:11+00:00</news:publication_date>
-      <news:title>Android 18 aims for a universal wireless charging standard</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-android-18-wireless-charging-standard/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T13:41:11+00:00</news:publication_date>
-      <news:title>Android 18 pregătește un standard universal pentru încărcarea wireless</news:title>
     </news:news>
   </url>
 </urlset>
