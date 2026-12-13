@@ -1536,6 +1536,42 @@
     ]
   },
   {
+    "slug": "2026-12-12-shadowwraith-windows-backdoor-analysis",
+    "slug_ro": "shadowwraith-backdoor-windows-turla",
+    "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "ShadowWraith Windows",
+    "focus_keyword_en": "ShadowWraith Windows backdoor",
+    "title_ro": "ShadowWraith: Noua amenințare Windows care rulează cod în memorie",
+    "title_en": "ShadowWraith: New Windows Backdoor Runs C# Code in Memory",
+    "summary": "Microsoft details ShadowWraith, a sophisticated Windows backdoor used by the Turla group that compiles and runs C# code directly in system memory.",
+    "summary_ro": "Microsoft a identificat ShadowWraith, un backdoor periculos folosit de grupul Turla care rulează cod C# direct în memoria sistemelor Windows.",
+    "summary_en": "Microsoft details ShadowWraith, a sophisticated Windows backdoor used by the Turla group that compiles and runs C# code directly in system memory.",
+    "body_ro": "<h2>O nouă amenințare cibernetică vizează sistemele Windows</h2><p>Microsoft a emis recent o alertă privind un backdoor sofisticat numit ShadowWraith, atribuit grupului de spionaj cibernetic Turla, cunoscut pentru legăturile sale cu Rusia. Această unealtă malware reprezintă o evoluție semnificativă în tacticile de atac, deoarece permite operatorilor să compileze și să execute cod C# direct în memoria sistemului infectat, fără a lăsa urme pe mediul de stocare.</p><h2>Cum funcționează ShadowWraith</h2><p>Spre deosebire de malware-ul tradițional, care are un set fix de funcții predefinite în fișierul executabil, ShadowWraith funcționează ca un motor de execuție dinamic. Atacatorii trimit cod sursă C# către mașina infectată, care este ulterior compilat în memorie. Această abordare face ca detectarea prin metodele antivirus clasice, bazate pe semnături de fișiere, să fie extrem de dificilă.</p><p>Prin rularea codului exclusiv în RAM, atacatorii pot modifica comportamentul backdoor-ului în timp real, adaptându-se la mediul specific al victimei sau la măsurile de securitate active. Această flexibilitate oferă grupului Turla capacitatea de a desfășura operațiuni de spionaj extrem de țintite, menținând în același timp o amprentă minimă pe sistemul compromise.</p><h2>Impactul asupra utilizatorilor și companiilor</h2><p>Deși ShadowWraith este utilizat în principal în campanii de spionaj, tehnica de execuție în memorie poate fi adoptată rapid și de alți actori cibernetici. Pentru utilizatorii de Windows, acest lucru subliniază importanța utilizării soluțiilor de securitate moderne, capabile de analiză comportamentală și monitorizare a memoriei, nu doar de scanare a fișierelor.</p><p>Microsoft recomandă monitorizarea atentă a proceselor care compilează cod în mod neașteptat și limitarea drepturilor de execuție pentru utilizatorii standard. Protecția împotriva unor astfel de amenințări avansate necesită o abordare stratificată, incluzând actualizări constante ale sistemului de operare și utilizarea unor instrumente de detecție și răspuns (EDR) capabile să identifice activitățile suspecte în timp real.</p>",
+    "body_en": "<h2>A New Cyber Threat Targets Windows Systems</h2><p>Microsoft has recently issued an alert regarding a sophisticated backdoor named ShadowWraith, attributed to the Turla cyber espionage group, known for its state-sponsored activities. This malware tool represents a significant evolution in attack tactics, as it allows operators to compile and execute C# code directly within the infected system's memory, leaving no traces on the hard drive.</p><h2>How ShadowWraith Operates</h2><p>Unlike traditional malware, which has a fixed set of functions predefined in the executable file, ShadowWraith acts as a dynamic execution engine. Attackers send C# source code to the infected machine, which is then compiled in memory. This approach makes detection via classic antivirus methods, based on file signatures, extremely difficult.</p><p>By running code exclusively in RAM, attackers can modify the backdoor's behavior in real-time, adapting to the victim's specific environment or active security measures. This flexibility gives the Turla group the ability to conduct highly targeted espionage operations while maintaining a minimal footprint on the compromised system.</p><h2>Impact on Users and Organizations</h2><p>Although ShadowWraith is primarily used in espionage campaigns, its memory-based execution technique can be quickly adopted by other cyber actors. For Windows users, this highlights the importance of using modern security solutions capable of behavioral analysis and memory monitoring, rather than just file scanning.</p><p>Microsoft recommends closely monitoring processes that compile code unexpectedly and limiting execution rights for standard users. Protection against such advanced threats requires a layered approach, including constant operating system updates and the use of endpoint detection and response (EDR) tools capable of identifying suspicious activities in real-time.</p>",
+    "highlights_ro": [
+      "Grupul de spionaj Turla utilizează un nou backdoor numit ShadowWraith.",
+      "Malware-ul compilează și execută cod C# direct în memoria RAM, evitând detecția pe disc.",
+      "Comportamentul atacului este dinamic, fiind dictat în timp real de operatorii cibernetici."
+    ],
+    "highlights_en": [
+      "The Turla espionage group is deploying a new backdoor called ShadowWraith.",
+      "The malware compiles and executes C# source code in memory, bypassing traditional file-based detection.",
+      "Attack behavior is dynamic, allowing operators to change tactics in real-time."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-12T09:44:28+00:00",
+    "source_names": [
+      "The Hacker News"
+    ],
+    "images": [
+      "assets/images/2026-12-12-shadowwraith-windows-backdoor-analysis_1.jpg",
+      "assets/images/2026-12-12-shadowwraith-windows-backdoor-analysis_2.jpg",
+      "assets/images/2026-12-12-shadowwraith-windows-backdoor-analysis_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-12-windows-11-bluetooth-call-bug",
     "slug_ro": "bug-windows-11-apeluri-bluetooth",
     "url": "https://zonait.ro/windows-11-kb5135566-bluetooth-hands-free/",
