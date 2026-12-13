@@ -332,6 +332,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-12-ios-27-3-launching-next-week/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T14:00:13+00:00</news:publication_date>
+      <news:title>iOS 27.3 Launching Next Week: Key New Features</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-12-ios-27-3-launching-next-week/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T14:00:13+00:00</news:publication_date>
+      <news:title>iOS 27.3 vine săptămâna viitoare: Ce aduce nou pe iPhone</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-12-sony-wh-1000xm6-vs-bose-qc/</loc>
     <news:news>
       <news:publication>
@@ -1253,138 +1275,6 @@
       </news:publication>
       <news:publication_date>2026-12-11T11:09:59+00:00</news:publication_date>
       <news:title>Qualcomm Firewheel: Coprocesorul AI care va schimba telefoanele</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-ai-assistant-instinct-expands/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T10:18:05+00:00</news:publication_date>
-      <news:title>AI Assistant Instinct Expands With Own App and New Platforms</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-ai-assistant-instinct-expands/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T10:18:05+00:00</news:publication_date>
-      <news:title>Asistentul AI Instinct se extinde: Aplicație proprie și noi platforme</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-whatsapp-gets-autonomous-muse-ai/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T08:55:48+00:00</news:publication_date>
-      <news:title>WhatsApp goes autonomous: Muse AI will reply to messages for you</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-whatsapp-gets-autonomous-muse-ai/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T08:55:48+00:00</news:publication_date>
-      <news:title>WhatsApp devine autonom: Muse AI va răspunde la mesaje în locul tău</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-samsung-smart-home-savings-us/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T08:00:00+00:00</news:publication_date>
-      <news:title>Samsung expands Smart Home Savings to 42 US states</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-samsung-smart-home-savings-us/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T08:00:00+00:00</news:publication_date>
-      <news:title>Samsung extinde programul Smart Home Savings în 42 de state din SUA</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-huawei-mate-x8-global-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T07:31:02+00:00</news:publication_date>
-      <news:title>Huawei Mate X8 Global Launch: Folding Display Redefined</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-huawei-mate-x8-global-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T07:31:02+00:00</news:publication_date>
-      <news:title>Huawei Mate X8: Pliabilul cu ecran plat și luminozitate record</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-persistent-iphone-spyware-detected/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T07:19:57+00:00</news:publication_date>
-      <news:title>New iPhone Spyware Survives Reboots and iOS Updates</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-persistent-iphone-spyware-detected/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T07:19:57+00:00</news:publication_date>
-      <news:title>Spyware periculos pe iPhone: Rezistă la restart și update-uri</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-major-breach-us-cyber-command/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T07:04:46+00:00</news:publication_date>
-      <news:title>Major Breach at US Cyber Command: Pentagon Under Cyber Attack</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-major-breach-us-cyber-command/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T07:04:46+00:00</news:publication_date>
-      <news:title>Breach major la US Cyber Command: Pentagonul sub asediu cibernetic</news:title>
     </news:news>
   </url>
 </urlset>

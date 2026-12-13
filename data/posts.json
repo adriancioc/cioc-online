@@ -538,6 +538,45 @@
     ]
   },
   {
+    "slug": "2026-12-12-ios-27-3-launching-next-week",
+    "slug_ro": "ios-27-3-vine-saptamana-viitoare",
+    "url": "https://www.macrumors.com/2026/12/12/top-stories-ios-27-3-next-week/",
+    "category": "APLICAȚII",
+    "virality_score": 9,
+    "focus_keyword_ro": "iOS 27.3 noutăți",
+    "focus_keyword_en": "iOS 27.3 features",
+    "title_ro": "iOS 27.3 vine săptămâna viitoare: Ce aduce nou pe iPhone",
+    "title_en": "iOS 27.3 Launching Next Week: Key New Features",
+    "summary": "Apple is releasing iOS 27.3 next week. Discover the new Siri AI capabilities, Adaptive Dark Mode for Safari, and the revamped Apple Health app.",
+    "summary_ro": "Apple lansează iOS 27.3 săptămâna viitoare. Află totul despre noile funcții Siri AI, Adaptive Dark Mode în Safari și noul modul Gym Strength.",
+    "summary_en": "Apple is releasing iOS 27.3 next week. Discover the new Siri AI capabilities, Adaptive Dark Mode for Safari, and the revamped Apple Health app.",
+    "body_ro": "<h2>iOS 27.3: Cel mai mare update de până acum</h2><p>Apple pregătește lansarea oficială a iOS 27.3 pentru săptămâna viitoare. După o perioadă de testare, acest update se conturează ca fiind cea mai consistentă actualizare a sistemului de operare de anul acesta, aducând îmbunătățiri majore pentru productivitate și sănătate.</p><h2>Adaptive Dark Mode și Siri AI</h2><p>Una dintre cele mai așteptate funcții este <strong>Adaptive Dark Mode</strong> pentru Safari. Aceasta creează automat versiuni întunecate ale site-urilor web care nu au un design nativ dark, protejându-ți ochii în timpul lecturii nocturne. În paralel, <strong>Siri AI</strong> primește o extindere a capabilităților, putând controla acum mult mai multe funcții în interiorul aplicațiilor Apple, nu doar comenzi de bază.</p><h2>Revoluția în aplicația Health</h2><p>Aplicația Health a fost complet regândită. Noul tab <strong>Longevity</strong> calculează vârsta biologică bazată pe datele colectate de Apple Watch, monitorizând parametri precum somnul, sănătatea metabolică și nutriția. De asemenea, poți efectua evaluări de mișcare la domiciliu folosind camera telefonului pentru a măsura flexibilitatea și forța.</p><h2>Gym Strength pentru pasionații de fitness</h2><p>Abonații Apple Fitness+ primesc funcția <strong>Gym Strength</strong>. Aceasta generează un plan de antrenament pe patru săptămâni adaptat obiectivelor tale, echipamentului disponibil și timpului tău. Aplicația recomandă exerciții, seturi și repetări, adaptându-se progresiv pe măsură ce înregistrezi rezultatele.</p><h2>Planurile Apple pentru 2027</h2><p>Pe lângă software, zvonurile indică un început de an 2027 aglomerat pentru Apple. Se așteaptă lansarea modelelor iPhone 18, a noilor MacBook-uri și a unei versiuni actualizate de iPad, marcând o strategie agresivă de extindere a portofoliului hardware în primele luni ale anului viitor.</p>",
+    "body_en": "<h2>iOS 27.3: The Biggest Update Yet</h2><p>Apple is set to release iOS 27.3 to the public next week. Following a comprehensive beta period, this update stands out as the most significant release for the platform this year, introducing major improvements to user productivity and personal health tracking.</p><h2>Adaptive Dark Mode and Siri AI</h2><p>One of the most anticipated features is <strong>Adaptive Dark Mode</strong> for Safari. This feature automatically generates dark versions of websites that lack a native dark mode, significantly improving readability in low-light environments. Simultaneously, <strong>Siri AI</strong> receives a massive upgrade, allowing it to control a wider array of functions within Apple apps, moving beyond basic command execution.</p><h2>A Revamped Health Experience</h2><p>The Health app has undergone a complete overhaul. The new <strong>Longevity</strong> tab calculates your 'Health Age' based on metrics from your Apple Watch, tracking heart health, sleep, and metabolic wellbeing. Additionally, users can now perform at-home movement evaluations using the iPhone camera to measure flexibility, strength, and balance with real-time feedback.</p><h2>Gym Strength for Fitness Enthusiasts</h2><p>Apple Fitness+ subscribers are getting the <strong>Gym Strength</strong> feature. This tool builds a four-week lifting program tailored to your specific goals, available equipment, and schedule. The app recommends exercises, sets, and reps, adapting each week based on your logged progress.</p><h2>Looking Ahead to 2027</h2><p>Beyond software, rumors suggest a busy start to 2027 for Apple. Industry reports point to the release of the iPhone 18 series, new MacBook models, and updated iPads in the first quarter, signaling an aggressive hardware strategy for the coming year.</p>",
+    "highlights_ro": [
+      "Apple lansează iOS 27.3 săptămâna viitoare pentru toți utilizatorii de iPhone.",
+      "Update-ul aduce Adaptive Dark Mode, Siri AI îmbunătățit și o aplicație Health complet regândită.",
+      "Utilizatorii Fitness+ primesc Gym Strength, un program personalizat de antrenament cu greutăți."
+    ],
+    "highlights_en": [
+      "Apple is rolling out iOS 27.3 to all compatible iPhones next week.",
+      "Key updates include Adaptive Dark Mode, Siri AI app control, and a revamped Health app.",
+      "Fitness+ subscribers get Gym Strength, a new personalized lifting program."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-12T14:00:13+00:00",
+    "source_names": [
+      "MacRumors",
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-12-ios-27-3-launching-next-week_1.jpg",
+      "assets/images/2026-12-12-ios-27-3-launching-next-week_2.jpg",
+      "assets/images/2026-12-12-ios-27-3-launching-next-week_3.jpg",
+      "assets/images/2026-12-12-ios-27-3-launching-next-week_4.jpg",
+      "assets/images/2026-12-12-ios-27-3-launching-next-week_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-12-sony-wh-1000xm6-vs-bose-qc",
     "slug_ro": "sony-wh-1000xm6-vs-bose-qc",
     "url": "https://cioc.online/evergreen/vs-auto-20",
