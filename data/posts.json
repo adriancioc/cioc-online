@@ -1,5 +1,44 @@
 [
   {
+    "slug": "2026-12-13-samsung-one-ui-9-5-whatsapp",
+    "slug_ro": "inregistrare-apeluri-whatsapp-samsung-one-ui",
+    "url": "https://www.gsmarena.com/samsung_one_ui_9_5_whatsapp_call_recording-news-75893.php",
+    "category": "TELEFOANE",
+    "virality_score": 9,
+    "focus_keyword_ro": "inregistrare apeluri WhatsApp Samsung",
+    "focus_keyword_en": "Samsung WhatsApp call recording",
+    "title_ro": "Samsung aduce înregistrarea apelurilor WhatsApp în One UI 9.5",
+    "title_en": "Samsung to Add WhatsApp Call Recording in One UI 9.5",
+    "summary": "Samsung is testing native VoIP call recording for WhatsApp and other apps in One UI 9.5. Here is how the new feature will work.",
+    "summary_ro": "Samsung testează înregistrarea apelurilor VoIP din WhatsApp și alte aplicații direct în One UI 9.5. Află cum va funcționa noua funcție.",
+    "summary_en": "Samsung is testing native VoIP call recording for WhatsApp and other apps in One UI 9.5. Here is how the new feature will work.",
+    "body_ro": "<h2>O funcție mult așteptată pe telefoanele Samsung</h2><p>Utilizatorii de telefoane Samsung Galaxy ar putea primi în curând o funcție esențială pentru productivitate: posibilitatea de a înregistra apelurile vocale efectuate prin aplicații terțe. Conform informațiilor recente descoperite în versiunile beta ale One UI 9.5, Samsung lucrează la integrarea nativă a înregistrării pentru apelurile VoIP, extinzând capabilitățile actuale limitate doar la apelurile telefonice clasice.</p><p>Această funcție a fost observată în meniul de setări al aplicației Phone, sub secțiunea dedicată înregistrării apelurilor. Utilizatorii vor avea posibilitatea de a activa înregistrarea pentru aplicații precum WhatsApp, Google Meet, Facebook Messenger, Telegram și Instagram.</p><h2>Cum va funcționa înregistrarea apelurilor</h2><p>Implementarea observată pe un Galaxy S26 Ultra arată un flux de lucru intuitiv. În timpul unui apel vocal pe WhatsApp, un buton flotant de înregistrare apare pe ecran. La activare, sistemul afișează o notificare clară: interlocutorul va fi avertizat printr-un mesaj audio automat că apelul este înregistrat. Această măsură de transparență este integrată direct în procesul de înregistrare.</p><p>După începerea înregistrării, butonul flotant afișează durata apelului, oferind totodată opțiunea de a opri procesul în orice moment. Este important de menționat că, din motive de securitate și confidențialitate, persoanele care se alătură apelului după ce înregistrarea a început nu vor auzi avertismentul audio, o limitare tehnică ce ar putea fi ajustată până la lansarea finală.</p><h2>Integrarea cu Galaxy AI</h2><p>Punctul forte al acestei funcții nu este doar capturarea audio, ci gestionarea ulterioară a fișierelor. Odată finalizat apelul, înregistrarea este salvată automat în aplicația Voice Recorder. De aici, utilizatorii pot accesa funcțiile avansate oferite de Galaxy AI:</p><ul><li><strong>Transcriere automată:</strong> Conversia întregului apel în text, cu identificarea vorbitorilor.</li><li><strong>Rezumat:</strong> Generarea automată a punctelor cheie discutate.</li><li><strong>Traducere:</strong> Posibilitatea de a traduce transcrierea în mai multe limbi suportate.</li></ul><p>Această integrare transformă un simplu fișier audio într-un instrument util pentru ședințe sau discuții importante, eliminând nevoia de a lua notițe manual în timpul apelurilor. Deși funcția este încă în stadiul de dezvoltare în versiunile beta, aceasta reprezintă un pas major pentru ecosistemul Samsung, oferind un control mai mare asupra comunicării digitale.</p><p>Rămâne de văzut dacă disponibilitatea acestei funcții va fi restricționată în anumite regiuni din cauza legislației locale privind înregistrarea apelurilor. Până la lansarea oficială a One UI 9.5, utilizatorii vor trebui să aștepte actualizările viitoare ale versiunii beta pentru a testa această capabilitate pe dispozitivele compatibile.</p>",
+    "body_en": "<h2>A long-awaited feature for Samsung users</h2><p>Samsung Galaxy users may soon receive a crucial productivity feature: the ability to record voice calls made through third-party apps. Recent findings in One UI 9.5 beta builds suggest that Samsung is working on native integration for VoIP call recording, expanding current capabilities that are limited to standard phone calls.</p><p>This feature was spotted in the Phone app settings, under the call recording section. Users will be able to toggle recording for apps such as WhatsApp, Google Meet, Facebook Messenger, Telegram, and Instagram.</p><h2>How the call recording works</h2><p>The implementation observed on a Galaxy S26 Ultra shows an intuitive workflow. During a WhatsApp voice call, a floating record button appears on the screen. Upon activation, the system displays a clear prompt, and the other party is automatically notified via an audio warning that the call is being recorded. This transparency measure is hardcoded into the recording process.</p><p>Once recording begins, the floating button displays the call duration, providing an option to stop the process at any time. It is worth noting that, for privacy reasons, individuals joining the call after recording has started will not hear the audio disclaimer, a technical limitation that may be addressed before the final release.</p><h2>Galaxy AI integration</h2><p>The true strength of this feature lies not just in audio capture, but in post-call management. Once the call ends, the file is saved in the Voice Recorder app. From there, users can leverage advanced Galaxy AI tools:</p><ul><li><strong>Automatic Transcription:</strong> Converting the entire call into text with speaker identification.</li><li><strong>Summarization:</strong> Automatically generating key discussion points.</li><li><strong>Translation:</strong> Translating the transcript into multiple supported languages.</li></ul><p>This integration turns a simple audio file into a powerful tool for meetings or important discussions, eliminating the need to take manual notes during calls. While the feature is still in development within beta builds, it represents a major step for the Samsung ecosystem, offering greater control over digital communication.</p><p>It remains to be seen if the availability of this feature will be restricted in certain regions due to local laws regarding call recording. Until the official release of One UI 9.5, users will have to wait for future beta updates to test this capability on eligible devices.</p>",
+    "highlights_ro": [
+      "One UI 9.5 va permite înregistrarea apelurilor vocale din aplicații terțe precum WhatsApp, Telegram sau Messenger.",
+      "Funcția folosește un buton flotant și notifică automat interlocutorul că apelul este înregistrat.",
+      "Înregistrările vor fi salvate în aplicația Voice Recorder, beneficiind de transcriere și traducere prin Galaxy AI."
+    ],
+    "highlights_en": [
+      "One UI 9.5 will allow recording voice calls from third-party apps like WhatsApp, Telegram, and Messenger.",
+      "The feature uses a floating button and automatically notifies the other party that the call is being recorded.",
+      "Recordings are saved in the Voice Recorder app, featuring full transcription and translation via Galaxy AI."
+    ],
+    "story_type": "rumor_leak",
+    "published_at": "2026-12-13T03:01:02+00:00",
+    "source_names": [
+      "GSMArena",
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-13-samsung-one-ui-9-5-whatsapp_1.jpg",
+      "assets/images/2026-12-13-samsung-one-ui-9-5-whatsapp_2.jpg",
+      "assets/images/2026-12-13-samsung-one-ui-9-5-whatsapp_3.jpg",
+      "assets/images/2026-12-13-samsung-one-ui-9-5-whatsapp_4.jpg",
+      "assets/images/2026-12-13-samsung-one-ui-9-5-whatsapp_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-12-samsung-galaxy-s26-price-drop",
     "slug_ro": "reducere-samsung-galaxy-s26-walmart",
     "url": "https://www.gsmarena.com/the_samsung_galaxy_s26_is_down_to_705-news-75883.php",
