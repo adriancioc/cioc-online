@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-13-ai-predicting-disease-outbreaks",
+    "slug_ro": "ai-previne-epidemii-el-nino",
+    "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+    "category": "AI",
+    "virality_score": 6,
+    "focus_keyword_ro": "AI prognoză epidemii",
+    "focus_keyword_en": "AI disease prediction",
+    "title_ro": "Cum folosește AI-ul datele climatice pentru a preveni epidemii",
+    "title_en": "How AI Uses Climate Data to Predict Disease Outbreaks",
+    "summary": "Researchers are using AI and climate data to anticipate disease outbreaks caused by El Niño. Learn how this technology helps prevent epidemics.",
+    "summary_ro": "Cercetătorii utilizează AI și datele climatice pentru a anticipa focare de boli infecțioase cauzate de fenomenul El Niño. Află cum funcționează.",
+    "summary_en": "Researchers are using AI and climate data to anticipate disease outbreaks caused by El Niño. Learn how this technology helps prevent epidemics.",
+    "body_ro": "<h2>Revoluția AI în monitorizarea sănătății globale</h2><p>Schimbările climatice și fenomenele extreme precum „Super El Niño” nu afectează doar vremea, ci creează condiții ideale pentru propagarea unor boli infecțioase. O echipă de cercetători folosește acum inteligența artificială pentru a transforma datele brute de mediu în avertismente timpurii, capabile să salveze vieți.</p><p>Sistemul, dezvoltat de experți precum Assaf Anyamba de la NASA, analizează indicatori satelitari precum temperaturile suprafeței oceanelor, nivelul precipitațiilor și umiditatea solului. Aceste date sunt esențiale pentru a identifica zonele unde țânțarii și alți vectori de boli se pot înmulți necontrolat. În trecut, astfel de predicții erau extrem de greu de realizat din cauza lipsei datelor centralizate.</p><h2>Cum ajută AI-ul în colectarea datelor</h2><p>Marea problemă a epidemiologiei moderne este fragmentarea informațiilor. Datele despre focarele de boli sunt adesea stocate pe site-uri diferite sau în rapoarte neorganizate. Aici intervine inteligența artificială. Un nou algoritm bazat pe AI este antrenat să scaneze automat aceste surse disparate, să le organizeze și să le integreze într-un model predictiv coerent.</p><p>Această automatizare permite cercetătorilor să obțină un „timp de răspuns” de câteva luni înainte ca un focar să devină critic. În regiuni precum Kenya, acest tip de monitorizare a permis deja prevenirea unor epidemii de febră Rift Valley prin campanii de vaccinare timpurie a animalelor, blocând astfel transmiterea virusului către oameni.</p><h2>Limitările tehnologiei și factorul uman</h2><p>Deși AI-ul oferă un avantaj major, cercetătorii avertizează că un model global unic nu este suficient. Fiecare regiune are particularități climatice și biologice care necesită o calibrare specifică. Mai mult, succesul acestor intervenții depinde enorm de comportamentul uman: gestionarea mediului în care se reproduc insectele, utilizarea plaselor de protecție și rata de acceptare a vaccinurilor rămân piloni fundamentali.</p><p>În viitor, integrarea unor seturi de date mai precise și colaborarea internațională vor fi esențiale. AI-ul nu înlocuiește supravegherea medicală tradițională, dar oferă instrumentele necesare pentru a trece de la o abordare reactivă, bazată pe gestionarea crizelor, la una proactivă, bazată pe prevenție.</p>",
+    "body_en": "<h2>The AI Revolution in Global Health Monitoring</h2><p>Climate change and extreme weather events like \"Super El Niño\" do not just affect the weather; they create ideal conditions for the spread of infectious diseases. A team of researchers is now using artificial intelligence to turn raw environmental data into early warnings that can save lives.</p><p>The system, developed by experts such as NASA's Assaf Anyamba, analyzes satellite indicators like sea surface temperatures, rainfall levels, and soil moisture. These data points are essential for identifying areas where mosquitoes and other disease vectors can breed uncontrollably. In the past, such predictions were extremely difficult to make due to the lack of centralized data.</p><h2>How AI Helps in Data Collection</h2><p>The major problem in modern epidemiology is information fragmentation. Data on disease outbreaks is often stored on different websites or in unorganized reports. This is where artificial intelligence comes in. A new AI-based algorithm is being trained to automatically scan these disparate sources, organize them, and integrate them into a coherent predictive model.</p><p>This automation allows researchers to gain a \"lead time\" of several months before an outbreak becomes critical. In regions like Kenya, this type of monitoring has already prevented Rift Valley fever outbreaks through early livestock vaccination campaigns, effectively blocking the transmission of the virus to humans.</p><h2>Technological Limitations and the Human Factor</h2><p>Although AI offers a major advantage, researchers warn that a single global model is not enough. Each region has specific climatic and biological characteristics that require specific calibration. Furthermore, the success of these interventions depends heavily on human behavior: managing mosquito breeding environments, using protective bed nets, and vaccine acceptance rates remain fundamental pillars.</p><p>In the future, integrating more precise datasets and international collaboration will be essential. AI does not replace traditional medical surveillance, but it provides the tools needed to shift from a reactive approach, based on crisis management, to a proactive one, based on prevention.</p>",
+    "highlights_ro": [
+      "Un nou sistem AI analizează datele climatice pentru a prezice focare de boli infecțioase.",
+      "Algoritmul corelează anomaliile de temperatură și precipitații cu datele istorice de sănătate.",
+      "Tehnologia ajută autoritățile să intervină prin vaccinare înainte ca epidemia să se extindă."
+    ],
+    "highlights_en": [
+      "A new AI system analyzes climate data to predict infectious disease outbreaks.",
+      "The algorithm correlates temperature and rainfall anomalies with historical health data.",
+      "The technology helps authorities intervene with vaccinations before outbreaks spread."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-13T12:05:14+00:00",
+    "source_names": [
+      "Ars Technica"
+    ],
+    "images": [
+      "assets/images/2026-12-13-ai-predicting-disease-outbreaks_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-13-dario-amodei-anthropic-horse-calypso",
     "slug_ro": "dario-amodei-anthropic-cal-calypso",
     "url": "https://gadget.ro/ceo-ul-anthropic-dario-amodei-a-afirmat-ca-cele-mai-importante-decizii-le-ia-dupa-ce-discuta-cu-calul-sau-suntem-ok-omenirea-este-pe-maini-bune/",
