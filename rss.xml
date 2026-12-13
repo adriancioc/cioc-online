@@ -124,6 +124,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-12-hashicorp-terraform-security-breach_1.jpg" medium="image" />
   </item>
   <item>
+    <title>NemesIIS Hackers Use ARTEX AI to Hunt for Server Credentials</title>
+    <link>https://cioc.online/en/posts/2026-12-12-nemesiis-hackers-use-artex-ai/</link>
+    <guid>https://cioc.online/en/posts/2026-12-12-nemesiis-hackers-use-artex-ai/</guid>
+    <description>Hackers are leveraging the ARTEX AI framework to exploit the NemesIIS vulnerability in ASP.NET servers. Learn how to secure your infrastructure.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-12-nemesiis-hackers-use-artex-ai_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Critical Windows 11 Bug Breaks Bluetooth Hands-Free Calls</title>
     <link>https://cioc.online/en/posts/2026-12-12-windows-11-bluetooth-call-bug/</link>
     <guid>https://cioc.online/en/posts/2026-12-12-windows-11-bluetooth-call-bug/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-11-2026-tech-gift-guide/</guid>
     <description>We break down the best tech gift ideas for 2026, covering everything from productivity tools to the latest Apple accessories.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-11-2026-tech-gift-guide_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>CDC corrects measles death toll after political interference</title>
-    <link>https://cioc.online/en/posts/2026-12-11-cdc-updates-measles-death-toll/</link>
-    <guid>https://cioc.online/en/posts/2026-12-11-cdc-updates-measles-death-toll/</guid>
-    <description>The CDC has updated its 2026 measles death count to 17, correcting previous data deletions ordered by Robert F. Kennedy Jr.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-11-cdc-updates-measles-death-toll_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

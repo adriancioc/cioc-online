@@ -606,6 +606,42 @@
     ]
   },
   {
+    "slug": "2026-12-12-nemesiis-hackers-use-artex-ai",
+    "slug_ro": "atac-cibernetic-nemesiis-artex-ai",
+    "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "NemesIIS",
+    "focus_keyword_en": "NemesIIS",
+    "title_ro": "Atac cibernetic major: NemesIIS și AI-ul ARTEX vânează date",
+    "title_en": "NemesIIS Hackers Use ARTEX AI to Hunt for Server Credentials",
+    "summary": "Hackers are leveraging the ARTEX AI framework to exploit the NemesIIS vulnerability in ASP.NET servers. Learn how to secure your infrastructure.",
+    "summary_ro": "Hackeri folosesc framework-ul AI ARTEX pentru a exploata vulnerabilitatea NemesIIS în servere ASP.NET. Află cum să te protejezi.",
+    "summary_en": "Hackers are leveraging the ARTEX AI framework to exploit the NemesIIS vulnerability in ASP.NET servers. Learn how to secure your infrastructure.",
+    "body_ro": "<h2>O amenințare nouă pentru serverele ASP.NET</h2><p>Securitatea serverelor web trece printr-o perioadă dificilă, după ce Microsoft a raportat o campanie de atacuri sofisticate care utilizează inteligența artificială pentru a compromite infrastructuri critice. Grupul de hackeri din spatele campaniei NemesIIS a început să utilizeze un framework numit ARTEX AI pentru a automatiza procesul de exfiltrare a datelor sensibile.</p><p>Vulnerabilitatea NemesIIS, care afectează versiunile clasice de ASP.NET, a devenit poarta de intrare preferată pentru acești atacatori. Odată ce obțin acces inițial, aceștia nu mai pierd timpul cu explorări manuale. Framework-ul ARTEX AI preia controlul și scanează serverul în căutarea unor elemente specifice care le-ar putea asigura persistența în sistem, chiar și după aplicarea unor patch-uri de securitate.</p><h2>Cum funcționează atacul automatizat</h2><p>Ceea ce face ca acest atac să fie deosebit de periculos este viteza de execuție. Conform datelor furnizate de Microsoft, pe un server monitorizat, prima comandă malițioasă a fost executată la doar o secundă după ce serverul a compilat codul atacatorilor. Procesul de căutare a continuat apoi timp de 21 de minute, timp în care AI-ul a identificat și extras chei de criptare și credențiale pentru baze de date.</p><p>Acest mod de operare sugerează că atacatorii nu mai caută doar datele imediate, ci încearcă să creeze „punți” de acces pe termen lung. Prin obținerea cheilor de mașină și a altor secrete stocate, aceștia pot reveni în sistem oricând, chiar dacă administratorii cred că au securizat breșa inițială.</p><h2>Recomandări pentru administratori</h2><p>Pentru companiile care încă utilizează versiuni clasice de ASP.NET, riscul este major. Este esențială auditarea imediată a serverelor pentru a identifica orice urmă a framework-ului ARTEX sau a unor procese de scanare neautorizate. De asemenea, stocarea cheilor de criptare trebuie revizuită; acestea nu ar trebui să fie niciodată stocate în locații accesibile direct de către procesele web.</p><p>Monitorizarea traficului de rețea și a log-urilor de compilare poate oferi indicii timpurii despre o posibilă compromitere. Într-o eră în care atacatorii folosesc AI pentru a-și optimiza munca, apărarea trebuie să fie la fel de rapidă și automatizată. Nu ignorați alertele de securitate, deoarece în cazul NemesIIS, fiecare secundă contează pentru integritatea datelor dumneavoastră.</p>",
+    "body_en": "<h2>A new threat to ASP.NET infrastructure</h2><p>Web server security is facing a significant challenge as a new campaign involving the NemesIIS vulnerability has been identified. Microsoft has reported that attackers are now utilizing an AI-driven framework called ARTEX to automate the search for sensitive data on compromised servers. This shift marks a dangerous evolution in how attackers handle post-exploitation activities.</p><p>The NemesIIS vulnerability, which impacts classic ASP.NET environments, serves as the initial entry point. Once the attackers gain a foothold, they deploy the ARTEX AI framework to perform rapid reconnaissance. Instead of manual exploration, the AI is programmed to identify high-value targets such as machine keys and database credentials, which are essential for maintaining long-term access to the system.</p><h2>The speed of AI-driven attacks</h2><p>The most alarming aspect of this campaign is the speed at which the AI operates. Microsoft’s analysis of a compromised server revealed that the first malicious command was issued just one second after the server compiled the attackers' code. The automated searching process continued for the next 21 minutes, systematically harvesting secrets from the server's memory and configuration files.</p><p>By securing these keys, the attackers are effectively ensuring that they can maintain access even if the initial vulnerability is patched. This persistence strategy makes it incredibly difficult for security teams to fully evict the threat actors without performing a complete system wipe and credential rotation.</p><h2>Securing your environment</h2><p>Organizations still relying on classic ASP.NET must take immediate action. The first priority is to audit servers for any signs of the ARTEX framework or unauthorized compilation processes. Furthermore, sensitive data such as machine keys should be moved to secure, dedicated key management services rather than being stored within the web application's reach.</p><p>Proactive monitoring of server logs and network traffic is no longer optional. As attackers adopt AI to scale their operations, defenders must leverage similar automation to detect anomalies in real-time. If you suspect your infrastructure has been targeted by NemesIIS, treat it as a full compromise and initiate your incident response plan immediately.</p>",
+    "highlights_ro": [
+      "Atacatorii folosesc framework-ul AI ARTEX pentru a scana servere compromise prin vulnerabilitatea NemesIIS.",
+      "Sunt vizate chei de criptare, credențiale de baze de date și secrete stocate pe serverele ASP.NET.",
+      "Analiza arată că atacurile sunt automatizate și extrem de rapide, rulând scripturi de căutare imediat după compromitere."
+    ],
+    "highlights_en": [
+      "Attackers are using the ARTEX AI framework to scan servers compromised via the NemesIIS flaw.",
+      "The AI targets machine keys, database credentials, and secrets stored on ASP.NET servers.",
+      "Attacks are highly automated, with malicious code execution starting within seconds of a breach."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-12T10:10:06+00:00",
+    "source_names": [
+      "The Hacker News"
+    ],
+    "images": [
+      "assets/images/2026-12-12-nemesiis-hackers-use-artex-ai_1.jpg",
+      "assets/images/2026-12-12-nemesiis-hackers-use-artex-ai_2.jpg",
+      "assets/images/2026-12-12-nemesiis-hackers-use-artex-ai_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-12-windows-11-bluetooth-call-bug",
     "slug_ro": "bug-windows-11-apeluri-bluetooth",
     "url": "https://zonait.ro/windows-11-kb5135566-bluetooth-hands-free/",
