@@ -156,6 +156,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-13-new-android-auto-beta-interface/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T12:50:52+00:00</news:publication_date>
+      <news:title>Google rolls out new Android Auto interface: Cielo update details</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-13-new-android-auto-beta-interface/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T12:50:52+00:00</news:publication_date>
+      <news:title>Google lansează noua interfață Android Auto: Ce aduce update-ul Cielo</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-13-ai-predicting-disease-outbreaks/</loc>
     <news:news>
       <news:publication>

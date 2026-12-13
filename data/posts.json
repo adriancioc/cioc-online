@@ -248,6 +248,40 @@
     ]
   },
   {
+    "slug": "2026-12-13-new-android-auto-beta-interface",
+    "slug_ro": "noua-interfata-android-auto-beta",
+    "url": "https://gadget.ro/google-a-lansat-in-varianta-beta-un-update-major-pentru-android-auto-ce-noutati-importante-aduce-noua-interfata/",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "Android Auto beta",
+    "focus_keyword_en": "Android Auto beta",
+    "title_ro": "Google lansează noua interfață Android Auto: Ce aduce update-ul Cielo",
+    "title_en": "Google rolls out new Android Auto interface: Cielo update details",
+    "summary": "Google has started testing the new Android Auto interface, codenamed Cielo. Discover the visual and functional improvements coming to your car.",
+    "summary_ro": "Google a început testarea noii interfețe Android Auto, numită Cielo. Află ce noutăți vizuale și funcționale aduce acest update major pentru șoferi.",
+    "summary_en": "Google has started testing the new Android Auto interface, codenamed Cielo. Discover the visual and functional improvements coming to your car.",
+    "body_ro": "<h2>O schimbare vizuală majoră pentru șoferi</h2><p>Google a început distribuția unei actualizări semnificative pentru Android Auto, cunoscută sub numele de cod Cielo. Această schimbare nu este doar una estetică, ci reprezintă o regândire a modului în care interacționăm cu sistemul de infotainment în timp ce conducem. Obiectivul principal este alinierea experienței vizuale cu limbajul de design actual al sistemului de operare Android, oferind o interfață mai curată și mai intuitivă.</p><h2>Ce aduce nou interfața Cielo</h2><p>Noua interfață se concentrează pe lizibilitate și accesibilitate. Elementele de pe ecran au fost redesenate pentru a fi mai ușor de urmărit dintr-o singură privire, reducând astfel timpul în care șoferul trebuie să își ia ochii de la drum. Designul adoptă linii mai fluide și o organizare a informațiilor care pune pe primul loc aplicațiile utilizate frecvent, cum ar fi navigația și controlul media.</p><p>Un alt aspect important este adaptabilitatea interfeței la diferite dimensiuni și rezoluții de ecrane. Indiferent dacă mașina ta are un ecran lat sau unul vertical, noul design promite să utilizeze spațiul disponibil mult mai eficient, oferind un aspect modern și aerisit.</p><h2>Disponibilitate și limitări</h2><p>În acest moment, actualizarea este disponibilă doar pentru utilizatorii înscriși în programul Android Auto Beta. Distribuția se face treptat, iar o limitare importantă este compatibilitatea: pentru moment, doar sistemele cu ecran tactil beneficiază de această interfață. Șoferii care utilizează sisteme controlate prin rotițe fizice sau trackpad-uri vor trebui să aștepte o versiune beta ulterioară.</p><p>Google a confirmat că lansarea versiunii stabile pentru toți utilizatorii este programată pentru anul viitor. Această abordare etapizată permite companiei să colecteze feedback direct de la utilizatori și să rafineze experiența înainte de lansarea pe scară largă. Dacă ești deja în programul beta, verifică actualizările în magazinul de aplicații pentru a vedea dacă ai primit deja noua interfață.</p>",
+    "body_en": "<h2>A major visual overhaul for drivers</h2><p>Google has begun rolling out a significant update for Android Auto, internally known as Cielo. This change is more than just a fresh coat of paint; it represents a fundamental rethink of how we interact with our infotainment systems while driving. The main goal is to align the visual experience with the current design language of the Android operating system, providing a cleaner and more intuitive interface.</p><h2>What the Cielo interface brings</h2><p>The new interface focuses heavily on readability and accessibility. On-screen elements have been redesigned to be easier to scan at a glance, reducing the time a driver needs to take their eyes off the road. The design adopts fluid lines and an information layout that prioritizes frequently used apps, such as navigation and media controls.</p><p>Another key aspect is the interface's adaptability to different screen sizes and resolutions. Whether your car has a wide display or a vertical one, the new design promises to utilize the available space much more efficiently, offering a modern and uncluttered look.</p><h2>Availability and limitations</h2><p>At this moment, the update is only available to users enrolled in the Android Auto Beta program. The rollout is gradual, and there is an important limitation: for now, only systems with touchscreens benefit from this interface. Drivers who use systems controlled by physical knobs or trackpads will have to wait for a future beta version.</p><p>Google has confirmed that the stable release for all users is scheduled for next year. This phased approach allows the company to collect direct user feedback and refine the experience before the wide-scale launch. If you are already in the beta program, check your app store for updates to see if you have received the new interface.</p>",
+    "highlights_ro": [
+      "Google a lansat versiunea beta a noii interfețe Android Auto, cu numele de cod Cielo.",
+      "Update-ul pune accent pe lizibilitate și o experiență vizuală similară cu cea de pe smartphone-urile Android.",
+      "Disponibilitatea este limitată momentan pentru utilizatorii beta cu ecrane tactile, urmând o lansare stabilă anul viitor."
+    ],
+    "highlights_en": [
+      "Google launched the beta version of the new Android Auto interface, codenamed Cielo.",
+      "The update focuses on readability and a visual experience consistent with Android smartphones.",
+      "Currently available for beta users with touchscreens, with a stable release scheduled for next year."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-13T12:50:52+00:00",
+    "source_names": [
+      "Gadget.ro"
+    ],
+    "images": [
+      "assets/images/2026-12-13-new-android-auto-beta-interface_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-13-ai-predicting-disease-outbreaks",
     "slug_ro": "ai-previne-epidemii-el-nino",
     "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",

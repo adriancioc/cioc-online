@@ -54,6 +54,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-13-top-3-tech-news-december-2026_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Google rolls out new Android Auto interface: Cielo update details</title>
+    <link>https://cioc.online/en/posts/2026-12-13-new-android-auto-beta-interface/</link>
+    <guid>https://cioc.online/en/posts/2026-12-13-new-android-auto-beta-interface/</guid>
+    <description>Google has started testing the new Android Auto interface, codenamed Cielo. Discover the visual and functional improvements coming to your car.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-13-new-android-auto-beta-interface_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>How AI Uses Climate Data to Predict Disease Outbreaks</title>
     <link>https://cioc.online/en/posts/2026-12-13-ai-predicting-disease-outbreaks/</link>
     <guid>https://cioc.online/en/posts/2026-12-13-ai-predicting-disease-outbreaks/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-12-digi-romania-600-million-euro-loan/</guid>
     <description>Digi Romania has signed a 600 million euro financing agreement with a banking syndicate led by ING to optimize debt and support investments.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-12-digi-romania-600-million-euro-loan_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Banking Apps Under Siege: 91% Face Cyber Attacks</title>
-    <link>https://cioc.online/en/posts/2026-12-12-banking-apps-under-cyber-attack/</link>
-    <guid>https://cioc.online/en/posts/2026-12-12-banking-apps-under-cyber-attack/</guid>
-    <description>Discover how attackers use AI to decompile banking apps and why mobile security has become a critical priority in 2026.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-12-banking-apps-under-cyber-attack_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
