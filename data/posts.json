@@ -787,6 +787,40 @@
     ]
   },
   {
+    "slug": "2026-12-12-banking-apps-under-cyber-attack",
+    "slug_ro": "aplicatii-bancare-tinte-atacuri-cibernetice",
+    "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+    "category": "SECURITATE",
+    "virality_score": 8,
+    "focus_keyword_ro": "securitate aplicatii bancare",
+    "focus_keyword_en": "banking app security",
+    "title_ro": "Aplicațiile bancare, sub asediu: 91% dintre ele sunt atacate",
+    "title_en": "Banking Apps Under Siege: 91% Face Cyber Attacks",
+    "summary": "Discover how attackers use AI to decompile banking apps and why mobile security has become a critical priority in 2026.",
+    "summary_ro": "Află cum atacatorii folosesc AI pentru a decompila aplicații bancare și de ce securitatea mobilă a devenit o prioritate critică în 2026.",
+    "summary_en": "Discover how attackers use AI to decompile banking apps and why mobile security has become a critical priority in 2026.",
+    "body_ro": "<h2>Securitatea aplicațiilor bancare în pericol</h2><p>Peisajul amenințărilor cibernetice s-a schimbat radical în ultimul an. Rapoarte recente indică faptul că aplicațiile bancare mobile au devenit principala țintă pentru infractorii cibernetici, care folosesc instrumente avansate de inteligență artificială pentru a exploata vulnerabilități în codul sursă. Nu mai vorbim doar de atacuri izolate, ci de operațiuni la scară industrială.</p><h2>Cum funcționează atacurile moderne</h2><p>Un exemplu recent a implicat descărcarea a 1,8 milioane de pachete de aplicații Android pentru a le decompila automat. Atacatorii caută secrete hardcoded, cum ar fi chei API sau credențiale, pe care le vând ulterior pe piața neagră. Odată ce codul este decompilat folosind instrumente precum JADX sau IDA Pro, infractorii pot înțelege logica tranzacțiilor și pot injecta cod malițios pentru a facilita frauda.</p><h2>iOS nu mai este o fortăreață</h2><p>O schimbare majoră observată în 2026 este nivelul de risc egalizat între platforme. Dacă în trecut utilizatorii de iPhone se simțeau mai protejați, cifrele actuale arată o rată de atac de 86% pentru aplicațiile iOS, comparativ cu 89% pentru cele Android. Această convergență forțează instituțiile financiare să își regândească complet strategiile de protecție a aplicațiilor.</p><h2>Ce înseamnă acest lucru pentru utilizatori</h2><p>Pentru utilizatorul obișnuit, acest trend subliniază importanța utilizării exclusiv a aplicațiilor descărcate din surse oficiale și menținerea sistemului de operare la zi. Totuși, responsabilitatea principală cade pe umerii dezvoltatorilor, care trebuie să implementeze tehnici de ofuscare a codului și protecție la runtime pentru a preveni ingineria inversă. Instituțiile financiare investesc masiv, dar atacatorii rămân cu un pas înainte, folosind automatizarea pentru a găsi breșe în aplicații care păreau sigure până ieri.</p>",
+    "body_en": "<h2>Banking App Security Under Threat</h2><p>The landscape of cyber threats has shifted dramatically over the past year. Recent reports indicate that mobile banking applications have become the primary target for cybercriminals, who are leveraging advanced AI tools to exploit vulnerabilities in source code. We are no longer talking about isolated attacks, but rather large-scale, automated operations.</p><h2>How Modern Attacks Work</h2><p>A recent example involved the automated download of 1.8 million Android application packages to decompile them. Attackers scan for hardcoded secrets, such as API keys or credentials, which are then sold on the dark web. Once code is decompiled using tools like JADX or IDA Pro, criminals can understand transaction logic and inject malicious code to facilitate fraud.</p><h2>iOS is No Longer a Fortress</h2><p>A major shift observed in 2026 is the equalized risk level across platforms. While iPhone users previously felt more protected, current figures show an 86% attack rate for iOS applications, compared to 89% for Android. This convergence is forcing financial institutions to completely rethink their application protection strategies.</p><h2>What This Means for Users</h2><p>For the average user, this trend underscores the importance of using only applications downloaded from official sources and keeping the operating system updated. However, the primary responsibility lies with developers, who must implement code obfuscation and runtime protection techniques to prevent reverse engineering. Financial institutions are investing heavily, but attackers remain a step ahead, using automation to find breaches in apps that seemed secure until yesterday.</p>",
+    "highlights_ro": [
+      "Atacurile asupra aplicațiilor financiare au explodat, atingând o rată de 91% în 2026.",
+      "Infractorii folosesc AI pentru a decompila codul și a extrage credențiale direct din aplicațiile din App Store și Google Play.",
+      "Diferența de securitate dintre iOS și Android a dispărut, ambele platforme fiind acum la fel de vulnerabile."
+    ],
+    "highlights_en": [
+      "Attacks on financial applications have surged, reaching a 91% attack rate in 2026.",
+      "Criminals use AI to decompile code and extract credentials directly from App Store and Google Play apps.",
+      "The security gap between iOS and Android has vanished, with both platforms now equally vulnerable."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-12T14:10:19+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-12-banking-apps-under-cyber-attack_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-12-ios-27-3-launching-next-week",
     "slug_ro": "ios-27-3-vine-saptamana-viitoare",
     "url": "https://www.macrumors.com/2026/12/12/top-stories-ios-27-3-next-week/",

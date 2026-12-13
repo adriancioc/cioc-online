@@ -159,6 +159,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-12-digi-romania-600-million-euro-loan_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Banking Apps Under Siege: 91% Face Cyber Attacks</title>
+    <link>https://cioc.online/en/posts/2026-12-12-banking-apps-under-cyber-attack/</link>
+    <guid>https://cioc.online/en/posts/2026-12-12-banking-apps-under-cyber-attack/</guid>
+    <description>Discover how attackers use AI to decompile banking apps and why mobile security has become a critical priority in 2026.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-12-banking-apps-under-cyber-attack_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>iOS 27.3 Launching Next Week: Key New Features</title>
     <link>https://cioc.online/en/posts/2026-12-12-ios-27-3-launching-next-week/</link>
     <guid>https://cioc.online/en/posts/2026-12-12-ios-27-3-launching-next-week/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-12-hashicorp-terraform-security-breach/</guid>
     <description>HashiCorp confirms a security breach affecting HCP Terraform. Learn about the impact and what users need to do to secure their infrastructure.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-12-hashicorp-terraform-security-breach_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>NemesIIS Hackers Use ARTEX AI to Hunt for Server Credentials</title>
-    <link>https://cioc.online/en/posts/2026-12-12-nemesiis-hackers-use-artex-ai/</link>
-    <guid>https://cioc.online/en/posts/2026-12-12-nemesiis-hackers-use-artex-ai/</guid>
-    <description>Hackers are leveraging the ARTEX AI framework to exploit the NemesIIS vulnerability in ASP.NET servers. Learn how to secure your infrastructure.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-12-nemesiis-hackers-use-artex-ai_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
