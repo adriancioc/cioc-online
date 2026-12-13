@@ -12,6 +12,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-13-xiaomi-18-vs-18-pro-analysis_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Spotify Data Usage and AI Energy Consumption Explained</title>
+    <link>https://cioc.online/en/posts/2026-12-13-spotify-data-usage-ai-energy-impact/</link>
+    <guid>https://cioc.online/en/posts/2026-12-13-spotify-data-usage-ai-energy-impact/</guid>
+    <description>We tested how much data Spotify really uses and analyzed the energy footprint of ChatGPT queries. Get the full technical breakdown.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-13-spotify-data-usage-ai-energy-impact_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Samsung to Add WhatsApp Call Recording in One UI 9.5</title>
     <link>https://cioc.online/en/posts/2026-12-13-samsung-one-ui-9-5-whatsapp/</link>
     <guid>https://cioc.online/en/posts/2026-12-13-samsung-one-ui-9-5-whatsapp/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-11-google-synthid-now-checks-c2pa/</guid>
     <description>Google updates SynthID to support C2PA metadata, providing transparency into editing history and the origins of AI-generated media.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-11-google-synthid-now-checks-c2pa_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Samsung Galaxy Z Fold9: Bigger Battery and Thinner Design</title>
-    <link>https://cioc.online/en/posts/2026-12-11-samsung-galaxy-z-fold9-battery-design/</link>
-    <guid>https://cioc.online/en/posts/2026-12-11-samsung-galaxy-z-fold9-battery-design/</guid>
-    <description>Early leaks suggest the upcoming Samsung Galaxy Z Fold9 will feature a larger battery capacity and an even thinner design than its predecessor.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-11-samsung-galaxy-z-fold9-battery-design_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
