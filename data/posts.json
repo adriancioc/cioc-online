@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-13-huawei-launches-emui-16-beta",
+    "slug_ro": "huawei-lanseaza-emui-16-beta",
+    "url": "https://www.gsmarena.com/huawei_launches_emui_16_beta_program_testing-news-75885.php",
+    "category": "TELEFOANE",
+    "virality_score": 7,
+    "focus_keyword_ro": "Huawei EMUI 16 beta",
+    "focus_keyword_en": "Huawei EMUI 16 beta",
+    "title_ro": "Huawei lansează programul beta pentru EMUI 16: Ce trebuie să știi",
+    "title_en": "Huawei Launches EMUI 16 Beta Program: What You Need to Know",
+    "summary": "Huawei has officially launched the EMUI 16 beta program. Discover which devices are eligible and what new features the interface brings to global users.",
+    "summary_ro": "Huawei a deschis oficial programul beta pentru EMUI 16. Află ce modele sunt compatibile și ce noutăți aduce noua interfață pentru utilizatorii globali.",
+    "summary_en": "Huawei has officially launched the EMUI 16 beta program. Discover which devices are eligible and what new features the interface brings to global users.",
+    "body_ro": "<h2>Huawei aduce EMUI 16 pe piața globală</h2><p>După o perioadă lungă de așteptare, Huawei face un pas important pentru utilizatorii săi globali. În timp ce telefoanele din China au migrat deja către HarmonyOS, unitățile internaționale continuă să ruleze EMUI. Compania a anunțat oficial lansarea programului beta pentru EMUI 16, oferind posesorilor de dispozitive compatibile șansa de a testa cea mai nouă versiune a sistemului de operare.</p><h2>Modele compatibile și înscriere</h2><p>Programul beta nu este deschis tuturor dispozitivelor în acest moment. Huawei a selectat patru modele de top pentru prima etapă de testare. Dacă deții unul dintre următoarele telefoane, poți accesa aplicația Huawei Beta pentru a te înscrie:</p><ul><li>Huawei Mate 80 Pro</li><li>Huawei Pura 80 Pro</li><li>Huawei Pura 80 Ultra</li><li>Huawei Nova 14 Pro</li></ul><p>Este de așteptat ca lista dispozitivelor eligibile să se extindă în lunile următoare, pe măsură ce testele avansează și stabilitatea sistemului crește.</p><h2>Ce aduce nou EMUI 16?</h2><p>EMUI 16 nu reprezintă doar o actualizare de rutină, ci un overhaul complet al interfeței grafice. Huawei a pus accent pe fluiditate și pe o estetică modernă, adaptată cerințelor actuale ale utilizatorilor. Mai mult, integrarea funcțiilor bazate pe inteligență artificială este un punct central al noii versiuni.</p><p>Asistentul personal Celia a primit îmbunătățiri semnificative, devenind mult mai capabil în gestionarea sarcinilor zilnice. Aceste optimizări AI sunt menite să simplifice interacțiunea cu telefonul și să ofere un ajutor mai proactiv. Deși EMUI 16 se bazează în continuare pe o versiune open-source de Android, optimizările aduse de Huawei reușesc să ofere o experiență distinctă, axată pe eficiență și performanță.</p><p>Pentru cei care doresc să fie primii care testează noutățile, programul beta este calea cea mai rapidă, deși trebuie să ținem cont că versiunile beta pot prezenta instabilități. Rămâne de văzut cât de rapid va fi procesul de lansare a versiunii finale pentru restul utilizatorilor Huawei la nivel mondial.</p>",
+    "body_en": "<h2>Huawei brings EMUI 16 to global markets</h2><p>After a long wait, Huawei is taking a significant step for its global users. While smartphones in China have already migrated to HarmonyOS, international units continue to run EMUI. The company has officially announced the launch of the EMUI 16 beta program, giving owners of compatible devices the chance to test the latest version of the operating system.</p><h2>Eligible models and registration</h2><p>The beta program is not open to all devices at this moment. Huawei has selected four flagship models for the first testing phase. If you own one of the following phones, you can access the Huawei Beta app to sign up:</p><ul><li>Huawei Mate 80 Pro</li><li>Huawei Pura 80 Pro</li><li>Huawei Pura 80 Ultra</li><li>Huawei Nova 14 Pro</li></ul><p>It is expected that the list of eligible devices will expand in the coming months as testing progresses and system stability improves.</p><h2>What's new in EMUI 16?</h2><p>EMUI 16 is not just a routine update, but a complete overhaul of the user interface. Huawei has focused on fluidity and a modern aesthetic, adapted to current user demands. Furthermore, the integration of AI-powered features is a central point of the new version.</p><p>The personal assistant Celia has received significant improvements, becoming much more capable of managing daily tasks. These AI optimizations are intended to simplify interaction with the phone and provide more proactive assistance. Although EMUI 16 is still based on an open-source version of Android, the optimizations brought by Huawei manage to offer a distinct experience focused on efficiency and performance.</p><p>For those who want to be the first to test the new features, the beta program is the fastest way, although it should be kept in mind that beta versions may present instabilities. It remains to be seen how fast the final version release process will be for the rest of Huawei users worldwide.</p>",
+    "highlights_ro": [
+      "Huawei a lansat programul beta pentru EMUI 16, aducând o interfață nouă și funcții AI pe piața globală.",
+      "Modelele compatibile inițial sunt Mate 80 Pro, Pura 80 Pro, Pura 80 Ultra și Nova 14 Pro.",
+      "Utilizatorii se pot înscrie direct prin aplicația Huawei Beta pentru a testa noutățile."
+    ],
+    "highlights_en": [
+      "Huawei has launched the EMUI 16 beta program, bringing a new UI and AI features to global markets.",
+      "Eligible models include the Mate 80 Pro, Pura 80 Pro, Pura 80 Ultra, and Nova 14 Pro.",
+      "Users can sign up for the beta program directly through the Huawei Beta app."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-13T18:31:02+00:00",
+    "source_names": [
+      "GSMArena"
+    ],
+    "images": [
+      "assets/images/2026-12-13-huawei-launches-emui-16-beta_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-13-apple-mac-roadmap-2027",
     "slug_ro": "planuri-apple-mac-2027",
     "url": "https://www.macrumors.com/2026/12/13/new-macs-next-year-report/",
