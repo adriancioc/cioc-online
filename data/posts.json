@@ -1819,6 +1819,44 @@
     ]
   },
   {
+    "slug": "2026-12-12-google-shutting-down-nest-app",
+    "slug_ro": "google-inchide-aplicatia-nest",
+    "url": "https://www.androidauthority.com/google-nest-shutdown-january-25-3744851/",
+    "category": "APLICAȚII",
+    "virality_score": 9,
+    "focus_keyword_ro": "Google Nest",
+    "focus_keyword_en": "Google Nest app",
+    "title_ro": "Google închide aplicația Nest: Ce trebuie să faci până pe 25 ianuarie",
+    "title_en": "Google is shutting down the Nest app: What you need to do",
+    "summary": "Google is officially retiring the Nest app on January 25, 2027. Learn how to migrate your account and data to Google Home to avoid losing access.",
+    "summary_ro": "Google retrage oficial aplicația Nest pe 25 ianuarie 2027. Află cum să îți migrezi contul și datele pentru a nu pierde accesul la dispozitivele smart.",
+    "summary_en": "Google is officially retiring the Nest app on January 25, 2027. Learn how to migrate your account and data to Google Home to avoid losing access.",
+    "body_ro": "<h2>Finalul unei ere pentru utilizatorii Nest</h2><p>Google a anunțat oficial data la care aplicația clasică Nest va înceta să mai funcționeze. Începând cu 25 ianuarie 2027, utilizatorii nu vor mai putea accesa fluxurile video, termostatele sau notificările prin intermediul vechii infrastructuri Nest. Această mișcare face parte din strategia de unificare a ecosistemului smart home sub umbrela aplicației Google Home.</p><h2>Pași critici pentru utilizatori</h2><p>Dacă încă folosești un cont Nest creat înainte de august 2019, este obligatoriu să îl migrezi către un cont Google standard. În caz contrar, riști să pierzi accesul la controlul de la distanță al dispozitivelor tale. Google a avertizat că toate conturile Nest ne-migrate vor fi șterse definitiv, împreună cu datele asociate, pe 25 martie 2027.</p><h2>Ce se întâmplă cu dispozitivele și abonamentele</h2><p>Majoritatea dispozitivelor Nest vor fi transferate automat în aplicația Google Home. Dacă deții un abonament Nest Aware de generație veche, acesta va fi convertit automat la noul nivel Google Home Premium, fără costuri suplimentare. Totuși, există limitări: funcțiile precum link-urile publice de streaming pentru camerele video nu vor mai fi disponibile în noua aplicație.</p><h2>Probleme tehnice și recomandări</h2><p>Deși tranziția este automatizată, au fost raportate erori în cazul unor modele de sonerii video, care afișează alerte false de temperatură extremă după migrare. Este recomandat să descarci orice clip video important din portalul web Nest înainte de termenul limită. Pentru utilizatorii care nu au nevoie urgentă de funcții noi, menținerea hardware-ului în aplicația Nest pentru încă câteva săptămâni ar putea evita bug-urile de tranziție.</p>",
+    "body_en": "<h2>The end of the road for the Nest app</h2><p>Google has finally set an expiration date for the classic Nest app. Starting January 25, 2027, the app will cease to function across Android, iOS, and web platforms. This transition marks the final step in Google's effort to consolidate its smart home ecosystem into the unified Google Home app and the Gemini for Home platform.</p><h2>Critical actions for legacy users</h2><p>If you are still logging in with a standalone Nest account created prior to August 2019, you must migrate to a Google Account immediately. Failure to do so will result in a loss of remote access. Google has confirmed that any unmigrated legacy Nest accounts, along with all associated historical data, will be permanently deleted after March 25, 2027.</p><h2>Migration of hardware and subscriptions</h2><p>Supported Nest hardware will be automatically migrated to the Google Home app. For those on legacy 1st-gen Nest Aware subscriptions, Google will convert your plan to the Google Home Premium tier at no extra cost. However, be aware that certain legacy features, such as public livestream sharing links for cameras, are being deprecated and will not carry over to the new platform.</p><h2>Known issues and migration tips</h2><p>While the migration is intended to be seamless, some users have reported bugs with older Nest Doorbells, specifically false temperature warnings causing devices to go offline. It is highly recommended that you download any critical video clips from the web portal before the cutoff date. Unless you require immediate access to new features, it may be safer to wait until closer to the January 25 deadline to allow for potential firmware fixes.</p>",
+    "highlights_ro": [
+      "Aplicația Nest se închide definitiv pe 25 ianuarie 2027.",
+      "Utilizatorii trebuie să migreze conturile vechi Nest către un cont Google.",
+      "Google Home va prelua controlul tuturor dispozitivelor Nest existente."
+    ],
+    "highlights_en": [
+      "The Nest app will officially shut down on January 25, 2027.",
+      "Users must migrate legacy Nest accounts to Google accounts.",
+      "Google Home will become the unified hub for all Nest devices."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-12T10:00:44+00:00",
+    "source_names": [
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-12-google-shutting-down-nest-app_1.jpg",
+      "assets/images/2026-12-12-google-shutting-down-nest-app_2.jpg",
+      "assets/images/2026-12-12-google-shutting-down-nest-app_3.jpg",
+      "assets/images/2026-12-12-google-shutting-down-nest-app_4.jpg",
+      "assets/images/2026-12-12-google-shutting-down-nest-app_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-12-shadowwraith-windows-backdoor-analysis",
     "slug_ro": "shadowwraith-backdoor-windows-turla",
     "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
