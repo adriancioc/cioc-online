@@ -1,5 +1,42 @@
 [
   {
+    "slug": "2026-12-14-claude-ai-custom-widgets",
+    "slug_ro": "claude-ai-widget-personalizat",
+    "url": "https://claude.com/resources/articles/make-widgets",
+    "category": "AI",
+    "virality_score": 9,
+    "focus_keyword_ro": "Claude AI widget",
+    "focus_keyword_en": "Claude AI widgets",
+    "title_ro": "Claude AI îți permite să creezi widget-uri personalizate pe telefon",
+    "title_en": "Claude AI lets you build custom home screen widgets",
+    "summary": "Anthropic introduces custom AI-powered widgets for Claude on iOS and Android. Learn how to build your own personalized home screen tools.",
+    "summary_ro": "Anthropic lansează widget-uri personalizate pentru Claude pe iOS și Android. Află cum poți crea propriile unelte AI direct pe ecranul principal.",
+    "summary_en": "Anthropic introduces custom AI-powered widgets for Claude on iOS and Android. Learn how to build your own personalized home screen tools.",
+    "body_ro": "<h2>Widget-uri inteligente create de Claude</h2><p>Anthropic a anunțat o funcție nouă pentru utilizatorii Claude, care schimbă modul în care interacționăm cu AI-ul pe dispozitivele mobile. Acum poți cere asistentului Claude să construiască widget-uri personalizate pentru ecranul principal al telefonului tău, fie că folosești iOS sau Android. Această noutate aduce inteligența artificială mult mai aproape de activitățile tale zilnice.</p><p>Widget-urile nu sunt doar statice; ele pot fi configurate pentru a afișa informații specifice, cum ar fi notițe pentru ședințe, numărători inverse pentru proiecte sau chiar scoruri pentru activități sportive. Claude poate extrage date din aplicațiile pe care le conectezi, oferindu-ți o experiență cu adevărat personalizată.</p><h2>Cum funcționează integrarea</h2><p>Pentru a începe, trebuie doar să descrii asistentului Claude ceea ce dorești să vezi și cum ar trebui să arate widget-ul. Dacă rezultatul nu este exact pe placul tău, poți cere modificări în timp real. Odată ce designul este finalizat, îl poți adăuga pe ecranul principal al telefonului, alături de celelalte aplicații pe care le folosești zilnic.</p><p>Este important de menționat că widget-urile au nevoie de permisiuni pentru a accesa anumite date. Acestea se actualizează periodic, de obicei la fiecare 15 până la 60 de minute, chiar și atunci când aplicația Claude este închisă. Totuși, dacă nu deschizi aplicația timp de șapte zile, actualizările se vor întrerupe automat pentru a economisi resurse.</p><h2>Limitări și disponibilitate</h2><p>Funcția se află momentan în stadiul beta și este disponibilă exclusiv pentru abonații planurilor Pro, Max și Ultra. De asemenea, există câteva limitări tehnice: nu poți partaja widget-urile cu alți utilizatori, iar anumite tipuri de date, cum ar fi cele din domeniul sănătății sau financiar, nu sunt încă suportate.</p><p>Pentru a utiliza această funcție, asigură-te că ai actualizat aplicația Claude la cea mai recentă versiune. Widget-urile necesită iOS 26.4 sau o versiune ulterioară, respectiv Android 12 sau mai nou. Deși Claude este extrem de capabil, reține că fiind o versiune beta, s-ar putea să fie nevoie de câteva încercări până când widget-ul va arăta exact așa cum îți dorești.</p>",
+    "body_en": "<h2>Custom AI widgets with Claude</h2><p>Anthropic has introduced a powerful new feature for Claude users that changes how we interact with AI on mobile devices. You can now prompt Claude to build custom widgets for your iPhone, iPad, or Android home screen. This update brings AI capabilities directly to your fingertips, making your daily workflow more efficient.</p><p>These widgets are not just static images; they are functional tools designed to show exactly what you need. Whether it is meeting preparation notes, task countdowns, or even a retro scoreboard for your hobbies, Claude can pull in details from connected apps and present them in a layout you define. If you want to change the design or the data source, you simply ask Claude to adjust it.</p><h2>How the integration works</h2><p>Getting started is straightforward. You tell Claude what you want to see and how it should look. Once you are satisfied with the result, you can add it to your home screen alongside your existing apps. Claude usually requests permission to access your apps or specific websites to ensure the widget displays the correct information.</p><p>The widgets remain active even when the Claude app is closed, typically refreshing every 15 to 60 minutes. To preserve battery and data, if you do not open the Claude app for seven days, the widgets will pause their updates until you return. Creating these widgets counts toward your plan's usage limits, including the background data requests.</p><h2>Beta limitations and requirements</h2><p>As this feature is currently in beta, Claude may not always get the design right on the first attempt. Additionally, sharing widgets is not yet supported, and most health and finance data connectors are currently excluded. The feature is available for Pro, Max, and Ultra plan members.</p><p>To use this, ensure your Claude app is updated. You will need at least iOS 26.4 or Android 12 to get started. While this is a significant step forward for mobile AI productivity, keep in mind that the technology is still evolving, and you should expect some minor refinements as the beta progresses.</p>",
+    "highlights_ro": [
+      "Claude permite acum crearea de widget-uri personalizate pentru ecranul principal.",
+      "Funcția este disponibilă în beta pentru utilizatorii planurilor Pro, Max și Ultra.",
+      "Widget-urile se actualizează automat și pot accesa date din aplicațiile conectate."
+    ],
+    "highlights_en": [
+      "Claude now supports building custom widgets for your home screen.",
+      "The feature is currently in beta for Pro, Max, and Ultra subscribers.",
+      "Widgets refresh automatically and can pull data from connected apps."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-14T20:20:13.188986+00:00",
+    "source_names": [
+      "Anthropic Newsroom"
+    ],
+    "images": [
+      "assets/images/2026-12-14-claude-ai-custom-widgets_1.jpg",
+      "assets/images/2026-12-14-claude-ai-custom-widgets_2.jpg",
+      "assets/images/2026-12-14-claude-ai-custom-widgets_3.jpg",
+      "assets/images/2026-12-14-claude-ai-custom-widgets_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-14-john-ternus-apple-ai-strategy",
     "slug_ro": "john-ternus-despre-viitorul-ai-apple",
     "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",

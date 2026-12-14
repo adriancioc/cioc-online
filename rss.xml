@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Claude AI lets you build custom home screen widgets</title>
+    <link>https://cioc.online/en/posts/2026-12-14-claude-ai-custom-widgets/</link>
+    <guid>https://cioc.online/en/posts/2026-12-14-claude-ai-custom-widgets/</guid>
+    <description>Anthropic introduces custom AI-powered widgets for Claude on iOS and Android. Learn how to build your own personalized home screen tools.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-14-claude-ai-custom-widgets_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple CEO John Ternus on his daily AI usage and strategy</title>
     <link>https://cioc.online/en/posts/2026-12-14-john-ternus-apple-ai-strategy/</link>
     <guid>https://cioc.online/en/posts/2026-12-14-john-ternus-apple-ai-strategy/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-13-apple-watch-redesign-2027/</guid>
     <description>Apple is reportedly planning a complete redesign for the Apple Watch lineup in 2027, alongside a fundamental overhaul of the watchOS operating system.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-13-apple-watch-redesign-2027_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>How to Unplug with Google Pixel: Digital Wellbeing Tips</title>
-    <link>https://cioc.online/en/posts/2026-12-13-how-to-unplug-with-pixel-10/</link>
-    <guid>https://cioc.online/en/posts/2026-12-13-how-to-unplug-with-pixel-10/</guid>
-    <description>Learn how to use Digital Wellbeing features on your Google Pixel 10 to reduce screen time and effectively disconnect from digital distractions.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-13-how-to-unplug-with-pixel-10_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
