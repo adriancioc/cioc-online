@@ -156,6 +156,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-13-samsung-galaxy-buds4-sleep-detection/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T16:01:02+00:00</news:publication_date>
+      <news:title>Samsung brings sleep detection to Galaxy Buds4 and Buds4 Pro</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-13-samsung-galaxy-buds4-sleep-detection/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T16:01:02+00:00</news:publication_date>
+      <news:title>Samsung aduce detectarea somnului pe Galaxy Buds4 și Buds4 Pro</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-13-best-music-albums-of-2026/</loc>
     <news:news>
       <news:publication>

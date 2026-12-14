@@ -244,6 +244,43 @@
     ]
   },
   {
+    "slug": "2026-12-13-samsung-galaxy-buds4-sleep-detection",
+    "slug_ro": "samsung-galaxy-buds4-detectare-somn",
+    "url": "https://www.gsmarena.com/samsung_is_reportedly_preparing_sleep_detection_for_the_galaxy_buds4_and_buds4_pro-news-75891.php",
+    "category": "GADGETURI",
+    "virality_score": 7,
+    "focus_keyword_ro": "Samsung Galaxy Buds4 detectare somn",
+    "focus_keyword_en": "Samsung Galaxy Buds4 sleep detection",
+    "title_ro": "Samsung aduce detectarea somnului pe Galaxy Buds4 și Buds4 Pro",
+    "title_en": "Samsung brings sleep detection to Galaxy Buds4 and Buds4 Pro",
+    "summary": "Samsung is preparing a sleep detection feature for Galaxy Buds4 and Buds4 Pro. Learn how it works and why you need One UI 9.",
+    "summary_ro": "Samsung pregătește o funcție de detectare a somnului pentru Galaxy Buds4 și Buds4 Pro. Află cum va funcționa și de ce ai nevoie de One UI 9.",
+    "summary_en": "Samsung is preparing a sleep detection feature for Galaxy Buds4 and Buds4 Pro. Learn how it works and why you need One UI 9.",
+    "body_ro": "<h2>Detectarea somnului vine pe Galaxy Buds4</h2><p>Samsung pare să extindă funcționalitatea de detectare a somnului, prezentă deja pe modelul Buds On, către seria mai populară Galaxy Buds4 și Buds4 Pro. Această funcție, extrem de utilă pentru cei care obișnuiesc să adoarmă ascultând muzică, podcasturi sau cărți audio, a fost descoperită recent în codul aplicației Buds Manager.</p><p>Conform șirului de cod „pause_media_when_you_are_asleep”, Samsung lucrează activ la implementarea acestei capabilități. Scopul este simplu: oprirea automată a conținutului media în momentul în care senzorii telefonului detectează că utilizatorul a adormit, prevenind astfel descărcarea bateriei căștilor sau continuarea redării pe parcursul întregii nopți.</p><h2>Cum funcționează tehnologia Samsung</h2><p>Este important de menționat că Galaxy Buds4 nu dispun de senzori dedicați pentru monitorizarea somnului în interiorul căștilor. În schimb, Samsung utilizează o metodă bazată pe analiza comportamentală a telefonului conectat. Sistemul monitorizează modul în care interacționezi cu dispozitivul pentru a deduce starea de somn.</p><p>Această abordare tehnică implică o dependență directă de ecosistemul Samsung. Pentru a beneficia de această funcție, utilizatorii vor avea nevoie de un smartphone Galaxy care rulează interfața One UI 9 sau o versiune ulterioară. Rămâne de văzut dacă integrarea va fi extinsă și către alte dispozitive purtabile, cum ar fi Galaxy Watch sau Galaxy Ring, pentru o precizie sporită a detecției.</p><h2>Limitări și disponibilitate</h2><p>Deși codul a fost identificat în versiunile recente ale aplicației, Samsung nu a oferit încă o confirmare oficială sau un calendar de lansare. De asemenea, confortul utilizării căștilor în timpul somnului rămâne o provocare, în special pentru cei care dorm pe o parte, designul Buds4 fiind optimizat mai degrabă pentru utilizare zilnică decât pentru purtare prelungită în pat.</p><p>În acest moment, funcția rămâne în stadiul de dezvoltare software. Utilizatorii care doresc să afle primii când va fi lansat update-ul și cum va fi configurat acesta în aplicația Buds Manager pot urmări actualizările pe cioc.online pentru detalii tehnice suplimentare și ghiduri de utilizare.</p>",
+    "body_en": "<h2>Sleep detection coming to Galaxy Buds4</h2><p>Samsung appears to be expanding the sleep detection feature, already available on the Buds On model, to the more popular Galaxy Buds4 and Buds4 Pro series. This feature, which is extremely useful for those who fall asleep while listening to music, podcasts, or audiobooks, was recently discovered in the Buds Manager app code.</p><p>According to the code string \"pause_media_when_you_are_asleep\", Samsung is actively working on implementing this capability. The goal is simple: automatically pause media playback when the phone's sensors detect that the user has fallen asleep, preventing battery drain or unwanted playback throughout the night.</p><h2>How Samsung's technology works</h2><p>It is important to note that the Galaxy Buds4 do not feature dedicated sleep monitoring sensors inside the earbuds. Instead, Samsung uses a method based on behavioral analysis of the connected phone. The system monitors how you interact with the device to infer your sleep state.</p><p>This technical approach implies a direct dependency on the Samsung ecosystem. To benefit from this feature, users will need a Galaxy smartphone running One UI 9 or later. It remains to be seen whether the integration will be extended to other wearable devices, such as the Galaxy Watch or Galaxy Ring, for increased detection accuracy.</p><h2>Limitations and availability</h2><p>Although the code has been identified in recent versions of the app, Samsung has not yet provided an official confirmation or a release timeline. Additionally, the comfort of using earbuds during sleep remains a challenge, especially for side sleepers, as the Buds4 design is optimized more for daily use than for prolonged wear in bed.</p><p>At this moment, the feature remains in the software development stage. Users who want to be the first to know when the update is released and how it will be configured in the Buds Manager app can follow updates on cioc.online for further technical details and usage guides.</p>",
+    "highlights_ro": [
+      "Samsung testează funcția de detectare a somnului pentru seria Galaxy Buds4.",
+      "Sistemul va opri automat redarea media când adormi, folosind datele de pe telefon.",
+      "Funcția necesită un telefon Galaxy cu One UI 9 sau o versiune ulterioară."
+    ],
+    "highlights_en": [
+      "Samsung is testing sleep detection for the Galaxy Buds4 series.",
+      "The system will automatically pause media when you fall asleep using phone data.",
+      "The feature requires a Galaxy phone running One UI 9 or later."
+    ],
+    "story_type": "rumor_leak",
+    "published_at": "2026-12-13T16:01:02+00:00",
+    "source_names": [
+      "GSMArena",
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-13-samsung-galaxy-buds4-sleep-detection_1.jpg",
+      "assets/images/2026-12-13-samsung-galaxy-buds4-sleep-detection_2.jpg",
+      "assets/images/2026-12-13-samsung-galaxy-buds4-sleep-detection_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-13-best-music-albums-of-2026",
     "slug_ro": "cele-mai-bune-albume-muzicale-2026",
     "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
