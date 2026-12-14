@@ -12,6 +12,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-14-claude-ai-custom-widgets_1.jpg" medium="image" />
   </item>
   <item>
+    <title>macOS Golden Gate 27.3: New Features and Privacy Updates</title>
+    <link>https://cioc.online/en/posts/2026-12-14-macos-golden-gate-27-3-features/</link>
+    <guid>https://cioc.online/en/posts/2026-12-14-macos-golden-gate-27-3-features/</guid>
+    <description>Apple releases macOS Golden Gate 27.3. Discover the new Safari vertical tabs, Live Activities, Siri AI improvements, and enhanced privacy controls.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-14-macos-golden-gate-27-3-features_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>iPadOS 27.3 Released: Here Is Everything New</title>
     <link>https://cioc.online/en/posts/2026-12-14-ipados-27-3-released-features/</link>
     <guid>https://cioc.online/en/posts/2026-12-14-ipados-27-3-released-features/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-13-ios-28-multitasking-revamp/</guid>
     <description>Apple is reportedly working on a major multitasking rethink for iOS 28, focusing on larger iPhone screens and improved app switching.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-13-ios-28-multitasking-revamp_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Cloudflare Pulls 1.1.1.1 DNS Service in Belgium</title>
-    <link>https://cioc.online/en/posts/2026-12-13-cloudflare-stops-dns-belgium/</link>
-    <guid>https://cioc.online/en/posts/2026-12-13-cloudflare-stops-dns-belgium/</guid>
-    <description>Cloudflare is shutting down its 1.1.1.1 DNS service in Belgium on January 2 following a court order to block copyright-infringing websites.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-13-cloudflare-stops-dns-belgium_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

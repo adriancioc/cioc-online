@@ -37,6 +37,42 @@
     ]
   },
   {
+    "slug": "2026-12-14-macos-golden-gate-27-3-features",
+    "slug_ro": "macos-golden-gate-27-3-noutati",
+    "url": "https://www.macrumors.com/2026/12/14/apple-releases-macos-27-3/",
+    "category": "TECH",
+    "virality_score": 9,
+    "focus_keyword_ro": "macOS Golden Gate 27.3",
+    "focus_keyword_en": "macOS Golden Gate 27.3",
+    "title_ro": "macOS Golden Gate 27.3: Tot ce trebuie să știi despre noutăți",
+    "title_en": "macOS Golden Gate 27.3: New Features and Privacy Updates",
+    "summary": "Apple releases macOS Golden Gate 27.3. Discover the new Safari vertical tabs, Live Activities, Siri AI improvements, and enhanced privacy controls.",
+    "summary_ro": "Apple lansează macOS Golden Gate 27.3. Află noutățile despre Safari, Siri AI, Live Activities și noile controale de confidențialitate pentru Mac.",
+    "summary_en": "Apple releases macOS Golden Gate 27.3. Discover the new Safari vertical tabs, Live Activities, Siri AI improvements, and enhanced privacy controls.",
+    "body_ro": "<h2>O nouă actualizare majoră pentru Mac</h2><p>Apple a lansat oficial macOS Golden Gate 27.3, o actualizare care aduce îmbunătățiri semnificative pentru experiența de utilizare pe desktop. Această versiune se concentrează pe productivitate și controlul utilizatorului asupra datelor, într-o perioadă în care integrarea AI-ului devine tot mai profundă în sistemul de operare.</p><h2>Safari primește funcții cerute de utilizatori</h2><p>Cea mai vizibilă schimbare din macOS 27.3 este integrarea tab-urilor verticale în Safari. Această funcție, extrem de solicitată, permite utilizatorilor să își organizeze spațiul de lucru mai eficient, mutând tab-urile în partea stângă a ecranului. De asemenea, Safari beneficiază acum de un mod Dark Mode adaptiv, care întunecă automat site-urile web ce nu au suport nativ pentru acest mod, oferind o experiență vizuală uniformă.</p><h2>Live Activities și Siri AI</h2><p>Utilizatorii de Mac se pot bucura acum de Live Activities direct în bara de meniu, fără a mai fi nevoie de un iPhone pentru a monitoriza informații în timp real, cum ar fi cronometrele sau starea aplicațiilor. Siri AI a primit, la rândul său, abilități extinse, putând acum să gestioneze volume mari de mesaje, email-uri și fișiere prin comenzi naturale, fiind totodată disponibil în mai multe limbi, inclusiv turcă și vietnameză.</p><h2>Confidențialitate și control sporit</h2><p>O schimbare majoră în această versiune vizează modul în care aplicațiile accesează datele sistemului. Apple a introdus avertismente mai stricte pentru Full Disk Access și permite acum utilizatorilor să ofere acces doar unor foldere specifice, în loc să acorde permisiuni totale. Această abordare este esențială pentru protejarea datelor în fața aplicațiilor de tip AI agentic care pot prelua controlul asupra unor funcții ale sistemului.</p><h2>Disponibilitate</h2><p>Actualizarea macOS Golden Gate 27.3 este disponibilă pentru toate modelele de Mac compatibile prin secțiunea Software Update din System Settings. Recomandăm instalarea acesteia pentru a beneficia de cele mai noi patch-uri de securitate și funcționalități de productivitate.</p>",
+    "body_en": "<h2>A Major Update for macOS</h2><p>Apple has officially released macOS Golden Gate 27.3, bringing a suite of new features and privacy enhancements to the Mac platform. This update focuses on improving user productivity and providing more granular control over how applications interact with system data, especially in the context of emerging AI capabilities.</p><h2>Safari Enhancements</h2><p>The most notable change in this release is the addition of Vertical Tabs in Safari. This highly requested feature allows users to organize their browsing experience more effectively by moving tabs to the left side of the screen. Additionally, Safari now features an Adaptive Dark Mode, which automatically applies dark styling to websites that lack native dark mode support, ensuring a consistent visual experience across the web.</p><h2>Live Activities and Siri AI</h2><p>Live Activities are now natively available in the Mac menu bar, allowing users to track real-time information such as timers and app statuses without needing to mirror an iPhone. Siri AI has also been significantly upgraded, gaining the ability to manage large quantities of emails, messages, and files through natural language commands. Siri AI support has also been expanded to include several new languages, including Turkish and Vietnamese.</p><h2>Enhanced Privacy Controls</h2><p>Privacy remains a core focus of this update. Apple has revamped the Full Disk Access warnings, providing users with more detailed information about what permissions mean. Users can now grant apps access to specific folders rather than the entire system, a critical improvement for managing agentic AI apps that require system-level control. Furthermore, Device Control and Data Access permissions have been split into separate categories for better management.</p><h2>Availability</h2><p>macOS Golden Gate 27.3 is available now for all supported Macs. Users can download the update through the Software Update section in System Settings. It is highly recommended to update to ensure the latest security patches and feature improvements are applied to your system.</p>",
+    "highlights_ro": [
+      "Apple a lansat oficial actualizarea macOS Golden Gate 27.3 pentru utilizatorii de Mac.",
+      "Update-ul aduce tab-uri verticale în Safari, Live Activities în bara de meniu și controale AI avansate.",
+      "Confidențialitatea este prioritară, cu noi permisiuni granulare pentru accesul la fișiere și aplicații."
+    ],
+    "highlights_en": [
+      "Apple has officially released the macOS Golden Gate 27.3 update for all supported Macs.",
+      "Key features include Safari vertical tabs, menu bar Live Activities, and advanced AI privacy controls.",
+      "The update introduces granular file access permissions to better protect user data."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-14T18:20:46+00:00",
+    "source_names": [
+      "MacRumors",
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-14-macos-golden-gate-27-3-features_1.jpg",
+      "assets/images/2026-12-14-macos-golden-gate-27-3-features_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-14-ipados-27-3-released-features",
     "slug_ro": "ipados-27-3-lansat-noutati-apple",
     "url": "https://9to5mac.com/2026/12/14/apple-releases-ipados-27-3-heres-everything-new-for-ipad/",
