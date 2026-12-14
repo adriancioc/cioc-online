@@ -293,6 +293,40 @@
     ]
   },
   {
+    "slug": "2026-12-14-backup-is-now-security-control",
+    "slug_ro": "backup-ul-ca-masura-de-securitate",
+    "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+    "category": "SECURITATE",
+    "virality_score": 6,
+    "focus_keyword_ro": "securitate backup",
+    "focus_keyword_en": "backup security control",
+    "title_ro": "Backup-ul devine o măsură critică de securitate în 2027",
+    "title_en": "Backup is now a critical security control in 2027",
+    "summary": "Attackers are targeting backup servers before encryption. Learn how to secure your data in the evolving threat landscape.",
+    "summary_ro": "Atacatorii vizează acum serverele de backup înainte de criptare. Află cum să îți protejezi datele în noul peisaj al amenințărilor cibernetice.",
+    "summary_en": "Attackers are targeting backup servers before encryption. Learn how to secure your data in the evolving threat landscape.",
+    "body_ro": "<h2>Backup-ul nu mai este doar o opțiune de rezervă</h2><p>Peisajul amenințărilor cibernetice s-a schimbat radical. Dacă în trecut backup-ul era considerat o simplă plasă de siguranță, astăzi acesta a devenit o țintă principală pentru grupările de ransomware. Rapoarte recente indică faptul că atacatorii au învățat că cea mai rapidă metodă de a forța o plată este distrugerea completă a capacității de recuperare a unei companii.</p><h2>Cum acționează atacatorii asupra sistemelor de backup</h2><p>Echipele de securitate, precum Mandiant, au documentat numeroase atacuri în care actorii amenințători compromit serverele de backup pentru a șterge fișierele de recuperare înainte de a lansa procesul de criptare a sistemelor principale. Această strategie lasă companiile fără nicio cale de ieșire, transformând un incident de criptare într-o criză operațională majoră.</p><h2>Strategia pentru 2027: Securitate integrată</h2><p>Pentru a face față acestor riscuri, companiile trebuie să regândească modul în care își gestionează infrastructura de date. Iată pilonii esențiali pentru o strategie de backup rezilientă:</p><ul><li><strong>Imuabilitatea datelor:</strong> O copie imuabilă înseamnă că nimeni, nici măcar un administrator, nu poate modifica sau șterge datele pe o perioadă definită.</li><li><strong>Izolarea (Air-gapping):</strong> Backup-urile nu trebuie să partajeze aceleași credențiale cu rețeaua principală. Dacă un atacator obține acces la rețea, nu trebuie să poată accesa și serverul de backup.</li><li><strong>Scanarea pentru malware:</strong> Restaurarea unui backup infectat este o greșeală fatală. Orice copie trebuie scanată automat pentru a identifica payload-uri latente înainte de a fi repusă în producție.</li></ul><h2>Protecția datelor SaaS</h2><p>O eroare comună este presupunerea că furnizorii de servicii cloud, precum Microsoft sau Google, asigură automat recuperarea completă a datelor în caz de atac. Deși aceștia oferă disponibilitate, responsabilitatea backup-ului independent revine utilizatorului. Recuperarea datelor pierdute prin canalele oficiale ale furnizorilor poate dura săptămâni și poate implica costuri suplimentare semnificative, motiv pentru care o strategie de backup externă pentru Microsoft 365 și Google Workspace este obligatorie.</p><p>În concluzie, reziliența cibernetică în 2027 depinde de capacitatea de a conecta detecția amenințărilor cu procesul de recuperare. Un sistem de backup care nu poate rezista unui atac nu este o soluție de securitate, ci o vulnerabilitate majoră în fața atacatorilor moderni.</p>",
+    "body_en": "<h2>Backup is no longer just a safety net</h2><p>The cybersecurity landscape has shifted dramatically. While backup was once considered a simple safety net, it has now become a primary target for ransomware groups. Recent reports indicate that attackers have learned that the fastest way to force a payout is to destroy a company's ability to recover entirely.</p><h2>How attackers target backup systems</h2><p>Security teams, such as Mandiant, have documented numerous attacks where threat actors compromise backup servers to delete recovery files before launching the encryption process on main systems. This strategy leaves companies with no way out, turning an encryption incident into a major operational crisis.</p><h2>The 2027 Strategy: Integrated Security</h2><p>To cope with these risks, companies must rethink how they manage their data infrastructure. Here are the essential pillars for a resilient backup strategy:</p><ul><li><strong>Data Immutability:</strong> An immutable copy means that no one, not even an administrator, can modify or delete the data for a defined period.</li><li><strong>Air-gapping:</strong> Backups should not share the same credentials as the main network. If an attacker gains network access, they should not be able to reach the backup server.</li><li><strong>Malware Scanning:</strong> Restoring an infected backup is a fatal mistake. Every copy must be automatically scanned to identify latent payloads before being returned to production.</li></ul><h2>SaaS Data Protection</h2><p>A common mistake is assuming that cloud service providers, such as Microsoft or Google, automatically ensure full data recovery in the event of an attack. While they provide availability, the responsibility for independent backups lies with the user. Recovering data lost through official provider channels can take weeks and involve significant additional costs, which is why an external backup strategy for Microsoft 365 and Google Workspace is mandatory.</p><p>In conclusion, cyber resilience in 2027 depends on the ability to connect threat detection with the recovery process. A backup system that cannot withstand an attack is not a security solution, but a major vulnerability in the face of modern attackers.</p>",
+    "highlights_ro": [
+      "Atacatorii distrug acum fișierele de recuperare înainte de a cripta sistemele.",
+      "Backup-ul nu mai este doar o copie de siguranță, ci o componentă activă de securitate.",
+      "Imuabilitatea și izolarea datelor (air-gapping) sunt esențiale pentru a preveni pierderea totală."
+    ],
+    "highlights_en": [
+      "Attackers now destroy recovery files before encrypting production systems.",
+      "Backup is no longer just a safety net, but an active security component.",
+      "Immutability and air-gapping are essential to prevent total data loss."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-14T15:01:11+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-14-backup-is-now-security-control_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-14-galaxy-s26-ultra-vs-iphone-21",
     "slug_ro": "galaxy-s26-ultra-vs-iphone-21",
     "url": "https://cioc.online/evergreen/vs-auto-22",
