@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-14-galaxy-s26-ultra-vs-iphone-21/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T13:30:05.291419+00:00</news:publication_date>
+      <news:title>Galaxy S26 Ultra vs iPhone 21 Pro: The 2026 Flagship Duel</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-14-galaxy-s26-ultra-vs-iphone-21/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T13:30:05.291419+00:00</news:publication_date>
+      <news:title>Galaxy S26 Ultra vs iPhone 21 Pro: Duelul Titanilor în 2026</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-14-macos-running-on-oneplus-pad-3/</loc>
     <news:news>
       <news:publication>
@@ -1187,94 +1209,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T14:00:13+00:00</news:publication_date>
       <news:title>iOS 27.3 vine săptămâna viitoare: Ce aduce nou pe iPhone</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-sony-wh-1000xm6-vs-bose-qc/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T13:30:04.022266+00:00</news:publication_date>
-      <news:title>Sony WH-1000XM6 vs Bose QuietComfort Ultra: 2026 Showdown</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-sony-wh-1000xm6-vs-bose-qc/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T13:30:04.022266+00:00</news:publication_date>
-      <news:title>Sony WH-1000XM6 vs Bose QuietComfort Ultra: Duelul anului 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-how-to-reduce-youtube-data-usage/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T13:00:02+00:00</news:publication_date>
-      <news:title>How to Reduce YouTube Mobile Data Usage: A Practical Test</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-how-to-reduce-youtube-data-usage/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T13:00:02+00:00</news:publication_date>
-      <news:title>Cum să reduci consumul de date mobile pe YouTube: Test practic</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-weekly-tech-recommendations-installer/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T13:00:00+00:00</news:publication_date>
-      <news:title>Weekly Tech Recommendations: Apps, Gadgets, and Tools</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-weekly-tech-recommendations-installer/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T13:00:00+00:00</news:publication_date>
-      <news:title>Recomandări tech: Aplicații, gadgeturi și noutăți de urmărit</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-holiday-tech-deals-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T12:56:14+00:00</news:publication_date>
-      <news:title>Holiday Tech Deals: What You Need to Know</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-holiday-tech-deals-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T12:56:14+00:00</news:publication_date>
-      <news:title>Reduceri masive la gadgeturi: Ce merită atenția în acest sezon</news:title>
     </news:news>
   </url>
 </urlset>
