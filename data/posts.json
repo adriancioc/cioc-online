@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-14-john-ternus-on-siri-ai-strategy",
+    "slug_ro": "john-ternus-despre-viitorul-siri-ai",
+    "url": "https://www.macrumors.com/2026/12/14/apple-john-ternus-uses-siri-rejects-passive-label/",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "John Ternus Siri AI",
+    "focus_keyword_en": "John Ternus Siri AI",
+    "title_ro": "John Ternus: Apple nu adoptă un rol pasiv în dezvoltarea AI",
+    "title_en": "John Ternus: Apple Is Not Taking a Passive Role in AI",
+    "summary": "Apple CEO John Ternus discusses the company's AI strategy, emphasizing local processing and user-focused features over raw tech releases.",
+    "summary_ro": "CEO-ul Apple, John Ternus, explică strategia companiei privind Siri AI și importanța procesării locale a datelor pentru securitate.",
+    "summary_en": "Apple CEO John Ternus discusses the company's AI strategy, emphasizing local processing and user-focused features over raw tech releases.",
+    "body_ro": "<h2>Strategia Apple în era inteligenței artificiale</h2><p>Într-o apariție recentă în cadrul podcastului OMR, John Ternus, CEO-ul Apple, a oferit detalii despre modul în care compania abordează integrarea inteligenței artificiale. Într-o perioadă în care competiția lansează funcții noi într-un ritm accelerat, Ternus a ținut să clarifice poziția Apple, respingând ideea că gigantul tehnologic ar fi rămas în urmă.</p><p>Ternus a povestit o experiență personală din timpul vizitei sale în Germania, unde a folosit Siri AI pentru a opera un espressor complex dintr-un hotel. Această interacțiune subliniază viziunea Apple: tehnologia trebuie să fie utilă și intuitivă, nu doar o demonstrație de forță tehnică. \"Nu vrem să lansăm tehnologie doar de dragul tehnologiei\", a declarat acesta.</p><h2>Focus pe procesarea locală și securitate</h2><p>Un punct central al discuției a fost confidențialitatea utilizatorilor. Spre deosebire de alte platforme care necesită trimiterea datelor în cloud, Apple insistă pe procesarea locală. Ternus a subliniat că Siri AI poate accesa informațiile personale stocate pe dispozitiv fără ca Apple să aibă vizibilitate asupra acestora. \"Nu avem acces la ele și nici nu ne dorim\", a afirmat CEO-ul.</p><p>Această abordare este esențială pentru utilizatorii profesioniști, cum ar fi firmele de arhitectură din Munchen menționate de Ternus, care preferă ecosistemul Mac pentru a rula modele AI local. Securitatea datelor rămâne un avantaj competitiv major pentru Apple în fața soluțiilor bazate exclusiv pe cloud.</p><h2>Viitorul Siri AI pe dispozitivele Apple</h2><p>Deși utilizatorii au raportat atât îmbunătățiri în înțelegerea contextului, cât și dificultăți în executarea unor comenzi simple, Ternus rămâne optimist. Obiectivul Apple este clar: dispozitivele sale trebuie să fie cea mai bună platformă pentru orice formă de inteligență artificială. Prin integrarea Visual Intelligence și optimizarea continuă a Siri, Apple încearcă să creeze un asistent care înțelege cu adevărat nevoile utilizatorului, fără a compromite intimitatea acestuia.</p><p>În final, declarațiile lui Ternus confirmă că Apple nu urmărește doar să egaleze concurența, ci să redefinească modul în care AI-ul interacționează cu viața cotidiană, punând utilizatorul și securitatea acestuia pe primul loc.</p>",
+    "body_en": "<h2>Apple's Strategic Approach to Artificial Intelligence</h2><p>In a recent appearance on the OMR Podcast, Apple CEO John Ternus provided insights into how the company is navigating the integration of artificial intelligence. At a time when competitors are launching new features at a rapid pace, Ternus clarified Apple's position, firmly rejecting the notion that the tech giant is lagging behind.</p><p>Ternus shared a personal anecdote from his recent trip to Germany, where he used Siri AI to operate a complex coffee machine in his hotel room. This interaction highlights Apple's vision: technology must be useful and intuitive, not just a technical showcase. \"We don't want to ship technology for technology's sake,\" he stated.</p><h2>Focus on Local Processing and Security</h2><p>A central point of the discussion was user privacy. Unlike other platforms that require sending data to the cloud, Apple insists on local processing. Ternus emphasized that Siri AI can access personal information stored on the device without Apple having any visibility into it. \"We don't have access to it at Apple,\" he said. \"We don't want access to it.\"</p><p>This approach is critical for professional users, such as the Munich-based architecture firms mentioned by Ternus, who prefer the Mac ecosystem to run AI models locally. Data security remains a major competitive advantage for Apple compared to cloud-only solutions.</p><h2>The Future of Siri AI on Apple Devices</h2><p>While users have reported both improvements in contextual awareness and occasional struggles with simple commands, Ternus remains optimistic. Apple's goal is clear: its devices should be the best platform for all forms of artificial intelligence. By integrating Visual Intelligence and continuously optimizing Siri, Apple is striving to create an assistant that truly understands user needs without compromising privacy.</p><p>Ultimately, Ternus's comments confirm that Apple is not just aiming to match the competition but to redefine how AI interacts with daily life, placing the user and their security at the forefront of development.</p>",
+    "highlights_ro": [
+      "John Ternus a declarat că utilizează Siri AI zilnic pentru sarcini complexe pe iPhone.",
+      "Apple respinge acuzațiile de pasivitate, punând accent pe utilitatea funcțiilor AI, nu doar pe tehnologie.",
+      "Confidențialitatea rămâne prioritară, datele personale fiind procesate local, fără acces din partea Apple."
+    ],
+    "highlights_en": [
+      "John Ternus confirms he uses Siri AI daily for complex iPhone tasks.",
+      "Apple rejects claims of being passive, focusing on features that solve real user problems.",
+      "Privacy remains core, with on-device processing ensuring Apple never accesses personal data."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-14T12:15:05+00:00",
+    "source_names": [
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-14-john-ternus-on-siri-ai-strategy_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-14-iphone-duo-survives-million-folds",
     "slug_ro": "iphone-duo-rezista-un-milion-de",
     "url": "https://9to5mac.com/2026/12/14/watch-the-iphone-duo-hit-a-million-folds-still-looking-feeling-like-new/",
