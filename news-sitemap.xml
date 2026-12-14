@@ -46,6 +46,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-14-apple-siri-ai-update-27-3/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T18:17:32+00:00</news:publication_date>
+      <news:title>Apple Launches Siri AI 27.3: Health and Safari Upgrades</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-14-apple-siri-ai-update-27-3/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T18:17:32+00:00</news:publication_date>
+      <news:title>Apple lansează Siri AI 27.3: Funcții noi pentru sănătate și Safari</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-14-ipados-27-3-released-features/</loc>
     <news:news>
       <news:publication>

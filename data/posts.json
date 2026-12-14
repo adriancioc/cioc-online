@@ -73,6 +73,44 @@
     ]
   },
   {
+    "slug": "2026-12-14-apple-siri-ai-update-27-3",
+    "slug_ro": "apple-siri-ai-update-27-3",
+    "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",
+    "category": "AI",
+    "virality_score": 10,
+    "focus_keyword_ro": "Siri AI update 27.3",
+    "focus_keyword_en": "Siri AI update 27.3",
+    "title_ro": "Apple lansează Siri AI 27.3: Funcții noi pentru sănătate și Safari",
+    "title_en": "Apple Launches Siri AI 27.3: Health and Safari Upgrades",
+    "summary": "Apple has released the 27.3 software update, bringing enhanced Siri AI capabilities, a redesigned Health app, and new productivity features to Safari.",
+    "summary_ro": "Apple a lansat actualizarea 27.3, aducând Siri AI mai capabil, o aplicație Health redesenată și funcții noi de productivitate în Safari.",
+    "summary_en": "Apple has released the 27.3 software update, bringing enhanced Siri AI capabilities, a redesigned Health app, and new productivity features to Safari.",
+    "body_ro": "<h2>Siri AI devine mai inteligent cu update-ul 27.3</h2><p>Apple a lansat oficial actualizarea software 27.3, marcând un pas important în evoluția Siri AI. Asistentul virtual devine acum mult mai capabil, fiind capabil să gestioneze sarcini complexe în aplicații precum Calendar, Mail, Photos și Notes. Utilizatorii pot acum să ceară Siri să organizeze fotografii în albume specifice sau să sorteze e-mailuri în foldere dedicate, totul prin comenzi vocale naturale.</p><h2>Integrare profundă și noi limbi suportate</h2><p>Un aspect esențial al acestui update este extinderea suportului lingvistic. Siri AI înțelege acum patru limbi noi: chineză tradițională, norvegiană, turcă și vietnameză. Mai mult, pe iPad, modul Siri în aplicația Camera permite utilizatorilor să obțină informații vizuale instantanee despre mediul înconjurător, cum ar fi detalii nutriționale despre alimente sau adăugarea automată a evenimentelor din flyere în calendar.</p><h2>Aplicația Health și Safari, redesenate</h2><p>Aplicația Health a primit o schimbare majoră de design, punând accent pe insight-uri personalizate. Noul tab 'Insights' oferă o privire de ansamblu asupra sănătății utilizatorului, de la somn și ritm cardiac până la activitatea fizică. Funcția 'Longevity' analizează datele pe termen lung pentru a oferi o imagine clară asupra stării generale de sănătate.</p><p>Safari beneficiază și el de îmbunătățiri semnificative. 'Vertical Tabs' permite o gestionare mai eficientă a paginilor web, în timp ce 'Adaptive Dark Mode' forțează modul întunecat pe site-urile care nu îl suportă nativ. Siri poate acum să analizeze întregul conținut al unei pagini web pentru a extrage informații sau pentru a crea liste, eliminând nevoia de scroll manual.</p><h2>Securitate și confidențialitate</h2><p>Apple continuă să pună accent pe confidențialitate. Toate procesările Siri AI și Apple Intelligence sunt efectuate pe dispozitiv sau prin Private Cloud Compute. Datele personale de sănătate nu sunt stocate și nu sunt accesibile nimănui, nici măcar celor de la Apple, asigurând un nivel ridicat de protecție pentru utilizatori.</p>",
+    "body_en": "<h2>Siri AI gets smarter with the 27.3 update</h2><p>Apple has officially released the 27.3 software update, marking a significant step in the evolution of Siri AI. The virtual assistant is now much more capable, able to handle complex tasks across apps like Calendar, Mail, Photos, and Notes. Users can now ask Siri to organize photos into specific albums or sort emails into dedicated folders, all through natural voice commands.</p><h2>Deeper integration and new language support</h2><p>A key aspect of this update is the expansion of language support. Siri AI now understands four new languages: Traditional Chinese, Norwegian, Turkish, and Vietnamese. Furthermore, on iPad, the Siri mode in the Camera app allows users to get instant visual information about their surroundings, such as nutritional details about food or automatically adding events from flyers to their calendar.</p><h2>Redesigned Health app and Safari</h2><p>The Health app has received a major design overhaul, focusing on personalized insights. The new 'Insights' tab provides an overview of the user's health, from sleep and heart rate to physical activity. The 'Longevity' feature analyzes long-term data to provide a clear picture of overall health status.</p><p>Safari also benefits from significant improvements. 'Vertical Tabs' allow for more efficient management of web pages, while 'Adaptive Dark Mode' forces dark mode on websites that do not natively support it. Siri can now analyze the entire content of a web page to extract information or create lists, eliminating the need for manual scrolling.</p><h2>Security and privacy</h2><p>Apple continues to emphasize privacy. All Siri AI and Apple Intelligence processing is performed on-device or via Private Cloud Compute. Personal health data is not stored and is not accessible to anyone, not even Apple, ensuring a high level of protection for users.</p>",
+    "highlights_ro": [
+      "Apple a lansat actualizarea software 27.3 pentru ecosistemul său.",
+      "Siri AI primește capabilități complexe, suport pentru 4 limbi noi și integrare profundă în aplicații.",
+      "Aplicația Health și Safari au fost complet redesenate pentru o experiență mai inteligentă."
+    ],
+    "highlights_en": [
+      "Apple has released the 27.3 software update for its ecosystem.",
+      "Siri AI gains complex task management, support for 4 new languages, and deeper app integration.",
+      "The Health app and Safari receive major redesigns for a more intelligent user experience."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-14T18:17:32+00:00",
+    "source_names": [
+      "Apple Newsroom"
+    ],
+    "images": [
+      "assets/images/2026-12-14-apple-siri-ai-update-27-3_1.jpg",
+      "assets/images/2026-12-14-apple-siri-ai-update-27-3_2.jpg",
+      "assets/images/2026-12-14-apple-siri-ai-update-27-3_3.jpg",
+      "assets/images/2026-12-14-apple-siri-ai-update-27-3_4.jpg",
+      "assets/images/2026-12-14-apple-siri-ai-update-27-3_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-14-ipados-27-3-released-features",
     "slug_ro": "ipados-27-3-lansat-noutati-apple",
     "url": "https://9to5mac.com/2026/12/14/apple-releases-ipados-27-3-heres-everything-new-for-ipad/",
