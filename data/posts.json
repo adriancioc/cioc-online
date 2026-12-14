@@ -216,6 +216,40 @@
     ]
   },
   {
+    "slug": "2026-12-14-lineageos-adds-odin3-portal-retroid-pocket",
+    "slug_ro": "lineageos-suporta-odin3-portal-retroid-pocket",
+    "url": "https://9to5google.com/2026/12/14/lineageos-now-officially-supports-the-odin3-portal-and-retroid-pocket/",
+    "category": "TECH",
+    "virality_score": 6,
+    "focus_keyword_ro": "LineageOS suporta Odin3 Portal",
+    "focus_keyword_en": "LineageOS supports Odin3 Portal",
+    "title_ro": "LineageOS adaugă suport oficial pentru Odin3 Portal și Retroid Pocket Duo",
+    "title_en": "LineageOS Adds Official Support for Odin3 Portal and Retroid Pocket Duo",
+    "summary": "LineageOS expands support for Android handhelds, officially adding the Odin3 Portal and Retroid Pocket Duo for better software longevity.",
+    "summary_ro": "LineageOS extinde suportul pentru consolele portabile Android, incluzând acum oficial Odin3 Portal și Retroid Pocket Duo pentru o viață mai lungă.",
+    "summary_en": "LineageOS expands support for Android handhelds, officially adding the Odin3 Portal and Retroid Pocket Duo for better software longevity.",
+    "body_ro": "<h2>O nouă viață pentru consolele tale portabile</h2><p>Comunitatea LineageOS continuă să fie cel mai bun aliat al pasionaților de gaming retro și hardware Android. Recent, dezvoltatorii au anunțat suport oficial pentru două dintre cele mai populare console portabile ale momentului: <strong>Odin3 Portal</strong> și <strong>Retroid Pocket Duo</strong>. Această veste este crucială pentru utilizatorii care se confruntă cu lipsa actualizărilor software din partea producătorilor originali.</p><h2>De ce este important LineageOS pentru handheld-uri</h2><p>Problema majoră a dispozitivelor de gaming pe Android nu este hardware-ul, care este adesea impresionant, ci software-ul. Producătorii tind să abandoneze suportul pentru actualizări la scurt timp după lansare, lăsând consolele blocate pe versiuni vechi de Android și fără patch-uri de securitate esențiale. LineageOS rezolvă această problemă oferind o experiență curată, performanță optimizată și, cel mai important, actualizări constante.</p><h2>Ce aduc noile modele în ecosistem</h2><p>Odin3 Portal, cu puterea sa de flagship, devine acum mult mai versatil, în timp ce Retroid Pocket Duo, cu designul său clamshell și ecrane duale, beneficiază de o optimizare software care îi permite să ruleze mult mai fluid. Această mișcare consolidează poziția LineageOS ca standard de aur pentru longevitatea dispozitivelor portabile, după ce anterior au fost adăugate în listă și modele precum Retroid Pocket 6.</p><h2>Cum să procedezi dacă vrei să faci pasul</h2><p>Dacă deții unul dintre aceste dispozitive, instalarea LineageOS îți va oferi o experiență mult mai apropiată de Android-ul pur, eliminând bloatware-ul preinstalat. Totuși, procesul de „flashing” necesită atenție. Este recomandat să consulți wiki-ul oficial LineageOS pentru instrucțiuni specifice fiecărui model înainte de a începe. Asigură-te că ai un backup complet al datelor tale înainte de a modifica software-ul consolei.</p>",
+    "body_en": "<h2>Breathing New Life into Android Handhelds</h2><p>The LineageOS community continues to be the best ally for retro gaming and Android handheld enthusiasts. Developers have officially added support for two of the most popular gaming handhelds currently on the market: the <strong>Odin3 Portal</strong> and the <strong>Retroid Pocket Duo</strong>. This is a significant milestone for users who are tired of the lack of software updates from original hardware manufacturers.</p><h2>Why LineageOS Matters for Handheld Gaming</h2><p>The biggest issue with Android-based gaming devices is rarely the hardware, which is often top-tier, but rather the software support. Manufacturers frequently abandon their devices shortly after launch, leaving them stranded on outdated Android versions without critical security patches. LineageOS addresses this by providing a clean, optimized experience with consistent updates, effectively solving the biggest pain point of the handheld gaming industry.</p><h2>What This Means for Odin3 and Retroid Owners</h2><p>The AYN Odin3 Portal, known for its flagship-level power, gains significant versatility with an official LineageOS build. Similarly, the dual-screen Retroid Pocket Duo benefits from a streamlined software environment that allows for better performance and customization. This addition builds on the momentum of previous support for devices like the Retroid Pocket 6, further cementing LineageOS as the gold standard for device longevity.</p><h2>Getting Started with Your Device</h2><p>If you own either of these handhelds, moving to LineageOS will provide a much cleaner experience, free from manufacturer bloatware. However, the flashing process requires caution. Always check the official LineageOS wiki for device-specific steps and instructions before proceeding. Ensure you have a full backup of your data before attempting to modify your device's firmware, as this process will wipe your current setup.</p>",
+    "highlights_ro": [
+      "LineageOS a introdus suport oficial pentru consolele portabile Odin3 Portal și Retroid Pocket Duo.",
+      "Custom ROM-ul oferă actualizări de securitate și versiuni Android mai noi decât software-ul original al producătorilor.",
+      "Utilizatorii pot acum prelungi durata de viață a dispozitivelor lor prin instalarea unei versiuni mai curate de Android."
+    ],
+    "highlights_en": [
+      "LineageOS has officially added support for the Odin3 Portal and Retroid Pocket Duo handhelds.",
+      "Custom ROMs provide newer Android versions and regular security patches missing from stock firmware.",
+      "Users can now extend the lifespan of their gaming devices through cleaner, updated software builds."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-14T10:34:47+00:00",
+    "source_names": [
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-14-lineageos-adds-odin3-portal-retroid-pocket_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-14-honor-tablet-x10-note-launch",
     "slug_ro": "honor-tablet-x10-note-lansare",
     "url": "https://www.gsmarena.com/honor_tablet_x10_note_to_debut_soon_with_a_75inch_display_preorders_go_live-news-75898.php",

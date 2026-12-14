@@ -47,6 +47,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-14-honor-watch-6-pro-review_1.jpg" medium="image" />
   </item>
   <item>
+    <title>LineageOS Adds Official Support for Odin3 Portal and Retroid Pocket Duo</title>
+    <link>https://cioc.online/en/posts/2026-12-14-lineageos-adds-odin3-portal-retroid-pocket/</link>
+    <guid>https://cioc.online/en/posts/2026-12-14-lineageos-adds-odin3-portal-retroid-pocket/</guid>
+    <description>LineageOS expands support for Android handhelds, officially adding the Odin3 Portal and Retroid Pocket Duo for better software longevity.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-14-lineageos-adds-odin3-portal-retroid-pocket_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Honor Tablet X10 Note: 7.5-inch Tablet with Snapdragon 4 Gen 2</title>
     <link>https://cioc.online/en/posts/2026-12-14-honor-tablet-x10-note-launch/</link>
     <guid>https://cioc.online/en/posts/2026-12-14-honor-tablet-x10-note-launch/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-13-dario-amodei-anthropic-horse-calypso/</guid>
     <description>Anthropic CEO Dario Amodei reveals his unusual decision-making method: consulting with his horse, Calypso, in Italy.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-13-dario-amodei-anthropic-horse-calypso_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Xiaomi 18: Is it worth the Pro difference?</title>
-    <link>https://cioc.online/en/posts/2026-12-13-xiaomi-18-vs-18-pro-analysis/</link>
-    <guid>https://cioc.online/en/posts/2026-12-13-xiaomi-18-vs-18-pro-analysis/</guid>
-    <description>We analyze the new Xiaomi 18: specs, identical cameras to the Pro model, and estimated European pricing.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-13-xiaomi-18-vs-18-pro-analysis_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
