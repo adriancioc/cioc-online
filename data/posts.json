@@ -37,6 +37,40 @@
     ]
   },
   {
+    "slug": "2026-12-14-ipados-27-3-released-features",
+    "slug_ro": "ipados-27-3-lansat-noutati-apple",
+    "url": "https://9to5mac.com/2026/12/14/apple-releases-ipados-27-3-heres-everything-new-for-ipad/",
+    "category": "TELEFOANE",
+    "virality_score": 8,
+    "focus_keyword_ro": "iPadOS 27.3",
+    "focus_keyword_en": "iPadOS 27.3",
+    "title_ro": "iPadOS 27.3 a fost lansat: Ce noutăți aduce pe tablete",
+    "title_en": "iPadOS 27.3 Released: Here Is Everything New",
+    "summary": "Apple has officially released iPadOS 27.3 featuring new Apple Pencil tools, Siri AI upgrades, and system-wide improvements for supported iPads.",
+    "summary_ro": "Apple a lansat iPadOS 27.3 cu funcții noi pentru Apple Pencil, Siri AI și îmbunătățiri majore în aplicațiile native.",
+    "summary_en": "Apple has officially released iPadOS 27.3 featuring new Apple Pencil tools, Siri AI upgrades, and system-wide improvements for supported iPads.",
+    "body_ro": "<h2>Lansarea iPadOS 27.3</h2><p>Apple a lansat oficial iPadOS 27.3, cea mai recentă actualizare majoră de software destinată utilizatorilor de iPad. Acest pachet vine la pachet cu o serie de funcții noi, fiind considerat ultimul update important al anului înainte ca echipele de dezvoltare să intre în vacanța de iarnă.</p><p>Procesul de instalare este disponibil direct din meniul de setări al tabletei, urmând calea obișnuită pentru orice utilizator care dorește să beneficieze de ultimele optimizări de securitate și funcționalitate implementate de gigantul din Cupertino.</p><h2>Ce noutăți aduce pentru Apple Pencil și Siri AI</h2><p>Printre cele mai vizibile noutăți se numără integrarea unor capabilități extinse pentru Apple Pencil. Utilizatorii pot folosi acum creionul digital pentru a evidenția orice element de pe ecran și a activa funcțiile de inteligență vizuală. De asemenea, aplicația Camera primește un mod dedicat Siri pentru aceleași operațiuni rapide.</p><p>Asistentul vocal Siri primește un boost considerabil de inteligență artificială în iPadOS 27.3. Cea mai importantă adăugire constă în suportul extins pentru acțiuni complexe în cadrul aplicațiilor native Apple, permițând executarea unor comenzi vocale mult mai avansate și specifice. Asistentul își extinde totodată suportul pentru patru limbi noi.</p><h2>Disponibilitate și cerințe de sistem</h2><p>Actualizarea poate fi instalată pe toate modelele de iPad care primesc în mod normal suport pentru versiunea iPadOS 27. Totuși, trebuie menționat că anumite caracteristici avansate, cum ar fi noua aplicație Health dedicată sau funcțiile complexe de AI, sunt condiționate de utilizarea unui iPad compatibil cu Apple Intelligence.</p><p>Pentru lista completă a modelelor suportate și pașii excepționali de depanare în cazul în care întâmpinați probleme la descărcare, consultați secțiunea dedicată de pe platforma noastră.</p>",
+    "body_en": "<h2>iPadOS 27.3 Official Release</h2><p>Apple has officially made iPadOS 27.3 available for iPad users worldwide, delivering a rich set of new features and refinements. This software update is anticipated to be the final release of the year as development teams prepare for the holiday break.</p><p>Users can download and install the software by navigating to the Settings app, selecting General, and choosing Software Update on their compatible device.</p><h2>New Features for Apple Pencil and Siri AI</h2><p>Among the standout changes in iPadOS 27.3 are targeted improvements for Apple Pencil owners. Users can now highlight any text or object on screen to instantly leverage visual intelligence features. Additionally, the native Camera app integrates a dedicated Siri mode for quick visual queries.</p><p>Siri AI receives substantial upgrades, highlighted by deep action support across native Apple apps. This allows users to execute niche, multi-step requests entirely through voice commands. The upgraded assistant also expands support to four new languages.</p><h2>Availability and System Requirements</h2><p>The update is rolling out across all iPads capable of running iPadOS 27. However, users should note that specific advanced tools, such as the redesigned Health app integration, require an Apple Intelligence-compatible iPad hardware platform.</p><p>Check back regularly for further in-depth reviews, compatibility breakdowns, and performance analyses regarding Apple's latest software iterations.</p>",
+    "highlights_ro": [
+      "Apple a lansat oficial update-ul iPadOS 27.3 pentru toate modelele compatibile.",
+      "Include funcții noi pentru Apple Pencil, modul Siri în aplicația Camera și capabilități extinse pentru Siri AI.",
+      "Anumite funcții avansate, precum noua aplicație Health, necesită un iPad compatibil cu Apple Intelligence."
+    ],
+    "highlights_en": [
+      "Apple has rolled out iPadOS 27.3 for all compatible iPad devices globally.",
+      "Key additions include visual intelligence for Apple Pencil, a new Siri mode in Camera, and advanced voice actions.",
+      "Certain advanced capabilities require an iPad model that fully supports Apple Intelligence."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-14T18:13:12+00:00",
+    "source_names": [
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-14-ipados-27-3-released-features_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-14-john-ternus-apple-ai-strategy",
     "slug_ro": "john-ternus-despre-viitorul-ai-apple",
     "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
