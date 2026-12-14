@@ -111,6 +111,47 @@
     ]
   },
   {
+    "slug": "2026-12-14-apple-delays-siri-recap-live-rewind",
+    "slug_ro": "apple-amana-functiile-siri-recap-live",
+    "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+    "category": "AI",
+    "virality_score": 9,
+    "focus_keyword_ro": "Apple Watch Siri Recap",
+    "focus_keyword_en": "Apple Watch Siri Recap",
+    "title_ro": "Apple amână funcțiile Siri Recap și Live Rewind pe Apple Watch",
+    "title_en": "Apple Delays Siri Recap and Live Rewind for Apple Watch",
+    "summary": "Apple has officially delayed the release of Siri Recap and Live Rewind AI features for Apple Watch due to privacy concerns and user feedback.",
+    "summary_ro": "Apple a decis să amâne lansarea funcțiilor AI Siri Recap și Live Rewind pentru Apple Watch din cauza feedback-ului privind intimitatea utilizatorilor.",
+    "summary_en": "Apple has officially delayed the release of Siri Recap and Live Rewind AI features for Apple Watch due to privacy concerns and user feedback.",
+    "body_ro": "<h2>Apple pune frână funcțiilor AI pe Apple Watch</h2><p>Apple a confirmat oficial că amână lansarea a două dintre cele mai discutate funcții de inteligență artificială pentru Apple Watch: Siri Recap și Live Rewind. Deși acestea erau programate să ajungă la utilizatori odată cu actualizarea watchOS 27.3, compania a decis să mai lucreze la rafinarea lor înainte de o lansare globală.</p><p>Funcțiile, care fac parte din suita „Audio Intelligence”, au fost concepute pentru a ajuta utilizatorii de Apple Watch Series 12 și Ultra 4 să își amintească momente cheie din conversații. Siri Recap generează rezumate AI ale discuțiilor zilnice, în timp ce Live Rewind oferă o transcriere a ultimelor 15 secunde dintr-o conversație prin simpla apăsare a Digital Crown.</p><h2>De ce a fost luată această decizie?</h2><p>Motivul principal din spatele acestei amânări este feedback-ul primit din partea comunității și a experților în securitate. Încă de la anunțul lor inițial, Siri Recap și Live Rewind au stârnit dezbateri aprinse privind intimitatea. Utilizatorii și autoritățile au ridicat semne de întrebare cu privire la modelul de ascultare continuă, chiar dacă Apple a subliniat că procesarea se face local, în Secure Exclave-ul cipului S11.</p><p>Pe lângă aspectele de confidențialitate, testele timpurii au scos la iveală și probleme tehnice. Siri Recap a fost surprinsă interpretând greșit sunete ambientale sau conținut audio din social media ca fiind conversații relevante, în timp ce semnalele auditive și vizuale pentru Live Rewind au fost considerate uneori insuficiente în medii zgomotoase.</p><h2>Ce se întâmplă cu utilizatorii beta?</h2><p>Apple a clarificat că funcțiile nu sunt anulate, ci doar amânate pentru publicul larg. Acestea vor continua să fie disponibile în versiunile beta pentru dezvoltatori și pentru publicul general. Compania folosește acest timp suplimentar pentru a adresa feedback-ul primit și pentru a îmbunătăți experiența utilizatorului.</p><p>În ciuda acestei amânări, actualizarea watchOS 27.3 aduce totuși noutăți importante pentru ecosistemul Apple. Siri AI primește suport pentru patru limbi noi, inclusiv turcă și vietnameză, și extinde capabilitățile de interacțiune naturală cu aplicațiile native precum Calendar, Mail și Photos. Apple continuă să mizeze pe integrarea AI-ului în viața de zi cu zi, dar preferă să adopte o abordare mai prudentă atunci când vine vorba de funcții care ating sfera privată a utilizatorilor.</p>",
+    "body_en": "<h2>Apple Pauses AI Features for Apple Watch</h2><p>Apple has officially confirmed that it is delaying the release of two highly anticipated AI features for the Apple Watch: Siri Recap and Live Rewind. Although these tools were expected to arrive with the watchOS 27.3 update, the company has decided to hold back the public launch to further refine the technology based on user feedback.</p><p>These features, part of Apple's \"Audio Intelligence\" suite, were designed for Apple Watch Series 12 and Ultra 4 users. Siri Recap generates AI-powered summaries of daily conversations, while Live Rewind provides a transcription of the last 15 seconds of audio when the Digital Crown is double-pressed. Both were intended to help users stay present and recall key moments.</p><h2>Privacy and Performance Concerns</h2><p>The primary driver behind this delay is the significant feedback regarding privacy. Since their announcement, both features have sparked intense debate about the implications of an always-listening device. While Apple has repeatedly emphasized that all processing occurs locally within the S11 chip's Secure Exclave, the public and regulatory bodies have remained cautious about the potential for privacy infringement.</p><p>Beyond privacy, functional issues have also played a role. Early testing indicated that Siri Recap could occasionally misinterpret background noise or media playback as relevant conversation. Additionally, the audio and visual cues for Live Rewind were sometimes difficult to notice in loud environments, leading to concerns about the clarity of the user experience.</p><h2>Future Availability</h2><p>Apple has clarified that these features are not being scrapped. Instead, they will remain available for testing in the developer and public beta channels. The company is using this time to address the feedback and improve the overall polish of the tools before a wider release.</p><p>Despite the delay, the watchOS 27.3 update still brings significant improvements to the ecosystem. Siri AI is gaining support for four additional languages—Traditional Chinese, Norwegian, Turkish, and Vietnamese—and is expanding its ability to interact with native apps like Calendar, Mail, and Photos. Apple's cautious approach here highlights a shift toward prioritizing user trust and feature reliability as it integrates more advanced AI into its hardware lineup.</p>",
+    "highlights_ro": [
+      "Apple a amânat oficial lansarea funcțiilor AI Siri Recap și Live Rewind pentru Apple Watch.",
+      "Decizia vine pe fondul îngrijorărilor privind intimitatea și a unor erori de funcționare semnalate.",
+      "Funcțiile rămân disponibile în versiunile beta pentru dezvoltatori și public."
+    ],
+    "highlights_en": [
+      "Apple has officially delayed the public release of Siri Recap and Live Rewind for Apple Watch.",
+      "The decision follows privacy concerns and reports of functional inconsistencies in early testing.",
+      "Both features remain available for testing within developer and public beta programs."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-14T18:16:12+00:00",
+    "source_names": [
+      "The Verge",
+      "MacRumors",
+      "9to5Mac",
+      "TechCrunch"
+    ],
+    "images": [
+      "assets/images/2026-12-14-apple-delays-siri-recap-live-rewind_1.jpg",
+      "assets/images/2026-12-14-apple-delays-siri-recap-live-rewind_2.jpg",
+      "assets/images/2026-12-14-apple-delays-siri-recap-live-rewind_3.jpg",
+      "assets/images/2026-12-14-apple-delays-siri-recap-live-rewind_4.jpg",
+      "assets/images/2026-12-14-apple-delays-siri-recap-live-rewind_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-14-ipados-27-3-released-features",
     "slug_ro": "ipados-27-3-lansat-noutati-apple",
     "url": "https://9to5mac.com/2026/12/14/apple-releases-ipados-27-3-heres-everything-new-for-ipad/",
