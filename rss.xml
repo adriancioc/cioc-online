@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Samsung introduces Sensory-Friendly mode for TVs</title>
+    <link>https://cioc.online/en/posts/2026-12-14-samsung-sensory-friendly-tv-mode/</link>
+    <guid>https://cioc.online/en/posts/2026-12-14-samsung-sensory-friendly-tv-mode/</guid>
+    <description>Samsung launches Sensory-Friendly mode to make TV viewing more inclusive for people with autism and sensory sensitivities.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-14-samsung-sensory-friendly-tv-mode_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Huawei Launches EMUI 16 Beta Program: What You Need to Know</title>
     <link>https://cioc.online/en/posts/2026-12-13-huawei-launches-emui-16-beta/</link>
     <guid>https://cioc.online/en/posts/2026-12-13-huawei-launches-emui-16-beta/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-12-youtube-books-and-2027-mobile-price/</guid>
     <description>YouTube launches free audiobooks in the US, while Romanian mobile subscribers face potential 10% price hikes in 2027. Here is what you need to know.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-12-youtube-books-and-2027-mobile-price_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>The Best Apps for Tracking Your Reading and Discovering Books</title>
-    <link>https://cioc.online/en/posts/2026-12-12-best-book-tracking-apps/</link>
-    <guid>https://cioc.online/en/posts/2026-12-12-best-book-tracking-apps/</guid>
-    <description>Tired of Goodreads? Discover the best modern alternatives for tracking your reading, joining book clubs, and organizing your digital library.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-12-best-book-tracking-apps_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
