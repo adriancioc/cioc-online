@@ -68,6 +68,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-13-apple-march-2026-launches/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T16:24:49+00:00</news:publication_date>
+      <news:title>Apple Plans New Product Releases by March 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-13-apple-march-2026-launches/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T16:24:49+00:00</news:publication_date>
+      <news:title>Apple pregătește noi produse pentru martie 2026</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-13-iphone-20-redesign-apple-watch-changes/</loc>
     <news:news>
       <news:publication>
@@ -989,248 +1011,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T08:00:00+00:00</news:publication_date>
       <news:title>Bug critic în Windows 11: Apelurile Bluetooth nu mai funcționează</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-vivo-s70-flagship-specs-revealed/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T03:31:02+00:00</news:publication_date>
-      <news:title>vivo S70 Flagship Edition: 8000mAh Battery and Snapdragon Power</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-vivo-s70-flagship-specs-revealed/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T03:31:02+00:00</news:publication_date>
-      <news:title>vivo S70 Flagship Edition: Baterie de 8000mAh și procesor Snapdragon</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-ios-27-in-gta-vi-mod/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T00:17:48+00:00</news:publication_date>
-      <news:title>Running iOS 27 inside GTA VI: The Ultimate Modding Feat</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-ios-27-in-gta-vi-mod/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T00:17:48+00:00</news:publication_date>
-      <news:title>iOS 27 pe telefonul din GTA VI: Modarea care a uimit internetul</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-google-synthid-now-checks-c2pa/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T23:13:05+00:00</news:publication_date>
-      <news:title>Google SynthID Now Checks C2PA Metadata for AI Content</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-google-synthid-now-checks-c2pa/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T23:13:05+00:00</news:publication_date>
-      <news:title>Google SynthID detectează acum metadate C2PA pentru conținut AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-samsung-galaxy-z-fold9-battery-design/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T22:59:02+00:00</news:publication_date>
-      <news:title>Samsung Galaxy Z Fold9: Bigger Battery and Thinner Design</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-samsung-galaxy-z-fold9-battery-design/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T22:59:02+00:00</news:publication_date>
-      <news:title>Samsung Galaxy Z Fold9: Baterie mai mare și design mai subțire</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-healthcare-ceo-pay-record-highs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T22:44:19+00:00</news:publication_date>
-      <news:title>Healthcare CEO Pay Hits Record Highs Amid Rising Costs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-healthcare-ceo-pay-record-highs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T22:44:19+00:00</news:publication_date>
-      <news:title>Salarii de miliarde: CEO-ii din sănătate încasează sume record</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-apple-pay-dominos-discount-details/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T22:44:09+00:00</news:publication_date>
-      <news:title>Apple Pay Offers 35% Off Domino&#x27;s Orders</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-apple-pay-dominos-discount-details/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T22:44:09+00:00</news:publication_date>
-      <news:title>Reducere de 35% la Domino&#x27;s prin Apple Pay: Detalii</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-why-apple-kept-airpods-eq-simple/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T21:01:33+00:00</news:publication_date>
-      <news:title>Why Apple kept the new AirPods Custom EQ so simple</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-why-apple-kept-airpods-eq-simple/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T21:01:33+00:00</news:publication_date>
-      <news:title>De ce Apple a păstrat Custom EQ pe AirPods atât de simplu</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-openai-launches-gpt-6-3-astra/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T20:57:16+00:00</news:publication_date>
-      <news:title>OpenAI Launches GPT-6.3 Astra: The New AI Flagship</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-openai-launches-gpt-6-3-astra/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T20:57:16+00:00</news:publication_date>
-      <news:title>OpenAI lansează GPT-6.3 Astra: AI-ul care vede și aude tot</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-mecool-malware-firmware-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T20:49:38+00:00</news:publication_date>
-      <news:title>Urgent firmware update for MECOOL devices to remove malware</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-mecool-malware-firmware-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T20:49:38+00:00</news:publication_date>
-      <news:title>Update urgent pentru dispozitivele MECOOL: Elimină malware-ul</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-android-auto-redesign-beta-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T20:47:27+00:00</news:publication_date>
-      <news:title>Android Auto gets a major redesign: Everything you need to know</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-android-auto-redesign-beta-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T20:47:27+00:00</news:publication_date>
-      <news:title>Android Auto primește un redesign major: Tot ce trebuie să știi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-11-macos-archive-utility-cleanup-trick/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T20:36:55+00:00</news:publication_date>
-      <news:title>Clean up your macOS Downloads folder with this simple setting</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-11-macos-archive-utility-cleanup-trick/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T20:36:55+00:00</news:publication_date>
-      <news:title>Cum să scapi de fișierele inutile în folderul Downloads pe macOS</news:title>
     </news:news>
   </url>
 </urlset>
