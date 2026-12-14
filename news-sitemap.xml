@@ -1080,6 +1080,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-12-digitizing-arthur-c-clarke-letters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T11:00:57+00:00</news:publication_date>
+      <news:title>Help Digitize Arthur C. Clarke&#x27;s Personal Archives</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-12-digitizing-arthur-c-clarke-letters/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T11:00:57+00:00</news:publication_date>
+      <news:title>Ajută la digitizarea scrisorilor lui Arthur C. Clarke</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-12-hashicorp-terraform-security-breach/</loc>
     <news:news>
       <news:publication>

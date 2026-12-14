@@ -1747,6 +1747,41 @@
     ]
   },
   {
+    "slug": "2026-12-12-digitizing-arthur-c-clarke-letters",
+    "slug_ro": "digitizare-scrisori-arthur-c-clarke",
+    "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+    "category": "TECH",
+    "virality_score": 4,
+    "focus_keyword_ro": "arhiva Arthur C Clarke",
+    "focus_keyword_en": "Arthur C Clarke archive",
+    "title_ro": "Ajută la digitizarea scrisorilor lui Arthur C. Clarke",
+    "title_en": "Help Digitize Arthur C. Clarke's Personal Archives",
+    "summary": "The Smithsonian is seeking volunteers to transcribe 95,000 pages of Arthur C. Clarke's correspondence. Join this historic digital archiving project.",
+    "summary_ro": "Smithsonian caută voluntari pentru a transcrie 95.000 de pagini din arhiva scriitorului Arthur C. Clarke. Implică-te în acest proiect istoric.",
+    "summary_en": "The Smithsonian is seeking volunteers to transcribe 95,000 pages of Arthur C. Clarke's correspondence. Join this historic digital archiving project.",
+    "body_ro": "<h2>O fereastră către istoria SF</h2><p>Arhiva personală a legendarului scriitor Arthur C. Clarke a devenit subiectul unui proiect ambițios de conservare digitală. Muzeul Național al Aerului și Spațiului din cadrul Smithsonian a lansat o invitație publică pentru voluntarii pasionați de istorie și literatură, cu scopul de a transcrie peste 95.000 de pagini de corespondență și manuscrise.</p><h2>Cine a corespondat cu Clarke?</h2><p>Colecția nu este doar o simplă arhivă literară, ci o oglindă a interacțiunilor dintre Clarke și cele mai strălucite minți ale secolului XX. Printre documentele care așteaptă să fie descifrate se numără scrisori de la astronautul Alan Bean, scriitorul C.S. Lewis, regizorul Stanley Kubrick și celebrul Carl Sagan. Aceste documente oferă o perspectivă unică asupra modului în care ideile despre viitorul spațiului au fost modelate prin dialog.</p><h2>Cum poți contribui la acest proiect</h2><p>Proiectul își propune să finalizeze transcrierea întregului volum de documente până la împlinirea a 110 ani de la nașterea lui Clarke, în decembrie 2027. Voluntarii pot accesa platforma Smithsonian Transcription Center, unde pot vizualiza scanările documentelor originale și pot introduce textul corespondent. Această muncă este esențială pentru a face arhiva accesibilă cercetătorilor și publicului larg, facilitând căutarea și studierea acestor materiale istorice.</p><h2>Importanța conservării digitale</h2><p>Arhiva a ajuns în custodia Smithsonian în 2015, după ce a fost recuperată din locuința lui Clarke din Sri Lanka. Aceasta conține nu doar scrisori, ci și manuscrise timpurii pentru capodopere precum 2001: O odisee spațială. Prin digitizare, aceste mărturii ale unei epoci vizionare sunt protejate împotriva degradării fizice și devin o resursă globală pentru viitoarele generații de scriitori și oameni de știință.</p>",
+    "body_en": "<h2>A Window Into SF History</h2><p>The personal archive of legendary writer Arthur C. Clarke has become the subject of an ambitious digital preservation project. The Smithsonian's National Air and Space Museum has issued a public call for volunteers passionate about history and literature to help transcribe over 95,000 pages of correspondence and manuscripts.</p><h2>Who Corresponded With Clarke?</h2><p>The collection is not merely a literary archive; it is a mirror of the interactions between Clarke and the brightest minds of the 20th century. Among the documents waiting to be deciphered are letters from astronaut Alan Bean, author C.S. Lewis, director Stanley Kubrick, and the renowned Carl Sagan. These documents offer a unique perspective on how ideas about the future of space were shaped through dialogue.</p><h2>How You Can Contribute</h2><p>The project aims to complete the transcription of the entire volume of documents by the 110th anniversary of Clarke's birth in December 2027. Volunteers can access the Smithsonian Transcription Center platform, where they can view scans of the original documents and input the corresponding text. This work is essential to making the archive accessible to researchers and the general public, facilitating the study of these historical materials.</p><h2>The Importance of Digital Preservation</h2><p>The archive joined the Smithsonian's collection in 2015 after being recovered from Clarke's home in Sri Lanka. It contains not only letters but also early manuscripts for masterpieces like 2001: A Space Odyssey. Through digitization, these testaments to a visionary era are protected against physical degradation and become a global resource for future generations of writers and scientists.</p>",
+    "highlights_ro": [
+      "Smithsonian a lansat un proiect de digitizare a 95.000 de pagini din arhiva personală a lui Arthur C. Clarke.",
+      "Colecția include corespondență cu figuri istorice precum Alan Bean, C.S. Lewis, Stanley Kubrick și Carl Sagan.",
+      "Voluntarii pot contribui prin transcrierea documentelor scanate pe platforma oficială a Smithsonian."
+    ],
+    "highlights_en": [
+      "The Smithsonian has launched a project to digitize 95,000 pages from Arthur C. Clarke's personal archive.",
+      "The collection features correspondence with figures like Alan Bean, C.S. Lewis, Stanley Kubrick, and Carl Sagan.",
+      "Volunteers can assist by transcribing scanned documents via the official Smithsonian Transcription Center."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-12T11:00:57+00:00",
+    "source_names": [
+      "Ars Technica"
+    ],
+    "images": [
+      "assets/images/2026-12-12-digitizing-arthur-c-clarke-letters_1.jpg",
+      "assets/images/2026-12-12-digitizing-arthur-c-clarke-letters_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-12-hashicorp-terraform-security-breach",
     "slug_ro": "breach-securitate-hashicorp-terraform",
     "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
