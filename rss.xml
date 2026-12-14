@@ -26,6 +26,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-14-iphone-duo-survives-million-folds_1.jpg" medium="image" />
   </item>
   <item>
+    <title>The Best Video Games of 2026: Beyond GTA VI</title>
+    <link>https://cioc.online/en/posts/2026-12-14-best-video-games-2026/</link>
+    <guid>https://cioc.online/en/posts/2026-12-14-best-video-games-2026/</guid>
+    <description>2026 was dominated by GTA VI, but the industry delivered many memorable titles. Here is our curated list of the best games of the year.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-14-best-video-games-2026_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Windows 11 December Update Errors: What You Need to Know</title>
     <link>https://cioc.online/en/posts/2026-12-14-windows-11-december-update-errors/</link>
     <guid>https://cioc.online/en/posts/2026-12-14-windows-11-december-update-errors/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-13-xiaomi-18-vs-18-pro-analysis/</guid>
     <description>We analyze the new Xiaomi 18: specs, identical cameras to the Pro model, and estimated European pricing.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-13-xiaomi-18-vs-18-pro-analysis_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Spotify Data Usage and AI Energy Consumption Explained</title>
-    <link>https://cioc.online/en/posts/2026-12-13-spotify-data-usage-ai-energy-impact/</link>
-    <guid>https://cioc.online/en/posts/2026-12-13-spotify-data-usage-ai-energy-impact/</guid>
-    <description>We tested how much data Spotify really uses and analyzed the energy footprint of ChatGPT queries. Get the full technical breakdown.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-13-spotify-data-usage-ai-energy-impact_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
