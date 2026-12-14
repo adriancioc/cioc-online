@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-14-iphone-duo-survives-million-folds/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T12:04:51+00:00</news:publication_date>
+      <news:title>iPhone Duo Survives One Million Folds Without Visible Wear</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-14-iphone-duo-survives-million-folds/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T12:04:51+00:00</news:publication_date>
+      <news:title>iPhone Duo: Rezistă la un milion de plieri fără urme de uzură</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-14-samsung-sensory-friendly-tv-mode/</loc>
     <news:news>
       <news:publication>
@@ -1055,182 +1077,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T12:56:14+00:00</news:publication_date>
       <news:title>Reduceri masive la gadgeturi: Ce merită atenția în acest sezon</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-turnkey-space-programs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T12:11:14+00:00</news:publication_date>
-      <news:title>Turnkey Space Programs: How Nations Buy Orbital Capabilities</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-turnkey-space-programs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T12:11:14+00:00</news:publication_date>
-      <news:title>Programe spațiale la cheie: Cum cumpără țările capacități orbitale</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-why-ai-films-lack-human-heart/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T12:00:00+00:00</news:publication_date>
-      <news:title>Why AI-Generated Films Lack the Heart of Traditional Fan Movies</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-why-ai-films-lack-human-heart/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T12:00:00+00:00</news:publication_date>
-      <news:title>De ce filmele generate cu AI nu au farmecul producțiilor clasice</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-digitizing-arthur-c-clarke-letters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T11:00:57+00:00</news:publication_date>
-      <news:title>Help Digitize Arthur C. Clarke&#x27;s Personal Archives</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-digitizing-arthur-c-clarke-letters/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T11:00:57+00:00</news:publication_date>
-      <news:title>Ajută la digitizarea scrisorilor lui Arthur C. Clarke</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-hashicorp-terraform-security-breach/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T10:53:27+00:00</news:publication_date>
-      <news:title>HashiCorp Confirms Security Breach in HCP Terraform</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-hashicorp-terraform-security-breach/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T10:53:27+00:00</news:publication_date>
-      <news:title>Breach de securitate major la HashiCorp: HCP Terraform afectat</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-nemesiis-hackers-use-artex-ai/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T10:10:06+00:00</news:publication_date>
-      <news:title>NemesIIS Hackers Use ARTEX AI to Hunt for Server Credentials</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-nemesiis-hackers-use-artex-ai/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T10:10:06+00:00</news:publication_date>
-      <news:title>Atac cibernetic major: NemesIIS și AI-ul ARTEX vânează date</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-google-shutting-down-nest-app/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T10:00:44+00:00</news:publication_date>
-      <news:title>Google is shutting down the Nest app: What you need to do</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-google-shutting-down-nest-app/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T10:00:44+00:00</news:publication_date>
-      <news:title>Google închide aplicația Nest: Ce trebuie să faci până pe 25 ianuarie</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-shadowwraith-windows-backdoor-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T09:44:28+00:00</news:publication_date>
-      <news:title>ShadowWraith: New Windows Backdoor Runs C# Code in Memory</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-shadowwraith-windows-backdoor-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T09:44:28+00:00</news:publication_date>
-      <news:title>ShadowWraith: Noua amenințare Windows care rulează cod în memorie</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-windows-11-bluetooth-call-bug/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T08:00:00+00:00</news:publication_date>
-      <news:title>Critical Windows 11 Bug Breaks Bluetooth Hands-Free Calls</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-windows-11-bluetooth-call-bug/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T08:00:00+00:00</news:publication_date>
-      <news:title>Bug critic în Windows 11: Apelurile Bluetooth nu mai funcționează</news:title>
     </news:news>
   </url>
 </urlset>
