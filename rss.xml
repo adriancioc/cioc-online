@@ -19,6 +19,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-14-iphone-duo-survives-million-folds_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Windows 11 December Update Errors: What You Need to Know</title>
+    <link>https://cioc.online/en/posts/2026-12-14-windows-11-december-update-errors/</link>
+    <guid>https://cioc.online/en/posts/2026-12-14-windows-11-december-update-errors/</guid>
+    <description>Microsoft is investigating installation failures for December 2026 security updates on Windows 11. Learn about error code 0x800f081f.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-14-windows-11-december-update-errors_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>HONOR Watch 6 Pro: Premium Design and 5,500 Nit Display</title>
     <link>https://cioc.online/en/posts/2026-12-14-honor-watch-6-pro-review/</link>
     <guid>https://cioc.online/en/posts/2026-12-14-honor-watch-6-pro-review/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-13-samsung-one-ui-9-5-whatsapp/</guid>
     <description>Samsung is testing native VoIP call recording for WhatsApp and other apps in One UI 9.5. Here is how the new feature will work.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-13-samsung-one-ui-9-5-whatsapp_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Android Auto gets a major redesign: what&#x27;s new in the beta</title>
-    <link>https://cioc.online/en/posts/2026-12-12-android-auto-redesign-beta-features/</link>
-    <guid>https://cioc.online/en/posts/2026-12-12-android-auto-redesign-beta-features/</guid>
-    <description>Google is testing a major redesign for Android Auto. Learn about the Cielo interface, Light Mode, and Gemini integration for your car.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-12-android-auto-redesign-beta-features_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
