@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>macOS runs natively on the OnePlus Pad 3 tablet</title>
+    <link>https://cioc.online/en/posts/2026-12-14-macos-running-on-oneplus-pad-3/</link>
+    <guid>https://cioc.online/en/posts/2026-12-14-macos-running-on-oneplus-pad-3/</guid>
+    <description>A developer has successfully ported macOS to run natively on the OnePlus Pad 3, leveraging the Snapdragon 8 Elite chip for impressive performance.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-14-macos-running-on-oneplus-pad-3_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>John Ternus: Apple Is Not Taking a Passive Role in AI</title>
     <link>https://cioc.online/en/posts/2026-12-14-john-ternus-on-siri-ai-strategy/</link>
     <guid>https://cioc.online/en/posts/2026-12-14-john-ternus-on-siri-ai-strategy/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-13-gta-6-online-release-delay/</guid>
     <description>Waiting for GTA 6 Online? Discover the latest details on the potential release window, AI security challenges, and why Rockstar is holding back.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-13-gta-6-online-release-delay_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Samsung to Add WhatsApp Call Recording in One UI 9.5</title>
-    <link>https://cioc.online/en/posts/2026-12-13-samsung-one-ui-9-5-whatsapp/</link>
-    <guid>https://cioc.online/en/posts/2026-12-13-samsung-one-ui-9-5-whatsapp/</guid>
-    <description>Samsung is testing native VoIP call recording for WhatsApp and other apps in One UI 9.5. Here is how the new feature will work.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-13-samsung-one-ui-9-5-whatsapp_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

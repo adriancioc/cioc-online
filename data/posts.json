@@ -1,5 +1,41 @@
 [
   {
+    "slug": "2026-12-14-macos-running-on-oneplus-pad-3",
+    "slug_ro": "macos-pe-oneplus-pad-3",
+    "url": "https://www.androidauthority.com/oneplus-pad-3-android-tablet-macos-3746071/",
+    "category": "GADGETURI",
+    "virality_score": 8,
+    "focus_keyword_ro": "macOS pe OnePlus Pad 3",
+    "focus_keyword_en": "macOS on OnePlus Pad 3",
+    "title_ro": "macOS rulează nativ pe tableta OnePlus Pad 3",
+    "title_en": "macOS runs natively on the OnePlus Pad 3 tablet",
+    "summary": "A developer has successfully ported macOS to run natively on the OnePlus Pad 3, leveraging the Snapdragon 8 Elite chip for impressive performance.",
+    "summary_ro": "Un dezvoltator a reușit să ruleze macOS nativ pe tableta OnePlus Pad 3, folosind procesorul Snapdragon 8 Elite pentru o performanță între M2 și M3.",
+    "summary_en": "A developer has successfully ported macOS to run natively on the OnePlus Pad 3, leveraging the Snapdragon 8 Elite chip for impressive performance.",
+    "body_ro": "<h2>O performanță tehnică neașteptată</h2><p>Pasionații de tehnologie au încercat ani la rând să ruleze macOS pe hardware non-Apple prin metoda Hackintosh. Însă, un dezvoltator a dus acest concept la un nou nivel, reușind să instaleze și să ruleze macOS nativ pe o tabletă Android: OnePlus Pad 3 (lansată în anumite regiuni sub numele de OnePlus Pad 2 Pro). Această realizare elimină nevoia unui MacBook Pro cu ecran tactil, care ar costa mii de euro.</p><h2>Cum funcționează portarea macOS</h2><p>Proiectul, realizat de dezvoltatorul yzddmr6, utilizează o versiune personalizată a kernel-ului XNU de la Apple. Deoarece Apple oferă kernel-ul XNU ca open-source, acesta a putut fi adaptat pentru arhitectura hardware a tabletei OnePlus. Totuși, restul componentelor binare au fost reconstruite prin inginerie inversă, proces accelerat semnificativ cu ajutorul instrumentelor AI precum Claude și ChatGPT Codex.</p><p>Sistemul rulează nativ, fără virtualizare, ceea ce înseamnă că utilizează la maximum resursele hardware. Procesorul Snapdragon 8 Elite din interiorul tabletei oferă performanțe impresionante, situându-se undeva între chipset-urile M2 și M3 de la Apple. Ecranul tabletei funcționează la 120Hz și rezoluție 3.4K, oferind o experiență vizuală fluidă, completată de suportul pentru gesturi multi-touch.</p><h2>Limitări și posibilități de configurare</h2><p>Deși proiectul este revoluționar, acesta vine cu câteva compromisuri. În prezent, nu există suport pentru ecrane externe, Advanced Data Protection sau input prin USB. De asemenea, utilizatorii pot rula doar aplicații optimizate pentru arhitectura ARM64, aplicațiile tradiționale x86 fiind incompatibile. Totuși, pentru cei care doresc să experimenteze, dezvoltatorul oferă instrucțiuni pentru un sistem triple-boot, permițând instalarea simultană a macOS, Android și Linux.</p><p>Această inițiativă demonstrează capacitatea impresionantă a hardware-ului modern de a rula sisteme de operare pentru care nu a fost proiectat inițial. Deși instalarea necesită răbdare și cunoștințe tehnice avansate, rezultatul este o dovadă clară a creativității comunității de dezvoltatori în explorarea limitelor dispozitivelor mobile.</p>",
+    "body_en": "<h2>A surprising technical achievement</h2><p>For years, tech enthusiasts have attempted to run macOS on non-Apple hardware through the traditional Hackintosh route. However, a developer has taken this concept to a new level by successfully installing and running macOS natively on an Android tablet: the OnePlus Pad 3 (known globally as the OnePlus Pad 2 Pro). This achievement offers a unique alternative for those wanting a macOS experience on a touchscreen device without the high cost of a MacBook Pro.</p><h2>How the macOS port works</h2><p>The project, spearheaded by developer yzddmr6, utilizes a custom version of Apple’s XNU kernel. Since Apple open-sources the XNU kernel, it was possible to adapt it for the OnePlus Pad 3's hardware. However, other key binaries had to be rebuilt through reverse engineering, a process significantly accelerated by AI tools like Claude and ChatGPT Codex.</p><p>The system runs natively without virtualization, meaning it fully utilizes the tablet's hardware. The Snapdragon 8 Elite processor inside the tablet delivers impressive performance, benchmarking between Apple’s M2 and M3 chipsets. The display operates at 120Hz with a 3.4K resolution, providing a fluid visual experience complemented by full multi-touch gesture support.</p><h2>Limitations and configuration options</h2><p>While the project is groundbreaking, it comes with several trade-offs. Currently, there is no support for external displays, Advanced Data Protection, or USB input. Furthermore, users can only run apps optimized for the ARM64 architecture, as traditional x86 apps remain incompatible. Nevertheless, for those willing to experiment, the developer provides instructions for a triple-boot setup, allowing users to run macOS, Android, and Linux simultaneously.</p><p>This initiative highlights the impressive capability of modern mobile hardware to run operating systems for which they were not originally designed. While the installation process requires extreme patience and advanced technical knowledge, the result stands as a testament to the community's creativity in pushing the boundaries of mobile devices.</p>",
+    "highlights_ro": [
+      "Dezvoltatorul yzddmr6 a portat macOS nativ pe tableta OnePlus Pad 3 (cunoscută și ca Pad 2 Pro).",
+      "Sistemul rulează fără virtualizare, folosind toate cele 8 nuclee ale procesorului Snapdragon 8 Elite.",
+      "Proiectul permite configurații triple-boot, dar are limitări privind aplicațiile x86 și perifericele USB."
+    ],
+    "highlights_en": [
+      "Developer yzddmr6 has ported macOS to run natively on the OnePlus Pad 3 (OnePlus Pad 2 Pro).",
+      "The system runs without virtualization, utilizing all eight cores of the Snapdragon 8 Elite chip.",
+      "The project supports triple-boot configurations but currently lacks support for x86 apps and USB input."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-14T12:28:54+00:00",
+    "source_names": [
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-14-macos-running-on-oneplus-pad-3_1.jpg",
+      "assets/images/2026-12-14-macos-running-on-oneplus-pad-3_2.jpg",
+      "assets/images/2026-12-14-macos-running-on-oneplus-pad-3_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-14-john-ternus-on-siri-ai-strategy",
     "slug_ro": "john-ternus-despre-viitorul-siri-ai",
     "url": "https://www.macrumors.com/2026/12/14/apple-john-ternus-uses-siri-rejects-passive-label/",

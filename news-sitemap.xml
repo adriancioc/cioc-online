@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-14-macos-running-on-oneplus-pad-3/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T12:28:54+00:00</news:publication_date>
+      <news:title>macOS runs natively on the OnePlus Pad 3 tablet</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-14-macos-running-on-oneplus-pad-3/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T12:28:54+00:00</news:publication_date>
+      <news:title>macOS rulează nativ pe tableta OnePlus Pad 3</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-14-john-ternus-on-siri-ai-strategy/</loc>
     <news:news>
       <news:publication>
