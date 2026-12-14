@@ -213,6 +213,42 @@
     ]
   },
   {
+    "slug": "2026-12-14-etherscan-breached-microsoft-iis-vulnerabilities",
+    "slug_ro": "etherscan-compromis-vulnerabilitati-microsoft-iis",
+    "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "Etherscan atac cibernetic",
+    "focus_keyword_en": "Etherscan security breach",
+    "title_ro": "Etherscan, compromis prin vulnerabilități critice în Microsoft IIS",
+    "title_en": "Etherscan Breached via Critical Microsoft IIS Vulnerabilities",
+    "summary": "Etherscan confirms server compromise due to the exploitation of critical NemesIIS and IIS2Bleed vulnerabilities in Microsoft infrastructure.",
+    "summary_ro": "Etherscan a confirmat compromiterea unor servere prin exploatarea vulnerabilităților NemesIIS și IIS2Bleed din infrastructura Microsoft.",
+    "summary_en": "Etherscan confirms server compromise due to the exploitation of critical NemesIIS and IIS2Bleed vulnerabilities in Microsoft infrastructure.",
+    "body_ro": "<h2>Breșă de securitate majoră la Etherscan</h2><p>Etherscan, cel mai utilizat motor de căutare și explorator pentru blockchain-ul Ethereum, a raportat recent o breșă de securitate care a afectat o parte din infrastructura sa de servere. Incidentul a fost cauzat de exploatarea unor vulnerabilități critice descoperite recent în tehnologiile Microsoft, mai exact în ASP.NET și Internet Information Services (IIS).</p><h2>Ce vulnerabilități au fost exploatate?</h2><p>Conform raportului oficial, atacatorii au utilizat două breșe de securitate cunoscute sub numele de cod <strong>NemesIIS</strong> (identificată ca CVE-2026-142748) și <strong>IIS2Bleed</strong> (identificată ca CVE-2026-145705). Aceste vulnerabilități permit atacatorilor să execute cod de la distanță sau să acceseze date sensibile pe serverele care rulează versiuni neactualizate ale serviciilor Microsoft IIS.</p><ul><li><strong>NemesIIS (CVE-2026-142748):</strong> O vulnerabilitate care vizează mediul ASP.NET.</li><li><strong>IIS2Bleed (CVE-2026-145705):</strong> O eroare critică în gestionarea cererilor HTTP de către serverele IIS.</li></ul><p>Aceste tipuri de atacuri sunt extrem de periculoase deoarece vizează direct infrastructura de bază a serverelor web, ocolind adesea măsurile de securitate aplicate la nivel de aplicație.</p><h2>Impactul asupra utilizatorilor</h2><p>Deși Etherscan nu a oferit detalii complete despre amploarea datelor compromise, confirmarea incidentului ridică semne de întrebare cu privire la integritatea datelor stocate pe serverele afectate. Echipa tehnică a declarat că a luat măsuri imediate pentru a izola serverele compromise și pentru a aplica patch-urile necesare furnizate de Microsoft.</p><p>Pentru utilizatorii obișnuiți, acest incident subliniază importanța utilizării unor măsuri de securitate suplimentare, cum ar fi autentificarea cu doi factori (2FA), chiar și atunci când interacționați cu platforme de încredere. Deși Etherscan este un instrument esențial, nicio platformă nu este imună la atacuri de tip zero-day sau la exploatări ale infrastructurii serverelor.</p><h2>Cum să te protejezi</h2><p>Dacă ești un utilizator activ al platformei Etherscan, recomandăm monitorizarea activității contului tău. Deși breșa a vizat serverele, este întotdeauna o practică bună să revizuiești permisiunile acordate diverselor aplicații conectate la portofelul tău Ethereum. Vom continua să monitorizăm situația și să actualizăm informațiile pe măsură ce Etherscan oferă detalii suplimentare despre remedierea completă a acestor vulnerabilități critice.</p>",
+    "body_en": "<h2>Major Security Breach at Etherscan</h2><p>Etherscan, the most widely used blockchain explorer and search engine for the Ethereum network, recently reported a security breach that affected a portion of its server infrastructure. The incident was triggered by the exploitation of critical security flaws recently discovered in Microsoft technologies, specifically within ASP.NET and Internet Information Services (IIS).</p><h2>Which Vulnerabilities Were Exploited?</h2><p>According to the official disclosure, attackers utilized two security flaws codenamed <strong>NemesIIS</strong> (identified as CVE-2026-142748) and <strong>IIS2Bleed</strong> (identified as CVE-2026-145705). These vulnerabilities allow attackers to execute remote code or access sensitive data on servers running unpatched versions of Microsoft IIS services.</p><ul><li><strong>NemesIIS (CVE-2026-142748):</strong> A vulnerability targeting the ASP.NET framework.</li><li><strong>IIS2Bleed (CVE-2026-145705):</strong> A critical flaw in how IIS servers handle HTTP requests.</li></ul><p>These types of attacks are particularly dangerous as they target the core infrastructure of web servers, often bypassing security measures applied at the application level.</p><h2>Impact on Users</h2><p>While Etherscan has not provided full details regarding the extent of the compromised data, the confirmation of the incident raises concerns about the integrity of the data stored on the affected servers. The technical team stated that they have taken immediate steps to isolate the compromised servers and apply the necessary patches provided by Microsoft.</p><p>For regular users, this incident highlights the importance of using additional security measures, such as two-factor authentication (2FA), even when interacting with trusted platforms. Although Etherscan is an essential tool, no platform is immune to zero-day attacks or server infrastructure exploits.</p><h2>How to Stay Protected</h2><p>If you are an active user of the Etherscan platform, we recommend monitoring your account activity. Although the breach targeted the servers, it is always a good practice to review the permissions granted to various applications connected to your Ethereum wallet. We will continue to monitor the situation and provide updates as Etherscan releases more information regarding the full remediation of these critical vulnerabilities.</p>",
+    "highlights_ro": [
+      "Etherscan a suferit o breșă de securitate pe unele servere.",
+      "Atacatorii au exploatat vulnerabilitățile NemesIIS (CVE-2026-142748) și IIS2Bleed (CVE-2026-145705).",
+      "Utilizatorii trebuie să fie vigilenți, deși Etherscan a început remedierea infrastructurii."
+    ],
+    "highlights_en": [
+      "Etherscan reported a security breach affecting some of its servers.",
+      "Attackers exploited the NemesIIS (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705) vulnerabilities.",
+      "Etherscan has initiated remediation steps to secure its infrastructure."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-14T10:03:00+00:00",
+    "source_names": [
+      "The Hacker News"
+    ],
+    "images": [
+      "assets/images/2026-12-14-etherscan-breached-microsoft-iis-vulnerabilities_1.jpg",
+      "assets/images/2026-12-14-etherscan-breached-microsoft-iis-vulnerabilities_2.jpg",
+      "assets/images/2026-12-14-etherscan-breached-microsoft-iis-vulnerabilities_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-14-samsung-sensory-friendly-tv-mode",
     "slug_ro": "samsung-mod-sensory-friendly-tv",
     "url": "https://news.samsung.com/global/interview-making-tv-viewing-more-inclusive-for-everyone-how-sensory-friendly-mode-is-transforming-the-viewing-experience",

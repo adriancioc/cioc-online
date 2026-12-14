@@ -47,6 +47,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-14-honor-tablet-x10-note-launch_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Etherscan Breached via Critical Microsoft IIS Vulnerabilities</title>
+    <link>https://cioc.online/en/posts/2026-12-14-etherscan-breached-microsoft-iis-vulnerabilities/</link>
+    <guid>https://cioc.online/en/posts/2026-12-14-etherscan-breached-microsoft-iis-vulnerabilities/</guid>
+    <description>Etherscan confirms server compromise due to the exploitation of critical NemesIIS and IIS2Bleed vulnerabilities in Microsoft infrastructure.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-14-etherscan-breached-microsoft-iis-vulnerabilities_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Samsung introduces Sensory-Friendly mode for TVs</title>
     <link>https://cioc.online/en/posts/2026-12-14-samsung-sensory-friendly-tv-mode/</link>
     <guid>https://cioc.online/en/posts/2026-12-14-samsung-sensory-friendly-tv-mode/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-13-spotify-data-usage-ai-energy-impact/</guid>
     <description>We tested how much data Spotify really uses and analyzed the energy footprint of ChatGPT queries. Get the full technical breakdown.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-13-spotify-data-usage-ai-energy-impact_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Top Tech Deals December 2026: Premium Gadgets on Sale</title>
-    <link>https://cioc.online/en/posts/2026-12-13-top-tech-deals-december-2026/</link>
-    <guid>https://cioc.online/en/posts/2026-12-13-top-tech-deals-december-2026/</guid>
-    <description>We analyze the most interesting tech deals from eMAG in December 2026, ranging from gaming laptops to advanced robot vacuums.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-13-top-tech-deals-december-2026_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
