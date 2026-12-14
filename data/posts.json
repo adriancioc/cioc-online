@@ -183,6 +183,41 @@
     ]
   },
   {
+    "slug": "2026-12-14-google-launches-gemini-agent",
+    "slug_ro": "google-lanseaza-gemini-agent",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+    "category": "AI",
+    "virality_score": 10,
+    "focus_keyword_ro": "Gemini Agent",
+    "focus_keyword_en": "Gemini Agent",
+    "title_ro": "Google lansează Gemini Agent: AI-ul care îți rezolvă sarcinile singur",
+    "title_en": "Google Launches Gemini Agent: The AI That Handles Tasks for You",
+    "summary": "Google introduces the new Gemini Agent, an AI assistant designed to handle complex background tasks across your favorite apps.",
+    "summary_ro": "Google introduce noul Gemini Agent, un asistent AI capabil să gestioneze sarcini complexe în fundal, direct din aplicațiile tale Google.",
+    "summary_en": "Google introduces the new Gemini Agent, an AI assistant designed to handle complex background tasks across your favorite apps.",
+    "body_ro": "<h2>O nouă eră pentru asistenții AI</h2><p>Google a anunțat oficial lansarea Gemini Agent, o evoluție majoră a asistentului său AI, concepută pentru a trece de la simpla oferire de răspunsuri la executarea activă a sarcinilor. Spre deosebire de versiunile anterioare, noul agent poate opera în fundal, gestionând fluxuri de lucru complexe în aplicațiile tale preferate fără a fi nevoie de intervenție constantă.</p><h2>Cum funcționează Gemini Agent</h2><p>Noul asistent este construit pentru a înțelege contextul vieții tale digitale. Prin integrarea nativă cu suita Google, acesta poate accesa informații din Gmail, Google Calendar, Drive și Photos pentru a oferi un ajutor personalizat. De exemplu, poate organiza o agendă încărcată, poate redacta răspunsuri la e-mailuri sau poate compara prețuri pe web în timp ce tu te concentrezi pe alte activități.</p><p>Un aspect esențial este capacitatea de a menține o conversație continuă. Nu mai este nevoie să reiei instrucțiunile de la zero pentru fiecare sarcină; Gemini Agent reține contextul și poate trece de la o sarcină la alta în mod fluid. Această abordare reduce timpul pierdut cu gestionarea aplicațiilor individuale.</p><h2>Securitate și control</h2><p>Google pune un accent deosebit pe confidențialitate. Toate acțiunile efectuate în fundal rulează în mașini virtuale izolate hardware, alimentate de Google Cloud Agent Compute Engine. Utilizatorii au control total asupra istoricului și a aplicațiilor conectate, putând monitoriza progresul sarcinilor în timp real prin panoul de activitate.</p><p>Confirmarea acțiunilor critice, cum ar fi trimiterea unui mesaj sau finalizarea unei achiziții, necesită o aprobare rapidă din partea utilizatorului, asigurându-se astfel că AI-ul nu acționează fără consimțământ. Această balanță între autonomie și control este punctul central al noii strategii Google.</p><h2>Disponibilitate și viitor</h2><p>În prezent, Gemini Agent este disponibil pentru utilizatorii din SUA, Canada, Australia și Coreea de Sud. Deși lansarea inițială este limitată regional, Google a confirmat că noile capabilități de tip agent vor fi aduse treptat și în Gemini Live la nivel global. Această mișcare transformă Gemini dintr-un simplu chatbot într-un partener de productivitate capabil să gestioneze eficient sarcinile zilnice, indiferent dacă ești pe mobil, web, macOS sau Windows.</p>",
+    "body_en": "<h2>A New Era for AI Assistants</h2><p>Google has officially announced the launch of Gemini Agent, a major evolution of its AI assistant, designed to move beyond simple Q&A to active task execution. Unlike previous versions, the new agent can operate in the background, handling complex workflows across your favorite apps without requiring constant intervention.</p><h2>How Gemini Agent Works</h2><p>The new assistant is built to understand the context of your digital life. Through native integration with the Google suite, it can access information from Gmail, Google Calendar, Drive, and Photos to provide personalized help. For example, it can organize a busy schedule, draft email replies, or compare prices on the web while you focus on other tasks.</p><p>A key feature is its ability to maintain a continuous conversation. There is no need to restart instructions from scratch for every task; Gemini Agent retains context and can switch between tasks seamlessly. This approach significantly reduces the time spent managing individual apps.</p><h2>Security and Control</h2><p>Google places a strong emphasis on privacy. All background actions run within hardware-isolated virtual machines powered by Google Cloud's Agent Compute Engine. Users have full control over their history and connected apps, and can monitor task progress in real-time via the Activity panel.</p><p>Confirming critical actions, such as sending messages or completing purchases, requires quick user approval, ensuring the AI does not act without consent. This balance between autonomy and control is the core of Google's new strategy.</p><h2>Availability and Future</h2><p>Currently, Gemini Agent is available to users in the US, Canada, Australia, and South Korea. While the initial launch is regionally limited, Google has confirmed that new agentic capabilities will be brought to Gemini Live globally over time. This move transforms Gemini from a simple chatbot into a productivity partner capable of efficiently managing daily tasks, whether on mobile, web, macOS, or Windows.</p>",
+    "highlights_ro": [
+      "Google a lansat noul Gemini Agent, un asistent AI proactiv care gestionează sarcini complexe în fundal.",
+      "Acesta se integrează cu Gmail, Calendar și Drive pentru a organiza programul și a răspunde la mesaje.",
+      "Funcția este disponibilă inițial în SUA, Canada, Australia și Coreea de Sud, cu extindere globală planificată."
+    ],
+    "highlights_en": [
+      "Google has introduced the new Gemini Agent, a proactive AI assistant that manages complex background tasks.",
+      "It integrates with Gmail, Calendar, and Drive to organize schedules and draft replies automatically.",
+      "The feature is currently rolling out in the US, Canada, Australia, and South Korea, with global expansion to follow."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-14T17:00:00+00:00",
+    "source_names": [
+      "Google The Keyword"
+    ],
+    "images": [
+      "assets/images/2026-12-14-google-launches-gemini-agent_1.jpg",
+      "assets/images/2026-12-14-google-launches-gemini-agent_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-14-galaxy-s26-ultra-vs-iphone-21",
     "slug_ro": "galaxy-s26-ultra-vs-iphone-21",
     "url": "https://cioc.online/evergreen/vs-auto-22",

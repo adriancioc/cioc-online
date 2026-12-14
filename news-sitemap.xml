@@ -112,6 +112,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-14-google-launches-gemini-agent/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T17:00:00+00:00</news:publication_date>
+      <news:title>Google Launches Gemini Agent: The AI That Handles Tasks for You</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-14-google-launches-gemini-agent/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T17:00:00+00:00</news:publication_date>
+      <news:title>Google lansează Gemini Agent: AI-ul care îți rezolvă sarcinile singur</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-14-galaxy-s26-ultra-vs-iphone-21/</loc>
     <news:news>
       <news:publication>
