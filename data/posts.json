@@ -294,6 +294,43 @@
     ]
   },
   {
+    "slug": "2026-12-14-malware-in-zotero-and-mailbird",
+    "slug_ro": "malware-in-zotero-si-mailbird",
+    "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "malware software oficial",
+    "focus_keyword_en": "official software malware",
+    "title_ro": "Atenție la software: Zotero și Mailbird, compromise de atacatori",
+    "title_en": "Official Zotero and Mailbird software compromised by malware",
+    "summary": "Official Zotero and Mailbird software packages have been compromised to deliver malware on Windows and macOS. Here is what you need to know.",
+    "summary_ro": "Pachete software oficiale Zotero și Mailbird au fost compromise pentru a livra malware pe Windows și macOS. Iată ce trebuie să faci.",
+    "summary_en": "Official Zotero and Mailbird software packages have been compromised to deliver malware on Windows and macOS. Here is what you need to know.",
+    "body_ro": "<h2>Software-ul tău preferat ar putea fi compromis</h2><p>Securitatea digitală a primit o lovitură dură în ultimele zile, după ce două instrumente populare au fost ținta unor atacuri de tip supply-chain. Atacatorii au reușit să injecteze cod malițios direct în pachete software oficiale, punând în pericol utilizatorii de Windows și macOS.</p><h2>Zotero MCP Server și riscurile pentru AI</h2><p>Pachetul Python <strong>zotero-mcp-server</strong>, utilizat pentru a conecta asistenții AI la aplicația de gestionare a referințelor Zotero, a fost compromis. Atacatorii au folosit acest pachet pentru a livra un malware loader capabil să ruleze pe ambele sisteme de operare majore. Această metodă este extrem de periculoasă deoarece utilizatorii tind să aibă încredere în pachetele oficiale descărcate din depozite legitime.</p><h2>Mailbird Next: Instalatoare modificate</h2><p>În paralel, compania din spatele clientului de email <strong>Mailbird Next</strong> a confirmat că unele instalatoare și actualizări in-app au fost modificate. Problema este cu atât mai gravă cu cât pachetele legitime și cele compromise purtau același număr de versiune, 4.38.2. Acest lucru face imposibilă detectarea vizuală a unei versiuni infectate de către utilizatorul obișnuit.</p><h2>Ce trebuie să faci acum</h2><p>Dacă ai instalat sau actualizat Mailbird recent, este recomandat să scanezi sistemul cu o soluție antivirus actualizată. În cazul dezvoltatorilor care utilizează Zotero MCP, este imperativ să verifice integritatea pachetelor și să revoce orice chei de acces care ar fi putut fi expuse în timpul compromiterii. Securitatea lanțului de aprovizionare software rămâne una dintre cele mai mari provocări pentru utilizatorii moderni, iar vigilența este singura apărare eficientă.</p>",
+    "body_en": "<h2>Your trusted software might be compromised</h2><p>Digital security has taken a major hit as two popular software tools have been targeted in sophisticated supply-chain attacks. Threat actors successfully injected malicious code directly into official software packages, putting Windows and macOS users at significant risk.</p><h2>Zotero MCP Server and AI risks</h2><p>The <strong>zotero-mcp-server</strong> Python package, used to connect AI assistants to the Zotero reference management tool, was compromised. Attackers leveraged this package to deliver a malware loader capable of running on both major operating systems. This method is particularly dangerous as users typically trust packages downloaded from legitimate repositories.</p><h2>Mailbird Next: Tampered installers</h2><p>Simultaneously, the company behind the <strong>Mailbird Next</strong> email client confirmed that some installers and in-app updates were modified. The issue is exacerbated by the fact that both genuine and tampered packages carried the same version number, 4.38.2. This makes it impossible for the average user to visually distinguish between a clean and an infected version.</p><h2>What you should do now</h2><p>If you have installed or updated Mailbird recently, it is highly recommended to scan your system with an updated antivirus solution. For developers using Zotero MCP, it is imperative to verify package integrity and revoke any access keys that may have been exposed during the compromise. Software supply-chain security remains one of the greatest challenges for modern users, and vigilance is the only effective defense.</p>",
+    "highlights_ro": [
+      "Pachetul Python 'zotero-mcp-server' și instalatoarele Mailbird Next au fost modificate cu malware.",
+      "Atacatorii pot obține acces neautorizat la sistemele Windows și macOS ale utilizatorilor.",
+      "Verifică sursele de descărcare și actualizează imediat aplicațiile la versiuni sigure."
+    ],
+    "highlights_en": [
+      "The 'zotero-mcp-server' Python package and Mailbird Next installers were tampered with.",
+      "Attackers gained the ability to execute unauthorized code on Windows and macOS systems.",
+      "Users should verify their software versions and run security scans immediately."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-14T13:16:08+00:00",
+    "source_names": [
+      "The Hacker News"
+    ],
+    "images": [
+      "assets/images/2026-12-14-malware-in-zotero-and-mailbird_1.jpg",
+      "assets/images/2026-12-14-malware-in-zotero-and-mailbird_2.jpg",
+      "assets/images/2026-12-14-malware-in-zotero-and-mailbird_3.jpg",
+      "assets/images/2026-12-14-malware-in-zotero-and-mailbird_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-14-macos-running-on-oneplus-pad-3",
     "slug_ro": "macos-pe-oneplus-pad-3",
     "url": "https://www.androidauthority.com/oneplus-pad-3-android-tablet-macos-3746071/",

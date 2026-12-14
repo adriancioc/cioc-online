@@ -61,6 +61,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-14-galaxy-s26-ultra-vs-iphone-21_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Official Zotero and Mailbird software compromised by malware</title>
+    <link>https://cioc.online/en/posts/2026-12-14-malware-in-zotero-and-mailbird/</link>
+    <guid>https://cioc.online/en/posts/2026-12-14-malware-in-zotero-and-mailbird/</guid>
+    <description>Official Zotero and Mailbird software packages have been compromised to deliver malware on Windows and macOS. Here is what you need to know.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-14-malware-in-zotero-and-mailbird_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>macOS runs natively on the OnePlus Pad 3 tablet</title>
     <link>https://cioc.online/en/posts/2026-12-14-macos-running-on-oneplus-pad-3/</link>
     <guid>https://cioc.online/en/posts/2026-12-14-macos-running-on-oneplus-pad-3/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-13-iphone-20-redesign-apple-watch-changes/</guid>
     <description>Apple is preparing for a historic anniversary in 2027. Read about the latest rumors regarding the iPhone 20 design and the future of Apple Watch.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-13-iphone-20-redesign-apple-watch-changes_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Samsung brings sleep detection to Galaxy Buds4 and Buds4 Pro</title>
-    <link>https://cioc.online/en/posts/2026-12-13-samsung-galaxy-buds4-sleep-detection/</link>
-    <guid>https://cioc.online/en/posts/2026-12-13-samsung-galaxy-buds4-sleep-detection/</guid>
-    <description>Samsung is preparing a sleep detection feature for Galaxy Buds4 and Buds4 Pro. Learn how it works and why you need One UI 9.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-13-samsung-galaxy-buds4-sleep-detection_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
