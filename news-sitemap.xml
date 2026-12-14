@@ -46,6 +46,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-14-apple-2027-product-roadmap/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T12:19:02+00:00</news:publication_date>
+      <news:title>Apple 2027 Roadmap: iPhone 18, iPad and MacBook Air Updates</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-14-apple-2027-product-roadmap/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T12:19:02+00:00</news:publication_date>
+      <news:title>Apple pregătește un început de an 2027 plin: iPhone 18 și MacBook</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-14-john-ternus-on-siri-ai-strategy/</loc>
     <news:news>
       <news:publication>
@@ -1077,138 +1099,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T16:33:49+00:00</news:publication_date>
       <news:title>Matic pregătește un nou robot casnic inteligent pentru 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-samsung-galaxy-s27-bigger-batteries/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:05:00+00:00</news:publication_date>
-      <news:title>Samsung to Boost Battery Capacity for Galaxy S27 and Fold 9</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-samsung-galaxy-s27-bigger-batteries/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:05:00+00:00</news:publication_date>
-      <news:title>Samsung pregătește baterii mai mari pentru Galaxy S27 și Fold 9</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-new-apple-watch-apps/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:02:49+00:00</news:publication_date>
-      <news:title>Three New Apple Watch Apps: Claude, Grok, and Life360</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-new-apple-watch-apps/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:02:49+00:00</news:publication_date>
-      <news:title>Trei aplicații noi pentru Apple Watch: Claude, Grok și Life360</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-retro-games-stop-ai-attacks/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:16:54+00:00</news:publication_date>
-      <news:title>Tetris and Breakout: The New Defense Against AI Cyberattacks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-retro-games-stop-ai-attacks/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:16:54+00:00</news:publication_date>
-      <news:title>Tetris și Breakout: Noile arme împotriva atacurilor cibernetice AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-digi-romania-600-million-euro-loan/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:07:46+00:00</news:publication_date>
-      <news:title>Digi Romania secures 600 million euro financing deal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-digi-romania-600-million-euro-loan/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T15:07:46+00:00</news:publication_date>
-      <news:title>Digi România atrage 600 milioane euro pentru refinanțare</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-banking-apps-under-cyber-attack/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T14:10:19+00:00</news:publication_date>
-      <news:title>Banking Apps Under Siege: 91% Face Cyber Attacks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-banking-apps-under-cyber-attack/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T14:10:19+00:00</news:publication_date>
-      <news:title>Aplicațiile bancare, sub asediu: 91% dintre ele sunt atacate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-ios-27-3-launching-next-week/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T14:00:13+00:00</news:publication_date>
-      <news:title>iOS 27.3 Launching Next Week: Key New Features</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-ios-27-3-launching-next-week/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T14:00:13+00:00</news:publication_date>
-      <news:title>iOS 27.3 vine săptămâna viitoare: Ce aduce nou pe iPhone</news:title>
     </news:news>
   </url>
 </urlset>
