@@ -19,6 +19,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-13-apple-massive-2027-product-roadmap_1.jpg" medium="image" />
   </item>
   <item>
+    <title>AI Agents and the Future of Automation in the Apple Ecosystem</title>
+    <link>https://cioc.online/en/posts/2026-12-13-ai-agents-and-apple-ecosystem-future/</link>
+    <guid>https://cioc.online/en/posts/2026-12-13-ai-agents-and-apple-ecosystem-future/</guid>
+    <description>We explore the impact of AI agents on daily tasks and the latest Apple ecosystem discussions from the recent 9to5Mac Overtime podcast.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-13-ai-agents-and-apple-ecosystem-future_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Huawei Launches EMUI 16 Beta Program: What You Need to Know</title>
     <link>https://cioc.online/en/posts/2026-12-13-huawei-launches-emui-16-beta/</link>
     <guid>https://cioc.online/en/posts/2026-12-13-huawei-launches-emui-16-beta/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-12-eve-online-data-breach-identities/</guid>
     <description>Fenris Creations confirms a data breach in EVE Online. Learn how player real-world identities and personal data were exposed in the incident.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-12-eve-online-data-breach-identities_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Ledger Urges Users to Move Funds Due to Critical Vulnerability</title>
-    <link>https://cioc.online/en/posts/2026-12-12-ledger-taproot-vulnerability-funds/</link>
-    <guid>https://cioc.online/en/posts/2026-12-12-ledger-taproot-vulnerability-funds/</guid>
-    <description>Ledger users with Taproot addresses are urged to move funds immediately due to a critical signing vulnerability in older Bitcoin app versions.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-12-ledger-taproot-vulnerability-funds_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
