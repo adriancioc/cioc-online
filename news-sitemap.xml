@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-14-john-ternus-apple-ai-strategy/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T17:37:01+00:00</news:publication_date>
+      <news:title>Apple CEO John Ternus on his daily AI usage and strategy</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-14-john-ternus-apple-ai-strategy/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T17:37:01+00:00</news:publication_date>
+      <news:title>John Ternus, CEO Apple: Cum folosește AI-ul în viața de zi cu zi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-14-galaxy-s26-ultra-vs-iphone-21/</loc>
     <news:news>
       <news:publication>
@@ -923,182 +945,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T19:32:02+00:00</news:publication_date>
       <news:title>Samsung Galaxy S26: Reducere de preț în SUA</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-best-switch-2-screen-protectors/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T18:00:00+00:00</news:publication_date>
-      <news:title>Best Screen Protectors for Nintendo Switch 2</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-best-switch-2-screen-protectors/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T18:00:00+00:00</news:publication_date>
-      <news:title>Cele mai bune folii de protecție pentru Nintendo Switch 2</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-eve-online-data-breach-identities/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:50:56+00:00</news:publication_date>
-      <news:title>EVE Online Data Breach Exposes Real-World Identities</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-eve-online-data-breach-identities/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:50:56+00:00</news:publication_date>
-      <news:title>Breșă de securitate în EVE Online: Identități reale expuse</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-ledger-taproot-vulnerability-funds/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:20:14+00:00</news:publication_date>
-      <news:title>Ledger Urges Users to Move Funds Due to Critical Vulnerability</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-ledger-taproot-vulnerability-funds/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T17:20:14+00:00</news:publication_date>
-      <news:title>Atenție: Ledger cere mutarea fondurilor din cauza unei vulnerabilități</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-airpods-amazon-deals-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:58:00+00:00</news:publication_date>
-      <news:title>AirPods 5 and Pro 3 Amazon Deals: Are They Worth It?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-airpods-amazon-deals-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:58:00+00:00</news:publication_date>
-      <news:title>Reduceri AirPods 5 și Pro 3 pe Amazon: Merită atenția?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-paypal-integrated-into-apple-pay/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:55:53+00:00</news:publication_date>
-      <news:title>PayPal Added as Pay Later Option in Apple Pay</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-paypal-integrated-into-apple-pay/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:55:53+00:00</news:publication_date>
-      <news:title>PayPal devine opțiune de plată în Apple Pay pentru utilizatorii SUA</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-youtube-books-and-2027-mobile-price/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:55:06+00:00</news:publication_date>
-      <news:title>YouTube Books and 10% mobile price hikes expected in 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-youtube-books-and-2027-mobile-price/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:55:06+00:00</news:publication_date>
-      <news:title>YouTube Books și scumpiri de 10% la abonamentele mobile în 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-best-book-tracking-apps/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:35:55+00:00</news:publication_date>
-      <news:title>The Best Apps for Tracking Your Reading and Discovering Books</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-best-book-tracking-apps/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:35:55+00:00</news:publication_date>
-      <news:title>Cele mai bune aplicații pentru a-ți organiza lectura în 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-matic-teases-new-home-robot/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:33:49+00:00</news:publication_date>
-      <news:title>Matic teases a new advanced home robot for 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-matic-teases-new-home-robot/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T16:33:49+00:00</news:publication_date>
-      <news:title>Matic pregătește un nou robot casnic inteligent pentru 2027</news:title>
     </news:news>
   </url>
 </urlset>

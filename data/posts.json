@@ -1,5 +1,43 @@
 [
   {
+    "slug": "2026-12-14-john-ternus-apple-ai-strategy",
+    "slug_ro": "john-ternus-despre-viitorul-ai-apple",
+    "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "John Ternus AI Apple",
+    "focus_keyword_en": "John Ternus Apple AI",
+    "title_ro": "John Ternus, CEO Apple: Cum folosește AI-ul în viața de zi cu zi",
+    "title_en": "Apple CEO John Ternus on his daily AI usage and strategy",
+    "summary": "Apple CEO John Ternus defends the company's AI strategy and shares how he uses Siri AI in his daily routine.",
+    "summary_ro": "CEO-ul Apple, John Ternus, respinge criticile privind pasivitatea în AI și dezvăluie cum utilizează Siri AI pentru sarcini zilnice.",
+    "summary_en": "Apple CEO John Ternus defends the company's AI strategy and shares how he uses Siri AI in his daily routine.",
+    "body_ro": "<h2>O nouă viziune la vârful Apple</h2><p>Într-un interviu recent acordat podcastului OMR, noul CEO Apple, John Ternus, a abordat direct criticile conform cărora compania ar fi rămas în urma giganților precum Google sau OpenAI în cursa inteligenței artificiale. Ternus a respins categoric ideea unei abordări pasive, subliniind că filosofia Apple rămâne neschimbată: nu lansează tehnologie doar de dragul inovației, ci pentru a crea funcționalități care aduc valoare reală utilizatorilor.</p><h2>Siri AI în viața de zi cu zi</h2><p>Ternus a oferit detalii surprinzătoare despre modul în care folosește el însuși AI-ul. Acesta a declarat că utilizează Siri AI de mai multe ori pe zi pentru sarcini practice, cum ar fi localizarea rapidă a fotografiilor sau a mesajelor primite. Mai mult, el a menționat utilizarea funcției de Visual Intelligence pentru a obține informații despre obiectele din jurul său. Un exemplu concret oferit de CEO a fost utilizarea Siri pentru a înțelege cum funcționează un aparat de cafea complex dintr-o cameră de hotel, demonstrând utilitatea practică a noilor capabilități AI.</p><h2>Strategia Apple: Hub-ul personal inteligent</h2><p>Apple își propune să transforme iPhone-ul într-un „hub personal inteligent”. Ternus a explicat că Siri AI este proiectat să acceseze contextul personal stocat pe dispozitiv fără ca Apple să aibă acces la datele respective, punând accent pe securitate și confidențialitate. Aceasta este diferențierea cheie pe care Apple o promovează în fața competiției.</p><h2>Dispozitivele Apple ca platformă universală</h2><p>Dincolo de Siri, Ternus a subliniat că Apple dorește ca produsele sale, în special Mac-urile, să fie cele mai bune dispozitive pentru rularea oricărei forme de AI. El a dat exemplul firmelor de arhitectură care preferă Mac-ul pentru a rula modele locale de AI, asigurând astfel securitatea datelor prin procesare on-device. Apple nu se limitează doar la propriile soluții, ci încurajează utilizarea diverselor instrumente AI pe hardware-ul său, confirmând că și el testează soluții externe pentru a rămâne conectat la inovațiile din industrie.</p>",
+    "body_en": "<h2>A new vision at Apple's helm</h2><p>In a recent interview on the OMR Podcast, Apple CEO John Ternus addressed the ongoing criticism that the company has been lagging behind rivals like Google and OpenAI in the AI race. Ternus pushed back against the narrative that Apple is taking a passive role, emphasizing that the company's core philosophy remains intact: Apple does not ship technology for technology's sake, but rather focuses on building features that provide genuine value to users.</p><h2>Siri AI in daily life</h2><p>Ternus provided insights into his personal use of AI, revealing that he relies on Siri AI multiple times throughout the day. He highlighted its utility in quickly finding specific photos or messages on his iPhone. Additionally, he frequently uses Visual Intelligence to ask questions about his immediate surroundings. A practical example shared by the CEO involved using Siri to figure out how to operate a complex coffee machine in a hotel room, showcasing the real-world utility of Apple's recent AI advancements.</p><h2>Apple's strategy: The intelligent personal hub</h2><p>Apple is positioning the iPhone as an \"intelligent personal hub.\" Ternus explained that Siri AI is designed to tap into personal context stored on the device without Apple ever needing access to that data, reinforcing the company's commitment to privacy and security. This remains a key differentiator for Apple in a crowded AI market.</p><h2>Apple devices as a universal platform</h2><p>Beyond Siri, Ternus emphasized that Apple wants its hardware, particularly the Mac, to be the best platform for running all forms of AI. He cited examples of architecture firms that prefer Macs for running local AI models, ensuring data security through on-device processing. Apple is not limiting itself to its own solutions; Ternus confirmed that he also experiments with third-party AI tools, reinforcing the company's goal of making Apple devices the premier environment for any AI workflow.</p>",
+    "highlights_ro": [
+      "John Ternus respinge ideea că Apple este pasivă în cursa AI.",
+      "CEO-ul utilizează Siri AI zilnic pentru căutări foto, mesaje și Visual Intelligence.",
+      "Apple vrea ca dispozitivele sale să fie platforma ideală pentru orice formă de AI."
+    ],
+    "highlights_en": [
+      "John Ternus denies Apple is taking a passive role in AI.",
+      "The CEO uses Siri AI daily for photo searches, messages, and Visual Intelligence.",
+      "Apple aims to make its devices the best platform for all forms of AI."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-14T17:37:01+00:00",
+    "source_names": [
+      "The Verge",
+      "MacRumors",
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-14-john-ternus-apple-ai-strategy_1.jpg",
+      "assets/images/2026-12-14-john-ternus-apple-ai-strategy_2.jpg",
+      "assets/images/2026-12-14-john-ternus-apple-ai-strategy_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-14-galaxy-s26-ultra-vs-iphone-21",
     "slug_ro": "galaxy-s26-ultra-vs-iphone-21",
     "url": "https://cioc.online/evergreen/vs-auto-22",
