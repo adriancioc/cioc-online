@@ -439,6 +439,41 @@
     ]
   },
   {
+    "slug": "2026-12-14-gemini-live-multitasking-agent-update",
+    "slug_ro": "gemini-live-devine-agent-multitasking",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+    "category": "AI",
+    "virality_score": 10,
+    "focus_keyword_ro": "Gemini Live",
+    "focus_keyword_en": "Gemini Live",
+    "title_ro": "Gemini Live devine un agent AI capabil de multitasking real",
+    "title_en": "Gemini Live evolves into a true multitasking AI agent",
+    "summary": "Google updates Gemini Live to handle multi-step tasks in the background, even when the phone is locked or the conversation ends.",
+    "summary_ro": "Google transformă Gemini Live într-un agent AI care poate gestiona sarcini multiple în fundal, chiar și cu telefonul blocat.",
+    "summary_en": "Google updates Gemini Live to handle multi-step tasks in the background, even when the phone is locked or the conversation ends.",
+    "body_ro": "<h2>O schimbare majoră pentru asistentul tău AI</h2><p>Google a anunțat cea mai importantă actualizare pentru Gemini Live de la lansare, transformând asistentul dintr-un simplu partener de conversație într-un agent capabil să execute sarcini complexe. Această evoluție permite utilizatorilor să delege responsabilități în timp ce continuă să interacționeze vocal cu AI-ul, eliminând timpii morți de așteptare.</p><h2>Multitasking real în timp ce vorbești</h2><p>Până acum, utilizarea unui asistent vocal implica adesea pauze lungi în care AI-ul procesa o singură cerință. Noua versiune Gemini Live schimbă acest flux, permițând procesarea sarcinilor în paralel. Poți cere asistentului să găsească un restaurant, să răspundă la un e-mail și să adauge un eveniment în calendar, totul în aceeași sesiune vocală. Dacă te răzgândești, poți întrerupe procesul pentru a oferi instrucțiuni noi, fără ca sarcinile deja inițiate să fie oprite.</p><h2>Procesare în fundal și integrare Workspace</h2><p>Una dintre cele mai utile funcții este capacitatea Gemini de a continua lucrul chiar și după ce ai închis sesiunea vocală sau ai blocat telefonul. De exemplu, poți partaja ecranul sau camera pentru a scana obiecte, iar Gemini va organiza informațiile direct în Google Sheets sau Docs. Odată ce sarcina este finalizată, vei primi o notificare pe telefon. Această abordare transformă telefonul într-un instrument de productivitate care lucrează pentru tine, nu doar un dispozitiv care răspunde la întrebări.</p><h2>Control și siguranță</h2><p>Google a pus accent pe controlul utilizatorului. Înainte ca Gemini să trimită un e-mail sau să modifice un document partajat, acesta va solicita întotdeauna permisiunea ta. De asemenea, poți urmări progresul fiecărei sarcini în timp real prin intermediul managerului de activități integrat. Funcțiile sunt disponibile începând de astăzi în aplicația Gemini pe Android și iOS, oferind suport pentru peste 70 de limbi și dialecte, fără costuri suplimentare pentru utilizatori.</p>",
+    "body_en": "<h2>A major shift for your AI assistant</h2><p>Google has announced the most significant update to Gemini Live to date, evolving the assistant from a conversational partner into an agent capable of executing complex workflows. This update allows users to delegate tasks while maintaining a natural voice interaction, effectively eliminating the need to wait for one action to finish before starting another.</p><h2>True multitasking while you talk</h2><p>Previously, using a voice assistant often meant dealing with awkward silences while the AI processed a single request. The new Gemini Live changes this dynamic by enabling parallel task processing. You can ask the assistant to find a dinner spot, draft an email, and add a reminder to your calendar within a single session. If you change your mind mid-sentence, you can simply interrupt and provide new instructions without disrupting the ongoing tasks.</p><h2>Background processing and Workspace integration</h2><p>One of the most impactful features is Gemini's ability to continue working even after you end the voice session or lock your phone. For instance, you can share your screen or camera to scan items, and Gemini will organize the data directly into Google Sheets or Docs. Once the work is done, you receive a notification. This approach turns your smartphone into a productivity tool that actively works for you rather than just responding to queries.</p><h2>Control and privacy</h2><p>Google has prioritized user control within this update. Before Gemini performs sensitive actions like sending an email or editing a shared document, it is designed to request your permission. You can also monitor the progress of each task in real-time via the activity manager at the top of the screen. These features are rolling out today in the Gemini app on Android and iOS, supporting over 70 languages and dialects at no additional cost to users.</p>",
+    "highlights_ro": [
+      "Gemini Live poate acum să gestioneze sarcini multiple în paralel, fără a întrerupe conversația vocală.",
+      "Funcționează în fundal, chiar și după închiderea sesiunii vocale sau blocarea ecranului telefonului.",
+      "Integrarea cu Google Workspace permite organizarea datelor direct în Docs, Sheets sau Calendar."
+    ],
+    "highlights_en": [
+      "Gemini Live now handles multiple tasks in parallel without pausing your voice conversation.",
+      "Tasks continue in the background even after you hang up or lock your device.",
+      "Deep integration with Google Workspace allows direct data organization in Docs, Sheets, and Calendar."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-14T17:00:00+00:00",
+    "source_names": [
+      "Google The Keyword"
+    ],
+    "images": [
+      "assets/images/2026-12-14-gemini-live-multitasking-agent-update_1.jpg",
+      "assets/images/2026-12-14-gemini-live-multitasking-agent-update_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-14-google-launches-gemini-agent",
     "slug_ro": "google-lanseaza-gemini-agent",
     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
