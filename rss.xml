@@ -40,6 +40,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-15-apple-begins-mac-mini-houston-assembly_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Google Launches Gemini Agent: The AI That Manages Your Life</title>
+    <link>https://cioc.online/en/posts/2026-12-15-google-launches-gemini-agent-globally/</link>
+    <guid>https://cioc.online/en/posts/2026-12-15-google-launches-gemini-agent-globally/</guid>
+    <description>Google introduces Gemini Agent, a proactive assistant integrated into the Gemini app that manages your Gmail, Calendar, and daily tasks.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-15-google-launches-gemini-agent-globally_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>AI in Movies 2026: Art or Just Generated Slop?</title>
     <link>https://cioc.online/en/posts/2026-12-15-ai-in-film-industry-2026-review/</link>
     <guid>https://cioc.online/en/posts/2026-12-15-ai-in-film-industry-2026-review/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-14-gemini-live-multitasking-agent-update/</guid>
     <description>Google updates Gemini Live to handle multi-step tasks in the background, even when the phone is locked or the conversation ends.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-14-gemini-live-multitasking-agent-update_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google Launches Gemini Agent: The AI That Handles Tasks for You</title>
-    <link>https://cioc.online/en/posts/2026-12-14-google-launches-gemini-agent/</link>
-    <guid>https://cioc.online/en/posts/2026-12-14-google-launches-gemini-agent/</guid>
-    <description>Google introduces the new Gemini Agent, an AI assistant designed to handle complex background tasks across your favorite apps.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-14-google-launches-gemini-agent_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

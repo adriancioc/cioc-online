@@ -112,6 +112,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-15-google-launches-gemini-agent-globally/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:00:00+00:00</news:publication_date>
+      <news:title>Google Launches Gemini Agent: The AI That Manages Your Life</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-15-google-launches-gemini-agent-globally/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T12:00:00+00:00</news:publication_date>
+      <news:title>Google lansează Gemini Agent: AI-ul care îți gestionează viața</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-15-ai-in-film-industry-2026-review/</loc>
     <news:news>
       <news:publication>
@@ -1099,28 +1121,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T21:41:36+00:00</news:publication_date>
       <news:title>Agentii AI si viitorul automatizarii in ecosistemul Apple</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-13-huawei-launches-emui-16-beta/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T18:31:02+00:00</news:publication_date>
-      <news:title>Huawei Launches EMUI 16 Beta Program: What You Need to Know</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-13-huawei-launches-emui-16-beta/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T18:31:02+00:00</news:publication_date>
-      <news:title>Huawei lansează programul beta pentru EMUI 16: Ce trebuie să știi</news:title>
     </news:news>
   </url>
 </urlset>
