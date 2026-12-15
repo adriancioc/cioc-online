@@ -396,6 +396,40 @@
     ]
   },
   {
+    "slug": "2026-12-14-apple-releases-macos-sequoia-tahoe-update",
+    "slug_ro": "apple-lanseaza-macos-sequoia-tahoe-update",
+    "url": "https://9to5mac.com/2026/12/14/apple-releases-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4/",
+    "category": "TECH",
+    "virality_score": 7,
+    "focus_keyword_ro": "macos update securitate",
+    "focus_keyword_en": "macos security update",
+    "title_ro": "Apple lansează macOS Sequoia 15.8.4 și macOS Tahoe 26.7.4",
+    "title_en": "Apple releases macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4",
+    "summary": "Apple has released important security updates for macOS Sequoia and Tahoe. Learn about the critical fixes for AirPlay, Bluetooth, and Messages.",
+    "summary_ro": "Apple a lansat actualizări importante pentru macOS Sequoia și Tahoe. Află ce vulnerabilități au fost rezolvate și de ce trebuie să faci update acum.",
+    "summary_en": "Apple has released important security updates for macOS Sequoia and Tahoe. Learn about the critical fixes for AirPlay, Bluetooth, and Messages.",
+    "body_ro": "<h2>Actualizări critice pentru utilizatorii de Mac</h2><p>Apple a surprins utilizatorii cu lansarea a două actualizări importante pentru sistemele de operare mai vechi, macOS Sequoia 15.8.4 și macOS Tahoe 26.7.4. Aceste versiuni vin la scurt timp după finalizarea perioadei de testare a variantelor Release Candidate, confirmând angajamentul companiei pentru menținerea securității pe termen lung.</p><p>Deși Apple a păstrat o notă discretă în descrierea oficială, menționând doar „recomandări pentru toți utilizatorii” și „fixuri de securitate importante”, este clar că aceste versiuni adresează vulnerabilități identificate recent. Acestea afectează componente esențiale ale sistemului, precum AirPlay, Bluetooth și aplicația Messages.</p><h2>Ce trebuie să știi despre noile versiuni</h2><p>Build-urile 24H326 pentru Sequoia și 25G429 pentru Tahoe sunt acum disponibile pentru descărcare. Acestea nu aduc funcții noi de interfață, ci se concentrează exclusiv pe integritatea sistemului. Vulnerabilitățile vizate sunt adesea exploatate în atacuri de tip „zero-click” sau prin conexiuni wireless, motiv pentru care instalarea acestor patch-uri nu ar trebui amânată.</p><ul><li><strong>AirPlay:</strong> Securizarea protocoalelor de streaming local.</li><li><strong>Bluetooth:</strong> Eliminarea riscurilor de interceptare a conexiunilor.</li><li><strong>Messages:</strong> Protecție împotriva execuției de cod malițios prin mesaje.</li></ul><h2>Cum instalezi actualizarea</h2><p>Pentru a verifica dacă Mac-ul tău a primit deja notificarea, accesează meniul Apple din colțul stânga sus, mergi la <strong>System Settings</strong>, apoi la <strong>General</strong> și selectează <strong>Software Update</strong>. Procesul este simplu și necesită doar o repornire a sistemului pentru a aplica modificările la nivel de kernel.</p><p>Deși Apple va publica detalii tehnice suplimentare pe pagina sa oficială de securitate în zilele următoare, recomandarea noastră este să nu aștepți documentația detaliată. Vulnerabilitățile de securitate care implică Bluetooth și AirPlay sunt suficient de serioase pentru a trata acest update ca pe o prioritate imediată, indiferent de cât de „vechi” pare sistemul tău de operare.</p>",
+    "body_en": "<h2>Critical security updates for Mac users</h2><p>Apple has released significant updates for older macOS versions, specifically macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4. These updates follow a series of release candidates and arrive as part of Apple's ongoing effort to maintain system integrity across its software lineup.</p><p>While Apple's release notes remain characteristically brief, citing only \"important security fixes\" and recommending the update for all users, the scope of these patches is substantial. The updates address vulnerabilities affecting core system components, including AirPlay, Bluetooth, and the Messages app.</p><h2>Key details of the new versions</h2><p>The build numbers 24H326 for Sequoia and 25G429 for Tahoe are now live. These updates do not introduce new features but focus entirely on system security. Vulnerabilities in these areas are often targeted by malicious actors, making these patches essential for maintaining a secure computing environment.</p><ul><li><strong>AirPlay:</strong> Securing local streaming protocols.</li><li><strong>Bluetooth:</strong> Mitigating risks related to connection interception.</li><li><strong>Messages:</strong> Protecting against malicious code execution via messages.</li></ul><h2>How to update your Mac</h2><p>To ensure your Mac is protected, navigate to the Apple menu in the top-left corner, go to <strong>System Settings</strong>, select <strong>General</strong>, and click on <strong>Software Update</strong>. The process is straightforward and requires a system restart to apply the kernel-level changes.</p><p>Apple is expected to provide further technical details on its security releases page shortly. However, given the nature of the components affected—specifically Bluetooth and AirPlay—we strongly advise users to install these updates as soon as possible. Do not wait for the detailed vulnerability report to secure your machine against potential exploits.</p>",
+    "highlights_ro": [
+      "Apple a lansat macOS Sequoia 15.8.4 și macOS Tahoe 26.7.4 pentru utilizatori.",
+      "Update-urile includ patch-uri critice pentru AirPlay, Bluetooth și Messages.",
+      "Instalează actualizarea imediat din System Settings pentru a proteja securitatea datelor."
+    ],
+    "highlights_en": [
+      "Apple released macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4 for users.",
+      "Updates include critical security patches for AirPlay, Bluetooth, and Messages.",
+      "Install the update immediately via System Settings to secure your device."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-14T18:19:27+00:00",
+    "source_names": [
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-14-apple-releases-macos-sequoia-tahoe-update_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-14-apple-siri-ai-update-27-3",
     "slug_ro": "apple-siri-ai-update-27-3",
     "url": "https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/",

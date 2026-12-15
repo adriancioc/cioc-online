@@ -82,6 +82,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-14-macos-golden-gate-27-3-features_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Apple releases macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4</title>
+    <link>https://cioc.online/en/posts/2026-12-14-apple-releases-macos-sequoia-tahoe-update/</link>
+    <guid>https://cioc.online/en/posts/2026-12-14-apple-releases-macos-sequoia-tahoe-update/</guid>
+    <description>Apple has released important security updates for macOS Sequoia and Tahoe. Learn about the critical fixes for AirPlay, Bluetooth, and Messages.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-14-apple-releases-macos-sequoia-tahoe-update_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple Launches Siri AI 27.3: Health and Safari Upgrades</title>
     <link>https://cioc.online/en/posts/2026-12-14-apple-siri-ai-update-27-3/</link>
     <guid>https://cioc.online/en/posts/2026-12-14-apple-siri-ai-update-27-3/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-14-apple-2027-product-roadmap/</guid>
     <description>Apple is gearing up for a busy Q1 2027 with new iPhone 18 models, a refreshed base iPad, and updated MacBook Air hardware. Here is what to expect.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-14-apple-2027-product-roadmap_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>John Ternus: Apple Is Not Taking a Passive Role in AI</title>
-    <link>https://cioc.online/en/posts/2026-12-14-john-ternus-on-siri-ai-strategy/</link>
-    <guid>https://cioc.online/en/posts/2026-12-14-john-ternus-on-siri-ai-strategy/</guid>
-    <description>Apple CEO John Ternus discusses the company&#x27;s AI strategy, emphasizing local processing and user-focused features over raw tech releases.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-14-john-ternus-on-siri-ai-strategy_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
