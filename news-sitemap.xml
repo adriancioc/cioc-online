@@ -134,6 +134,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-14-redesigned-apple-health-apple-intelligence/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T18:16:05+00:00</news:publication_date>
+      <news:title>Redesigned Apple Health App: Apple Intelligence Integration</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-14-redesigned-apple-health-apple-intelligence/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T18:16:05+00:00</news:publication_date>
+      <news:title>Noua aplicație Apple Health: Apple Intelligence schimbă totul</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-14-ipados-27-3-released-features/</loc>
     <news:news>
       <news:publication>
@@ -1077,94 +1099,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T08:00:00+00:00</news:publication_date>
       <news:title>GTA 6 Online: Când se lansează și de ce întârzie Rockstar?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-13-samsung-one-ui-9-5-whatsapp/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T03:01:02+00:00</news:publication_date>
-      <news:title>Samsung to Add WhatsApp Call Recording in One UI 9.5</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-13-samsung-one-ui-9-5-whatsapp/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T03:01:02+00:00</news:publication_date>
-      <news:title>Samsung aduce înregistrarea apelurilor WhatsApp în One UI 9.5</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-android-auto-redesign-beta-features/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T22:02:02+00:00</news:publication_date>
-      <news:title>Android Auto gets a major redesign: what&#x27;s new in the beta</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-android-auto-redesign-beta-features/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T22:02:02+00:00</news:publication_date>
-      <news:title>Android Auto primește un redesign major: ce aduce nou versiunea beta</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-baseus-picogo-air-magsafe-review/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T21:33:21+00:00</news:publication_date>
-      <news:title>Baseus PicoGo Air: A MagSafe Battery Built for iPhone Duo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-baseus-picogo-air-magsafe-review/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T21:33:21+00:00</news:publication_date>
-      <news:title>Baseus PicoGo Air: Bateria MagSafe creată special pentru iPhone Duo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-12-google-pauses-mercor-ai-partnership/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T20:50:56+00:00</news:publication_date>
-      <news:title>Google Reportedly Pauses Work with AI Startup Mercor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-12-google-pauses-mercor-ai-partnership/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12T20:50:56+00:00</news:publication_date>
-      <news:title>Google ar fi suspendat colaborarea cu startup-ul AI Mercor</news:title>
     </news:news>
   </url>
 </urlset>

@@ -222,6 +222,44 @@
     ]
   },
   {
+    "slug": "2026-12-14-redesigned-apple-health-apple-intelligence",
+    "slug_ro": "noua-aplicatie-apple-health-apple-intelligence",
+    "url": "https://www.apple.com/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
+    "category": "APLICAȚII",
+    "virality_score": 9,
+    "focus_keyword_ro": "Apple Health Apple Intelligence",
+    "focus_keyword_en": "redesigned Apple Health app",
+    "title_ro": "Noua aplicație Apple Health: Apple Intelligence schimbă totul",
+    "title_en": "Redesigned Apple Health App: Apple Intelligence Integration",
+    "summary": "Apple has launched the redesigned Health app with Apple Intelligence. Explore the new Longevity and Insights tabs for advanced health tracking.",
+    "summary_ro": "Apple a lansat noua aplicație Health cu Apple Intelligence. Descoperă tab-urile Longevity și Insights pentru o monitorizare avansată a sănătății.",
+    "summary_en": "Apple has launched the redesigned Health app with Apple Intelligence. Explore the new Longevity and Insights tabs for advanced health tracking.",
+    "body_ro": "<h2>O nouă eră pentru monitorizarea sănătății</h2><p>Apple a anunțat lansarea unei versiuni complet redesenate a aplicației Health, integrată acum profund cu Apple Intelligence. Această actualizare, disponibilă odată cu iOS 27.3 și iPadOS 27.3, transformă modul în care utilizatorii interacționează cu datele lor de fitness și bunăstare pe termen lung.</p><p>Redesenarea nu este doar estetică, ci una funcțională. Interfața se adaptează dinamic în funcție de momentul zilei și de prioritățile utilizatorului. De exemplu, dimineața, aplicația va evidenția datele despre somn și starea de pregătire, în timp ce pe parcursul zilei, accentul se mută pe inelele de activitate și progresul fizic.</p><h2>Insights și Longevity: Noile tab-uri esențiale</h2><p>Inima noii experiențe este reprezentată de două secțiuni noi: <strong>Insights</strong> și <strong>Longevity</strong>. Tab-ul Insights oferă un rezumat inteligent care se actualizează constant, acoperind date despre ritmul cardiac, somn, fitness și ciclul menstrual. Apple Intelligence analizează aceste date pentru a oferi recomandări personalizate, cum ar fi ajustarea rutinei de seară dacă somnul a fost fragmentat.</p><p>Secțiunea <strong>Longevity</strong> este dedicată analizei pe termen lung. Aceasta include metrica <strong>Health Age</strong>, care compară datele colectate de Apple Watch — precum VO2 max, variabilitatea ritmului cardiac și calitatea somnului — cu vârsta cronologică a utilizatorului. Este un instrument puternic pentru a vedea cum obiceiurile zilnice influențează sănătatea pe termen lung.</p><h2>Evaluări de mișcare și suport lingvistic extins</h2><p>O altă noutate majoră este introducerea evaluărilor de mișcare la domiciliu. Folosind camera iPhone-ului și senzorii Apple Watch, utilizatorii pot măsura flexibilitatea, forța și echilibrul fără a avea nevoie de echipament specializat. Totul este procesat local pe dispozitiv, asigurând confidențialitatea datelor.</p><p>Apple a extins și suportul lingvistic pentru noua aplicație, incluzând acum engleză globală, franceză, spaniolă, chineză, japoneză, coreeană, norvegiană, portugheză, turcă și vietnameză. Această mișcare aduce beneficiile Apple Intelligence către milioane de utilizatori noi, consolidând poziția Apple în ecosistemul de sănătate digitală.</p>",
+    "body_en": "<h2>A New Era for Health Tracking</h2><p>Apple has announced the launch of a completely redesigned Health app, now deeply integrated with Apple Intelligence. This update, arriving with iOS 27.3 and iPadOS 27.3, transforms how users interact with their fitness and long-term wellness data.</p><p>The redesign is not just aesthetic but functional. The interface adapts dynamically based on the time of day and user priorities. For instance, in the morning, the app highlights sleep and readiness data, while later in the day, the focus shifts to activity rings and physical progress.</p><h2>Insights and Longevity: The New Essential Tabs</h2><p>At the heart of the new experience are two new sections: <strong>Insights</strong> and <strong>Longevity</strong>. The Insights tab provides an intelligent summary that updates constantly, covering heart rate, sleep, fitness, and cycle tracking data. Apple Intelligence analyzes this data to provide personalized recommendations, such as adjusting wind-down routines if sleep has been interrupted.</p><p>The <strong>Longevity</strong> tab is dedicated to long-term analysis. It includes the <strong>Health Age</strong> metric, which compares data collected by Apple Watch—such as VO2 max, heart rate variability, and sleep quality—against the user's chronological age. It is a powerful tool to visualize how daily habits influence long-term health.</p><h2>Movement Assessments and Expanded Language Support</h2><p>Another major addition is the introduction of at-home movement evaluations. Using the iPhone camera and Apple Watch sensors, users can measure flexibility, strength, and balance without needing specialized equipment. Everything is processed locally on the device, ensuring data privacy.</p><p>Apple has also expanded language support for the new app, now including global English, French, Spanish, Chinese, Japanese, Korean, Norwegian, Portuguese, Turkish, and Vietnamese. This move brings the benefits of Apple Intelligence to millions of new users, strengthening Apple's position in the digital health ecosystem.</p>",
+    "highlights_ro": [
+      "Apple a lansat o versiune complet redesenată a aplicației Health prin iOS 27.3.",
+      "Integrarea Apple Intelligence oferă analize personalizate, tab-uri noi pentru Longevity și Insights.",
+      "Funcții noi includ evaluări de mișcare prin cameră și metrica Health Age pentru longevitate."
+    ],
+    "highlights_en": [
+      "Apple has released a completely redesigned Health app via iOS 27.3.",
+      "Apple Intelligence integration provides personalized insights, new Longevity and Insights tabs.",
+      "New features include camera-based movement assessments and the Health Age metric."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-14T18:16:05+00:00",
+    "source_names": [
+      "Apple Newsroom"
+    ],
+    "images": [
+      "assets/images/2026-12-14-redesigned-apple-health-apple-intelligence_1.jpg",
+      "assets/images/2026-12-14-redesigned-apple-health-apple-intelligence_2.jpg",
+      "assets/images/2026-12-14-redesigned-apple-health-apple-intelligence_3.jpg",
+      "assets/images/2026-12-14-redesigned-apple-health-apple-intelligence_4.jpg",
+      "assets/images/2026-12-14-redesigned-apple-health-apple-intelligence_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-14-ipados-27-3-released-features",
     "slug_ro": "ipados-27-3-lansat-noutati-apple",
     "url": "https://9to5mac.com/2026/12/14/apple-releases-ipados-27-3-heres-everything-new-for-ipad/",
