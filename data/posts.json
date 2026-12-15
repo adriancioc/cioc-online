@@ -1,5 +1,41 @@
 [
   {
+    "slug": "2026-12-15-apple-begins-mac-mini-houston-assembly",
+    "slug_ro": "apple-incepe-productia-mac-mini-houston",
+    "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+    "category": "TECH",
+    "virality_score": 6,
+    "focus_keyword_ro": "Apple Mac mini Houston",
+    "focus_keyword_en": "Apple Mac mini Houston assembly",
+    "title_ro": "Apple începe asamblarea finală a noului Mac mini în Houston",
+    "title_en": "Apple Begins Mac mini Final Assembly in Houston",
+    "summary": "Apple has officially started assembling the Mac mini at its Houston facility, marking a key milestone in its U.S. manufacturing strategy.",
+    "summary_ro": "Apple a început oficial asamblarea Mac mini în facilitățile sale din Houston, marcând o etapă importantă în strategia de producție din SUA.",
+    "summary_en": "Apple has officially started assembling the Mac mini at its Houston facility, marking a key milestone in its U.S. manufacturing strategy.",
+    "body_ro": "<h2>O nouă etapă pentru producția Apple în SUA</h2><p>Apple a anunțat oficial că a început procesul de asamblare finală pentru Mac mini în cadrul facilității sale din Houston, Texas. Aceasta reprezintă o premieră pentru acest produs, care până acum era asamblat exclusiv în afara Statelor Unite. Primele unități care au ieșit de pe linia de producție din Houston vor ajunge la clienții americani chiar de săptămâna viitoare.</p><h2>Investiții masive în infrastructura din Texas</h2><p>Această decizie nu este una izolată, ci face parte dintr-o strategie mai amplă de extindere a prezenței Apple în statul Texas. Compania a anunțat planuri de investiții care depășesc 60 de miliarde de dolari în regiune pentru perioada 2025-2028. Fabrica din Houston, care a început deja să livreze servere AI pentru centrele de date Apple, și-a dublat capacitatea operațională pentru a acomoda asamblarea desktop-ului compact.</p><h2>Impactul asupra forței de muncă și inovației</h2><p>Pe lângă producția propriu-zisă, Apple a inaugurat în aceeași locație Centrul de Fabricare Avansată (AMC). Acesta are rolul de a pregăti noua generație de ingineri și antreprenori, oferind cursuri practice și ateliere de lucru. Studenți de la universități locale, precum Rice University și University of Houston, colaborează deja cu inginerii Apple pentru a rezolva provocări reale de producție, utilizând tehnologii de automatizare și control al calității bazat pe machine learning.</p><h2>Angajamentul pe termen lung</h2><p>Această inițiativă susține angajamentul Apple de a investi 600 de miliarde de dolari în economia americană. Prin parteneriate cu organizații non-profit și instituții de învățământ, compania urmărește să creeze mii de locuri de muncă și să dezvolte competențe esențiale pentru viitorul industriei tehnologice. Deși acest pas vizează în principal piața din SUA, el demonstrează direcția strategică a Apple de a diversifica și securiza lanțurile de aprovizionare globale prin facilități locale avansate.</p>",
+    "body_en": "<h2>A New Chapter for Apple Manufacturing</h2><p>Apple has officially announced the start of final assembly for the Mac mini at its Houston, Texas facility. This marks a significant milestone for the company, as it is the first time the popular desktop computer is being assembled within the United States. The first units produced at this site are scheduled to reach U.S. customers as early as next week.</p><h2>Massive Investments in Texas Infrastructure</h2><p>This development is part of a broader strategy to expand Apple's footprint in Texas. The company has pledged to invest over $60 billion in the state between 2025 and 2028. The Houston facility, which was already shipping advanced AI servers for Apple's data centers, has effectively doubled its operational footprint to accommodate the new Mac mini production line.</p><h2>Focus on Workforce and Innovation</h2><p>Beyond assembly, Apple has launched its Advanced Manufacturing Center (AMC) at the same location. This center is designed to train the next generation of innovators through hands-on workshops and classroom learning. Students from local institutions, including Rice University and the University of Houston, are already working alongside Apple engineers to tackle complex manufacturing challenges using state-of-the-art automation and machine learning quality control systems.</p><h2>Long-term Strategic Commitment</h2><p>This initiative is a key component of Apple's $600 billion U.S. investment commitment. By partnering with local non-profits and educational institutions, the company aims to create thousands of jobs and build essential skills for the future of the tech industry. While this move primarily impacts the U.S. domestic market, it underscores Apple's broader strategic goal to diversify and strengthen its global supply chain through advanced local manufacturing hubs.</p>",
+    "highlights_ro": [
+      "Apple a mutat asamblarea finală a modelului Mac mini în fabrica din Houston, Texas.",
+      "Unitățile asamblate local vor începe să ajungă la clienții din SUA începând de săptămâna viitoare.",
+      "Această mișcare face parte dintr-o investiție masivă de 60 de miliarde de dolari planificată de Apple în Texas până în 2028."
+    ],
+    "highlights_en": [
+      "Apple has shifted final assembly of the Mac mini to its Houston, Texas facility.",
+      "Units assembled locally will start reaching U.S. customers starting next week.",
+      "The move is part of Apple's $60 billion investment commitment in Texas through 2028."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-15T12:00:05+00:00",
+    "source_names": [
+      "Apple Newsroom"
+    ],
+    "images": [
+      "assets/images/2026-12-15-apple-begins-mac-mini-houston-assembly_1.jpg",
+      "assets/images/2026-12-15-apple-begins-mac-mini-houston-assembly_2.jpg",
+      "assets/images/2026-12-15-apple-begins-mac-mini-houston-assembly_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-15-samsung-tv-accessibility-award",
     "slug_ro": "samsung-premiat-pentru-accesibilitate-tv",
     "url": "https://news.samsung.com/global/samsungs-approach-to-smart-tv-accessibility-earns-gaad-foundation-recognition",

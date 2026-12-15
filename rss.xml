@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Apple Begins Mac mini Final Assembly in Houston</title>
+    <link>https://cioc.online/en/posts/2026-12-15-apple-begins-mac-mini-houston-assembly/</link>
+    <guid>https://cioc.online/en/posts/2026-12-15-apple-begins-mac-mini-houston-assembly/</guid>
+    <description>Apple has officially started assembling the Mac mini at its Houston facility, marking a key milestone in its U.S. manufacturing strategy.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-15-apple-begins-mac-mini-houston-assembly_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Samsung Recognized for Smart TV Accessibility Innovations</title>
     <link>https://cioc.online/en/posts/2026-12-15-samsung-tv-accessibility-award/</link>
     <guid>https://cioc.online/en/posts/2026-12-15-samsung-tv-accessibility-award/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-14-windows-11-december-update-errors/</guid>
     <description>Microsoft is investigating installation failures for December 2026 security updates on Windows 11. Learn about error code 0x800f081f.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-14-windows-11-december-update-errors_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>BenQ ScreenBar Halo 2: The Ultimate Monitor Light Bar</title>
-    <link>https://cioc.online/en/posts/2026-12-14-benq-screenbar-halo-2-review/</link>
-    <guid>https://cioc.online/en/posts/2026-12-14-benq-screenbar-halo-2-review/</guid>
-    <description>We tested the BenQ ScreenBar Halo 2, a premium monitor light bar designed to eliminate screen glare and reduce eye strain for professionals.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-14-benq-screenbar-halo-2-review_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
