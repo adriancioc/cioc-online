@@ -106,6 +106,42 @@
     ]
   },
   {
+    "slug": "2026-12-15-samsung-galaxy-s27-pro-camera-design",
+    "slug_ro": "samsung-galaxy-s27-pro-design-camera",
+    "url": "https://www.gsmarena.com/galaxy_s27_pros_fcc_filing_backs_an_earlier_camera_design_cad_leak_shows_how_far_the_cameras_stick_o-news-75909.php",
+    "category": "TELEFOANE",
+    "virality_score": 8,
+    "focus_keyword_ro": "Samsung Galaxy S27 Pro",
+    "focus_keyword_en": "Samsung Galaxy S27 Pro",
+    "title_ro": "Samsung Galaxy S27 Pro: Detalii noi despre designul camerei",
+    "title_en": "Samsung Galaxy S27 Pro: New Camera Design Details",
+    "summary": "FCC filings reveal the camera design for the Samsung Galaxy S27 Pro. Learn about the new camera module layout and its physical dimensions.",
+    "summary_ro": "Documentele FCC dezvăluie designul camerei pentru Samsung Galaxy S27 Pro. Află cum arată noul modul foto și cât de mult iese în relief.",
+    "summary_en": "FCC filings reveal the camera design for the Samsung Galaxy S27 Pro. Learn about the new camera module layout and its physical dimensions.",
+    "body_ro": "<h2>Designul camerei Galaxy S27 Pro prinde contur</h2><p>Viitorul Samsung Galaxy S27 Pro rămâne în centrul atenției, iar cele mai noi informații provenite din documentele FCC oferă o privire mai clară asupra designului camerei. Deși au existat numeroase zvonuri contradictorii în ultimele luni, diagramele oficiale depuse pentru certificare par să susțină randările apărute încă din luna august.</p><p>Conform acestor documente, Samsung a optat pentru o configurație în care două inele mari ale camerei sunt suprapuse vertical. În partea dreaptă a acestora, se observă o grupare în formă de pilulă care include blițul, un microfon și un al treilea senzor foto. Această configurație a fost observată și pe unitățile de test (dummy units) care au circulat în mediul online în luna noiembrie.</p><h2>Contradicții și incertitudini</h2><p>Cu toate acestea, situația nu este complet clară. Tipsterul Ice Universe a publicat recent o schiță care prezintă o abordare diferită, unde inelele camerei formează un cluster compact, în formă de diamant, eliminând acea grupare în formă de pilulă. Nu este încă cert dacă schița respectivă reprezintă o revizie mai recentă a designului sau dacă layout-ul din documentele FCC este cel final care va ajunge în producția de masă.</p><p>Este de așteptat ca modelul Galaxy S27 Ultra să adopte un limbaj de design similar, în timp ce versiunile standard Galaxy S27 și S27+ ar putea păstra un design mai conservator, bazat pe configurația verticală clasică.</p><h2>Dimensiuni și proeminența modulului</h2><p>Pe lângă aspectul vizual, au apărut și detalii tehnice despre dimensiunile fizice ale modulului. Bazându-se pe un model CAD, se estimează că insula camerei va ieși în relief cu 2,26 mm, la care se adaugă încă 2,00 mm pentru inelele lentilelor. Această proeminență totală de 4,26 mm transformă profilul telefonului, care ajunge de la o grosime de 7,97 mm la peste 12 mm în zona camerei.</p><p>Această schimbare de design va face ca modulul foto să fie extrem de vizibil, o caracteristică ce va atrage cu siguranță atenția utilizatorilor, dar care ar putea ridica semne de întrebare privind stabilitatea telefonului pe suprafețe plane. Rămâne de văzut dacă Samsung va reuși să rafineze aceste dimensiuni până la lansarea oficială.</p>",
+    "body_en": "<h2>Samsung Galaxy S27 Pro camera design revealed</h2><p>The upcoming Samsung Galaxy S27 Pro continues to generate buzz as new details from FCC filings provide a clearer look at its camera design. While conflicting leaks have dominated the rumor mill for months, the official diagrams submitted for certification align closely with renders that surfaced back in August.</p><p>According to the filing, Samsung has opted for a configuration where two large camera rings are stacked vertically. To their right, a pill-shaped cutout houses the flash, a microphone, and a third camera sensor. This layout matches the dummy units that appeared in November, suggesting a consistent design direction for the Pro model.</p><h2>Design inconsistencies remain</h2><p>Despite the FCC evidence, the final look is still debated. Renowned tipster Ice Universe recently shared a sketch showing a tighter, diamond-like cluster of lenses, omitting the pill-shaped grouping entirely. It remains unclear whether this sketch represents a newer design revision or if the FCC documents reflect the finalized production hardware.</p><p>The Galaxy S27 Ultra is expected to share this Pro-level camera layout, whereas the standard Galaxy S27 and S27+ are rumored to retain a more traditional vertical pill design. This distinction could be a key factor for users deciding between the different models in the lineup.</p><h2>Physical dimensions and impact</h2><p>Technical measurements based on CAD models reveal the physical impact of this design. The camera island is expected to protrude 2.26mm from the back, with the lens rings adding another 2.00mm. This results in a total camera bump of 4.26mm, significantly increasing the phone's thickness from 7.97mm to over 12mm at its thickest point.</p><p>This substantial protrusion makes the camera module a defining feature of the device's aesthetic. While it promises high-end imaging capabilities, the physical footprint of the module will be hard to miss. Whether this design choice will be received positively by consumers remains to be seen once the device officially hits the market.</p>",
+    "highlights_ro": [
+      "Documentele FCC confirmă un design al camerei cu două inele mari suprapuse.",
+      "Modulul foto iese în relief cu un total de 4,26 mm față de corpul telefonului.",
+      "Există în continuare incertitudini între randările oficiale și schițele recente."
+    ],
+    "highlights_en": [
+      "FCC filings confirm a camera design with two large stacked lens rings.",
+      "The camera bump protrudes by a total of 4.26mm from the phone's body.",
+      "Conflicting reports persist between official filings and recent leaked sketches."
+    ],
+    "story_type": "rumor_leak",
+    "published_at": "2026-12-15T09:12:01+00:00",
+    "source_names": [
+      "GSMArena"
+    ],
+    "images": [
+      "assets/images/2026-12-15-samsung-galaxy-s27-pro-camera-design_1.jpg",
+      "assets/images/2026-12-15-samsung-galaxy-s27-pro-camera-design_2.jpg",
+      "assets/images/2026-12-15-samsung-galaxy-s27-pro-camera-design_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-15-samsung-tv-accessibility-award",
     "slug_ro": "samsung-premiat-pentru-accesibilitate-tv",
     "url": "https://news.samsung.com/global/samsungs-approach-to-smart-tv-accessibility-earns-gaad-foundation-recognition",

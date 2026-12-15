@@ -68,6 +68,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-15-samsung-galaxy-s27-pro-camera-design/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T09:12:01+00:00</news:publication_date>
+      <news:title>Samsung Galaxy S27 Pro: New Camera Design Details</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-15-samsung-galaxy-s27-pro-camera-design/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T09:12:01+00:00</news:publication_date>
+      <news:title>Samsung Galaxy S27 Pro: Detalii noi despre designul camerei</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-15-samsung-tv-accessibility-award/</loc>
     <news:news>
       <news:publication>
