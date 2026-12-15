@@ -439,6 +439,40 @@
     ]
   },
   {
+    "slug": "2026-12-14-ios-27-4-siri-ai-expressive",
+    "slug_ro": "ios-27-4-siri-ai-voci",
+    "url": "https://9to5mac.com/2026/12/14/ios-27-4-will-expand-this-advanced-siri-ai-feature-per-leak/",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Siri AI voci expresive",
+    "focus_keyword_en": "Siri AI expressive voices",
+    "title_ro": "iOS 27.4 aduce Siri AI cu voci expresive pentru mai mulți utilizatori",
+    "title_en": "iOS 27.4 expands Siri AI expressive voices to more users",
+    "summary": "iOS 27.4 is set to expand Siri AI expressive voices. Learn which iPhone models are supported and which new regions are getting the update.",
+    "summary_ro": "iOS 27.4 extinde funcția de voci expresive pentru Siri AI. Află ce modele de iPhone sunt compatibile și ce limbi noi primesc suport în actualizare.",
+    "summary_en": "iOS 27.4 is set to expand Siri AI expressive voices. Learn which iPhone models are supported and which new regions are getting the update.",
+    "body_ro": "<h2>Siri AI devine mai naturală în iOS 27.4</h2><p>Apple se pregătește să lanseze prima versiune beta a sistemului de operare iOS 27.4, iar cele mai recente informații din piață indică o îmbunătățire semnificativă pentru asistentul virtual Siri. Utilizatorii care depind de capabilitățile AI ale Apple vor primi acces la funcția de voci expresive într-o gamă mai largă de regiuni.</p><p>Până în prezent, opțiunea de a personaliza ritmul și expresivitatea vocii Siri a fost limitată strict la variantele americană și britanică ale limbii engleze. Conform unor scurgeri de informații recente, Apple a început să integreze modele lingvistice actualizate în OS 27.4, care vor permite utilizatorilor din Australia să beneficieze de această tehnologie, în timp ce suportul pentru Irlanda și Africa de Sud este deja în lucru.</p><h2>Cerințe hardware stricte pentru AI</h2><p>Nu toate dispozitivele Apple vor putea rula aceste funcții avansate. Din cauza procesării complexe necesare pentru generarea vocii în timp real, Apple limitează accesul la modelele echipate cu cipuri A19 Pro sau A20 Pro și cel puțin 12GB RAM. Această restricție hardware subliniază efortul companiei de a menține o experiență fluidă și rapidă pentru utilizatorii de top.</p><p>Dispozitivele compatibile includ în prezent seria iPhone 17 Pro, iPhone 18 Pro și Pro Max, precum și modelul iPhone Air. Utilizarea acestor voci expresive transformă interacțiunea cu Siri dintr-o experiență robotică într-una mult mai umană, capabilă să adapteze intonația în funcție de contextul conversației.</p><h2>Viitorul Siri AI în ecosistemul Apple</h2><p>Această actualizare face parte dintr-o strategie mai amplă a Apple de a îmbunătăți constant inteligența artificială integrată în iOS 27. Deși ciclurile de actualizare de tip „punct patru” sunt de obicei mai discrete, Apple a ales să prioritizeze funcțiile de asistență vocală, transformând Siri într-un instrument mult mai capabil decât predecesorii săi.</p><p>Rămâne de văzut dacă Apple va extinde aceste capabilități și către alte limbi de circulație internațională în viitoarele iterații ale sistemului de operare. Până atunci, utilizatorii care dețin hardware-ul necesar vor putea testa noile voci imediat ce prima versiune beta va fi disponibilă pentru dezvoltatori și publicul larg în cursul acestei săptămâni.</p>",
+    "body_en": "<h2>Siri AI gets more natural in iOS 27.4</h2><p>Apple is preparing to release the first beta version of iOS 27.4, and the latest reports indicate a significant improvement for the company's virtual assistant. Users who rely on Apple's AI capabilities will soon see the expressive voices feature expanded to more regions across the globe.</p><p>Until now, the ability to customize Siri's vocal pace and expressiveness has been strictly limited to American and British English variants. According to recent leaks, Apple has begun integrating updated language models into OS 27.4, which will allow users in Australia to benefit from this technology, while support for Irish and South African English is currently in development.</p><h2>Strict hardware requirements for AI</h2><p>Not all Apple devices will be able to run these advanced features. Due to the complex processing required for real-time voice generation, Apple is limiting access to models equipped with A19 Pro or A20 Pro chips and at least 12GB of RAM. This hardware restriction highlights the company's effort to maintain a fluid and fast experience for high-end users.</p><p>Compatible devices currently include the iPhone 17 Pro series, iPhone 18 Pro and Pro Max, and the iPhone Air. Using these expressive voices transforms the interaction with Siri from a robotic experience into a much more human-like one, capable of adapting intonation based on the context of the conversation.</p><h2>The future of Siri AI in the Apple ecosystem</h2><p>This update is part of a broader strategy by Apple to constantly improve the artificial intelligence integrated into iOS 27. Although point-four updates are typically more subtle, Apple has chosen to prioritize voice assistant features, turning Siri into a much more capable tool than its predecessors.</p><p>It remains to be seen whether Apple will expand these capabilities to other major languages in future iterations of the operating system. Until then, users who own the necessary hardware will be able to test the new voices as soon as the first beta becomes available to developers and the public later this week.</p>",
+    "highlights_ro": [
+      "Apple pregătește prima versiune beta pentru iOS 27.4, care va debuta în această săptămână.",
+      "Funcția de voci expresive Siri AI va fi extinsă pentru utilizatorii de limbă engleză din Australia, Irlanda și Africa de Sud.",
+      "Tehnologia necesită iPhone 17 Pro/Max, iPhone 18 Pro/Max, iPhone Duo sau iPhone Air pentru a funcționa."
+    ],
+    "highlights_en": [
+      "Apple is launching the first iOS 27.4 beta this week.",
+      "Siri AI expressive voices are expanding to Australian, Irish, and South African English users.",
+      "The feature requires iPhone 17 Pro/Max, iPhone 18 Pro/Max, iPhone Duo, or iPhone Air."
+    ],
+    "story_type": "rumor_leak",
+    "published_at": "2026-12-14T16:34:59+00:00",
+    "source_names": [
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-14-ios-27-4-siri-ai-expressive_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-14-backup-is-now-security-control",
     "slug_ro": "backup-ul-ca-masura-de-securitate",
     "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",

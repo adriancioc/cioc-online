@@ -266,6 +266,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-14-ios-27-4-siri-ai-expressive/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T16:34:59+00:00</news:publication_date>
+      <news:title>iOS 27.4 expands Siri AI expressive voices to more users</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-14-ios-27-4-siri-ai-expressive/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T16:34:59+00:00</news:publication_date>
+      <news:title>iOS 27.4 aduce Siri AI cu voci expresive pentru mai mulți utilizatori</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-14-backup-is-now-security-control/</loc>
     <news:news>
       <news:publication>
