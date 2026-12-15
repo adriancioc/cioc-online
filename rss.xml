@@ -124,6 +124,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-14-backup-is-now-security-control_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Anthropic: Infrastructure blocks AI agent deployment</title>
+    <link>https://cioc.online/en/posts/2026-12-14-anthropic-ai-agent-infrastructure/</link>
+    <guid>https://cioc.online/en/posts/2026-12-14-anthropic-ai-agent-infrastructure/</guid>
+    <description>Anthropic reveals why enterprise AI agent projects stall due to infrastructure gaps and how to accelerate deployment.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-14-anthropic-ai-agent-infrastructure_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Galaxy S26 Ultra vs iPhone 21 Pro: The 2026 Flagship Duel</title>
     <link>https://cioc.online/en/posts/2026-12-14-galaxy-s26-ultra-vs-iphone-21/</link>
     <guid>https://cioc.online/en/posts/2026-12-14-galaxy-s26-ultra-vs-iphone-21/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-14-honor-tablet-x10-note-launch/</guid>
     <description>Honor is preparing the launch of the Tablet X10 Note. Discover key specs including the 7.5-inch display and Snapdragon 4 Gen 2 processor.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-14-honor-tablet-x10-note-launch_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Etherscan Breached via Critical Microsoft IIS Vulnerabilities</title>
-    <link>https://cioc.online/en/posts/2026-12-14-etherscan-breached-microsoft-iis-vulnerabilities/</link>
-    <guid>https://cioc.online/en/posts/2026-12-14-etherscan-breached-microsoft-iis-vulnerabilities/</guid>
-    <description>Etherscan confirms server compromise due to the exploitation of critical NemesIIS and IIS2Bleed vulnerabilities in Microsoft infrastructure.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-14-etherscan-breached-microsoft-iis-vulnerabilities_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
