@@ -34,6 +34,42 @@
     ]
   },
   {
+    "slug": "2026-12-15-apple-releases-beta-ipados-watchos-27",
+    "slug_ro": "apple-lanseaza-beta-ipados-watchos-27",
+    "url": "https://9to5mac.com/2026/12/15/apple-releases-beta-1-for-ipados-27-4-watchos-27-4-more/",
+    "category": "TECH",
+    "virality_score": 7,
+    "focus_keyword_ro": "Apple beta 27.4",
+    "focus_keyword_en": "Apple beta 27.4",
+    "title_ro": "Apple lansează primele versiuni beta pentru iPadOS 27.4 și watchOS 27.4",
+    "title_en": "Apple releases first betas for iPadOS 27.4 and watchOS 27.4",
+    "summary": "Apple has kicked off beta testing for iPadOS 27.4 and watchOS 27.4, bringing back delayed AI features for Apple Watch Series 12 and Ultra 4.",
+    "summary_ro": "Apple a început testarea versiunilor beta 27.4 pentru iPadOS, watchOS și tvOS. Află ce funcții noi AI sunt pregătite pentru Apple Watch.",
+    "summary_en": "Apple has kicked off beta testing for iPadOS 27.4 and watchOS 27.4, bringing back delayed AI features for Apple Watch Series 12 and Ultra 4.",
+    "body_ro": "<h2>Apple dă startul testării pentru versiunile 27.4</h2><p>La scurt timp după lansarea oficială a versiunilor 27.3, Apple a demarat deja ciclul de testare pentru actualizările 27.4. Dezvoltatorii au primit acces la primele versiuni beta pentru iPadOS 27.4, watchOS 27.4, tvOS 27.4 și visionOS 27.4. Deși aceste lansări pre-sărbători sunt de obicei mai discrete în ceea ce privește funcțiile majore, ele pregătesc terenul pentru îmbunătățiri software esențiale.</p><h2>Funcții AI așteptate pe Apple Watch</h2><p>Cea mai notabilă schimbare în watchOS 27.4 vizează posesorii de Apple Watch Series 12 și Apple Watch Ultra 4. Actualizarea reintroduce funcțiile Siri Recap și Live Rewind, care fuseseră testate anterior în ciclul 27.3, dar au fost amânate pentru o lansare ulterioară. Aceste funcții sunt concepute pentru a îmbunătăți interacțiunea cu asistentul vocal și pentru a oferi un context mai bun utilizatorului pe parcursul zilei.</p><h2>Ce aduce Live Rewind și Siri Recap</h2><p>Funcția Live Rewind permite utilizatorilor să vizualizeze o transcriere a ultimelor 15 secunde din conversație prin simpla apăsare dublă a coroanei digitale. Pe de altă parte, Siri Recap utilizează capabilitățile AI pentru a asculta conversațiile și a genera rezumate periodice, facilitând organizarea informațiilor importante. Aceste instrumente sunt limitate exclusiv la hardware-ul de ultimă generație, subliniind diferențierea pe care Apple o face între modelele noi și cele mai vechi.</p><h2>Disponibilitate și așteptări</h2><p>Deși focusul principal este pe watchOS, Apple explorează și extinderea capabilităților vocale expresive ale Siri AI pentru utilizatorii din Australia și alte regiuni. În ceea ce privește tvOS 27.4 și visionOS 27.4, detaliile rămân momentan limitate, însă comunitatea de dezvoltatori monitorizează orice modificare de cod care ar putea sugera funcții noi. Pentru a instala aceste versiuni, utilizatorii înregistrați trebuie să acceseze meniul de actualizări software din setările dispozitivelor compatibile.</p>",
+    "body_en": "<h2>Apple kicks off 27.4 beta testing cycle</h2><p>Shortly after the public release of the 27.3 software wave, Apple has already begun the testing phase for its 27.4 updates. Developers can now access the first beta versions of iPadOS 27.4, watchOS 27.4, tvOS 27.4, and visionOS 27.4. While pre-holiday beta releases are historically light on major features, they serve as a critical foundation for upcoming software refinements.</p><h2>AI features returning to Apple Watch</h2><p>The most significant highlight in watchOS 27.4 concerns owners of the Apple Watch Series 12 and Apple Watch Ultra 4. The update brings back the Siri Recap and Live Rewind features, which were tested during the 27.3 beta cycle but held back from the final public release. These features are designed to enhance voice assistant interaction and provide users with better context throughout their daily routines.</p><h2>Understanding Live Rewind and Siri Recap</h2><p>Live Rewind allows users to see a transcript of what was said in the last 15 seconds by double-pressing the Digital Crown. Meanwhile, Siri Recap leverages AI to listen to conversations and generate summaries, helping users stay organized. These features are strictly limited to the latest hardware, emphasizing Apple's strategy of hardware-software integration for its newest flagship wearables.</p><h2>Availability and future expectations</h2><p>Beyond the watchOS updates, Apple is also testing the expansion of Siri AI’s expressive voices to users in Australia and other regions. While specific details for tvOS 27.4 and visionOS 27.4 remain scarce, the developer community is actively monitoring for any code changes that might hint at new functionality. Registered developers can download these betas directly through the Settings app on their respective devices.</p>",
+    "highlights_ro": [
+      "Apple a lansat prima versiune beta pentru iPadOS 27.4, watchOS 27.4, tvOS 27.4 și visionOS 27.4.",
+      "watchOS 27.4 aduce funcțiile Siri Recap și Live Rewind, anterior amânate, pentru modelele Series 12 și Ultra 4.",
+      "Testarea beta este disponibilă acum pentru dezvoltatori prin meniul de setări al fiecărui dispozitiv."
+    ],
+    "highlights_en": [
+      "Apple released the first beta versions for iPadOS 27.4, watchOS 27.4, tvOS 27.4, and visionOS 27.4.",
+      "watchOS 27.4 includes the previously delayed Siri Recap and Live Rewind features for Series 12 and Ultra 4.",
+      "The beta updates are currently available for registered developers via the Settings app."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-15T18:10:42+00:00",
+    "source_names": [
+      "9to5Mac",
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-15-apple-releases-beta-ipados-watchos-27_1.jpg",
+      "assets/images/2026-12-15-apple-releases-beta-ipados-watchos-27_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-15-gemini-mac-android-update",
     "slug_ro": "gemini-pentru-mac-si-android-update",
     "url": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/",

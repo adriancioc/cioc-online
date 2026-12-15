@@ -12,6 +12,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-15-samsung-global-goals-impact_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Apple releases first betas for iPadOS 27.4 and watchOS 27.4</title>
+    <link>https://cioc.online/en/posts/2026-12-15-apple-releases-beta-ipados-watchos-27/</link>
+    <guid>https://cioc.online/en/posts/2026-12-15-apple-releases-beta-ipados-watchos-27/</guid>
+    <description>Apple has kicked off beta testing for iPadOS 27.4 and watchOS 27.4, bringing back delayed AI features for Apple Watch Series 12 and Ultra 4.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-15-apple-releases-beta-ipados-watchos-27_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Gemini for Mac and Android gets major AI updates</title>
     <link>https://cioc.online/en/posts/2026-12-15-gemini-mac-android-update/</link>
     <guid>https://cioc.online/en/posts/2026-12-15-gemini-mac-android-update/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-14-google-gemini-agentic-ai-update/</guid>
     <description>Google is rolling out a major update to Gemini, turning it into a proactive AI agent capable of handling complex background tasks.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-14-google-gemini-agentic-ai-update_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Gemini Live evolves into a true multitasking AI agent</title>
-    <link>https://cioc.online/en/posts/2026-12-14-gemini-live-multitasking-agent-update/</link>
-    <guid>https://cioc.online/en/posts/2026-12-14-gemini-live-multitasking-agent-update/</guid>
-    <description>Google updates Gemini Live to handle multi-step tasks in the background, even when the phone is locked or the conversation ends.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-14-gemini-live-multitasking-agent-update_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
