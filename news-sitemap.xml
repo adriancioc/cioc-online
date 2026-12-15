@@ -134,6 +134,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-15-samsung-ufs-5-0-ai-storage/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:25:00+00:00</news:publication_date>
+      <news:title>Samsung UFS 5.0: Next-Gen Storage for On-Device AI</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-15-samsung-ufs-5-0-ai-storage/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T15:25:00+00:00</news:publication_date>
+      <news:title>Samsung UFS 5.0: Revoluția stocării pentru AI pe telefoane</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-15-apple-music-introduces-selfie-sing/</loc>
     <news:news>
       <news:publication>

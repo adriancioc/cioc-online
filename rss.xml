@@ -47,6 +47,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-15-apple-iphone-18-production-march_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Samsung UFS 5.0: Next-Gen Storage for On-Device AI</title>
+    <link>https://cioc.online/en/posts/2026-12-15-samsung-ufs-5-0-ai-storage/</link>
+    <guid>https://cioc.online/en/posts/2026-12-15-samsung-ufs-5-0-ai-storage/</guid>
+    <description>Samsung unveils UFS 5.0, the first storage solution optimized for on-device AI. Discover how it will redefine smartphone performance.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-15-samsung-ufs-5-0-ai-storage_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple Music Introduces Selfie Sing Feature</title>
     <link>https://cioc.online/en/posts/2026-12-15-apple-music-introduces-selfie-sing/</link>
     <guid>https://cioc.online/en/posts/2026-12-15-apple-music-introduces-selfie-sing/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-14-redesigned-apple-health-apple-intelligence/</guid>
     <description>Apple has launched the redesigned Health app with Apple Intelligence. Explore the new Longevity and Insights tabs for advanced health tracking.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-14-redesigned-apple-health-apple-intelligence_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>iPadOS 27.3 Released: Here Is Everything New</title>
-    <link>https://cioc.online/en/posts/2026-12-14-ipados-27-3-released-features/</link>
-    <guid>https://cioc.online/en/posts/2026-12-14-ipados-27-3-released-features/</guid>
-    <description>Apple has officially released iPadOS 27.3 featuring new Apple Pencil tools, Siri AI upgrades, and system-wide improvements for supported iPads.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-14-ipados-27-3-released-features_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
