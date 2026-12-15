@@ -70,6 +70,44 @@
     ]
   },
   {
+    "slug": "2026-12-15-google-launches-lyria-4-music",
+    "slug_ro": "google-lanseaza-lyria-4-muzica",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Google Lyria 4",
+    "focus_keyword_en": "Google Lyria 4",
+    "title_ro": "Google lansează Lyria 4: Revoluția AI în producția muzicală",
+    "title_en": "Google Launches Lyria 4: AI Music Production Revolution",
+    "summary": "Google introduces Lyria 4 in Flow Music, an advanced AI model for music composition, audio editing, and precise creative control for musicians.",
+    "summary_ro": "Google introduce Lyria 4 în Flow Music, un model AI avansat pentru compoziție, editare audio și control creativ precis pentru muzicieni.",
+    "summary_en": "Google introduces Lyria 4 in Flow Music, an advanced AI model for music composition, audio editing, and precise creative control for musicians.",
+    "body_ro": "<h2>O nouă eră pentru producția muzicală asistată de AI</h2><p>Google a făcut un pas important în evoluția uneltelor creative prin lansarea modelului Lyria 4, integrat direct în ecosistemul Flow Music. Această tehnologie nu este doar un simplu generator de sunet, ci un partener de studio capabil să înțeleagă structura, tempo-ul și nuanțele compoziției muzicale, oferind utilizatorilor un control fără precedent asupra procesului creativ.</p><h2>Control total asupra compoziției și editării</h2><p>Spre deosebire de generațiile anterioare, Lyria 4 introduce funcții esențiale pentru producători și artiști. Utilizatorii pot acum să încarce referințe audio proprii, fie că este vorba de voce sau instrumente, pe care modelul le poate integra în compoziție. Mai mult, capacitatea de a transforma o melodie fredonată într-o pistă instrumentală completă simplifică enorm procesul de schițare a ideilor.</p><p>O altă noutate majoră este posibilitatea de a edita secțiuni specifice ale unei piese fără a fi nevoie de o regenerare completă. Lyria 4 permite manipularea individuală a stem-urilor, oferind flexibilitatea necesară pentru a ajusta stilul, instrumentația sau versurile în timp real, menținând în același timp coerența ritmică și melodică.</p><h2>Responsabilitate și transparență în creație</h2><p>Google pune un accent deosebit pe etică și protecția proprietății intelectuale. Fiecare fișier audio generat sau editat cu Lyria 4 este marcat invizibil prin tehnologia SynthID. Această semnătură digitală permite verificarea originii conținutului prin portalurile dedicate, asigurând transparența necesară în ecosistemul digital actual.</p><p>În ceea ce privește instruirea modelului, Google a utilizat materiale pentru care deține drepturile necesare, respectând acordurile cu partenerii și legislația în vigoare. În plus, sistemele de filtrare sunt active pentru a preveni încălcarea drepturilor de autor, iar utilizatorii sunt încurajați să folosească instrumentele într-un mod responsabil, colaborând cu artiștii pentru a evolua tehnologia într-o direcție sustenabilă.</p><h2>Integrare în fluxul de lucru profesional</h2><p>Lyria 4 nu vizează înlocuirea artiștilor, ci extinderea posibilităților acestora. Producători precum Patrick Jordan-Patrikios au testat deja modelul pentru a dezvolta noi concepte muzicale, demonstrând cum AI-ul poate funcționa ca un „shapeshifter” sonor. Indiferent dacă ești un producător profesionist sau un entuziast, Lyria 4 oferă un spațiu de lucru unde ideile pot fi planificate, construite și revizuite conversațional, transformând procesul de creație într-o experiență iterativă și fluidă.</p>",
+    "body_en": "<h2>A new era for AI-assisted music production</h2><p>Google has taken a significant step in the evolution of creative tools with the launch of Lyria 4, integrated directly into the Flow Music ecosystem. This technology is not just a simple sound generator, but a studio partner capable of understanding the structure, tempo, and nuances of musical composition, giving users unprecedented control over the creative process.</p><h2>Total control over composition and editing</h2><p>Unlike previous generations, Lyria 4 introduces essential features for producers and artists. Users can now upload their own audio references, whether vocal or instrumental, which the model can integrate into the composition. Furthermore, the ability to turn a hummed melody into a full instrumental track greatly simplifies the process of sketching out ideas.</p><p>Another major novelty is the ability to edit specific sections of a track without needing a full regeneration. Lyria 4 allows for individual manipulation of stems, offering the flexibility needed to adjust style, instrumentation, or lyrics in real-time while maintaining rhythmic and melodic coherence.</p><h2>Responsibility and transparency in creation</h2><p>Google places a strong emphasis on ethics and intellectual property protection. Every audio file generated or edited with Lyria 4 is invisibly marked using SynthID technology. This digital signature allows for content origin verification through dedicated portals, ensuring the transparency needed in today's digital ecosystem.</p><p>Regarding model training, Google has used materials for which it holds the necessary rights, respecting partner agreements and applicable law. Additionally, filtering systems are active to prevent copyright infringement, and users are encouraged to use the tools responsibly, working with artists to evolve the technology in a sustainable direction.</p><h2>Integration into professional workflows</h2><p>Lyria 4 does not aim to replace artists, but to expand their possibilities. Producers like Patrick Jordan-Patrikios have already tested the model to develop new musical concepts, demonstrating how AI can act as a sonic \"shapeshifter.\" Whether you are a professional producer or an enthusiast, Lyria 4 provides a workspace where ideas can be planned, built, and revised conversationally, turning the creation process into an iterative and fluid experience.</p>",
+    "highlights_ro": [
+      "Google a lansat Lyria 4, noul model AI integrat în platforma Flow Music.",
+      "Permite editarea pe stem-uri, utilizarea referințelor audio și transformarea melodiilor fredonate în instrumente.",
+      "Fiecare creație include marcajul SynthID pentru transparență și protecția drepturilor de autor."
+    ],
+    "highlights_en": [
+      "Google released Lyria 4, the new music AI model integrated into Flow Music.",
+      "Features include stem editing, audio reference uploads, and humming-to-instrument conversion.",
+      "Every output includes SynthID watermarking for transparency and copyright protection."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-15T18:00:00+00:00",
+    "source_names": [
+      "Google The Keyword"
+    ],
+    "images": [
+      "assets/images/2026-12-15-google-launches-lyria-4-music_1.jpg",
+      "assets/images/2026-12-15-google-launches-lyria-4-music_2.jpg",
+      "assets/images/2026-12-15-google-launches-lyria-4-music_3.jpg",
+      "assets/images/2026-12-15-google-launches-lyria-4-music_4.jpg",
+      "assets/images/2026-12-15-google-launches-lyria-4-music_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-15-gemini-mac-android-update",
     "slug_ro": "gemini-pentru-mac-si-android-update",
     "url": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/",
