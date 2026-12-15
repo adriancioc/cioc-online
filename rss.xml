@@ -19,6 +19,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-15-apple-releases-beta-ipados-watchos-27_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Google adds Gemini tour to Android and renames Wear OS tiles</title>
+    <link>https://cioc.online/en/posts/2026-12-15-google-updates-android-wear-os/</link>
+    <guid>https://cioc.online/en/posts/2026-12-15-google-updates-android-wear-os/</guid>
+    <description>Google introduces a Gemini-powered feature tour for Android and rebrands Wear OS Tiles to Widgets to improve app discoverability.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-15-google-updates-android-wear-os_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Google Launches Lyria 4: AI Music Production Revolution</title>
     <link>https://cioc.online/en/posts/2026-12-15-google-launches-lyria-4-music/</link>
     <guid>https://cioc.online/en/posts/2026-12-15-google-launches-lyria-4-music/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-14-apple-delays-siri-recap-live-rewind/</guid>
     <description>Apple has officially delayed the release of Siri Recap and Live Rewind AI features for Apple Watch due to privacy concerns and user feedback.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-14-apple-delays-siri-recap-live-rewind_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Redesigned Apple Health App: Apple Intelligence Integration</title>
-    <link>https://cioc.online/en/posts/2026-12-14-redesigned-apple-health-apple-intelligence/</link>
-    <guid>https://cioc.online/en/posts/2026-12-14-redesigned-apple-health-apple-intelligence/</guid>
-    <description>Apple has launched the redesigned Health app with Apple Intelligence. Explore the new Longevity and Insights tabs for advanced health tracking.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-14-redesigned-apple-health-apple-intelligence_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

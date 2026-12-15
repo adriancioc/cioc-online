@@ -46,6 +46,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-15-google-updates-android-wear-os/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:06:44+00:00</news:publication_date>
+      <news:title>Google adds Gemini tour to Android and renames Wear OS tiles</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-15-google-updates-android-wear-os/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:06:44+00:00</news:publication_date>
+      <news:title>Google aduce Gemini pe Android și rebranduiește Wear OS</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-15-google-launches-lyria-4-music/</loc>
     <news:news>
       <news:publication>

@@ -70,6 +70,40 @@
     ]
   },
   {
+    "slug": "2026-12-15-google-updates-android-wear-os",
+    "slug_ro": "google-actualizeaza-android-wear-os",
+    "url": "https://www.androidauthority.com/gemini-feature-tour-and-wear-os-tile-rename-3746840/",
+    "category": "APLICAȚII",
+    "virality_score": 7,
+    "focus_keyword_ro": "Google Gemini Android",
+    "focus_keyword_en": "Google Gemini Android",
+    "title_ro": "Google aduce Gemini pe Android și rebranduiește Wear OS",
+    "title_en": "Google adds Gemini tour to Android and renames Wear OS tiles",
+    "summary": "Google introduces a Gemini-powered feature tour for Android and rebrands Wear OS Tiles to Widgets to improve app discoverability.",
+    "summary_ro": "Google introduce un tur ghidat prin Gemini pe Android și redenumește Wear OS Tiles în Widgets pentru o mai bună descoperire a aplicațiilor.",
+    "summary_en": "Google introduces a Gemini-powered feature tour for Android and rebrands Wear OS Tiles to Widgets to improve app discoverability.",
+    "body_ro": "<h2>O nouă modalitate de a explora funcțiile Android</h2><p>Google continuă să ajusteze ecosistemul Android, iar cea mai recentă actualizare a serviciilor de sistem aduce o schimbare de abordare în modul în care utilizatorii interacționează cu noile funcții. Compania a introdus un instrument de tip <strong>feature tour</strong>, care utilizează inteligența artificială Gemini pentru a ghida utilizatorii prin noile capabilități ale telefonului lor.</p><p>Acest instrument este conceput pentru a reduce curba de învățare atunci când Google lansează funcții noi, oferind explicații contextuale direct în interfața sistemului. Este o mișcare logică, având în vedere ritmul alert cu care sunt lansate noutăți precum Ask Family Link sau noile seturi de emoji-uri.</p><h2>Wear OS: De la Tiles la Widgets</h2><p>Pe lângă noutățile de pe smartphone-uri, Google a operat o modificare de branding importantă pentru utilizatorii de ceasuri inteligente. Ecranele pe care le accesați prin swipe de pe cadranul ceasului, cunoscute până acum sub numele de <strong>Tiles</strong>, au fost redenumite oficial în <strong>Widgets</strong> în cadrul Google Play Store.</p><p>Această schimbare nu este doar una de ordin estetic. Conform oficialilor Google, trecerea la denumirea de „widgets” are rolul de a uniformiza terminologia cu cea de pe telefoanele Android și de a ajuta utilizatorii să descopere mai ușor aplicațiile compatibile care oferă astfel de ecrane rapide pe ceasurile lor.</p><h2>Ce înseamnă aceste schimbări pentru utilizatori</h2><p>Actualizarea vine prin intermediul serviciilor de sistem Google Play, ceea ce înseamnă că nu necesită o intervenție manuală majoră din partea utilizatorilor. Este un proces automat care asigură că dispozitivele rămân la zi cu cele mai recente optimizări și funcționalități.</p><p>Deși redenumirea elementelor de pe Wear OS ar putea crea o confuzie minoră pe termen scurt, pe termen lung, aceasta va simplifica navigarea și căutarea în magazinul de aplicații. Integrarea Gemini pentru a explica funcțiile telefonului reprezintă un pas înainte în democratizarea tehnologiei complexe, făcând dispozitivele mai accesibile pentru utilizatorii care nu vor să petreacă timp citind manuale de utilizare sau documentații tehnice stufoase.</p>",
+    "body_en": "<h2>A new way to explore Android features</h2><p>Google is constantly refining the Android ecosystem, and its latest system services update brings a shift in how users interact with new features. The company has introduced a <strong>feature tour</strong> tool, powered by Gemini, designed to guide users through the latest capabilities of their Android devices.</p><p>This tool is aimed at reducing the learning curve whenever Google pushes new functionalities, providing contextual explanations directly within the system interface. It is a strategic move given the rapid pace at which features like Ask Family Link and redesigned emoji sets are being deployed.</p><h2>Wear OS: From Tiles to Widgets</h2><p>Beyond smartphone updates, Google has made a significant branding change for smartwatch users. The glanceable screens accessed by swiping from the watch face, previously known as <strong>Tiles</strong>, have been officially renamed to <strong>Widgets</strong> within the Google Play Store.</p><p>This change is more than just cosmetic. According to Google, the shift to the term 'widgets' is intended to align terminology with the Android phone ecosystem and make it easier for users to discover apps that offer quick-access screens on their wearables.</p><h2>What these changes mean for users</h2><p>The update is being delivered via Google Play system services, meaning it happens in the background without requiring manual intervention. It is an automated process that ensures devices stay current with the latest optimizations and features.</p><p>While the renaming of Wear OS elements might cause minor confusion in the short term, it will ultimately simplify navigation and search within the app store. Integrating Gemini to explain phone features is a step forward in making complex technology more accessible, ensuring that users can leverage their devices without having to dig through technical documentation.</p>",
+    "highlights_ro": [
+      "Google a lansat un instrument de tip 'feature tour' bazat pe Gemini pentru telefoanele Android.",
+      "Wear OS Tiles au fost redenumite oficial în 'Widgets' în magazinul de aplicații Play Store.",
+      "Schimbările fac parte dintr-un update al serviciilor de sistem Google, vizând ușurarea utilizării."
+    ],
+    "highlights_en": [
+      "Google rolled out a new feature tour tool powered by Gemini for Android phones.",
+      "Wear OS Tiles are officially renamed to Widgets in the Google Play Store.",
+      "The updates are part of a system services rollout aimed at improving user experience."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-15T18:06:44+00:00",
+    "source_names": [
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-15-google-updates-android-wear-os_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-15-google-launches-lyria-4-music",
     "slug_ro": "google-lanseaza-lyria-4-muzica",
     "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
