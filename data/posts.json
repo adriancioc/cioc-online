@@ -511,6 +511,40 @@
     ]
   },
   {
+    "slug": "2026-12-14-google-gemini-agentic-ai-update",
+    "slug_ro": "google-gemini-devine-agent-ai-proactiv",
+    "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+    "category": "AI",
+    "virality_score": 9,
+    "focus_keyword_ro": "Google Gemini agent AI",
+    "focus_keyword_en": "Google Gemini agent AI",
+    "title_ro": "Google Gemini se transformă: Noul agent AI proactiv este aici",
+    "title_en": "Google Gemini gets a major agentic AI makeover",
+    "summary": "Google is rolling out a major update to Gemini, turning it into a proactive AI agent capable of handling complex background tasks.",
+    "summary_ro": "Google lansează o actualizare majoră pentru Gemini, transformându-l într-un agent AI capabil să gestioneze sarcini complexe în fundal.",
+    "summary_en": "Google is rolling out a major update to Gemini, turning it into a proactive AI agent capable of handling complex background tasks.",
+    "body_ro": "<h2>O nouă eră pentru Google Gemini</h2><p>Google a anunțat o schimbare radicală pentru asistentul său AI, Gemini, care primește o actualizare majoră menită să îl transforme într-un agent capabil să execute sarcini complexe în mod proactiv. Această mișcare plasează Google într-o competiție directă cu alte soluții de tip agent AI, precum Muse de la Meta, încercând să ofere utilizatorilor un instrument mult mai versatil decât un simplu chatbot.</p><h2>Capabilități avansate și integrare profundă</h2><p>Noul agent Gemini, disponibil într-o filă dedicată, este conceput pentru a oferi ajutor personalizat și proactiv. Printre funcțiile sale se numără gestionarea emailurilor, asistență la cumpărături și chiar efectuarea de apeluri în numele utilizatorului. Un aspect crucial este securitatea: Google susține că sarcinile care rulează în fundal sunt procesate în mașini virtuale izolate la nivel hardware.</p><p>Un avantaj competitiv major pentru Gemini este integrarea cu funcția <strong>Personal Intelligence</strong>. Aceasta permite asistentului să acceseze date relevante din Gmail și Calendar, oferind un context mult mai bogat pentru îndeplinirea sarcinilor solicitate. Astfel, Gemini nu doar răspunde la întrebări, ci acționează pe baza informațiilor pe care le deține deja despre fluxul tău de lucru zilnic.</p><h2>Interfață fluidă și conversație continuă</h2><p>Google a regândit și modul în care interacționăm cu asistentul. Gemini permite acum o conversație continuă, fără a fi nevoie de reluarea contextului. Vizual, pictograma „sparkle” a Gemini rămâne fixată în partea de sus a conversației, transformându-se dinamic în pictogramele aplicațiilor Google (Docs, Gmail) pe măsură ce agentul lucrează în fundal pentru a finaliza sarcinile.</p><p>Actualizarea este deja în curs de lansare în SUA, Canada, Australia și Coreea de Sud, atât pe mobil, cât și pe desktop. De asemenea, funcțiile agentice sunt integrate și în <strong>Gemini Live</strong>, permițând asistentului să continue execuția sarcinilor în fundal în timp ce utilizatorul poartă o conversație vocală. Această evoluție marchează un pas important în transformarea AI-ului dintr-un simplu motor de căutare sau generator de text într-un asistent personal capabil să preia controlul asupra sarcinilor digitale repetitive.</p>",
+    "body_en": "<h2>A new chapter for Google Gemini</h2><p>Google has announced a major shift for its AI assistant, Gemini, receiving a significant update that transforms it into an agent capable of executing complex tasks proactively. This move positions Google in direct competition with other AI agent solutions, such as Meta’s Muse, aiming to provide users with a tool far more versatile than a standard chatbot.</p><h2>Advanced capabilities and deep integration</h2><p>The new Gemini agent, available in a dedicated tab, is designed to provide personalized and proactive assistance. Its features include managing emails, shopping assistance, and even making calls on the user's behalf. A crucial aspect is security: Google states that background tasks are processed within dedicated, hardware-isolated virtual machines.</p><p>A major competitive advantage for Gemini is its integration with the <strong>Personal Intelligence</strong> feature. This allows the assistant to access relevant data from Gmail and Calendar, providing a much richer context for fulfilling requests. Thus, Gemini doesn't just answer questions; it acts based on the information it already holds about your daily workflow.</p><h2>Fluid interface and continuous conversation</h2><p>Google has also reimagined how we interact with the assistant. Gemini now allows for continuous conversation without needing to re-establish context. Visually, the Gemini sparkle icon remains pinned at the top of the conversation, dynamically transforming into Google app icons (Docs, Gmail) as the agent works in the background to complete tasks.</p><p>The update is currently rolling out in the US, Canada, Australia, and South Korea, across mobile and desktop. Additionally, agentic capabilities are being integrated into <strong>Gemini Live</strong>, allowing the assistant to continue executing tasks in the background while the user holds a voice conversation. This evolution marks a significant step in transforming AI from a simple search engine or text generator into a personal assistant capable of taking control over repetitive digital tasks.</p>",
+    "highlights_ro": [
+      "Google a lansat o actualizare majoră pentru Gemini, transformându-l într-un agent AI proactiv.",
+      "Noul agent poate gestiona sarcini precum verificarea emailurilor, cumpărături și apeluri direct din interfață.",
+      "Gemini folosește acum o conversație continuă și se integrează nativ cu aplicațiile Google precum Docs și Gmail."
+    ],
+    "highlights_en": [
+      "Google has launched a major update to Gemini, evolving it into a proactive AI agent.",
+      "The new agent can handle tasks like email flagging, shopping, and making calls.",
+      "Gemini now supports continuous conversation and integrates deeply with Google apps like Docs and Gmail."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-14T17:00:00+00:00",
+    "source_names": [
+      "The Verge"
+    ],
+    "images": [
+      "assets/images/2026-12-14-google-gemini-agentic-ai-update_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-14-gemini-live-multitasking-agent-update",
     "slug_ro": "gemini-live-devine-agent-multitasking",
     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
