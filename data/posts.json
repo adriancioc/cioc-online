@@ -106,6 +106,43 @@
     ]
   },
   {
+    "slug": "2026-12-15-ai-in-film-industry-2026-review",
+    "slug_ro": "viitorul-ai-in-cinematografie-2026",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+    "category": "AI",
+    "virality_score": 7,
+    "focus_keyword_ro": "AI în filme",
+    "focus_keyword_en": "AI in movies",
+    "title_ro": "AI în filme în 2026: Artă sau doar conținut generat?",
+    "title_en": "AI in Movies 2026: Art or Just Generated Slop?",
+    "summary": "We analyze how AI technology transformed the film industry in 2026, from David Fincher's projects to the failures of AI-generated content.",
+    "summary_ro": "Analizăm cum tehnologia AI a transformat industria filmului în 2026, de la proiectele lui David Fincher la eșecurile de tip 'slop'.",
+    "summary_en": "We analyze how AI technology transformed the film industry in 2026, from David Fincher's projects to the failures of AI-generated content.",
+    "body_ro": "<h2>Revoluția AI în cinematografie: Un an al contrastelor</h2><p>Anul 2026 a marcat un punct de cotitură pentru modul în care inteligența artificială este integrată în producția de film. În timp ce discuțiile despre transformarea Hollywood-ului au dominat anul precedent, 2026 a adus primele proiecte concrete care demonstrează capacitățile reale ale tehnologiei. Totuși, rezultatele au fost departe de a fi uniforme, oscilând între inovație artistică și eșecuri vizuale.</p><h2>Cazul David Fincher și controversele tehnice</h2><p>Unul dintre cele mai discutate subiecte a fost utilizarea AI de către David Fincher în cel mai recent proiect al său. Regizorul a recunoscut folosirea tehnologiei pentru a înlocui fragmente de dialog și pentru a sincroniza interpretările actorilor. Această abordare a stârnit reacții negative în mediul online, fanii fiind sceptici cu privire la necesitatea acestor intervenții digitale într-un film de autor.</p><h2>Succesul colaborării umane cu AI</h2><p>La polul opus, scurtmetrajul animat <em>Dear Upstairs Neighbors</em>, regizat de Connie Qin He în colaborare cu Google DeepMind, a demonstrat că AI-ul poate fi un instrument valoros. Workflow-ul a implicat crearea unor animații brute în Autodesk Maya, stilizate ulterior cu modelele Veo și Imagen. Rezultatul nu a fost un conținut generat automat, ci o amplificare a viziunii artistice umane, demonstrând că tehnologia poate susține artiștii cu bugete mai mici.</p><h2>Eșecul abordărilor de tip 'Frankenfilm'</h2><p>Pe de altă parte, proiecte precum <em>Dreams of Violets</em>, realizat cu un buget infim de 2000 de dolari folosind diverse instrumente AI, au scos la iveală limitele tehnologiei actuale. Lipsa actorilor umani și mișcările nenaturale ale personajelor au transformat filmul într-un produs greu de privit. Aceste exemple subliniază riscul ca studiourile să înlocuiască forța de muncă umană cu soluții ieftine, rezultând în conținut de slabă calitate care nu rezonează cu publicul.</p><h2>Concluzii pentru viitorul industriei</h2><p>Experiențele din 2026 arată că AI-ul nu poate înlocui în prezent creativitatea umană fără a sacrifica calitatea. În timp ce execuția tehnică devine mai accesibilă, succesul unui film depinde în continuare de viziunea regizorală și de colaborarea autentică. Rămâne de văzut dacă studiourile vor alege calea susținerii artiștilor sau vor continua să mizeze pe reducerea costurilor prin automatizare excesivă.</p>",
+    "body_en": "<h2>The AI Revolution in Cinema: A Year of Contrasts</h2><p>The year 2026 marked a turning point for how artificial intelligence is integrated into film production. While discussions about transforming Hollywood dominated the previous year, 2026 brought the first concrete projects that demonstrate the technology's real capabilities. However, the results were far from uniform, oscillating between artistic innovation and visual failures.</p><h2>David Fincher and Technical Controversies</h2><p>One of the most discussed topics was David Fincher's use of AI in his latest project. The director admitted to using the technology to replace dialogue snippets and sync actors' performances to specific takes. This approach sparked negative reactions online, with fans skeptical about the necessity of such digital interventions in an auteur film.</p><h2>The Success of Human-AI Collaboration</h2><p>At the other end of the spectrum, the animated short <em>Dear Upstairs Neighbors</em>, directed by Connie Qin He in collaboration with Google DeepMind, demonstrated that AI can be a valuable tool. The workflow involved creating rough animations in Autodesk Maya, later stylized with Veo and Imagen models. The result was not automatically generated content, but an amplification of human artistic vision, proving that technology can support artists with smaller budgets.</p><h2>The Failure of 'Frankenfilm' Approaches</h2><p>On the other hand, projects like <em>Dreams of Violets</em>, produced on a tiny budget of $2,000 using various AI tools, highlighted the limits of current technology. The lack of human actors and the unnatural movements of the characters turned the film into a product that is difficult to watch. These examples highlight the risk of studios replacing human labor with cheap solutions, resulting in low-quality content that does not resonate with audiences.</p><h2>Conclusions for the Future of the Industry</h2><p>The experiences of 2026 show that AI cannot currently replace human creativity without sacrificing quality. While technical execution is becoming more accessible, the success of a film still depends on directorial vision and authentic collaboration. It remains to be seen whether studios will choose the path of supporting artists or continue to bet on cost reduction through excessive automation.</p>",
+    "highlights_ro": [
+      "Industria filmului a experimentat masiv cu AI în 2026, cu rezultate mixte.",
+      "Proiecte precum 'Dear Upstairs Neighbors' arată potențialul artistic, în timp ce altele eșuează lamentabil.",
+      "Utilizarea AI ca instrument de suport pentru artiști pare singura cale viabilă pentru calitate."
+    ],
+    "highlights_en": [
+      "The film industry experimented heavily with AI in 2026 with mixed results.",
+      "Projects like 'Dear Upstairs Neighbors' show artistic potential, while others fail miserably.",
+      "Using AI as a tool to support artists seems the only viable path for quality."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-15T12:00:00+00:00",
+    "source_names": [
+      "The Verge"
+    ],
+    "images": [
+      "assets/images/2026-12-15-ai-in-film-industry-2026-review_1.jpg",
+      "assets/images/2026-12-15-ai-in-film-industry-2026-review_2.jpg",
+      "assets/images/2026-12-15-ai-in-film-industry-2026-review_3.jpg",
+      "assets/images/2026-12-15-ai-in-film-industry-2026-review_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-15-android-17-motorola-razr-fold-update",
     "slug_ro": "update-android-17-motorola-razr",
     "url": "https://www.androidauthority.com/motorola-razr-fold-android-17-update-us-3746598/",
