@@ -40,6 +40,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-15-android-17-motorola-razr-fold-update_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Windows 11 Performance Issues on Non-TPM PCs</title>
+    <link>https://cioc.online/en/posts/2026-12-15-windows-11-tpm-performance-issues/</link>
+    <guid>https://cioc.online/en/posts/2026-12-15-windows-11-tpm-performance-issues/</guid>
+    <description>Microsoft warns that Windows 11 systems without TPM 2.0 may experience freezes and high CPU usage after recent security updates.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-15-windows-11-tpm-performance-issues_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Samsung Galaxy S27 Pro: New Camera Design Details</title>
     <link>https://cioc.online/en/posts/2026-12-15-samsung-galaxy-s27-pro-camera-design/</link>
     <guid>https://cioc.online/en/posts/2026-12-15-samsung-galaxy-s27-pro-camera-design/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-14-anthropic-ai-agent-infrastructure/</guid>
     <description>Anthropic reveals why enterprise AI agent projects stall due to infrastructure gaps and how to accelerate deployment.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-14-anthropic-ai-agent-infrastructure_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Galaxy S26 Ultra vs iPhone 21 Pro: The 2026 Flagship Duel</title>
-    <link>https://cioc.online/en/posts/2026-12-14-galaxy-s26-ultra-vs-iphone-21/</link>
-    <guid>https://cioc.online/en/posts/2026-12-14-galaxy-s26-ultra-vs-iphone-21/</guid>
-    <description>We compare the Samsung Galaxy S26 Ultra and iPhone 21 Pro in 2026. Which flagship is right for you? Read our in-depth analysis.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-14-galaxy-s26-ultra-vs-iphone-21_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

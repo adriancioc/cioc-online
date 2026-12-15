@@ -182,6 +182,42 @@
     ]
   },
   {
+    "slug": "2026-12-15-windows-11-tpm-performance-issues",
+    "slug_ro": "probleme-performanta-windows-11-tpm",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "Windows 11 TPM",
+    "focus_keyword_en": "Windows 11 TPM",
+    "title_ro": "Windows 11: Probleme de performanță pe PC-urile fără TPM",
+    "title_en": "Windows 11 Performance Issues on Non-TPM PCs",
+    "summary": "Microsoft warns that Windows 11 systems without TPM 2.0 may experience freezes and high CPU usage after recent security updates.",
+    "summary_ro": "Microsoft avertizează că sistemele fără TPM 2.0 pot întâmpina blocaje și erori după actualizările din noiembrie. Află cum să rezolvi problema.",
+    "summary_en": "Microsoft warns that Windows 11 systems without TPM 2.0 may experience freezes and high CPU usage after recent security updates.",
+    "body_ro": "<h2>Windows 11 și cerința TPM 2.0</h2><p>Microsoft a emis recent un avertisment critic pentru utilizatorii de Windows 11 care rulează sistemul de operare pe hardware ce nu îndeplinește cerința de securitate TPM 2.0. Această problemă a devenit vizibilă imediat după instalarea pachetelor de securitate din noiembrie 2026, afectând în special mediile de virtualizare și sistemele configurate prin metode de bypass.</p><h2>Simptomele raportate de utilizatori</h2><p>Conform alertelor oficiale, dispozitivele afectate se confruntă cu o degradare severă a performanței. Utilizatorii au raportat timpi mari de așteptare la pornire, dificultăți la autentificare și aplicații care nu mai răspund la comenzi. În Task Manager, procesul <strong>svchost.exe</strong> ocupă resurse CPU neobișnuit de mari, iar Event Viewer indică erori recurente de tipul <strong>0x80090010</strong> sau <strong>0x80090030</strong>.</p><h2>Cum poți remedia situația</h2><p>Microsoft recomandă activarea modulului TPM 2.0 ca soluție principală pentru a restabili stabilitatea sistemului. Pentru administratorii IT care nu pot face această tranziție imediat, compania oferă posibilitatea utilizării funcției <strong>Known Issue Rollback (KIR)</strong>. Aceasta permite anularea modificărilor aduse de update-ul problematic prin configurarea unor politici de grup (Group Policy) specifice.</p><p>Este esențial de menționat că, dacă dispozitivul a primit un <strong>Hotpatch</strong>, acesta trebuie dezinstalat înainte de aplicarea procedurii de rollback. De asemenea, Microsoft continuă investigațiile privind eșecurile de instalare ale update-urilor cumulative, cum ar fi eroarea 0x800f081f raportată de utilizatori în luna decembrie.</p><p>Această situație subliniază încă o dată poziția Microsoft conform căreia TPM 2.0 reprezintă un standard non-negociabil pentru viitorul Windows, încercările de a ocoli această cerință ducând inevitabil la instabilitate pe termen lung.</p>",
+    "body_en": "<h2>Windows 11 and the TPM 2.0 Requirement</h2><p>Microsoft has issued a critical warning for Windows 11 users running the operating system on hardware that does not meet the TPM 2.0 security requirement. These issues became apparent immediately after installing the November 2026 security updates, particularly affecting virtualized environments and systems configured via bypass methods.</p><h2>Reported System Symptoms</h2><p>According to official alerts, affected devices are experiencing severe performance degradation. Users have reported long startup times, login delays, and unresponsive applications. In Task Manager, the <strong>svchost.exe</strong> process is consuming unusually high CPU resources, while Event Viewer shows recurring errors such as <strong>0x80090010</strong> or <strong>0x80090030</strong>.</p><h2>How to Address the Issue</h2><p>Microsoft recommends enabling the TPM 2.0 module as the primary solution to restore system stability. For IT administrators who cannot make this transition immediately, the company offers the use of the <strong>Known Issue Rollback (KIR)</strong> feature. This allows for the reversal of changes brought by the problematic update through specific Group Policy configurations.</p><p>It is essential to note that if the device has received a <strong>Hotpatch</strong>, it must be uninstalled before applying the rollback procedure. Furthermore, Microsoft is continuing investigations into cumulative update installation failures, such as the 0x800f081f error reported by users in December.</p><p>This situation highlights Microsoft's stance that TPM 2.0 is a non-negotiable standard for the future of Windows, as attempts to bypass this requirement inevitably lead to long-term instability.</p>",
+    "highlights_ro": [
+      "Microsoft confirmă blocaje și consum ridicat de CPU pe Windows 11 fără TPM 2.0.",
+      "Problemele apar după update-urile de securitate din noiembrie 2026.",
+      "Soluția temporară implică activarea TPM 2.0 sau utilizarea Known Issue Rollback (KIR)."
+    ],
+    "highlights_en": [
+      "Microsoft confirms performance degradation on Windows 11 devices lacking TPM 2.0.",
+      "Issues surfaced following the November 2026 security updates.",
+      "Temporary fixes include enabling TPM 2.0 or using Known Issue Rollback (KIR)."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-15T09:54:27+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-15-windows-11-tpm-performance-issues_1.jpg",
+      "assets/images/2026-12-15-windows-11-tpm-performance-issues_2.jpg",
+      "assets/images/2026-12-15-windows-11-tpm-performance-issues_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-15-samsung-galaxy-s27-pro-camera-design",
     "slug_ro": "samsung-galaxy-s27-pro-design-camera",
     "url": "https://www.gsmarena.com/galaxy_s27_pros_fcc_filing_backs_an_earlier_camera_design_cad_leak_shows_how_far_the_cameras_stick_o-news-75909.php",

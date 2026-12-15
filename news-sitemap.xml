@@ -112,6 +112,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-15-windows-11-tpm-performance-issues/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T09:54:27+00:00</news:publication_date>
+      <news:title>Windows 11 Performance Issues on Non-TPM PCs</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-15-windows-11-tpm-performance-issues/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T09:54:27+00:00</news:publication_date>
+      <news:title>Windows 11: Probleme de performanță pe PC-urile fără TPM</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-15-samsung-galaxy-s27-pro-camera-design/</loc>
     <news:news>
       <news:publication>
