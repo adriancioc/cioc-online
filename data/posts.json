@@ -106,6 +106,42 @@
     ]
   },
   {
+    "slug": "2026-12-15-apple-iphone-18-production-march",
+    "slug_ro": "apple-iphone-18-productie-martie",
+    "url": "https://www.gsmarena.com/apple_rumored_to_start_mass_production_of_iphone_18_18e_and_air_2_by_the_end_of_march-news-75918.php",
+    "category": "TELEFOANE",
+    "virality_score": 9,
+    "focus_keyword_ro": "iPhone 18",
+    "focus_keyword_en": "iPhone 18",
+    "title_ro": "Apple pregătește producția iPhone 18 și iPhone Air 2 în martie",
+    "title_en": "Apple to Start Mass Production of iPhone 18 and Air 2",
+    "summary": "Apple is set to begin mass production of the iPhone 18, 18e, and Air 2 in March 2027. Featuring A20 chips and 9GB RAM.",
+    "summary_ro": "Apple începe producția de masă pentru iPhone 18, 18e și iPhone Air 2 în martie 2027. Află detaliile despre noile procesoare A20 și memoria RAM.",
+    "summary_en": "Apple is set to begin mass production of the iPhone 18, 18e, and Air 2 in March 2027. Featuring A20 chips and 9GB RAM.",
+    "body_ro": "<h2>Apple dă startul producției pentru noua generație iPhone</h2><p>Anul 2027 începe în forță pentru Apple, cu planuri clare de a extinde portofoliul de telefoane. Conform rapoartelor recente din industrie, gigantul din Cupertino se pregătește să demareze producția de masă pentru noile modele iPhone 18, 18e și mult așteptatul succesor al modelului Air, iPhone Air 2, începând cu finalul lunii martie.</p><p>Producția va fi împărțită între partenerii strategici ai Apple: Foxconn se va ocupa de asamblarea modelelor iPhone 18 și iPhone Air 2, în timp ce Pegatron va prelua responsabilitatea pentru varianta mai accesibilă, iPhone 18e. Această mișcare vine după o serie de amânări cauzate, se pare, de fluctuațiile prețurilor la componentele de memorie.</p><h2>Performanță și specificații tehnice</h2><p>Sub capotă, noile dispozitive vor beneficia de tehnologia avansată a celor de la TSMC. Se așteaptă ca seria iPhone 18 să utilizeze procesoare construite pe nodul de 2nm, sub numele de Apple A20. În timp ce modelele standard 18 și 18e vor primi varianta A20, zvonurile indică faptul că iPhone Air 2 ar putea fi echipat cu un chipset A20 Pro, oferind un plus de putere grafică.</p><p>Un alt detaliu important este creșterea capacității de memorie RAM. Noile iPhone 18 și 18e vor fi dotate cu 9GB RAM, o îmbunătățire față de cei 8GB prezenți pe generația anterioară. Această modificare ar trebui să ofere o experiență mai fluidă în utilizarea aplicațiilor complexe și a funcțiilor de inteligență artificială.</p><h2>Samsung și cursa pentru memoria HBM4E</h2><p>În paralel cu noutățile Apple, Samsung a anunțat că accelerează producția de memorie HBM4E, cu startul programat tot pentru luna martie 2027. Această tehnologie este esențială pentru acceleratoarele AI, precum viitorul Nvidia Vera Rubin Ultra. Samsung vizează o capacitate de 48GB pentru versiunile cu 12 straturi, consolidându-și poziția în fața competiției.</p><p>Această expansiune a producției de memorii de înaltă performanță ar putea menține presiunea asupra prețurilor componentelor pentru dispozitivele mobile, pe măsură ce resursele sunt direcționate către centrele de date AI. Rămâne de văzut cum vor influența aceste schimbări strategice piața globală de smartphone-uri în a doua jumătate a anului.</p>",
+    "body_en": "<h2>Apple Gears Up for iPhone 18 Production</h2><p>Apple's 2027 roadmap is taking shape as the company prepares to fill out its iPhone 18 generation. Reports indicate that mass production for the vanilla iPhone 18, the affordable 18e, and the new iPhone Air 2 is scheduled to kick off by the end of March. This launch window suggests a spring release for the trio.</p><p>Manufacturing duties are split among key partners. Foxconn is reportedly handling the iPhone 18 and iPhone Air 2, while Pegatron is tasked with the iPhone 18e. The production timeline was reportedly delayed previously due to strategic decisions regarding memory costs, but the assembly lines are now ready to ramp up.</p><h2>Technical Upgrades and Hardware</h2><p>The upcoming models will leverage TSMC’s cutting-edge 2nm process. The new Apple A20 chipset is expected to power the iPhone 18 and 18e, while the iPhone Air 2 is rumored to feature an A20 Pro variant. These chips are designed to handle increasing demands for on-device processing.</p><p>Memory is also getting a boost. The iPhone 18 and 18e are expected to feature 9GB of RAM, a slight increase from the 8GB found in the iPhone 17 series. This change is likely aimed at supporting more intensive multitasking and AI-driven features, which are becoming standard expectations for modern smartphones.</p><h2>Samsung’s HBM4E Push</h2><p>Meanwhile, the semiconductor industry is seeing a major shift as Samsung moves its HBM4E mass production up to March 2027. This move is timed to align with the launch of Nvidia’s next-generation AI accelerator, the Vera Rubin Ultra. Samsung's 12-layer HBM4E modules will offer 48GB of capacity, providing a significant performance jump over current standards.</p><p>As Samsung shifts more capacity toward high-margin HBM memory, the industry continues to face tight supply conditions for consumer-grade RAM. This ongoing focus on AI infrastructure remains a critical factor in the hardware ecosystem, potentially impacting component availability and pricing for the broader mobile market throughout the year.</p>",
+    "highlights_ro": [
+      "Apple începe producția de masă pentru iPhone 18, 18e și Air 2 la sfârșitul lunii martie.",
+      "Noile modele vor folosi procesoare Apple A20 pe 2nm și vor avea 9GB RAM.",
+      "Samsung accelerează producția de memorie HBM4E pentru a susține cererea de AI."
+    ],
+    "highlights_en": [
+      "Apple targets late March for mass production of iPhone 18, 18e, and Air 2.",
+      "The new lineup will feature 2nm A20 chips and a memory bump to 9GB RAM.",
+      "Samsung is accelerating HBM4E memory production to meet AI accelerator demand."
+    ],
+    "story_type": "rumor_leak",
+    "published_at": "2026-12-15T15:47:02+00:00",
+    "source_names": [
+      "GSMArena"
+    ],
+    "images": [
+      "assets/images/2026-12-15-apple-iphone-18-production-march_1.jpg",
+      "assets/images/2026-12-15-apple-iphone-18-production-march_2.jpg",
+      "assets/images/2026-12-15-apple-iphone-18-production-march_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-15-3-hidden-phone-tricks-2026",
     "slug_ro": "3-trucuri-ascunse-telefon-2026",
     "url": "https://cioc.online/evergreen/tip-auto-23",
