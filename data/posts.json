@@ -106,6 +106,45 @@
     ]
   },
   {
+    "slug": "2026-12-15-android-17-motorola-razr-fold-update",
+    "slug_ro": "update-android-17-motorola-razr",
+    "url": "https://www.androidauthority.com/motorola-razr-fold-android-17-update-us-3746598/",
+    "category": "TECH",
+    "virality_score": 8,
+    "focus_keyword_ro": "Android 17 Motorola Razr Fold",
+    "focus_keyword_en": "Android 17 Motorola Razr Fold",
+    "title_ro": "Android 17 ajunge pe Motorola Razr Fold: Ce trebuie să știi",
+    "title_en": "Motorola Razr Fold Gets Android 17: Key Features and Details",
+    "summary": "Motorola Razr Fold is receiving the stable Android 17 update in the US. Check out the new features, including stackable widgets and notification upgrades.",
+    "summary_ro": "Motorola Razr Fold primește oficial actualizarea Android 17 în SUA. Află noutățile software și cum să verifici disponibilitatea pe dispozitivul tău.",
+    "summary_en": "Motorola Razr Fold is receiving the stable Android 17 update in the US. Check out the new features, including stackable widgets and notification upgrades.",
+    "body_ro": "<h2>Android 17 pe Motorola Razr Fold: O actualizare mult așteptată</h2><p>Proprietarii de Motorola Razr Fold din Statele Unite au început să primească mult așteptata actualizare la Android 17. După ce utilizatorii din Europa au avut acces la acest pachet software încă din luna noiembrie, Motorola extinde acum disponibilitatea și pentru piața americană. Această tranziție a fost una mai lentă decât în cazul altor dispozitive, compania explicând că a fost nevoie de timp suplimentar pentru a optimiza experiența specifică ecranelor pliabile.</p><h2>Noutăți software și îmbunătățiri</h2><p>Actualizarea, identificată prin build-ul A171WB.27-36, ocupă aproximativ 4.14GB. Dincolo de optimizările pentru multitasking și tranzițiile între cele două ecrane, utilizatorii primesc o serie de funcționalități noi care îmbunătățesc productivitatea și personalizarea:</p><ul><li><strong>Widget-uri stivuibile:</strong> O funcție care permite economisirea spațiului pe ecranul principal prin gruparea widget-urilor preferate.</li><li><strong>Personalizare avansată:</strong> Posibilitatea de a aplica pictograme tematice și de a ascunde etichetele tile-urilor din Quick Settings.</li><li><strong>Notificări inteligente:</strong> Sistemul introduce Live Updates pentru informații în timp real și rezumate pentru conversațiile lungi, folosind machine learning pentru a separa mesajele personale de alerte.</li><li><strong>Control HDR:</strong> O funcție utilă pentru utilizarea pe timp de noapte, permițând reducerea luminozității HDR sau dezactivarea completă a acesteia.</li></ul><h2>Cum verifici disponibilitatea</h2><p>Rollout-ul se desfășoară în etape, fiind raportat deja pe dispozitive deblocate din rețele precum Verizon și US Mobile. Dacă deții un Motorola Razr Fold, poți verifica dacă update-ul este pregătit pentru instalare accesând <strong>Setări > Actualizări sistem</strong>. Motorola a promis suport software pentru acest model până în martie 2033, ceea ce oferă o perspectivă optimistă pentru viitoarele iterații Android.</p><p>În contextul mai larg al ecosistemului Android, Google continuă testele pentru versiunile viitoare, lansând recent patch-uri de stabilitate pentru utilizatorii înscriși în programul Beta pe dispozitivele Pixel. În același timp, piața americană vede și alte evoluții, precum extinderea funcției iPhone Handoff pe rețeaua Verizon, demonstrând un dinamism continuu în ceea ce privește opțiunile oferite utilizatorilor de smartphone-uri premium.</p>",
+    "body_en": "<h2>Android 17 Arrives on Motorola Razr Fold</h2><p>Motorola Razr Fold owners in the United States are finally receiving the stable Android 17 update. Following the initial rollout for European users back in November, the software is now reaching US devices. The delay was attributed to the extra engineering work required to optimize the multitasking experience and screen transitions inherent to the book-style foldable design.</p><h2>What the Update Brings</h2><p>The update, bearing build number A171WB.27-36, weighs in at approximately 4.14GB. It brings a suite of new features designed to enhance the daily user experience:</p><ul><li><strong>Stackable Widgets:</strong> Users can now reclaim home screen real estate by stacking multiple widgets on top of each other.</li><li><strong>Themed Icons:</strong> Expanded support for themed app icons and the ability to hide Quick Settings tile labels for a cleaner look.</li><li><strong>Smarter Notifications:</strong> The update introduces Live Updates for real-time data and notification summaries that condense lengthy messaging threads using machine learning.</li><li><strong>HDR Brightness Control:</strong> A new toggle allows users to reduce or disable HDR brightness, which is particularly beneficial for late-night browsing.</li></ul><h2>How to Update</h2><p>The rollout is happening in stages, with users on unlocked devices and carriers like Verizon and US Mobile reporting availability. To check if your device is ready, navigate to <strong>Settings > System updates</strong>. With Motorola committing to software support through March 2033, users can expect a long lifecycle for their premium foldable.</p><p>This update comes amidst a broader period of activity in the mobile space. Google is actively pushing stability patches for its Pixel Beta program, while carrier-specific features like iPhone Handoff continue to expand across US networks. These updates collectively highlight the ongoing efforts by manufacturers to refine the user experience on both foldable and traditional smartphone form factors.</p>",
+    "highlights_ro": [
+      "Motorola a început distribuția stabilă a Android 17 pentru modelul Razr Fold în SUA.",
+      "Update-ul (build A171WB.27-36) aduce widget-uri stivuibile, notificări inteligente și optimizări pentru ecrane.",
+      "Utilizatorii pot verifica disponibilitatea din meniul de setări al sistemului."
+    ],
+    "highlights_en": [
+      "Motorola has started rolling out the stable Android 17 update for the Razr Fold in the US.",
+      "The update (build A171WB.27-36) includes stackable widgets, notification summaries, and foldable optimizations.",
+      "Users can check for the update via the system settings menu."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-15T10:01:02+00:00",
+    "source_names": [
+      "Android Authority",
+      "9to5Mac",
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-15-android-17-motorola-razr-fold-update_1.jpg",
+      "assets/images/2026-12-15-android-17-motorola-razr-fold-update_2.jpg",
+      "assets/images/2026-12-15-android-17-motorola-razr-fold-update_3.jpg",
+      "assets/images/2026-12-15-android-17-motorola-razr-fold-update_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-15-samsung-galaxy-s27-pro-camera-design",
     "slug_ro": "samsung-galaxy-s27-pro-design-camera",
     "url": "https://www.gsmarena.com/galaxy_s27_pros_fcc_filing_backs_an_earlier_camera_design_cad_leak_shows_how_far_the_cameras_stick_o-news-75909.php",

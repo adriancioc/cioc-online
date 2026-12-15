@@ -68,6 +68,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-15-android-17-motorola-razr-fold-update/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T10:01:02+00:00</news:publication_date>
+      <news:title>Motorola Razr Fold Gets Android 17: Key Features and Details</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-15-android-17-motorola-razr-fold-update/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T10:01:02+00:00</news:publication_date>
+      <news:title>Android 17 ajunge pe Motorola Razr Fold: Ce trebuie să știi</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-15-samsung-galaxy-s27-pro-camera-design/</loc>
     <news:news>
       <news:publication>
