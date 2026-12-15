@@ -34,6 +34,42 @@
     ]
   },
   {
+    "slug": "2026-12-15-gemini-mac-android-update",
+    "slug_ro": "gemini-pentru-mac-si-android-update",
+    "url": "https://9to5google.com/2026/12/15/gemini-mac-messages-mail/",
+    "category": "AI",
+    "virality_score": 9,
+    "focus_keyword_ro": "Gemini pentru Mac",
+    "focus_keyword_en": "Gemini for Mac",
+    "title_ro": "Gemini pentru Mac și Android primește funcții AI avansate",
+    "title_en": "Gemini for Mac and Android gets major AI updates",
+    "summary": "Google rolls out Gemini integrations for Mac and Android, including Messages, Mail, and free computer use capabilities.",
+    "summary_ro": "Google extinde capabilitățile Gemini pe Mac și Android: integrare cu mesaje, mail și funcția de computer use acum gratuită.",
+    "summary_en": "Google rolls out Gemini integrations for Mac and Android, including Messages, Mail, and free computer use capabilities.",
+    "body_ro": "<h2>Gemini devine un asistent real pe Mac și Android</h2><p>Google a lansat o serie de actualizări majore pentru aplicațiile sale Gemini, transformând modul în care interacționăm cu sistemele de operare desktop și mobile. Utilizatorii de Mac pot acum să conecteze Gemini direct la aplicațiile native Apple, precum Mail, Messages, Calendar și Notes. Această schimbare permite asistentului să extragă informații din conversații, să redacteze răspunsuri și să organizeze sarcini direct din fluxul tău de lucru.</p><h2>Computer use devine gratuit</h2><p>Una dintre cele mai așteptate noutăți este eliminarea abonamentului pentru funcția de 'computer use'. Gemini poate acum să preia controlul cursorului, să dea click-uri și să scrie pentru a îndeplini sarcini complexe în locul tău. Această funcționalitate este disponibilă gratuit în regiuni precum SUA, India, Japonia și Coreea de Sud, oferind un nivel de automatizare fără precedent pentru utilizatorii care doresc să eficientizeze sarcinile repetitive.</p><h2>Capabilități noi pe Android și Windows</h2><p>Pe platforma Android, Gemini Live a primit funcții de tip 'agentic'. Acum poți delega sarcini complexe care continuă să ruleze în fundal chiar și după ce ai încheiat sesiunea vocală. Gemini poate lucra simultan în Gmail, Calendar, Drive și Docs pentru a finaliza proiecte, notificându-te imediat ce rezultatul este gata. De asemenea, integrarea cu Google Messages este în faza de testare beta, permițând asistentului să analizeze istoricul conversațiilor pentru a te ajuta cu planificări sau redactări de mesaje.</p><p>Utilizatorii de Windows beneficiază acum de o fereastră de chat mini, accesibilă rapid prin comanda Alt+G, care oferă context suplimentar pentru orice aplicație deschisă. Această actualizare marchează un pas important în strategia Google de a integra inteligența artificială direct în ecosistemele desktop, oferind un mediu de lucru mai fluid și mai conectat.</p>",
+    "body_en": "<h2>Gemini becomes a true assistant on Mac and Android</h2><p>Google has launched a series of major updates for its Gemini apps, fundamentally changing how we interact with desktop and mobile operating systems. Mac users can now connect Gemini directly to native Apple applications, including Mail, Messages, Calendar, and Notes. This allows the assistant to surface information from threads, draft replies, and organize tasks directly within your workflow.</p><h2>Computer use goes free</h2><p>One of the most anticipated changes is the removal of the subscription requirement for the 'computer use' feature. Gemini can now take control of your cursor, click, and type to complete complex tasks on your behalf. This functionality is now available for free in regions including the US, India, Japan, and South Korea, offering a new level of automation for users looking to streamline repetitive tasks.</p><h2>New capabilities on Android and Windows</h2><p>On Android, Gemini Live has received new agentic capabilities. You can now hand off complex tasks that continue to run in the background even after you hang up. Gemini works in parallel across Gmail, Calendar, Drive, and Docs to complete projects, notifying you as soon as the result is ready. Additionally, integration with Google Messages is entering beta, allowing the assistant to pull details from your texts to help with planning or drafting replies.</p><p>Windows users now benefit from a mini chat view, accessible via Alt+G, which provides context for any open application. This update marks a significant step in Google's strategy to embed artificial intelligence directly into desktop ecosystems, providing a more fluid and connected working environment.</p>",
+    "highlights_ro": [
+      "Gemini pentru Mac se integrează acum cu Mail, Messages, Calendar și Notes.",
+      "Funcția 'computer use' devine gratuită pentru utilizatorii din regiunile selectate.",
+      "Gemini Live pe Android poate acum executa sarcini complexe în fundal, chiar și după terminarea apelului."
+    ],
+    "highlights_en": [
+      "Gemini for Mac now integrates with Mail, Messages, Calendar, and Notes.",
+      "The 'computer use' feature is now free for users in supported regions.",
+      "Gemini Live on Android can now handle background tasks after the session ends."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-15T17:36:59+00:00",
+    "source_names": [
+      "9to5Mac",
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-15-gemini-mac-android-update_1.jpg",
+      "assets/images/2026-12-15-gemini-mac-android-update_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-15-3-hidden-phone-tricks-2026",
     "slug_ro": "3-trucuri-ascunse-telefon-2026",
     "url": "https://cioc.online/evergreen/tip-auto-23",
