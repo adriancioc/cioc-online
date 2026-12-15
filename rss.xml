@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Samsung Recognized for Smart TV Accessibility Innovations</title>
+    <link>https://cioc.online/en/posts/2026-12-15-samsung-tv-accessibility-award/</link>
+    <guid>https://cioc.online/en/posts/2026-12-15-samsung-tv-accessibility-award/</guid>
+    <description>Samsung receives GAAD Foundation recognition for its inclusive Smart TV features. Discover how these innovations improve the viewing experience for all.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-15-samsung-tv-accessibility-award_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Claude AI lets you build custom home screen widgets</title>
     <link>https://cioc.online/en/posts/2026-12-14-claude-ai-custom-widgets/</link>
     <guid>https://cioc.online/en/posts/2026-12-14-claude-ai-custom-widgets/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-14-etherscan-breached-microsoft-iis-vulnerabilities/</guid>
     <description>Etherscan confirms server compromise due to the exploitation of critical NemesIIS and IIS2Bleed vulnerabilities in Microsoft infrastructure.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-14-etherscan-breached-microsoft-iis-vulnerabilities_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Samsung introduces Sensory-Friendly mode for TVs</title>
-    <link>https://cioc.online/en/posts/2026-12-14-samsung-sensory-friendly-tv-mode/</link>
-    <guid>https://cioc.online/en/posts/2026-12-14-samsung-sensory-friendly-tv-mode/</guid>
-    <description>Samsung launches Sensory-Friendly mode to make TV viewing more inclusive for people with autism and sensory sensitivities.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-14-samsung-sensory-friendly-tv-mode_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

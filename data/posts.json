@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-15-samsung-tv-accessibility-award",
+    "slug_ro": "samsung-premiat-pentru-accesibilitate-tv",
+    "url": "https://news.samsung.com/global/samsungs-approach-to-smart-tv-accessibility-earns-gaad-foundation-recognition",
+    "category": "TECH",
+    "virality_score": 5,
+    "focus_keyword_ro": "accesibilitate Samsung Smart TV",
+    "focus_keyword_en": "Samsung Smart TV accessibility",
+    "title_ro": "Samsung, premiat pentru accesibilitatea televizoarelor Smart",
+    "title_en": "Samsung Recognized for Smart TV Accessibility Innovations",
+    "summary": "Samsung receives GAAD Foundation recognition for its inclusive Smart TV features. Discover how these innovations improve the viewing experience for all.",
+    "summary_ro": "Samsung a primit recunoașterea GAAD Foundation pentru inovațiile în accesibilitate pe televizoarele sale Smart. Află ce funcții fac diferența.",
+    "summary_en": "Samsung receives GAAD Foundation recognition for its inclusive Smart TV features. Discover how these innovations improve the viewing experience for all.",
+    "body_ro": "<h2>O recunoaștere importantă pentru Samsung</h2><p>Accesibilitatea în tehnologie nu este doar un concept abstract, ci o necesitate cotidiană pentru milioane de utilizatori. Recent, Samsung a primit o recunoaștere oficială din partea GAAD Foundation pentru abordarea sa inovatoare în ceea ce privește televizoarele Smart. Această distincție subliniază eforturile companiei de a integra funcții care fac conținutul media mai ușor de consumat pentru persoanele cu diverse dizabilități.</p><h2>Funcții care schimbă modul în care privim TV-ul</h2><p>Televizoarele Samsung nu se limitează doar la calitatea imaginii sau la puterea procesorului. Inginerii companiei au pus un accent major pe funcții care adesea trec neobservate, dar care sunt esențiale pentru incluziune. Printre cele mai apreciate funcții se numără:</p><ul><li><strong>Citirea subtitrărilor:</strong> Sistemul poate converti textul de pe ecran în voce, facilitând accesul persoanelor cu deficiențe de vedere.</li><li><strong>Limbajul semnelor:</strong> Utilizatorii pot mări fereastra dedicată interpretului în limbajul semnelor, asigurându-se că mesajul este clar și ușor de urmărit.</li><li><strong>Volum personalizat:</strong> Permite membrilor familiei să asculte același program la volume diferite, o funcție vitală pentru cei cu deficiențe de auz.</li></ul><h2>De ce contează acest demers</h2><p>Într-o piață dominată de specificații tehnice brute, cum ar fi rata de refresh sau luminozitatea panoului, este încurajator să vedem un gigant tech care investește în utilitate socială. Această abordare demonstrează că tehnologia poate fi un instrument de egalizare, eliminând barierele care, până nu demult, făceau consumul de media o provocare pentru mulți utilizatori. Recunoașterea din partea GAAD Foundation confirmă faptul că Samsung a reușit să transforme accesibilitatea dintr-o opțiune secundară într-o componentă centrală a experienței de utilizare.</p><p>Pentru utilizatorii finali, aceste funcții nu reprezintă doar un set de setări în meniu, ci posibilitatea de a se bucura de filme, știri și divertisment alături de familie, fără a fi limitați de tehnologie. Este un pas înainte pentru industria TV, care sperăm să fie urmat și de alți producători globali.</p>",
+    "body_en": "<h2>A Milestone for Inclusive Technology</h2><p>Accessibility in consumer electronics is often overlooked, yet it remains a critical factor for millions of users worldwide. Samsung has recently earned official recognition from the GAAD Foundation for its commitment to making Smart TVs more accessible. This award highlights the company's efforts to integrate features that ensure media content is inclusive and usable for everyone, regardless of their physical abilities.</p><h2>Key Features Driving the Experience</h2><p>Samsung's approach goes beyond hardware specifications, focusing on software-driven solutions that remove barriers. The recognized features include:</p><ul><li><strong>Spoken Subtitles:</strong> The TV system can read subtitles aloud, providing essential support for users with visual impairments.</li><li><strong>Sign Language Magnification:</strong> Users can enlarge the dedicated window for sign language interpreters, ensuring clarity and ease of viewing.</li><li><strong>Customized Volume Levels:</strong> This allows family members to enjoy the same program at different volume settings, catering to varying hearing needs.</li></ul><h2>The Impact of Accessible Design</h2><p>In an industry often obsessed with panel brightness and refresh rates, Samsung's focus on accessibility serves as a reminder that technology's true value lies in its ability to connect people. By embedding these tools directly into the operating system, Samsung has turned accessibility from an afterthought into a core pillar of the user experience. This recognition from the GAAD Foundation is a testament to the company's ongoing efforts to create a more inclusive digital landscape.</p><p>For the average consumer, these features represent more than just settings; they represent freedom and independence. Whether it is watching a movie with the family or catching up on the news, these tools ensure that technology serves the user, not the other way around. As the industry evolves, such initiatives set a standard for what consumers should expect from their smart devices in terms of inclusivity and design.</p>",
+    "highlights_ro": [
+      "Samsung a fost premiat de GAAD Foundation pentru funcțiile de accesibilitate integrate în televizoarele sale.",
+      "Funcțiile includ citirea subtitrărilor, mărirea ferestrelor pentru limbajul semnelor și controlul volumului per utilizator.",
+      "Tehnologia elimină barierele de consum media pentru persoanele cu deficiențe de vedere sau auz."
+    ],
+    "highlights_en": [
+      "Samsung has been honored by the GAAD Foundation for its inclusive Smart TV accessibility features.",
+      "Key features include spoken subtitles, sign language window magnification, and multi-user volume control.",
+      "These innovations aim to break down media consumption barriers for users with disabilities."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-15T08:00:00+00:00",
+    "source_names": [
+      "Samsung Newsroom"
+    ],
+    "images": [
+      "assets/images/2026-12-15-samsung-tv-accessibility-award_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-14-claude-ai-custom-widgets",
     "slug_ro": "claude-ai-widget-personalizat",
     "url": "https://claude.com/resources/articles/make-widgets",
