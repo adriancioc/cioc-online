@@ -34,6 +34,42 @@
     ]
   },
   {
+    "slug": "2026-12-15-apple-begins-shipping-texas-mac-minis",
+    "slug_ro": "apple-incepe-productia-mac-mini-texas",
+    "url": "https://www.macrumors.com/2026/12/15/apple-begins-shipping-mac-minis-assembled-in-texas/",
+    "category": "TECH",
+    "virality_score": 7,
+    "focus_keyword_ro": "Apple Mac mini Texas",
+    "focus_keyword_en": "Apple Mac mini Texas production",
+    "title_ro": "Apple începe livrările de Mac mini asamblate în Texas",
+    "title_en": "Apple Begins Shipping Mac Minis Assembled in Texas",
+    "summary": "Apple has started shipping the first Mac mini units assembled at its Houston, Texas facility, marking a shift in its domestic production strategy.",
+    "summary_ro": "Apple a început livrarea primelor unități Mac mini asamblate în fabrica din Houston, Texas, marcând un pas important în producția locală din SUA.",
+    "summary_en": "Apple has started shipping the first Mac mini units assembled at its Houston, Texas facility, marking a shift in its domestic production strategy.",
+    "body_ro": "<h2>O schimbare strategică pentru Apple</h2><p>Apple a confirmat oficial că primele unități Mac mini asamblate în facilitatea din Houston, Texas, au început să fie livrate către clienți. Această mișcare reprezintă o etapă importantă în strategia companiei de a reloca o parte din asamblarea finală a produselor sale pe teritoriul Statelor Unite, colaborând cu partenerul său de lungă durată, Foxconn.</p><h2>Detaliile producției din Texas</h2><p>Anunțată inițial în februarie, inițiativa de a asambla Mac mini în Houston a devenit realitate. Deși componentele sunt în continuare procurate la nivel global, asamblarea finală are loc acum în Texas. Oficialii Apple au subliniat că majoritatea acestor unități sunt destinate pieței americane, în timp ce fabricile din China și Vietnam vor continua să acopere cererea pentru restul piețelor internaționale.</p><p>Această facilitate nu se ocupă doar de computerele de consum. Site-ul din Houston este, de asemenea, responsabil pentru fabricarea serverelor avansate de inteligență artificială, care susțin infrastructura Apple Intelligence. Această dublă funcționalitate subliniază importanța strategică a centrului de producție din Texas pentru planurile pe termen lung ale companiei.</p><h2>Contextul istoric și investițiile viitoare</h2><p>Apple a avut în trecut experiențe de producție locală, cum a fost cazul modelului Mac Pro, însă acel proiect a fost închis odată cu scoaterea din producție a liniei respective. Acum, Mac mini preia rolul de „produs fabricat în SUA” în portofoliul Apple. Compania a anunțat un plan de investiții masiv în Texas, estimat la peste 60 de miliarde de dolari pentru perioada 2025-2028, ca parte a unui angajament mai amplu de 600 de miliarde de dolari în economia americană.</p><p>Pe lângă producție, Apple a deschis în august un Centru de Producție Avansată în aceeași locație. Aici, inginerii companiei oferă instruire studenților și micilor antreprenori despre utilizarea automatizării și a învățării automate în procesele de fabricație, demonstrând o dorință de a integra educația tehnologică în ecosistemul industrial local.</p>",
+    "body_en": "<h2>A Strategic Shift for Apple</h2><p>Apple has officially confirmed that the first Mac mini units assembled at its facility in Houston, Texas, have begun shipping to customers. This move marks a significant milestone in the company's strategy to bring final assembly of its hardware closer to home, working in partnership with Foxconn.</p><h2>Inside the Texas Production Facility</h2><p>First announced in February, the initiative to assemble the Mac mini in Houston is now fully operational. While components are still sourced from suppliers worldwide, the final assembly process is now localized in Texas. Apple operations leadership noted that the majority of these units are destined for the U.S. market, while existing manufacturing hubs in China and Vietnam will continue to supply the rest of the world.</p><p>The Houston site is not just focused on consumer hardware. It is also manufacturing advanced AI servers for Apple's data centers, which are essential for powering Apple Intelligence features. This dual-purpose facility highlights the growing importance of the Texas site in Apple's broader infrastructure and hardware strategy.</p><h2>Historical Context and Future Investments</h2><p>Apple previously manufactured the Mac Pro in the U.S., but that project concluded when the product line was discontinued. The Mac mini now serves as the primary \"Made in the USA\" machine in Apple's current lineup. The company has pledged to invest over $60 billion in Texas between 2025 and 2028, as part of a larger $600 billion commitment to the U.S. economy.</p><p>Beyond manufacturing, Apple opened an Advanced Manufacturing Center at the same site in August. This facility serves as an educational hub where Apple engineers teach students and small business owners about automation and machine learning in manufacturing, further cementing the company's commitment to fostering local technological expertise.</p>",
+    "highlights_ro": [
+      "Apple a început livrările de Mac mini asamblate în fabrica din Houston, Texas.",
+      "Unitățile sunt destinate clienților din SUA, în timp ce producția globală continuă în Asia.",
+      "Fabrica din Texas produce și servere AI pentru centrele de date Apple."
+    ],
+    "highlights_en": [
+      "Apple has started shipping Mac mini units assembled in Houston, Texas.",
+      "These units are primarily for US customers, while Asian production continues.",
+      "The Texas facility also produces AI servers for Apple's data centers."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-15T12:17:49+00:00",
+    "source_names": [
+      "MacRumors",
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-15-apple-begins-shipping-texas-mac-minis_1.jpg",
+      "assets/images/2026-12-15-apple-begins-shipping-texas-mac-minis_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-15-apple-begins-mac-mini-houston-assembly",
     "slug_ro": "apple-incepe-productia-mac-mini-houston",
     "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
