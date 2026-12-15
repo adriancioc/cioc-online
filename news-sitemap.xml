@@ -200,6 +200,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-14-google-system-updates-december-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T23:59:00+00:00</news:publication_date>
+      <news:title>Google System Updates December 2026: What&#x27;s New</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-14-google-system-updates-december-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14T23:59:00+00:00</news:publication_date>
+      <news:title>Google System Updates decembrie 2026: Ce noutăți aduce</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-14-huawei-pura-x-max-european-launch/</loc>
     <news:news>
       <news:publication>

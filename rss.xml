@@ -68,6 +68,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-15-motorola-razr-flex-2027-vs-iphone_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Google System Updates December 2026: What&#x27;s New</title>
+    <link>https://cioc.online/en/posts/2026-12-14-google-system-updates-december-2026/</link>
+    <guid>https://cioc.online/en/posts/2026-12-14-google-system-updates-december-2026/</guid>
+    <description>Discover the latest changes in the December 2026 Google System Updates for Android, Wear OS, and connected devices.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-14-google-system-updates-december-2026_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Huawei Pura X Max: The Wide Foldable Hits Europe</title>
     <link>https://cioc.online/en/posts/2026-12-14-huawei-pura-x-max-european-launch/</link>
     <guid>https://cioc.online/en/posts/2026-12-14-huawei-pura-x-max-european-launch/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-14-backup-is-now-security-control/</guid>
     <description>Attackers are targeting backup servers before encryption. Learn how to secure your data in the evolving threat landscape.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-14-backup-is-now-security-control_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Anthropic: Infrastructure blocks AI agent deployment</title>
-    <link>https://cioc.online/en/posts/2026-12-14-anthropic-ai-agent-infrastructure/</link>
-    <guid>https://cioc.online/en/posts/2026-12-14-anthropic-ai-agent-infrastructure/</guid>
-    <description>Anthropic reveals why enterprise AI agent projects stall due to infrastructure gaps and how to accelerate deployment.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-14-anthropic-ai-agent-infrastructure_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
