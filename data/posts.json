@@ -368,6 +368,42 @@
     ]
   },
   {
+    "slug": "2026-12-14-gemini-becomes-active-ai-agent",
+    "slug_ro": "gemini-devine-agent-ai-activ",
+    "url": "https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages/",
+    "category": "AI",
+    "virality_score": 9,
+    "focus_keyword_ro": "Gemini agent AI",
+    "focus_keyword_en": "Gemini AI agent",
+    "title_ro": "Gemini devine un agent AI activ: lucrează în fundal și accesează mesajele",
+    "title_en": "Gemini becomes an active AI agent: background tasks and Messages access",
+    "summary": "Google turns Gemini into an active AI agent capable of background task execution and Google Messages integration for better productivity.",
+    "summary_ro": "Google transformă Gemini într-un agent AI capabil să gestioneze sarcini în fundal și să acceseze Google Messages pentru productivitate sporită.",
+    "summary_en": "Google turns Gemini into an active AI agent capable of background task execution and Google Messages integration for better productivity.",
+    "body_ro": "<h2>Gemini trece la nivelul de agent AI autonom</h2><p>Google a anunțat o schimbare majoră pentru ecosistemul său de inteligență artificială. Gemini nu mai este doar un chatbot cu care porți conversații punctuale, ci devine un agent capabil să execute sarcini complexe în fundal, chiar și după ce ai încheiat sesiunea vocală. Această evoluție transformă modul în care interacționăm cu aplicațiile Google zilnice.</p><p>Funcția de „agent” permite acum delegarea unor sarcini multiple într-o singură sesiune vocală. Poți dicta mai multe activități, iar Gemini le va procesa în paralel prin Gmail, Calendar, Drive, Docs și Sheets. Mai mult, AI-ul poate procesa informații vizuale prin camera telefonului sau prin partajarea ecranului, transformând obiectele scanate în liste de cumpărături sau inventare organizate în tabele.</p><h2>Integrare profundă cu Google Messages</h2><p>Una dintre cele mai așteptate funcții este integrarea cu Google Messages. Gemini va putea în curând să analizeze istoricul conversațiilor tale, să te ajute să redactezi răspunsuri și să îți ofere rezumate ale discuțiilor recente. Această funcționalitate este lansată inițial sub formă de beta pentru utilizatorii de Android, Google subliniind că istoricul mesajelor rămâne privat și securizat.</p><p>Pentru a gestiona aceste sarcini, Google a introdus un nou tab de „Agent” în aplicația Gemini. Acesta funcționează ca un fir de chat continuu, similar cu o conversație umană, unde poți reveni oricând pentru a verifica stadiul sarcinilor sau pentru a adăuga noi instrucțiuni. Un element vizual distinctiv, o pictogramă 3D sub formă de scânteie, îți va indica în timp real dacă Gemini lucrează sau așteaptă input-ul tău.</p><h2>Notificări proactive și briefing zilnic</h2><p>Noul agent Gemini nu așteaptă doar întrebările tale. Acesta va oferi un briefing matinal cu prioritățile zilei, conflicte în calendar sau e-mailuri urgente care necesită atenție. Dacă apare o problemă, cum ar fi o factură neplătită sau o programare dublă, Gemini te va notifica proactiv. Această abordare transformă asistentul într-un veritabil secretar digital.</p><p>Google a precizat că acest agent va rămâne discret, intervenind doar atunci când este necesar. Utilizatorii pot ajusta sau dezactiva subiectele despre care primesc notificări direct prin conversație. Această actualizare este disponibilă global, în peste 70 de limbi, marcând un pas important în integrarea AI-ului în viața de zi cu zi a utilizatorilor de Android și iOS.</p>",
+    "body_en": "<h2>Gemini evolves into an autonomous AI agent</h2><p>Google has announced a major shift for its AI ecosystem. Gemini is no longer just a chatbot for point-in-time queries; it is evolving into an agent capable of executing complex tasks in the background, even after you end your voice session. This evolution fundamentally changes how we interact with Google's core productivity suite.</p><p>The new agentic capability allows you to delegate multiple errands in a single voice session. You can rattle off several tasks, and Gemini will work in parallel across Gmail, Calendar, Drive, Docs, and Sheets. Furthermore, the AI can process visual input from your camera or screen sharing, turning scanned items into organized holiday wishlists or inventory sheets.</p><h2>Deep integration with Google Messages</h2><p>One of the most anticipated features is the integration with Google Messages. Gemini will soon be able to pull details from your texts, catch you up on missed chats, and help draft or send replies. This functionality is rolling out initially as a beta for Android users, with Google emphasizing that your full message history remains private and secure.</p><p>To manage these tasks, Google has introduced a new 'Agent' tab in the Gemini app. It functions as a continuous chat thread, similar to a human messaging conversation, where you can return at any time to check task progress or add new instructions. A distinct visual element, an animated 3D spark icon, will indicate in real-time whether Gemini is thinking, working, or waiting for your input.</p><h2>Proactive notifications and daily briefings</h2><p>The new Gemini agent doesn't just wait for your prompts. It will provide a morning briefing covering top priorities, schedule clashes, and urgent emails that require your attention. If an issue arises, such as an unpaid invoice or a double-booking, Gemini will nudge you proactively. This approach turns the assistant into a true digital secretary.</p><p>Google states that the agent remains quiet unless something is worth the nudge. Users can adjust or mute topics conversationally at any time. This update is rolling out globally in over 70 languages, marking a significant step in integrating AI into the daily lives of Android and iOS users.</p>",
+    "highlights_ro": [
+      "Gemini Live primește capabilități de agent care lucrează în paralel în Gmail, Drive și Docs după terminarea conversației.",
+      "Noul Gemini agent introduce un fir de chat continuu și notificări proactive pentru priorități și sarcini urgente.",
+      "Integrarea cu Google Messages permite AI-ului să citească și să redacteze răspunsuri, fiind disponibilă inițial ca beta pe Android."
+    ],
+    "highlights_en": [
+      "Gemini Live gains agentic capabilities to work in parallel across Gmail, Drive, and Docs after the session ends.",
+      "The new Gemini agent introduces a continuous chat thread and proactive notifications for daily priorities.",
+      "Integration with Google Messages allows the AI to catch up on chats and draft replies, rolling out as an Android beta."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-14T17:01:00+00:00",
+    "source_names": [
+      "9to5Google",
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-14-gemini-becomes-active-ai-agent_1.jpg",
+      "assets/images/2026-12-14-gemini-becomes-active-ai-agent_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-14-google-launches-gemini-agent",
     "slug_ro": "google-lanseaza-gemini-agent",
     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",

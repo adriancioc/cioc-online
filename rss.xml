@@ -75,6 +75,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-14-john-ternus-apple-ai-strategy_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Gemini becomes an active AI agent: background tasks and Messages access</title>
+    <link>https://cioc.online/en/posts/2026-12-14-gemini-becomes-active-ai-agent/</link>
+    <guid>https://cioc.online/en/posts/2026-12-14-gemini-becomes-active-ai-agent/</guid>
+    <description>Google turns Gemini into an active AI agent capable of background task execution and Google Messages integration for better productivity.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-14-gemini-becomes-active-ai-agent_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Google Launches Gemini Agent: The AI That Handles Tasks for You</title>
     <link>https://cioc.online/en/posts/2026-12-14-google-launches-gemini-agent/</link>
     <guid>https://cioc.online/en/posts/2026-12-14-google-launches-gemini-agent/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-13-ai-agents-and-apple-ecosystem-future/</guid>
     <description>We explore the impact of AI agents on daily tasks and the latest Apple ecosystem discussions from the recent 9to5Mac Overtime podcast.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-13-ai-agents-and-apple-ecosystem-future_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Huawei Launches EMUI 16 Beta Program: What You Need to Know</title>
-    <link>https://cioc.online/en/posts/2026-12-13-huawei-launches-emui-16-beta/</link>
-    <guid>https://cioc.online/en/posts/2026-12-13-huawei-launches-emui-16-beta/</guid>
-    <description>Huawei has officially launched the EMUI 16 beta program. Discover which devices are eligible and what new features the interface brings to global users.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-13-huawei-launches-emui-16-beta_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
