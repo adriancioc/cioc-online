@@ -144,6 +144,44 @@
     ]
   },
   {
+    "slug": "2026-12-15-apple-home-collection-lg-launch",
+    "slug_ro": "apple-home-collection-lg-camere",
+    "url": "https://www.theverge.com/tech/1056241/apple-home-collection-lg-indoor-camera-hands-on",
+    "category": "GADGETURI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Apple Home Collection",
+    "focus_keyword_en": "Apple Home Collection",
+    "title_ro": "Apple Home Collection: Noile camere LG cu integrare avansată",
+    "title_en": "Apple Home Collection: New LG Cameras with Native Integration",
+    "summary": "Apple launches Apple Home Collection with LG. Discover the new smart cameras featuring native iOS 27.3 integration and advanced privacy controls.",
+    "summary_ro": "Apple lansează Apple Home Collection în colaborare cu LG. Află totul despre noile camere inteligente cu integrare nativă și control prin iOS 27.3.",
+    "summary_en": "Apple launches Apple Home Collection with LG. Discover the new smart cameras featuring native iOS 27.3 integration and advanced privacy controls.",
+    "body_ro": "<h2>O nouă eră pentru Apple Home</h2><p>Apple a făcut un pas important în segmentul smart home prin lansarea <strong>Apple Home Collection</strong>, o gamă de dispozitive dezvoltate în parteneriat cu LG. Această colecție promite să rezolve una dintre cele mai mari frustrări ale utilizatorilor de ecosistem Apple: procesul de configurare anevoios și lipsa funcțiilor avansate în aplicația nativă Home.</p><p>Vedeta colecției este <strong>LG Indoor Cam</strong>, un dispozitiv compact care aduce premieri tehnologice pentru platforma Apple. Cu un preț de 199.95 USD, camera oferă o rezoluție de până la 2.5K și, cel mai important, integrare profundă cu iOS 27.3. Această actualizare permite producătorilor să ofere extensii de control direct în aplicația Home, eliminând necesitatea de a descărca aplicații terțe sau de a crea conturi suplimentare la producători.</p><h2>Funcții avansate și control nativ</h2><p>LG Indoor Cam nu este doar o cameră de supraveghere obișnuită. Dispozitivul dispune de un mecanism de înclinare motorizat care poate fi controlat direct din aplicația Home. De asemenea, include un mod de confidențialitate automat: lentila se înclină în jos și microfonul este dezactivat fizic atunci când utilizatorii ajung acasă, oferind un nivel de siguranță sporit.</p><p>Un alt aspect esențial este stocarea. Toate camerele din noua colecție vin cu 32GB de memorie internă, asigurând înregistrarea evenimentelor chiar și atunci când conexiunea Wi-Fi este indisponibilă. Integrarea cu <strong>HomeKit Secure Video</strong> permite utilizatorilor cu abonament iCloud Plus să păstreze istoricul evenimentelor timp de 10 zile, cu procesare locală și criptare end-to-end.</p><h2>Ecosistemul complet</h2><p>Pe lângă camera de interior, colecția include:</p><ul><li>LG Video Doorbell (249.95 USD)</li><li>LG Outdoor Cam (299.95 USD)</li><li>LG Floodlight Cam (399.95 USD)</li><li>LG Smart Deadbolt Lock (349.95 USD)</li></ul><p>Încuietoarea inteligentă merită o mențiune specială, fiind printre puținele care suportă deblocarea hands-free prin UWB (Ultra-Wideband) în Apple Home. Aceasta detectează prezența telefonului în buzunar și deblochează ușa automat pe măsură ce te apropii. Toate aceste dispozitive utilizează standardul Matter-over-Thread, necesitând un hub Apple Home pentru funcționare optimă. Apple demonstrează astfel că vrea să controleze experiența smart home cap-la-cap, oferind o alternativă coerentă și sigură pentru utilizatorii săi.</p>",
+    "body_en": "<h2>A New Chapter for Apple Home</h2><p>Apple has taken a significant step in the smart home segment with the launch of the <strong>Apple Home Collection</strong>, a series of devices developed in partnership with LG. This collection aims to solve one of the biggest pain points for Apple ecosystem users: the cumbersome setup process and the lack of advanced features within the native Home app.</p><p>The centerpiece of the collection is the <strong>LG Indoor Cam</strong>, a compact device that brings technological firsts to the Apple platform. Priced at $199.95, the camera offers up to 2.5K resolution and, most importantly, deep integration with iOS 27.3. This update allows manufacturers to provide control extensions directly within the Home app, eliminating the need to download third-party apps or create additional manufacturer accounts.</p><h2>Advanced Features and Native Control</h2><p>The LG Indoor Cam is more than just a standard security camera. The device features a motorized tilt mechanism that can be controlled directly from the Home app. It also includes an automatic privacy mode: the lens tilts down and the microphone is physically disabled when users arrive home, providing an enhanced level of security.</p><p>Another essential aspect is storage. All cameras in the new collection come with 32GB of internal memory, ensuring event recording even when the Wi-Fi connection is down. Integration with <strong>HomeKit Secure Video</strong> allows users with an iCloud Plus plan to keep event history for 10 days, with local processing and end-to-end encryption.</p><h2>The Complete Ecosystem</h2><p>Beyond the indoor camera, the collection includes:</p><ul><li>LG Video Doorbell ($249.95)</li><li>LG Outdoor Cam ($299.95)</li><li>LG Floodlight Cam ($399.95)</li><li>LG Smart Deadbolt Lock ($349.95)</li></ul><p>The smart lock deserves special mention, being among the few to support hands-free UWB (Ultra-Wideband) unlocking in Apple Home. It detects your phone in your pocket and automatically unlocks the door as you approach. All these devices use the Matter-over-Thread standard, requiring an Apple Home hub for optimal performance. Apple is clearly demonstrating its commitment to a cohesive, secure, and end-to-end smart home experience.</p>",
+    "highlights_ro": [
+      "Apple a lansat gama Apple Home Collection, o serie de dispozitive smart home dezvoltate cu LG.",
+      "Camera de interior costă 199.95 USD și oferă rezoluție 2.5K, stocare locală și control prin iOS 27.3.",
+      "Integrarea permite controlul nativ al înclinării lentilei direct din aplicația Home, fără alte conturi."
+    ],
+    "highlights_en": [
+      "Apple launched the Apple Home Collection, a new smart home lineup developed with LG.",
+      "The Indoor Cam costs $199.95, featuring 2.5K resolution, local storage, and iOS 27.3 control.",
+      "Native integration allows tilt control directly within the Apple Home app without third-party apps."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-15T17:00:20+00:00",
+    "source_names": [
+      "The Verge"
+    ],
+    "images": [
+      "assets/images/2026-12-15-apple-home-collection-lg-launch_1.jpg",
+      "assets/images/2026-12-15-apple-home-collection-lg-launch_2.jpg",
+      "assets/images/2026-12-15-apple-home-collection-lg-launch_3.jpg",
+      "assets/images/2026-12-15-apple-home-collection-lg-launch_4.jpg",
+      "assets/images/2026-12-15-apple-home-collection-lg-launch_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-15-apple-iphone-18-production-march",
     "slug_ro": "apple-iphone-18-productie-martie",
     "url": "https://www.gsmarena.com/apple_rumored_to_start_mass_production_of_iphone_18_18e_and_air_2_by_the_end_of_march-news-75918.php",

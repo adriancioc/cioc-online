@@ -33,6 +33,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-15-gemini-mac-android-update_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Apple Home Collection: New LG Cameras with Native Integration</title>
+    <link>https://cioc.online/en/posts/2026-12-15-apple-home-collection-lg-launch/</link>
+    <guid>https://cioc.online/en/posts/2026-12-15-apple-home-collection-lg-launch/</guid>
+    <description>Apple launches Apple Home Collection with LG. Discover the new smart cameras featuring native iOS 27.3 integration and advanced privacy controls.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-15-apple-home-collection-lg-launch_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple to Start Mass Production of iPhone 18 and Air 2</title>
     <link>https://cioc.online/en/posts/2026-12-15-apple-iphone-18-production-march/</link>
     <guid>https://cioc.online/en/posts/2026-12-15-apple-iphone-18-production-march/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-14-ipados-27-3-released-features/</guid>
     <description>Apple has officially released iPadOS 27.3 featuring new Apple Pencil tools, Siri AI upgrades, and system-wide improvements for supported iPads.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-14-ipados-27-3-released-features_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Siri AI Arrives on HomePod mini 2: Key Features</title>
-    <link>https://cioc.online/en/posts/2026-12-14-siri-ai-homepod-mini-2-update/</link>
-    <guid>https://cioc.online/en/posts/2026-12-14-siri-ai-homepod-mini-2-update/</guid>
-    <description>Apple released HomePod Software 27.3, bringing Siri AI to the HomePod mini 2. Learn how it works and the requirements for your smart home.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-14-siri-ai-homepod-mini-2-update_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
