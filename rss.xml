@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Samsung Global Goals: Turning Galaxy Usage Into Real-World Change</title>
+    <link>https://cioc.online/en/posts/2026-12-15-samsung-global-goals-impact/</link>
+    <guid>https://cioc.online/en/posts/2026-12-15-samsung-global-goals-impact/</guid>
+    <description>Discover how the Samsung Global Goals app turns daily interactions into support for UNDP projects and global sustainable development.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-15-samsung-global-goals-impact_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple Begins Mac mini Final Assembly in Houston</title>
     <link>https://cioc.online/en/posts/2026-12-15-apple-begins-mac-mini-houston-assembly/</link>
     <guid>https://cioc.online/en/posts/2026-12-15-apple-begins-mac-mini-houston-assembly/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-14-best-video-games-2026/</guid>
     <description>2026 was dominated by GTA VI, but the industry delivered many memorable titles. Here is our curated list of the best games of the year.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-14-best-video-games-2026_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Windows 11 December Update Errors: What You Need to Know</title>
-    <link>https://cioc.online/en/posts/2026-12-14-windows-11-december-update-errors/</link>
-    <guid>https://cioc.online/en/posts/2026-12-14-windows-11-december-update-errors/</guid>
-    <description>Microsoft is investigating installation failures for December 2026 security updates on Windows 11. Learn about error code 0x800f081f.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-14-windows-11-december-update-errors_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
