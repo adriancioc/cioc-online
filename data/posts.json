@@ -294,6 +294,41 @@
     ]
   },
   {
+    "slug": "2026-12-14-siri-ai-homepod-mini-2-update",
+    "slug_ro": "siri-ai-pe-homepod-mini-2",
+    "url": "https://www.macrumors.com/2026/12/14/homepod-27-3-software-siri-ai/",
+    "category": "GADGETURI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Siri AI HomePod mini 2",
+    "focus_keyword_en": "Siri AI HomePod mini 2",
+    "title_ro": "Siri AI vine pe HomePod mini 2: Ce trebuie să știi",
+    "title_en": "Siri AI Arrives on HomePod mini 2: Key Features",
+    "summary": "Apple released HomePod Software 27.3, bringing Siri AI to the HomePod mini 2. Learn how it works and the requirements for your smart home.",
+    "summary_ro": "Apple a lansat HomePod Software 27.3, aducând Siri AI pe HomePod mini 2. Află cum funcționează și de ce ai nevoie de un iPhone compatibil.",
+    "summary_en": "Apple released HomePod Software 27.3, bringing Siri AI to the HomePod mini 2. Learn how it works and the requirements for your smart home.",
+    "body_ro": "<h2>Siri AI ajunge pe HomePod mini 2</h2><p>Apple a lansat oficial actualizarea HomePod Software 27.3, marcând un moment important pentru utilizatorii de boxe inteligente. Cea mai notabilă noutate este integrarea Siri AI pe modelul HomePod mini 2, transformând modul în care interacționăm cu dispozitivul din casă.</p><p>Această funcționalitate aduce o înțelegere mult mai profundă a contextului personal și o bază de cunoștințe extinsă. Siri nu mai este doar un asistent limitat la comenzi simple, ci poate acum să răspundă la întrebări complexe despre diverse subiecte, folosind un limbaj natural și fluid.</p><h2>Cum funcționează integrarea cu Apple Intelligence</h2><p>Deoarece HomePod mini 2 dispune de o memorie RAM limitată de 2GB, Apple a ales o abordare hibridă. Dispozitivul se bazează pe un iPhone sau iPad compatibil cu Apple Intelligence pentru a procesa cererile complexe. Această conexiune permite boxei să acceseze informații din contextul personal al utilizatorului, cum ar fi detalii despre zboruri primite prin mesaje sau organizarea scenariilor smart home.</p><p>Utilizatorii pot acum să controleze mai multe accesorii simultan printr-o singură comandă vocală, cum ar fi stingerea luminilor și activarea unui scenariu de vizionare a filmelor. Este un pas major către o casă inteligentă cu adevărat responsivă.</p><h2>Limitări și disponibilitate</h2><p>Este important de menționat că Siri AI pe HomePod mini 2 este disponibilă inițial în limbile engleză, franceză, japoneză, coreeană, portugheză și spaniolă. De asemenea, funcția necesită configurarea inițială cu un dispozitiv iOS care suportă Apple Intelligence. Modelele mai vechi de HomePod nu vor primi aceste capabilități avansate din cauza limitărilor hardware.</p><p>Actualizarea rezolvă și o problemă tehnică legată de menținerea unei conexiuni persistente cu computerele Mac, îmbunătățind stabilitatea generală a sistemului. Pentru a instala noul software, utilizatorii trebuie să acceseze aplicația Home de pe iPhone sau iPad, să navigheze la setările casei și să verifice disponibilitatea actualizărilor software.</p>",
+    "body_en": "<h2>Siri AI Comes to HomePod mini 2</h2><p>Apple has officially released the HomePod Software 27.3 update, marking a significant milestone for smart speaker users. The most notable addition is the integration of Siri AI on the HomePod mini 2, fundamentally changing how we interact with the device at home.</p><p>This functionality brings a much deeper understanding of personal context and an expanded knowledge base. Siri is no longer just an assistant limited to simple commands; it can now answer complex questions about various topics using natural and fluid language.</p><h2>How Apple Intelligence Integration Works</h2><p>Because the HomePod mini 2 has a limited 2GB RAM, Apple has opted for a hybrid approach. The device relies on a paired iPhone or iPad that supports Apple Intelligence to process complex requests. This connection allows the speaker to access information from the user's personal context, such as flight details received via messages or organizing smart home scenes.</p><p>Users can now control multiple accessories simultaneously with a single voice command, such as turning off the lights and activating a movie night scene. It is a major step toward a truly responsive smart home.</p><h2>Limitations and Availability</h2><p>It is important to note that Siri AI on the HomePod mini 2 is initially available in English, French, Japanese, Korean, Portuguese, and Spanish. Furthermore, the feature requires initial setup with an iOS device that supports Apple Intelligence. Older HomePod models will not receive these advanced capabilities due to hardware limitations.</p><p>The update also addresses a technical issue regarding maintaining a persistent connection with Mac computers, improving overall system stability. To install the new software, users must access the Home app on their iPhone or iPad, navigate to home settings, and check for software updates.</p>",
+    "highlights_ro": [
+      "Apple a lansat actualizarea software 27.3 pentru gama HomePod.",
+      "HomePod mini 2 primește funcții Siri AI bazate pe Apple Intelligence.",
+      "Procesarea necesită un iPhone sau iPad compatibil pentru a rula cerințele complexe."
+    ],
+    "highlights_en": [
+      "Apple released HomePod Software 27.3 for its smart speaker lineup.",
+      "HomePod mini 2 now supports Siri AI powered by Apple Intelligence.",
+      "The feature requires a paired Apple Intelligence-enabled iPhone or iPad."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-14T18:12:00+00:00",
+    "source_names": [
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-14-siri-ai-homepod-mini-2-update_1.jpg",
+      "assets/images/2026-12-14-siri-ai-homepod-mini-2-update_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-14-sony-headphone-deals-amazon-us",
     "slug_ro": "reduceri-sony-casti-wireless-amazon-us",
     "url": "https://www.gsmarena.com/deals_sony_wireless_headphones_overear_and_tws_are_on_sale_at_amazon_us-news-75901.php",
