@@ -24,6 +24,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-15-3-hidden-phone-tricks-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T13:30:04.944631+00:00</news:publication_date>
+      <news:title>3 Hidden Phone Tricks and Settings You Must Know in 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-15-3-hidden-phone-tricks-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T13:30:04.944631+00:00</news:publication_date>
+      <news:title>3 Trucuri și setări ascunse pe telefon pe care trebuie să le știi în 2026</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-15-apple-begins-shipping-texas-mac-minis/</loc>
     <news:news>
       <news:publication>
@@ -1341,50 +1363,6 @@
       </news:publication>
       <news:publication_date>2026-12-13T14:00:00+00:00</news:publication_date>
       <news:title>Cum să te deconectezi cu Google Pixel: Trucuri de Digital Wellbeing</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-13-top-3-tech-news-december-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T13:30:05.015462+00:00</news:publication_date>
-      <news:title>Top 3 Tech News of the Week: One UI 9.5 and iOS 27.3</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-13-top-3-tech-news-december-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T13:30:05.015462+00:00</news:publication_date>
-      <news:title>Top 3 Știri Tech ale Săptămânii: One UI 9.5 și iOS 27.3</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-13-new-android-auto-beta-interface/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T12:50:52+00:00</news:publication_date>
-      <news:title>Google rolls out new Android Auto interface: Cielo update details</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-13-new-android-auto-beta-interface/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T12:50:52+00:00</news:publication_date>
-      <news:title>Google lansează noua interfață Android Auto: Ce aduce update-ul Cielo</news:title>
     </news:news>
   </url>
 </urlset>
