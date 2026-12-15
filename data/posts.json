@@ -253,6 +253,40 @@
     ]
   },
   {
+    "slug": "2026-12-14-anthropic-launches-claude-reseller-program",
+    "slug_ro": "anthropic-lanseaza-program-revanzatori-claude",
+    "url": "https://claude.com/resources/articles/introducing-reseller-program",
+    "category": "AI",
+    "virality_score": 6,
+    "focus_keyword_ro": "Anthropic Claude program revanzatori",
+    "focus_keyword_en": "Anthropic Claude reseller program",
+    "title_ro": "Anthropic extinde Claude prin noi parteneriate strategice",
+    "title_en": "Anthropic Expands Claude via New Reseller Program",
+    "summary": "Anthropic introduces a new reseller program for the Claude Partner Network, initially focusing on the Japanese and Korean markets.",
+    "summary_ro": "Anthropic lansează un program de revânzători pentru rețeaua Claude Partner, concentrându-se pe piețele din Japonia și Coreea de Sud.",
+    "summary_en": "Anthropic introduces a new reseller program for the Claude Partner Network, initially focusing on the Japanese and Korean markets.",
+    "body_ro": "<h2>O nouă etapă pentru ecosistemul Claude</h2><p>Anthropic a anunțat oficial lansarea unui program dedicat revânzătorilor în cadrul rețelei Claude Partner. Această mișcare strategică vizează facilitarea adoptării inteligenței artificiale în mediul enterprise, oferind companiilor posibilitatea de a integra tehnologia Claude prin intermediul unor parteneri locali de încredere.</p><h2>Focus pe piețele din Asia</h2><p>Programul debutează cu o prezență puternică în Japonia și Coreea de Sud. Anthropic a selectat nouă parteneri inițiali cu expertiză vastă în integrarea sistemelor IT și securitate. Printre aceștia se numără nume sonore precum Samsung SDS, LG CNS, NEC Corporation și Nomura Research Institute. Această abordare permite clienților să acceseze Claude în limba și moneda locală, beneficiind de contractele existente cu furnizorii lor de servicii.</p><h2>De ce contează acest program pentru companii</h2><p>Pe măsură ce tot mai multe afaceri trec de la testarea AI la implementarea în producție, nevoia de suport tehnic specializat devine critică. Anthropic susține că numărul întreprinderilor care utilizează Claude în Japonia a crescut de zece ori din octombrie 2025. Prin acest program, revânzătorii primesc training dedicat și suport tehnic, asigurându-se că soluțiile AI sunt implementate corect și sigur.</p><h2>Flexibilitate în achiziție</h2><p>Deși programul de revânzători adaugă un nou canal de distribuție, Anthropic menționează că opțiunile existente rămân valabile. Companiile pot continua să achiziționeze acces la Claude direct de la Anthropic sau prin platformele cloud majore precum Amazon Bedrock, Google Cloud și Microsoft Foundry. Această diversificare a canalelor de distribuție oferă companiilor libertatea de a alege modelul de achiziție care se potrivește cel mai bine infrastructurii lor actuale.</p>",
+    "body_en": "<h2>A new phase for the Claude ecosystem</h2><p>Anthropic has officially announced the launch of a dedicated reseller program within the Claude Partner Network. This strategic move aims to facilitate the adoption of artificial intelligence in the enterprise environment, offering companies the ability to integrate Claude technology through trusted local partners.</p><h2>Focus on Asian markets</h2><p>The program debuts with a strong presence in Japan and South Korea. Anthropic has selected nine initial partners with extensive expertise in IT systems integration and security. Among them are major names such as Samsung SDS, LG CNS, NEC Corporation, and the Nomura Research Institute. This approach allows clients to access Claude in their local language and currency, leveraging existing contracts with their service providers.</p><h2>Why this program matters for businesses</h2><p>As more businesses move from testing AI to production deployment, the need for specialized technical support becomes critical. Anthropic states that the number of enterprises using Claude in Japan has increased tenfold since October 2025. Through this program, resellers receive dedicated training and technical support, ensuring that AI solutions are implemented correctly and securely.</p><h2>Flexibility in procurement</h2><p>While the reseller program adds a new distribution channel, Anthropic notes that existing options remain available. Companies can continue to purchase access to Claude directly from Anthropic or through major cloud platforms such as Amazon Bedrock, Google Cloud, and Microsoft Foundry. This diversification of distribution channels gives companies the freedom to choose the procurement model that best fits their current infrastructure.</p>",
+    "highlights_ro": [
+      "Anthropic a introdus un program oficial de revânzători pentru rețeaua Claude Partner.",
+      "Lansarea vizează inițial Japonia și Coreea de Sud, cu 9 parteneri majori precum Samsung SDS și LG CNS.",
+      "Programul permite companiilor să acceseze Claude prin contracte locale și suport tehnic specializat."
+    ],
+    "highlights_en": [
+      "Anthropic has launched an official reseller program for the Claude Partner Network.",
+      "The program launches in Japan and Korea with nine initial partners including Samsung SDS and LG CNS.",
+      "Businesses can now access Claude through local partners for better language and currency support."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-14T21:02:41+00:00",
+    "source_names": [
+      "Anthropic Newsroom"
+    ],
+    "images": [
+      "assets/images/2026-12-14-anthropic-launches-claude-reseller-program_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-14-claude-ai-custom-widgets",
     "slug_ro": "claude-ai-widget-personalizat",
     "url": "https://claude.com/resources/articles/make-widgets",
