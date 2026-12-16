@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Apple and Micron Partner for US-Made 5G Modem Memory</title>
+    <link>https://cioc.online/en/posts/2026-12-16-apple-micron-us-memory-partnership/</link>
+    <guid>https://cioc.online/en/posts/2026-12-16-apple-micron-us-memory-partnership/</guid>
+    <description>Apple and Micron announce an $8.5 billion partnership to manufacture LPDDR5X memory in Virginia, boosting US semiconductor supply chains.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-16-apple-micron-us-memory-partnership_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Samsung and KDDI Partner for AI-Driven 6G Networks</title>
     <link>https://cioc.online/en/posts/2026-12-16-samsung-kddi-ai-6g-partnership/</link>
     <guid>https://cioc.online/en/posts/2026-12-16-samsung-kddi-ai-6g-partnership/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-15-samsung-ufs-5-0-ai-storage/</guid>
     <description>Samsung unveils UFS 5.0, the first storage solution optimized for on-device AI. Discover how it will redefine smartphone performance.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-15-samsung-ufs-5-0-ai-storage_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>HCP Terraform Breach: Why Credential Rotation Isn&#x27;t Enough</title>
-    <link>https://cioc.online/en/posts/2026-12-15-hcp-terraform-security-breach-analysis/</link>
-    <guid>https://cioc.online/en/posts/2026-12-15-hcp-terraform-security-breach-analysis/</guid>
-    <description>HCP Terraform remains suspended after a breach. Learn why rotating keys isn&#x27;t enough and how to manage federated trust relationships in your cloud.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-15-hcp-terraform-security-breach-analysis_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-16-apple-micron-us-memory-partnership/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T14:15:02+00:00</news:publication_date>
+      <news:title>Apple and Micron Partner for US-Made 5G Modem Memory</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-16-apple-micron-us-memory-partnership/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T14:15:02+00:00</news:publication_date>
+      <news:title>Apple și Micron produc memorie pentru modemuri 5G în SUA</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-16-samsung-kddi-ai-6g-partnership/</loc>
     <news:news>
       <news:publication>
@@ -1231,160 +1253,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T18:12:00+00:00</news:publication_date>
       <news:title>Siri AI vine pe HomePod mini 2: Ce trebuie să știi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-sony-headphone-deals-amazon-us/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:49:03+00:00</news:publication_date>
-      <news:title>Sony Wireless Headphones and TWS on Sale at Amazon US</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-sony-headphone-deals-amazon-us/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:49:03+00:00</news:publication_date>
-      <news:title>Reduceri Sony: Căști wireless și TWS la ofertă pe Amazon US</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-john-ternus-apple-ai-strategy/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:37:01+00:00</news:publication_date>
-      <news:title>Apple CEO John Ternus on his daily AI usage and strategy</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-john-ternus-apple-ai-strategy/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:37:01+00:00</news:publication_date>
-      <news:title>John Ternus, CEO Apple: Cum folosește AI-ul în viața de zi cu zi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-gemini-becomes-active-ai-agent/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:01:00+00:00</news:publication_date>
-      <news:title>Gemini becomes an active AI agent: background tasks and Messages access</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-gemini-becomes-active-ai-agent/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:01:00+00:00</news:publication_date>
-      <news:title>Gemini devine un agent AI activ: lucrează în fundal și accesează mesajele</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-google-gemini-agentic-ai-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:00:00+00:00</news:publication_date>
-      <news:title>Google Gemini gets a major agentic AI makeover</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-google-gemini-agentic-ai-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:00:00+00:00</news:publication_date>
-      <news:title>Google Gemini se transformă: Noul agent AI proactiv este aici</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-gemini-live-multitasking-agent-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:00:00+00:00</news:publication_date>
-      <news:title>Gemini Live evolves into a true multitasking AI agent</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-gemini-live-multitasking-agent-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:00:00+00:00</news:publication_date>
-      <news:title>Gemini Live devine un agent AI capabil de multitasking real</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-google-launches-gemini-agent/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:00:00+00:00</news:publication_date>
-      <news:title>Google Launches Gemini Agent: The AI That Handles Tasks for You</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-google-launches-gemini-agent/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T17:00:00+00:00</news:publication_date>
-      <news:title>Google lansează Gemini Agent: AI-ul care îți rezolvă sarcinile singur</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-ios-27-4-siri-ai-expressive/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T16:34:59+00:00</news:publication_date>
-      <news:title>iOS 27.4 expands Siri AI expressive voices to more users</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-ios-27-4-siri-ai-expressive/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T16:34:59+00:00</news:publication_date>
-      <news:title>iOS 27.4 aduce Siri AI cu voci expresive pentru mai mulți utilizatori</news:title>
     </news:news>
   </url>
 </urlset>

@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-16-apple-micron-us-memory-partnership",
+    "slug_ro": "apple-micron-parteneriat-memorie-sua",
+    "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+    "category": "TECH",
+    "virality_score": 5,
+    "focus_keyword_ro": "Apple Micron memorie SUA",
+    "focus_keyword_en": "Apple Micron US memory production",
+    "title_ro": "Apple și Micron produc memorie pentru modemuri 5G în SUA",
+    "title_en": "Apple and Micron Partner for US-Made 5G Modem Memory",
+    "summary": "Apple and Micron announce an $8.5 billion partnership to manufacture LPDDR5X memory in Virginia, boosting US semiconductor supply chains.",
+    "summary_ro": "Apple și Micron anunță un parteneriat strategic de 8,5 miliarde dolari pentru producția de memorie LPDDR5X în Virginia, SUA.",
+    "summary_en": "Apple and Micron announce an $8.5 billion partnership to manufacture LPDDR5X memory in Virginia, boosting US semiconductor supply chains.",
+    "body_ro": "<h2>Un nou pas pentru producția americană de semiconductori</h2><p>Apple și Micron Technology au oficializat un parteneriat strategic major, menit să consolideze producția internă de componente esențiale pentru dispozitivele Apple. Colaborarea se concentrează pe dezvoltarea și fabricarea de soluții de memorie avansate, care vor fi integrate direct în modemurile 5G dezvoltate in-house de către Apple.</p><h2>Investiții masive în fabrica din Virginia</h2><p>Acordul prevede angajamente financiare directe în valoare de aproximativ 8,5 miliarde de dolari. Această sumă va susține achiziția de produse de memorie fabricate în unitatea Micron din Manassas, Virginia. Micron a anunțat, de asemenea, o investiție suplimentară de peste 1 miliard de dolari pentru extinderea capacității de producție în această locație, ridicând investiția totală în statul Virginia la peste 3,5 miliarde de dolari.</p><h2>Tehnologie avansată și obiective pe termen lung</h2><p>Memoria utilizată pentru modemurile 5G va fi bazată pe procesul tehnologic 1α (1-alpha) de la Micron. Aceasta reprezintă prima producție de LPDDR5X pe teritoriul Statelor Unite și cea mai avansată memorie DRAM cu consum redus de energie fabricată vreodată pe plan intern. Producția este estimată să înceapă în cursul anului 2028, cu planuri de operare care se extind dincolo de anul 2030.</p><h2>Strategia Apple pentru lanțul de aprovizionare</h2><p>Acest parteneriat este o componentă esențială a programului Apple American Manufacturing Program (AMP). Obiectivul final al companiei este construirea unui lanț de aprovizionare pentru semiconductori complet american, de la plachetele de siliciu brute până la procesele avansate de ambalare. Apple continuă astfel angajamentul său de 600 de miliarde de dolari pentru investiții în Statele Unite, încercând să reducă dependența de lanțurile de aprovizionare externe pentru componentele critice ale viitoarelor sale produse.</p>",
+    "body_en": "<h2>Expanding domestic semiconductor manufacturing</h2><p>Apple and Micron Technology have announced a strategic partnership aimed at strengthening domestic semiconductor production in the United States. The collaboration centers on developing and manufacturing advanced memory solutions designed to be integrated into Apple’s proprietary 5G cellular modems.</p><h2>Major investment in the Manassas facility</h2><p>The agreement includes approximately $8.5 billion in direct financial commitments, covering memory product purchases from Micron’s facility in Manassas, Virginia. To support this demand, Micron is investing over $1 billion to expand its capacity in Virginia, bringing its total investment in the state to more than $3.5 billion. This expansion is expected to support over 3,100 direct manufacturing and community jobs.</p><h2>Advanced technology and production timeline</h2><p>The memory solution for these modems will utilize Micron’s 1α (1-alpha) process technology. This marks the first domestic production of LPDDR5X memory and represents the most advanced low-power DRAM ever manufactured in the United States. Production is slated to begin in 2028, with operations expected to continue well beyond 2030, addressing the robust global demand for high-performance memory.</p><h2>Apple's domestic supply chain strategy</h2><p>This partnership is a key milestone in Apple’s American Manufacturing Program (AMP). The company is actively pursuing an end-to-end domestic semiconductor supply chain, covering everything from bare wafers to advanced packaging. This initiative aligns with Apple’s broader $600 billion commitment to the U.S. economy, as the company seeks to bolster its resilience against global supply chain constraints and ensure a steady supply of critical components for future hardware.</p>",
+    "highlights_ro": [
+      "Apple și Micron colaborează pentru producția de memorie LPDDR5X destinată modemurilor 5G proprii Apple.",
+      "Investiția totală se ridică la 8,5 miliarde dolari, cu producția programată să înceapă în 2028 în Virginia.",
+      "Acest pas face parte din strategia Apple de a crea un lanț de aprovizionare pentru semiconductori complet american."
+    ],
+    "highlights_en": [
+      "Apple and Micron are partnering to produce LPDDR5X memory for Apple's in-house 5G modems.",
+      "The deal involves $8.5 billion in commitments, with production starting in 2028 in Virginia.",
+      "This move supports Apple's long-term goal of an end-to-end domestic semiconductor supply chain."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-16T14:15:02+00:00",
+    "source_names": [
+      "Apple Newsroom"
+    ],
+    "images": [
+      "assets/images/2026-12-16-apple-micron-us-memory-partnership_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-16-samsung-kddi-ai-6g-partnership",
     "slug_ro": "samsung-kddi-parteneriat-ai-6g",
     "url": "https://news.samsung.com/global/samsung-and-kddi-deepen-strategic-partnership-to-advance-ai-driven-network-evolution",
