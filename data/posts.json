@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-16-apple-fixes-200-mac-vulnerabilities",
+    "slug_ro": "apple-repara-200-vulnerabilitati-mac",
+    "url": "https://www.macrumors.com/2026/12/16/apple-fixes-security-vulnerabilities-on-older-macs/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "securitate macOS",
+    "focus_keyword_en": "macOS security update",
+    "title_ro": "Apple repară peste 200 de vulnerabilități pe Mac-uri",
+    "title_en": "Apple fixes over 200 security vulnerabilities on Macs",
+    "summary": "Apple has released critical updates for macOS Tahoe and Sequoia, patching over 200 security vulnerabilities. Update your Mac immediately.",
+    "summary_ro": "Apple a lansat actualizări critice pentru macOS Tahoe și Sequoia, eliminând peste 200 de vulnerabilități de securitate. Află ce trebuie să faci acum.",
+    "summary_en": "Apple has released critical updates for macOS Tahoe and Sequoia, patching over 200 security vulnerabilities. Update your Mac immediately.",
+    "body_ro": "<h2>Actualizare critică pentru securitatea macOS</h2><p>Apple a lansat în această săptămână actualizări importante pentru sistemele de operare macOS Tahoe 26.7.4 și macOS Sequoia 15.8.4. Aceste versiuni aduc corecții pentru peste 200 de vulnerabilități de securitate, fiind o etapă esențială pentru protecția datelor utilizatorilor. Deși Apple nu a raportat exploatări active ale acestor breșe, instalarea imediată este recomandată.</p><h2>Ce vulnerabilități au fost eliminate</h2><p>Documentația oficială indică faptul că macOS Tahoe 26.7.4 rezolvă 205 vulnerabilități, în timp ce macOS Sequoia 15.8.4 adresează 211 probleme, dintre care 190 sunt comune ambelor sisteme. Printre cele mai notabile riscuri eliminate se numără o vulnerabilitate AirPlay care ar fi putut permite unei aplicații să obțină privilegii de root și o problemă Wi-Fi care ar fi putut expune locația utilizatorului către aplicații neautorizate.</p><h2>Importanța pentru utilizatorii de Mac-uri cu Intel</h2><p>Aceste actualizări sunt vitale pentru posesorii de Mac-uri bazate pe procesoare Intel. Având în vedere că Apple a încetat suportul pentru arhitectura Intel odată cu lansarea macOS Golden Gate în septembrie, aceste patch-uri reprezintă linia principală de apărare pentru hardware-ul mai vechi care încă rulează versiuni compatibile de macOS. Pe lângă sistemul de operare, Apple a lansat și Safari 27.3 pentru a asigura o navigare web mai sigură.</p><h2>Alte actualizări software</h2><p>Pe lângă patch-urile pentru computere, Apple a publicat actualizări și pentru ecosistemul mobil. iOS 26.7.4 și iPadOS 26.7.4 conțin corecții pentru 97 de vulnerabilități suplimentare. Utilizatorii sunt sfătuiți să verifice secțiunea de Actualizări Software din configurările sistemului pentru a se asigura că toate dispozitivele lor rulează cele mai recente versiuni de software disponibile.</p>",
+    "body_en": "<h2>Critical security update for macOS</h2><p>Apple has released significant updates this week for macOS Tahoe 26.7.4 and macOS Sequoia 15.8.4. These versions include fixes for over 200 security vulnerabilities, marking a crucial step for user data protection. While Apple has not indicated that any of these vulnerabilities have been actively exploited, immediate installation is strongly recommended for all users.</p><h2>What vulnerabilities were patched</h2><p>Official documentation reveals that macOS Tahoe 26.7.4 addresses 205 vulnerabilities, while macOS Sequoia 15.8.4 fixes 211, with 190 being common to both systems. Notable fixes include an AirPlay flaw that could have allowed an app to gain root privileges and a Wi-Fi issue that could have exposed a user's location to unauthorized apps.</p><h2>Importance for Intel-based Mac owners</h2><p>These updates are particularly vital for owners of Intel-based Macs. Since Apple dropped support for Intel processors with the release of macOS Golden Gate in September, these patches serve as the primary defense for older hardware still running compatible macOS versions. In addition to the OS patches, Apple also released Safari 27.3 to ensure safer web browsing.</p><h2>Additional software updates</h2><p>Beyond computer patches, Apple also released updates for its mobile ecosystem. iOS 26.7.4 and iPadOS 26.7.4 contain fixes for 97 additional vulnerabilities. Users are advised to check the Software Update section in their system settings to ensure all their devices are running the latest available software versions.</p>",
+    "highlights_ro": [
+      "Apple a lansat patch-uri pentru macOS Tahoe și Sequoia.",
+      "Peste 200 de vulnerabilități de securitate au fost eliminate.",
+      "Actualizarea este critică pentru utilizatorii de Mac-uri Intel."
+    ],
+    "highlights_en": [
+      "Apple released updates for macOS Tahoe and Sequoia.",
+      "Over 200 security vulnerabilities have been patched.",
+      "The update is critical for Intel-based Mac users."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-16T12:08:35+00:00",
+    "source_names": [
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-16-apple-fixes-200-mac-vulnerabilities_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-16-samsung-researchers-named-ieee-fellows",
     "slug_ro": "cercetatori-samsung-numiti-ieee-fellows",
     "url": "https://news.samsung.com/global/samsung-researchers-named-ieee-fellows-for-contributions-to-multimedia-and-imaging-technologies",

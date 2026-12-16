@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-16-apple-fixes-200-mac-vulnerabilities/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T12:08:35+00:00</news:publication_date>
+      <news:title>Apple fixes over 200 security vulnerabilities on Macs</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-16-apple-fixes-200-mac-vulnerabilities/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T12:08:35+00:00</news:publication_date>
+      <news:title>Apple repară peste 200 de vulnerabilități pe Mac-uri</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-16-samsung-researchers-named-ieee-fellows/</loc>
     <news:news>
       <news:publication>
@@ -1209,270 +1231,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T13:16:08+00:00</news:publication_date>
       <news:title>Atenție la software: Zotero și Mailbird, compromise de atacatori</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-macos-running-on-oneplus-pad-3/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T12:28:54+00:00</news:publication_date>
-      <news:title>macOS runs natively on the OnePlus Pad 3 tablet</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-macos-running-on-oneplus-pad-3/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T12:28:54+00:00</news:publication_date>
-      <news:title>macOS rulează nativ pe tableta OnePlus Pad 3</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-apple-2027-product-roadmap/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T12:19:02+00:00</news:publication_date>
-      <news:title>Apple 2027 Roadmap: iPhone 18, iPad and MacBook Air Updates</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-apple-2027-product-roadmap/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T12:19:02+00:00</news:publication_date>
-      <news:title>Apple pregătește un început de an 2027 plin: iPhone 18 și MacBook</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-john-ternus-on-siri-ai-strategy/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T12:15:05+00:00</news:publication_date>
-      <news:title>John Ternus: Apple Is Not Taking a Passive Role in AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-john-ternus-on-siri-ai-strategy/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T12:15:05+00:00</news:publication_date>
-      <news:title>John Ternus: Apple nu adoptă un rol pasiv în dezvoltarea AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-iphone-duo-survives-million-folds/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T12:04:51+00:00</news:publication_date>
-      <news:title>iPhone Duo Survives One Million Folds Without Visible Wear</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-iphone-duo-survives-million-folds/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T12:04:51+00:00</news:publication_date>
-      <news:title>iPhone Duo: Rezistă la un milion de plieri fără urme de uzură</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-best-video-games-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T12:00:00+00:00</news:publication_date>
-      <news:title>The Best Video Games of 2026: Beyond GTA VI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-best-video-games-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T12:00:00+00:00</news:publication_date>
-      <news:title>Cele mai bune jocuri video din 2026: Dincolo de GTA VI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-windows-11-december-update-errors/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T11:46:23+00:00</news:publication_date>
-      <news:title>Windows 11 December Update Errors: What You Need to Know</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-windows-11-december-update-errors/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T11:46:23+00:00</news:publication_date>
-      <news:title>Erori la update-ul Windows 11 din decembrie: Ce trebuie să știi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-benq-screenbar-halo-2-review/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T11:08:42+00:00</news:publication_date>
-      <news:title>BenQ ScreenBar Halo 2: The Ultimate Monitor Light Bar</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-benq-screenbar-halo-2-review/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T11:08:42+00:00</news:publication_date>
-      <news:title>BenQ ScreenBar Halo 2: Lampa care îți schimbă setup-ul de birou</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-honor-watch-6-pro-review/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T10:57:30+00:00</news:publication_date>
-      <news:title>HONOR Watch 6 Pro: Premium Design and 5,500 Nit Display</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-honor-watch-6-pro-review/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T10:57:30+00:00</news:publication_date>
-      <news:title>HONOR Watch 6 Pro: Design premium și ecran de 5.500 niți</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-lineageos-adds-odin3-portal-retroid-pocket/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T10:34:47+00:00</news:publication_date>
-      <news:title>LineageOS Adds Official Support for Odin3 Portal and Retroid Pocket Duo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-lineageos-adds-odin3-portal-retroid-pocket/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T10:34:47+00:00</news:publication_date>
-      <news:title>LineageOS adaugă suport oficial pentru Odin3 Portal și Retroid Pocket Duo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-honor-tablet-x10-note-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T10:16:02+00:00</news:publication_date>
-      <news:title>Honor Tablet X10 Note: 7.5-inch Tablet with Snapdragon 4 Gen 2</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-honor-tablet-x10-note-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T10:16:02+00:00</news:publication_date>
-      <news:title>Honor Tablet X10 Note: Tabletă de 7.5 inch cu Snapdragon 4 Gen 2</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-etherscan-breached-microsoft-iis-vulnerabilities/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T10:03:00+00:00</news:publication_date>
-      <news:title>Etherscan Breached via Critical Microsoft IIS Vulnerabilities</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-etherscan-breached-microsoft-iis-vulnerabilities/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T10:03:00+00:00</news:publication_date>
-      <news:title>Etherscan, compromis prin vulnerabilități critice în Microsoft IIS</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-samsung-sensory-friendly-tv-mode/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T08:00:00+00:00</news:publication_date>
-      <news:title>Samsung introduces Sensory-Friendly mode for TVs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-samsung-sensory-friendly-tv-mode/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T08:00:00+00:00</news:publication_date>
-      <news:title>Samsung lansează modul Sensory-Friendly pentru televizoarele sale</news:title>
     </news:news>
   </url>
 </urlset>
