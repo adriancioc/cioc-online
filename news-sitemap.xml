@@ -376,6 +376,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-16-openai-daybreak-brex-security/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T00:00:00+00:00</news:publication_date>
+      <news:title>OpenAI Daybreak: How Brex Speeds Up Security Reviews</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-16-openai-daybreak-brex-security/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T00:00:00+00:00</news:publication_date>
+      <news:title>OpenAI Daybreak: Cum accelerează Brex reviziile de securitate</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-15-ios-zero-day-hotd0g-exploit/</loc>
     <news:news>
       <news:publication>

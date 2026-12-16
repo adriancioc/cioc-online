@@ -605,6 +605,43 @@
     ]
   },
   {
+    "slug": "2026-12-16-openai-daybreak-brex-security",
+    "slug_ro": "openai-daybreak-securitate-brex",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "category": "SECURITATE",
+    "virality_score": 5,
+    "focus_keyword_ro": "OpenAI Daybreak securitate",
+    "focus_keyword_en": "OpenAI Daybreak security",
+    "title_ro": "OpenAI Daybreak: Cum accelerează Brex reviziile de securitate",
+    "title_en": "OpenAI Daybreak: How Brex Speeds Up Security Reviews",
+    "summary": "Brex is testing OpenAI's Daybreak cybersecurity suite to automate code reviews and reduce false alarms in critical software development.",
+    "summary_ro": "Brex testează suita de securitate OpenAI Daybreak pentru a automatiza reviziile de cod și a reduce alarmele false în procesele critice.",
+    "summary_en": "Brex is testing OpenAI's Daybreak cybersecurity suite to automate code reviews and reduce false alarms in critical software development.",
+    "body_ro": "<h2>Revoluția securității cibernetice prin OpenAI Daybreak</h2><p>Într-o lume în care viteza de dezvoltare software depășește adesea capacitatea echipelor de securitate de a verifica fiecare linie de cod, Brex a găsit o soluție inovatoare. Compania a început testarea suitei <strong>OpenAI Daybreak</strong>, un set de instrumente de securitate cibernetică conceput pentru a automatiza procesele critice de revizuire.</p><p>Eileen Filmus, Head of Trust la Brex, subliniază că provocarea principală a fost decalajul dintre viteza cu care dezvoltatorii scriu codul și timpul necesar pentru a-l securiza. Daybreak intervine exact în acest punct, oferind o analiză asistată de AI care filtrează riscurile înainte ca acestea să ajungă în producție.</p><h2>Cum funcționează colaborarea om-AI</h2><p>Filozofia din spatele implementării este simplă: <strong>„AI-ul propune, omul decide”</strong>. Sistemul Daybreak scanează depozitele de cod, identifică potențiale vulnerabilități și oferă recomandări. Inginerii Brex analizează apoi aceste sugestii, validând soluțiile propuse de AI. Această abordare a dus la o scădere semnificativă a alarmelor false, permițând experților să dedice mai mult timp investigațiilor complexe, în loc să verifice erori banale.</p><p>Un aspect crucial pentru Brex a fost conformitatea cu standardele de date enterprise. OpenAI a asigurat controlul strict al retenției datelor și a garantat că informațiile Brex nu sunt utilizate pentru antrenarea modelelor, un factor decisiv în adoptarea tehnologiei.</p><h2>Impactul asupra eficienței operaționale</h2><p>Echipele de securitate sunt adesea copleșite de numărul mare de instrumente și alerte. Daybreak nu înlocuiește echipa umană, ci acționează ca un multiplicator de forță. Prin reducerea zgomotului de fond, inginerii pot identifica mai rapid defectele de securitate care ar putea afecta tranzacțiile financiare sau gestionarea cheltuielilor clienților.</p><p>Brex continuă să testeze capabilitățile suitei, obiectivul fiind acela de a fixa vulnerabilitățile înainte ca acestea să devină riscuri reale. Această integrare demonstrează cum instrumentele AI pot transforma securitatea cibernetică dintr-un blocaj într-un proces fluid și scalabil, esențial pentru orice companie care gestionează volume mari de tranzacții financiare.</p>",
+    "body_en": "<h2>Transforming Cybersecurity with OpenAI Daybreak</h2><p>In an era where software development speed often outpaces the capacity of security teams to review every line of code, Brex has turned to innovation. The company has begun testing <strong>OpenAI Daybreak</strong>, a suite of cybersecurity tools designed to automate critical review processes.</p><p>Eileen Filmus, Head of Trust at Brex, highlights that the main challenge was the gap between the speed at which developers ship code and the time required to secure it. Daybreak addresses this by providing AI-assisted analysis that filters risks before they reach production environments.</p><h2>The Human-AI Collaboration Model</h2><p>The philosophy behind this implementation is straightforward: <strong>“The AI proposes, and a human decides.”</strong> The Daybreak system scans code repositories, identifies potential vulnerabilities, and provides actionable recommendations. Brex engineers then review these suggestions, validating the solutions proposed by the AI. This approach has led to a significant reduction in false alarms, allowing experts to dedicate more time to complex investigations rather than chasing trivial errors.</p><p>A critical factor for Brex was enterprise data compliance. OpenAI ensured strict data retention controls and guaranteed that Brex’s data is not used for model training, which was a decisive factor in the team's choice to adopt the technology.</p><h2>Operational Efficiency and Future Outlook</h2><p>Security teams are often overwhelmed by the sheer volume of tools and alerts. Daybreak does not replace the human team; instead, it acts as a force multiplier. By reducing noise, engineers can more quickly identify security flaws that could impact customer transactions or spending management.</p><p>Brex continues to test the suite's capabilities, with the goal of catching and fixing security flaws before they affect operations. This integration demonstrates how AI tools can transform cybersecurity from a bottleneck into a fluid, scalable process, which is essential for any company handling high volumes of financial transactions.</p>",
+    "highlights_ro": [
+      "Brex adoptă suita de securitate OpenAI Daybreak pentru a eficientiza reviziile de cod.",
+      "Sistemul AI identifică vulnerabilități, permițând inginerilor să se concentreze pe investigații complexe.",
+      "Abordarea 'AI propune, omul decide' reduce alarmele false și accelerează ciclul de dezvoltare software."
+    ],
+    "highlights_en": [
+      "Brex is testing OpenAI's Daybreak security suite to streamline code reviews.",
+      "The AI identifies vulnerabilities, allowing engineers to focus on complex security investigations.",
+      "The 'AI proposes, human decides' model reduces false alarms and accelerates development cycles."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-16T00:00:00+00:00",
+    "source_names": [
+      "OpenAI News"
+    ],
+    "images": [
+      "assets/images/2026-12-16-openai-daybreak-brex-security_1.jpg",
+      "assets/images/2026-12-16-openai-daybreak-brex-security_2.jpg",
+      "assets/images/2026-12-16-openai-daybreak-brex-security_3.jpg",
+      "assets/images/2026-12-16-openai-daybreak-brex-security_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-15-ios-zero-day-hotd0g-exploit",
     "slug_ro": "vulnerabilitate-zero-day-ios-hotd0g",
     "url": "https://www.macrumors.com/2026/12/15/ios-zero-day-exploit-shared/",

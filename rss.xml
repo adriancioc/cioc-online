@@ -124,6 +124,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-16-android-18-beta-shortcuts-badges_1.jpg" medium="image" />
   </item>
   <item>
+    <title>OpenAI Daybreak: How Brex Speeds Up Security Reviews</title>
+    <link>https://cioc.online/en/posts/2026-12-16-openai-daybreak-brex-security/</link>
+    <guid>https://cioc.online/en/posts/2026-12-16-openai-daybreak-brex-security/</guid>
+    <description>Brex is testing OpenAI&#x27;s Daybreak cybersecurity suite to automate code reviews and reduce false alarms in critical software development.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-16-openai-daybreak-brex-security_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Major iOS Zero-Day Exploit Exposed: What You Need to Know</title>
     <link>https://cioc.online/en/posts/2026-12-15-ios-zero-day-hotd0g-exploit/</link>
     <guid>https://cioc.online/en/posts/2026-12-15-ios-zero-day-hotd0g-exploit/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-15-apple-releases-ios-27-4-beta/</guid>
     <description>Apple has released the first iOS 27.4 developer beta. Discover new Safari image search, Siri AI updates, and upcoming conversational search features.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-15-apple-releases-ios-27-4-beta_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>GPT-6 Cyber can now automate complex cyber attacks</title>
-    <link>https://cioc.online/en/posts/2026-12-15-ai-transforms-cybersecurity-threats/</link>
-    <guid>https://cioc.online/en/posts/2026-12-15-ai-transforms-cybersecurity-threats/</guid>
-    <description>OpenAI demonstrates how AI models can create dynamic exploits, forcing security teams to rethink their defense strategies against automated threats.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-15-ai-transforms-cybersecurity-threats_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
