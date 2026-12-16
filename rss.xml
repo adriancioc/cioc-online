@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Apple Vision Pro stock dries up: Is the headset failing?</title>
+    <link>https://cioc.online/en/posts/2026-12-16-apple-vision-pro-stock-dries-up/</link>
+    <guid>https://cioc.online/en/posts/2026-12-16-apple-vision-pro-stock-dries-up/</guid>
+    <description>Apple Vision Pro availability has plummeted in US stores, signaling a potential shift in Apple&#x27;s hardware strategy toward smart glasses.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-16-apple-vision-pro-stock-dries-up_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>iPhone Duo vs iPhone 18 Pro and iPad mini: Which Setup Wins?</title>
     <link>https://cioc.online/en/posts/2026-12-16-iphone-duo-vs-iphone-18-pro/</link>
     <guid>https://cioc.online/en/posts/2026-12-16-iphone-duo-vs-iphone-18-pro/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-15-ai-transforms-cybersecurity-threats/</guid>
     <description>OpenAI demonstrates how AI models can create dynamic exploits, forcing security teams to rethink their defense strategies against automated threats.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-15-ai-transforms-cybersecurity-threats_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google Launches Lyria 4: AI Music Production Revolution</title>
-    <link>https://cioc.online/en/posts/2026-12-15-google-launches-lyria-4-music/</link>
-    <guid>https://cioc.online/en/posts/2026-12-15-google-launches-lyria-4-music/</guid>
-    <description>Google introduces Lyria 4 in Flow Music, an advanced AI model for music composition, audio editing, and precise creative control for musicians.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-15-google-launches-lyria-4-music_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
