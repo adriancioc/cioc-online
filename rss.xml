@@ -12,6 +12,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-16-apple-vision-pro-stock-dries-up_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Gemini for Home adds concise responses and Santa voice</title>
+    <link>https://cioc.online/en/posts/2026-12-16-gemini-for-home-holiday-update/</link>
+    <guid>https://cioc.online/en/posts/2026-12-16-gemini-for-home-holiday-update/</guid>
+    <description>Google updates Gemini for Home with a new concise response mode, richer visual interfaces for Nest Hub, and festive holiday features.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-16-gemini-for-home-holiday-update_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>iPhone Duo vs iPhone 18 Pro and iPad mini: Which Setup Wins?</title>
     <link>https://cioc.online/en/posts/2026-12-16-iphone-duo-vs-iphone-18-pro/</link>
     <guid>https://cioc.online/en/posts/2026-12-16-iphone-duo-vs-iphone-18-pro/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-15-macos-27-4-beta-1-released/</guid>
     <description>Apple has released macOS 27.4 beta 1 for developers. Discover the new features being tested and what changes this update might bring to your Mac.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-15-macos-27-4-beta-1-released_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google adds Gemini tour to Android and renames Wear OS tiles</title>
-    <link>https://cioc.online/en/posts/2026-12-15-google-updates-android-wear-os/</link>
-    <guid>https://cioc.online/en/posts/2026-12-15-google-updates-android-wear-os/</guid>
-    <description>Google introduces a Gemini-powered feature tour for Android and rebrands Wear OS Tiles to Widgets to improve app discoverability.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-15-google-updates-android-wear-os_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
