@@ -102,6 +102,43 @@
     ]
   },
   {
+    "slug": "2026-12-16-critical-gitlab-vite-security-flaws",
+    "slug_ro": "vulnerabilitati-critice-gitlab-vite",
+    "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "vulnerabilitati securitate GitLab Vite",
+    "focus_keyword_en": "critical security flaws GitLab Vite",
+    "title_ro": "Atenție la GitLab și Vite: Vulnerabilități critice descoperite",
+    "title_en": "Critical Security Flaws Found in GitLab and Vite",
+    "summary": "GitLab and Vite have patched critical vulnerabilities that could allow arbitrary code execution. Update your systems immediately to stay secure.",
+    "summary_ro": "GitLab și Vite au remediat vulnerabilități critice care pot permite execuția de cod malițios. Află cum să te protejezi și ce versiuni să instalezi.",
+    "summary_en": "GitLab and Vite have patched critical vulnerabilities that could allow arbitrary code execution. Update your systems immediately to stay secure.",
+    "body_ro": "<h2>Riscuri majore pentru infrastructura software</h2><p>Securitatea digitală a suferit două lovituri importante în ultimele zile, vizând instrumente utilizate masiv de echipele de dezvoltare software la nivel global. Atât platforma GitLab, cât și unealta de build Vite, au fost identificate ca având vulnerabilități critice ce pot fi exploatate de atacatori pentru a prelua controlul asupra sistemelor compromise.</p><h2>Vulnerabilitatea critică din GitLab</h2><p>GitLab a emis actualizări de securitate urgente pentru versiunile Community Edition (CE) și Enterprise Edition (EE). Problema principală, identificată sub codul CVE-2026-151084, rezidă în biblioteca Image::ExifTool. Această vulnerabilitate permite atacatorilor să execute cod Perl arbitrar prin simpla procesare a unor imagini special create. Versiunile afectate variază de la 13.20 până la 13.68, iar utilizatorii sunt sfătuiți să aplice patch-urile imediat pentru a preveni orice tentativă de intruziune.</p><h2>Atacuri asupra ecosistemului Vite</h2><p>Pe de altă parte, instrumentul de dezvoltare Vite se confruntă cu exploatări active. Vulnerabilitatea CVE-2026-140097, cu un scor CVSS de 9.1, permite atacatorilor să injecteze shellcode prin manipularea datelor de configurare, cum ar fi cele legate de chimia bateriilor în simulări. Hackerii folosesc această breșă pentru a instala framework-ul de control Havoc, transformând mediile de dezvoltare în puncte de acces pentru atacuri mai ample asupra rețelelor corporative.</p><h2>Cum să rămâi în siguranță</h2><p>Pentru a minimiza riscurile, echipele IT trebuie să urmeze câțiva pași esențiali:</p><ul><li><strong>Actualizarea GitLab:</strong> Verificați versiunea curentă și instalați imediat patch-ul oficial furnizat de GitLab.</li><li><strong>Auditarea Vite:</strong> Asigurați-vă că proiectele care utilizează Vite sunt actualizate la ultima versiune stabilă care include remedierea pentru CVE-2026-140097.</li><li><strong>Monitorizarea traficului:</strong> Implementați soluții de monitorizare pentru a detecta activități suspecte de tip C2 (Command-and-Control) în rețea.</li></ul><p>Aceste incidente demonstrează vulnerabilitatea lanțului de aprovizionare software. Chiar și uneltele aparent inofensive, precum cele de procesare a imaginilor sau de build, pot deveni vectori de atac dacă nu sunt menținute la zi. Securitatea nu este un proces static, ci o activitate continuă de mentenanță și vigilență.</p>",
+    "body_en": "<h2>Major Risks to Software Infrastructure</h2><p>Digital security has faced two significant blows in recent days, targeting tools widely used by software development teams globally. Both the GitLab platform and the Vite build tool have been identified with critical vulnerabilities that can be exploited by attackers to gain control over compromised systems.</p><h2>The Critical GitLab Vulnerability</h2><p>GitLab has released urgent security updates for its Community Edition (CE) and Enterprise Edition (EE). The core issue, tracked as CVE-2026-151084, resides in the Image::ExifTool library. This vulnerability allows attackers to execute arbitrary Perl code by simply processing specially crafted images. Affected versions range from 13.20 to 13.68, and users are advised to apply the patches immediately to prevent any intrusion attempts.</p><h2>Attacks on the Vite Ecosystem</h2><p>On the other hand, the Vite development tool is facing active exploitation. The vulnerability CVE-2026-140097, with a CVSS score of 9.1, allows attackers to inject shellcode by manipulating configuration data, such as battery chemistry data in simulations. Hackers are using this breach to install the Havoc command-and-control framework, turning development environments into entry points for broader attacks on corporate networks.</p><h2>How to Stay Secure</h2><p>To minimize risks, IT teams must follow a few essential steps:</p><ul><li><strong>Update GitLab:</strong> Check your current version and immediately install the official patch provided by GitLab.</li><li><strong>Audit Vite:</strong> Ensure that projects using Vite are updated to the latest stable version that includes the fix for CVE-2026-140097.</li><li><strong>Monitor Traffic:</strong> Implement monitoring solutions to detect suspicious C2 (Command-and-Control) activity in your network.</li></ul><p>These incidents demonstrate the vulnerability of the software supply chain. Even seemingly harmless tools, such as image processing or build tools, can become attack vectors if they are not kept up to date. Security is not a static process, but a continuous activity of maintenance and vigilance.</p>",
+    "highlights_ro": [
+      "GitLab a remediat o vulnerabilitate critică în biblioteca ExifTool.",
+      "Vite este vizat de hackeri pentru a instala framework-ul Havoc.",
+      "Actualizarea imediată a serverelor și a uneltelor de dezvoltare este esențială."
+    ],
+    "highlights_en": [
+      "GitLab patched a critical flaw in the ExifTool library.",
+      "Vite is being exploited to deploy the Havoc C2 framework.",
+      "Immediate updates for all development environments are mandatory."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-16T11:24:34+00:00",
+    "source_names": [
+      "The Hacker News"
+    ],
+    "images": [
+      "assets/images/2026-12-16-critical-gitlab-vite-security-flaws_1.jpg",
+      "assets/images/2026-12-16-critical-gitlab-vite-security-flaws_2.jpg",
+      "assets/images/2026-12-16-critical-gitlab-vite-security-flaws_3.jpg",
+      "assets/images/2026-12-16-critical-gitlab-vite-security-flaws_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-16-microsoft-fixes-windows-hello-boot-issues",
     "slug_ro": "microsoft-repara-erori-windows-hello",
     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",

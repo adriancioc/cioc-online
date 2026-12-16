@@ -26,6 +26,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-16-apple-holiday-shipping-deadlines_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Critical Security Flaws Found in GitLab and Vite</title>
+    <link>https://cioc.online/en/posts/2026-12-16-critical-gitlab-vite-security-flaws/</link>
+    <guid>https://cioc.online/en/posts/2026-12-16-critical-gitlab-vite-security-flaws/</guid>
+    <description>GitLab and Vite have patched critical vulnerabilities that could allow arbitrary code execution. Update your systems immediately to stay secure.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-16-critical-gitlab-vite-security-flaws_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Microsoft fixes Windows Hello and boot issues</title>
     <link>https://cioc.online/en/posts/2026-12-16-microsoft-fixes-windows-hello-boot-issues/</link>
     <guid>https://cioc.online/en/posts/2026-12-16-microsoft-fixes-windows-hello-boot-issues/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-15-iphone-duo-now-in-stores/</guid>
     <description>Apple has resolved supply issues for the iPhone Duo. You can now pick up your device at local Apple Stores just in time for the holidays.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-15-iphone-duo-now-in-stores_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>3 Hidden Phone Tricks and Settings You Must Know in 2026</title>
-    <link>https://cioc.online/en/posts/2026-12-15-3-hidden-phone-tricks-2026/</link>
-    <guid>https://cioc.online/en/posts/2026-12-15-3-hidden-phone-tricks-2026/</guid>
-    <description>Boost your digital experience with 3 essential hidden settings for 2026. Optimize your battery and security today.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-15-3-hidden-phone-tricks-2026_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
