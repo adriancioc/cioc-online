@@ -112,6 +112,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-15-redsys-payment-gateway-breach-500k-cards/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:53:52+00:00</news:publication_date>
+      <news:title>Major Redsys Breach: 500,000 Credit Cards Exposed</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-15-redsys-payment-gateway-breach-500k-cards/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T20:53:52+00:00</news:publication_date>
+      <news:title>Breach major la Redsys: 500.000 de carduri bancare expuse</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-15-skylight-smart-calendar-deals/</loc>
     <news:news>
       <news:publication>

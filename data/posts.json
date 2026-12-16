@@ -170,6 +170,43 @@
     ]
   },
   {
+    "slug": "2026-12-15-redsys-payment-gateway-breach-500k-cards",
+    "slug_ro": "breach-major-redsys-500000-carduri-expuse",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "breach Redsys carduri",
+    "focus_keyword_en": "Redsys payment breach",
+    "title_ro": "Breach major la Redsys: 500.000 de carduri bancare expuse",
+    "title_en": "Major Redsys Breach: 500,000 Credit Cards Exposed",
+    "summary": "Spanish payment processor Redsys confirms a security breach exposing 500,000 payment cards. Learn how to protect your financial data.",
+    "summary_ro": "Procesorul de plăți Redsys a confirmat o breșă de securitate ce a expus datele a 500.000 de carduri bancare. Află ce trebuie să faci acum.",
+    "summary_en": "Spanish payment processor Redsys confirms a security breach exposing 500,000 payment cards. Learn how to protect your financial data.",
+    "body_ro": "<h2>O breșă de securitate majoră afectează 500.000 de carduri</h2><p>Redsys, cel mai important procesor de plăți electronice din Spania, a confirmat recent o breșă de securitate care a compromis datele a aproximativ 500.000 de carduri bancare. Incidentul, detectat inițial la finalul lunii noiembrie, a vizat infrastructura gateway-ului de plăți online a companiei, ridicând semne de întrebare privind siguranța tranzacțiilor efectuate în mediul digital.</p><h2>Ce date au fost compromise?</h2><p>Conform informațiilor disponibile, atacatorii au reușit să acceseze date sensibile, inclusiv numerele cardurilor bancare, datele de expirare și codurile de securitate CVV. Deși compania a precizat că nu există dovezi imediate privind utilizarea frauduloasă a acestor date, riscul ca acestea să fie vândute pe forumuri de hacking rămâne extrem de ridicat. Redsys a menționat că incidentul a afectat exclusiv utilizatorii care au introdus manual detaliile cardului în timpul plăților online, fără a impacta tranzacțiile fizice sau plățile prin sisteme precum Bizum.</p><h2>Cum să te protejezi în perioada cumpărăturilor</h2><p>Având în vedere că incidentul a avut loc în plin sezon de cumpărături de sărbători, experții în securitate recomandă o vigilență sporită. Este esențial să monitorizezi constant extrasul de cont pentru orice tranzacție suspectă. Cea mai sigură metodă de protecție în acest moment este utilizarea cardurilor virtuale oferite de majoritatea aplicațiilor bancare moderne. Acestea pot fi generate pentru o singură tranzacție sau pot fi blocate instantaneu din aplicație, oferind un strat suplimentar de securitate în cazul în care datele sunt interceptate.</p><h2>Măsurile luate de Redsys</h2><p>Compania a declarat că a neutralizat amenințarea și a îmbunătățit sistemele de monitorizare pentru a preveni incidente similare în viitor. Redsys a colaborat cu autoritățile spaniole de protecție a datelor și cu instituțiile financiare relevante. Deși au fost raportate inițial cifre mai mari, procesorul de plăți a clarificat că impactul real vizează aproximativ 0,34% din totalul instrumentelor de plată pe care le gestionează. În ciuda acestor asigurări, utilizatorii care au efectuat plăți online în Spania în ultima perioadă ar trebui să verifice cu atenție activitatea conturilor lor bancare.</p>",
+    "body_en": "<h2>Major Security Breach Hits Redsys Payment Processor</h2><p>Redsys, the leading electronic payment processor in Spain, has confirmed a significant security breach that compromised the data of approximately 500,000 payment cards. The incident, which was detected at the end of November, targeted the company's e-commerce payment gateway infrastructure, raising serious concerns about the safety of online transactions.</p><h2>What Data Was Compromised?</h2><p>According to reports, attackers successfully accessed sensitive information, including credit card numbers, expiration dates, and CVV security codes. While the company stated there is no current record of fraud associated with the attack, the risk of this data being sold on the dark web remains high. Redsys clarified that the incident only affected users who manually entered their card details during online purchases, leaving physical terminal transactions and saved card payments unaffected.</p><h2>How to Protect Yourself During Shopping Season</h2><p>Given that the breach occurred during the peak holiday shopping period, security experts are urging consumers to remain extra vigilant. It is critical to monitor your bank statements for any suspicious activity. The safest way to protect yourself moving forward is to use virtual disposable cards offered by most modern banking apps. These cards can be generated for a single use or frozen immediately from your phone, providing a vital layer of security if your primary card details are ever intercepted.</p><h2>Redsys Response and Mitigation</h2><p>The company stated that it has neutralized the threat and improved its monitoring systems to prevent similar incidents in the future. Redsys has been coordinating with Spanish financial and data protection authorities. Although initial reports suggested a higher impact, the processor clarified that the breach affected about 0.34% of all payment instruments it manages. Despite these assurances, anyone who has made online payments in Spain recently should carefully review their banking activity for any unauthorized charges.</p>",
+    "highlights_ro": [
+      "Procesorul de plăți spaniol Redsys a suferit o breșă de securitate la finalul lunii noiembrie.",
+      "Aproximativ 500.000 de carduri au fost compromise, incluzând numere, date de expirare și coduri CVV.",
+      "Utilizatorii sunt sfătuiți să folosească carduri virtuale temporare pentru cumpărături online în această perioadă."
+    ],
+    "highlights_en": [
+      "Spanish payment processor Redsys suffered a security breach at the end of November.",
+      "Approximately 500,000 payment cards were compromised, including numbers, expiry dates, and CVV codes.",
+      "Users are advised to use virtual disposable cards for online shopping to mitigate risks."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-15T20:53:52+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-15-redsys-payment-gateway-breach-500k-cards_1.jpg",
+      "assets/images/2026-12-15-redsys-payment-gateway-breach-500k-cards_2.jpg",
+      "assets/images/2026-12-15-redsys-payment-gateway-breach-500k-cards_3.jpg",
+      "assets/images/2026-12-15-redsys-payment-gateway-breach-500k-cards_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-15-skylight-smart-calendar-deals",
     "slug_ro": "reducere-calendare-smart-skylight",
     "url": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
