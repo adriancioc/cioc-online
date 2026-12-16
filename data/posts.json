@@ -527,6 +527,40 @@
     ]
   },
   {
+    "slug": "2026-12-15-claude-science-integrated-into-platform",
+    "slug_ro": "claude-science-integrat-in-platforma",
+    "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Claude Science",
+    "focus_keyword_en": "Claude Science",
+    "title_ro": "Anthropic mută Claude Science direct în platforma Claude",
+    "title_en": "Anthropic moves Claude Science into the main Claude platform",
+    "summary": "Anthropic is integrating Claude Science into web and desktop. Learn how to migrate your projects and what new features are coming to the Claude ecosystem.",
+    "summary_ro": "Anthropic integrează Claude Science în web și desktop. Află cum să îți muți proiectele și ce funcții noi primești în ecosistemul Claude.",
+    "summary_en": "Anthropic is integrating Claude Science into web and desktop. Learn how to migrate your projects and what new features are coming to the Claude ecosystem.",
+    "body_ro": "<h2>O nouă eră pentru cercetarea asistată de AI</h2><p>Anthropic a anunțat o schimbare strategică majoră pentru utilizatorii săi din mediul academic și de cercetare: <strong>Claude Science</strong> părăsește formatul de aplicație standalone pentru a fi integrat direct în ecosistemul principal Claude. Această mutare simplifică fluxul de lucru, permițând cercetătorilor să acceseze instrumentele de analiză avansată direct din browser sau aplicația desktop.</p><h2>Ce se schimbă pentru utilizatori</h2><p>Până acum, Claude Science funcționa ca o entitate separată. Prin această integrare, funcțiile de bază – precum căutarea în baze de date științifice, rularea analizelor complexe pe clustere de calcul și generarea de grafice reproductibile – devin accesibile direct în contul de Claude. Fiecare grafic generat va fi însoțit de codul sursă, asigurând transparența și verificabilitatea rezultatelor.</p><p>Pentru planurile <strong>Team și Enterprise</strong>, această schimbare aduce un avantaj major: posibilitatea de a partaja proiectele cu colegii. Astfel, colaborarea devine mult mai fluidă, iar utilizatorii pot monitoriza analizele de lungă durată de pe orice computer sau chiar prin intermediul aplicației mobile Claude.</p><h2>Migrarea datelor: Pași obligatorii</h2><p>Este important de reținut că datele din aplicația Claude Science nu sunt stocate în contul principal Claude, ci local pe serverele sau computerele unde a fost instalată aplicația. Anthropic nu poate efectua această mutare automat.</p><ul><li>Utilizatorii trebuie să acceseze pagina oficială de migrare de pe computerul unde au instalat aplicația Science.</li><li>Proiectele, fișierele și istoricul conversațiilor trebuie transferate manual.</li><li>Aplicația standalone va fi retrasă treptat: 16 decembrie 2026 pentru planurile Pro/Team și 8 ianuarie 2027 pentru Enterprise.</li></ul><h2>Funcționalități extinse și viitorul cercetării</h2><p>Pe lângă integrarea Science, Anthropic a introdus și alte noutăți, precum plugin-ul Salesforce pentru CRM și posibilitatea de a crea widget-uri personalizate pentru ecranele principale de pe iPhone, iPad sau Android. Claude Science rămâne în beta pentru utilizatorii cu planuri plătite, fără modificări de preț, continuând să fie un instrument esențial în astrofizică, chimie și fizică.</p>",
+    "body_en": "<h2>A new era for AI-assisted research</h2><p>Anthropic has announced a major strategic shift for its academic and research users: <strong>Claude Science</strong> is moving away from its standalone app format to be integrated directly into the main Claude ecosystem. This move streamlines workflows, allowing researchers to access advanced analysis tools directly from their browser or the desktop application.</p><h2>What changes for users</h2><p>Previously, Claude Science functioned as a separate entity. With this integration, core features—such as searching scientific databases, running complex analyses on computing clusters, and generating reproducible figures—become accessible directly within your Claude account. Every generated figure will come with its source code, ensuring transparency and reproducibility.</p><p>For <strong>Team and Enterprise</strong> plans, this shift brings a massive advantage: the ability to share work with colleagues. Collaboration becomes seamless, and users can monitor long-running analyses from any computer or even via the Claude mobile app.</p><h2>Data migration: Essential steps</h2><p>It is crucial to note that data from the Claude Science app is not stored in your main Claude account, but locally on the computers or servers where the app was installed. Anthropic cannot perform this migration automatically.</p><ul><li>Users must visit the official migration page from the computer where the Science app is installed.</li><li>Projects, files, and chat history must be transferred manually.</li><li>The standalone app will be phased out: December 16, 2026, for Pro/Team plans and January 8, 2027, for Enterprise.</li></ul><h2>Expanded capabilities and the future of research</h2><p>Beyond the Science integration, Anthropic has also introduced other updates, such as the Salesforce plugin for CRM and the ability to build custom widgets for iPhone, iPad, or Android home screens. Claude Science remains in beta for paid plan users with no pricing changes, continuing to serve as a vital tool across astrophysics, chemistry, and physics.</p>",
+    "highlights_ro": [
+      "Claude Science devine parte integrantă a platformei Claude pe web și desktop.",
+      "Utilizatorii trebuie să își migreze manual proiectele de pe aplicația standalone până la datele limită.",
+      "Integrarea permite colaborarea în echipă și accesul la analize complexe de pe orice dispozitiv."
+    ],
+    "highlights_en": [
+      "Claude Science is now being integrated directly into the main Claude web and desktop platform.",
+      "Users must manually migrate their projects from the standalone app before the sunset dates.",
+      "The integration enables team collaboration and cross-device access to complex analyses."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-15T18:57:21+00:00",
+    "source_names": [
+      "Anthropic Newsroom"
+    ],
+    "images": [
+      "assets/images/2026-12-15-claude-science-integrated-into-platform_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-15-apple-releases-beta-ipados-watchos-27",
     "slug_ro": "apple-lanseaza-beta-ipados-watchos-27",
     "url": "https://9to5mac.com/2026/12/15/apple-releases-beta-1-for-ipados-27-4-watchos-27-4-more/",
