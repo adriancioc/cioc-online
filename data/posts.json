@@ -68,6 +68,40 @@
     ]
   },
   {
+    "slug": "2026-12-15-gemini-voice-texting-bug",
+    "slug_ro": "gemini-bug-mesaje-voce",
+    "url": "https://www.androidauthority.com/gemini-voice-commands-texting-bug-3746901/",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Google Gemini bug mesaje",
+    "focus_keyword_en": "Google Gemini texting bug",
+    "title_ro": "Google Gemini are probleme: Mesajele hands-free nu mai funcționează",
+    "title_en": "Google Gemini bug breaks hands-free texting on Android",
+    "summary": "Google Gemini is failing to send text messages via voice commands, getting stuck on the 'Connecting to Messages' prompt for many Android users.",
+    "summary_ro": "Utilizatorii Android raportează că Gemini nu mai poate trimite mesaje prin comenzi vocale, blocându-se la pasul de conectare.",
+    "summary_en": "Google Gemini is failing to send text messages via voice commands, getting stuck on the 'Connecting to Messages' prompt for many Android users.",
+    "body_ro": "<h2>Gemini se blochează la sarcini simple</h2><p>Google a investit masiv în capabilitățile multimodale ale Gemini, însă asistentul AI continuă să eșueze la sarcini elementare pe care vechiul Google Assistant le gestiona fără probleme. Recent, utilizatorii de Android au semnalat o eroare frustrantă: imposibilitatea de a trimite mesaje text folosind exclusiv comenzile vocale.</p><p>Conform rapoartelor de pe Reddit și forumurile de suport Google, asistentul înțelege corect comanda, destinatarul și conținutul mesajului. Totuși, în momentul confirmării trimiterii, Gemini rămâne blocat într-o buclă infinită afișând mesajul <strong>Connecting to Messages</strong>. Această eroare anulează complet utilitatea funcției hands-free, fiind critică mai ales pentru utilizatorii care depind de accesibilitate.</p><h2>Dispozitive afectate și aplicații vizate</h2><p>Problema nu pare să fie limitată la un singur model de telefon. Utilizatorii de Samsung Galaxy și Google Pixel au confirmat prezența bug-ului. Deși majoritatea rapoartelor vizează aplicația Google Messages, există utilizatori care au întâmpinat aceeași eroare și în WhatsApp. Interesant este faptul că apelurile vocale inițiate prin Gemini funcționează în continuare, indicând o problemă specifică doar modulului de mesagerie.</p><p>Deși butonul de trimitere manuală apare pe ecran, acesta nu rezolvă problema pentru cei care doresc o experiență complet hands-free. Mai mult, unii utilizatori au raportat că nici măcar apăsarea manuală a butonului nu declanșează întotdeauna trimiterea mesajului.</p><h2>Soluții temporare și stadiul actual</h2><p>Utilizatorii afectați au încercat deja metodele clasice de depanare: ștergerea cache-ului, verificarea permisiunilor și reinstalarea aplicațiilor Google Messages și Gemini. Din păcate, niciuna dintre aceste acțiuni nu a oferit o rezolvare permanentă. Google a fost contactat pentru a oferi clarificări, însă până în acest moment nu a existat un răspuns oficial sau un patch de remediere.</p><p>Dacă te confrunți cu această eroare, este recomandat să verifici dacă ai ultima versiune a aplicației Google instalată, deși șansele ca aceasta să rezolve bug-ul sunt momentan scăzute. Vom monitoriza situația și vom actualiza informațiile imediat ce Google va lansa o soluție oficială pentru acest blocaj al asistentului AI.</p>",
+    "body_en": "<h2>Gemini struggles with basic tasks</h2><p>While Google has made significant strides in improving Gemini's multimodal and agentic capabilities, the AI assistant continues to stumble on fundamental tasks that the legacy Google Assistant handled with ease. Over the past week, numerous Android users have reported that Gemini has lost the ability to send text messages using voice commands.</p><p>According to user reports on Reddit and Google Support forums, the AI assistant correctly understands the command, the dictated message, and the intended contact. However, after the user confirms they want to send the message, Gemini gets stuck on a <strong>Connecting to Messages</strong> prompt. This bug renders the hands-free functionality useless, which is particularly problematic for users who rely on voice commands for accessibility reasons.</p><h2>Widespread impact across devices</h2><p>The issue does not appear to be tied to a specific device model. Reports have come in from both Samsung Galaxy and Google Pixel owners. While the majority of users are encountering the issue within Google Messages, at least one user has reported the same behavior when using WhatsApp. Interestingly, the same users can still initiate phone calls via voice commands, suggesting the bug is isolated to the messaging module.</p><p>Although users have the option to manually tap the Send button within the interface, this defeats the purpose of hands-free operation. Furthermore, some users have noted that tapping the Send button does not always work as intended either, leaving them unable to send messages through the assistant entirely.</p><h2>Troubleshooting and next steps</h2><p>Affected users have attempted common troubleshooting steps, including clearing app caches, verifying permissions, and reinstalling the Google Messages and Gemini apps. None of these actions have proven effective in resolving the issue. We have reached out to Google for more information regarding a potential fix.</p><p>If you are experiencing this bug, keep an eye out for future updates to the Google app, as a server-side fix or a patch is likely required to resolve this bottleneck. We will update this report as soon as more information becomes available from Google or the community.</p>",
+    "highlights_ro": [
+      "Asistentul AI Gemini întâmpină erori critice la trimiterea mesajelor prin comenzi vocale.",
+      "Aplicația rămâne blocată la mesajul 'Connecting to Messages' după dictare.",
+      "Problema afectează atât telefoanele Pixel, cât și Samsung, indiferent de aplicația de mesagerie."
+    ],
+    "highlights_en": [
+      "Google Gemini is experiencing critical failures with hands-free text messaging.",
+      "The AI assistant gets stuck on a 'Connecting to Messages' prompt after dictation.",
+      "The bug affects various devices, including Pixel and Samsung phones, across multiple apps."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-15T21:45:37+00:00",
+    "source_names": [
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-15-gemini-voice-texting-bug_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-15-android-xr-on-htc-vive",
     "slug_ro": "android-xr-pe-htc-vive",
     "url": "https://9to5google.com/2026/12/15/someone-put-android-xr-on-an-htc-vive-headset-and-i-have-a-lot-of-questions/",
