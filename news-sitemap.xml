@@ -46,6 +46,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-16-apple-holiday-shipping-deadlines/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T12:04:49+00:00</news:publication_date>
+      <news:title>Apple Holiday Shipping Deadlines for Christmas Delivery</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-16-apple-holiday-shipping-deadlines/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T12:04:49+00:00</news:publication_date>
+      <news:title>Termene limită pentru livrarea cadourilor Apple de Crăciun</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-16-run-ios-on-android-idroid/</loc>
     <news:news>
       <news:publication>
