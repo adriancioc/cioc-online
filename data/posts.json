@@ -246,6 +246,45 @@
     ]
   },
   {
+    "slug": "2026-12-16-ios-27-3-new-features-iphone",
+    "slug_ro": "ios-27-3-noutati-iphone-duo",
+    "url": "https://www.tomsguide.com/phones/iphones/i-just-installed-ios-27-3-on-my-iphone-duo-heres-what-i-think-so-far-about-face-unlock-reachability-and-auto-lock",
+    "category": "TECH",
+    "virality_score": 9,
+    "focus_keyword_ro": "iOS 27.3 noutăți",
+    "focus_keyword_en": "iOS 27.3 features",
+    "title_ro": "iOS 27.3: Ce aduce nou pentru iPhone Duo și Siri AI",
+    "title_en": "iOS 27.3: New Features for iPhone Duo and Siri AI",
+    "summary": "iOS 27.3 brings exclusive features for iPhone Duo, Siri AI enhancements in Calendar and Notes, plus new options for Apple Home and Fitness+.",
+    "summary_ro": "iOS 27.3 aduce funcții exclusive pentru iPhone Duo, îmbunătățiri Siri AI în Calendar și Notes, plus noi opțiuni pentru Apple Home și Fitness+.",
+    "summary_en": "iOS 27.3 brings exclusive features for iPhone Duo, Siri AI enhancements in Calendar and Notes, plus new options for Apple Home and Fitness+.",
+    "body_ro": "<h2>iOS 27.3: O actualizare majoră pentru ecosistemul Apple</h2><p>Apple a lansat iOS 27.3, o actualizare care aduce îmbunătățiri semnificative atât pentru utilizatorii obișnuiți, cât și pentru posesorii de iPhone Duo. Această versiune se concentrează pe integrarea inteligenței artificiale în aplicațiile native și pe optimizarea experienței pe primul dispozitiv pliabil al companiei.</p><h2>Funcții exclusive pentru iPhone Duo</h2><p>Pentru posesorii de iPhone Duo, iOS 27.3 introduce funcții mult așteptate. Cea mai notabilă este opțiunea de <strong>Face Unlock</strong> utilizând camera frontală de pe ecranul extern. Deși nu beneficiază de senzorii TrueDepth compleți, aceasta oferă o metodă rapidă de deblocare, fiind limitată însă la utilizarea în lumină ambientală suficientă.</p><p>De asemenea, a fost introdusă setarea <em>Close to Lock</em>, care blochează automat dispozitivul la pliere, alături de optimizări pentru funcția <em>Reachability</em>, facilitând utilizarea cu o singură mână pe ecranul extern.</p><h2>Siri AI: Un nou nivel de control</h2><p>Siri AI devine mult mai capabilă în această versiune. Utilizatorii pot acum să gestioneze mult mai eficient aplicația <strong>Calendar</strong>, cu butoane de control mutate în partea de jos pentru acces rapid. Mai mult, Siri poate executa comenzi complexe în <strong>Apple Notes</strong>, permițând salvarea link-urilor și organizarea notițelor prin comenzi vocale precise.</p><h2>Apple Home și Fitness+</h2><p>Apple Home primește o funcție esențială: controlul simultan al mai multor accesorii printr-o singură comandă Siri. În paralel, serviciul <strong>Fitness+</strong> introduce un program de <em>Gym Strength</em>, oferind planuri de antrenament personalizate cu demonstrații video integrate, făcând antrenamentul de forță mult mai accesibil.</p><p>Aceste actualizări, alături de îmbunătățirile aduse Apple One Premier, demonstrează direcția Apple de a transforma Siri într-un asistent cu adevărat util în sarcinile zilnice, consolidând valoarea ecosistemului pentru utilizatorii fideli.</p>",
+    "body_en": "<h2>iOS 27.3: A Major Update for the Apple Ecosystem</h2><p>Apple has launched iOS 27.3, an update that brings significant improvements for both general users and iPhone Duo owners. This version focuses on integrating artificial intelligence into native apps and optimizing the experience on the company's first foldable device.</p><h2>Exclusive Features for iPhone Duo</h2><p>For iPhone Duo owners, iOS 27.3 introduces long-awaited features. The most notable is the <strong>Face Unlock</strong> option using the front camera on the cover screen. Although it lacks the full TrueDepth sensor array, it offers a quick unlocking method, though it is limited to use in sufficient ambient light.</p><p>Additionally, a <em>Close to Lock</em> setting has been introduced, which automatically locks the device when folded, alongside optimizations for the <em>Reachability</em> feature, making one-handed use on the cover screen easier.</p><h2>Siri AI: A New Level of Control</h2><p>Siri AI becomes much more capable in this version. Users can now manage the <strong>Calendar</strong> app more efficiently, with control buttons moved to the bottom for quick access. Furthermore, Siri can execute complex commands in <strong>Apple Notes</strong>, allowing for saving links and organizing notes through precise voice commands.</p><h2>Apple Home and Fitness+</h2><p>Apple Home receives an essential feature: simultaneous control of multiple accessories with a single Siri request. In parallel, the <strong>Fitness+</strong> service introduces a <em>Gym Strength</em> program, offering personalized workout plans with integrated video demonstrations, making strength training much more accessible.</p><p>These updates, along with improvements to Apple One Premier, demonstrate Apple's direction in transforming Siri into a truly useful assistant for daily tasks, strengthening the ecosystem's value for loyal users.</p>",
+    "highlights_ro": [
+      "Apple a lansat iOS 27.3 cu funcții dedicate pentru iPhone Duo și capabilități avansate pentru Siri AI.",
+      "Include Face Unlock pentru ecranul extern, integrare Siri AI în Calendar și Notes, și un nou program Gym Strength.",
+      "Actualizarea rafinează experiența utilizatorului prin comenzi vocale complexe și optimizări pentru ecosistemul Apple Home."
+    ],
+    "highlights_en": [
+      "Apple released iOS 27.3 featuring dedicated updates for iPhone Duo and advanced Siri AI capabilities.",
+      "Includes Face Unlock for the cover screen, Siri AI integration in Calendar and Notes, and a new Gym Strength program.",
+      "The update refines user experience through complex voice commands and optimizations for the Apple Home ecosystem."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-16T10:30:00+00:00",
+    "source_names": [
+      "Tom's Guide",
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-16-ios-27-3-new-features-iphone_1.jpg",
+      "assets/images/2026-12-16-ios-27-3-new-features-iphone_2.jpg",
+      "assets/images/2026-12-16-ios-27-3-new-features-iphone_3.jpg",
+      "assets/images/2026-12-16-ios-27-3-new-features-iphone_4.jpg",
+      "assets/images/2026-12-16-ios-27-3-new-features-iphone_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-16-motorola-signature-27-india-launch",
     "slug_ro": "motorola-signature-27-lansare-india",
     "url": "https://www.gsmarena.com/the_motorola_signature_27_is_now_available_in_india-news-75928.php",

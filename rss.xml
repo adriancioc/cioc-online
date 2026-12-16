@@ -54,6 +54,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-16-microsoft-fixes-windows-hello-boot-issues_1.jpg" medium="image" />
   </item>
   <item>
+    <title>iOS 27.3: New Features for iPhone Duo and Siri AI</title>
+    <link>https://cioc.online/en/posts/2026-12-16-ios-27-3-new-features-iphone/</link>
+    <guid>https://cioc.online/en/posts/2026-12-16-ios-27-3-new-features-iphone/</guid>
+    <description>iOS 27.3 brings exclusive features for iPhone Duo, Siri AI enhancements in Calendar and Notes, plus new options for Apple Home and Fitness+.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-16-ios-27-3-new-features-iphone_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Motorola Signature 27 Launches with 7000mAh Battery and GrapheneOS</title>
     <link>https://cioc.online/en/posts/2026-12-16-motorola-signature-27-india-launch/</link>
     <guid>https://cioc.online/en/posts/2026-12-16-motorola-signature-27-india-launch/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-15-apple-iphone-18-production-march/</guid>
     <description>Apple is set to begin mass production of the iPhone 18, 18e, and Air 2 in March 2027. Featuring A20 chips and 9GB RAM.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-15-apple-iphone-18-production-march_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Samsung UFS 5.0: Next-Gen Storage for On-Device AI</title>
-    <link>https://cioc.online/en/posts/2026-12-15-samsung-ufs-5-0-ai-storage/</link>
-    <guid>https://cioc.online/en/posts/2026-12-15-samsung-ufs-5-0-ai-storage/</guid>
-    <description>Samsung unveils UFS 5.0, the first storage solution optimized for on-device AI. Discover how it will redefine smartphone performance.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-15-samsung-ufs-5-0-ai-storage_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
