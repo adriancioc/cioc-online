@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Major iOS Zero-Day Exploit Exposed: What You Need to Know</title>
+    <link>https://cioc.online/en/posts/2026-12-15-ios-zero-day-hotd0g-exploit/</link>
+    <guid>https://cioc.online/en/posts/2026-12-15-ios-zero-day-hotd0g-exploit/</guid>
+    <description>Researcher releases hotd0g zero-day exploit affecting iOS 15 to 27.3 after Apple failed to patch it for months. Read the full analysis on cioc.online.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-15-ios-zero-day-hotd0g-exploit_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Samsung Global Goals: Turning Galaxy Usage Into Real-World Change</title>
     <link>https://cioc.online/en/posts/2026-12-15-samsung-global-goals-impact/</link>
     <guid>https://cioc.online/en/posts/2026-12-15-samsung-global-goals-impact/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-14-macos-golden-gate-27-3-features/</guid>
     <description>Apple releases macOS Golden Gate 27.3. Discover the new Safari vertical tabs, Live Activities, Siri AI improvements, and enhanced privacy controls.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-14-macos-golden-gate-27-3-features_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple releases macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4</title>
-    <link>https://cioc.online/en/posts/2026-12-14-apple-releases-macos-sequoia-tahoe-update/</link>
-    <guid>https://cioc.online/en/posts/2026-12-14-apple-releases-macos-sequoia-tahoe-update/</guid>
-    <description>Apple has released important security updates for macOS Sequoia and Tahoe. Learn about the critical fixes for AirPlay, Bluetooth, and Messages.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-14-apple-releases-macos-sequoia-tahoe-update_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-15-ios-zero-day-hotd0g-exploit",
+    "slug_ro": "vulnerabilitate-zero-day-ios-hotd0g",
+    "url": "https://www.macrumors.com/2026/12/15/ios-zero-day-exploit-shared/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "vulnerabilitate zero-day iOS",
+    "focus_keyword_en": "iOS zero-day exploit",
+    "title_ro": "Vulnerabilitate zero-day majoră descoperită în iOS: Ce trebuie să știi",
+    "title_en": "Major iOS Zero-Day Exploit Exposed: What You Need to Know",
+    "summary": "Researcher releases hotd0g zero-day exploit affecting iOS 15 to 27.3 after Apple failed to patch it for months. Read the full analysis on cioc.online.",
+    "summary_ro": "Un cercetător a făcut public un exploit zero-day numit hotd0g care afectează iOS 15 până la 27.3. Află riscurile și cum să te protejezi pe cioc.online.",
+    "summary_en": "Researcher releases hotd0g zero-day exploit affecting iOS 15 to 27.3 after Apple failed to patch it for months. Read the full analysis on cioc.online.",
+    "body_ro": "<h2>O nouă amenințare pentru utilizatorii de iPhone</h2><p>Securitatea ecosistemului Apple a fost pusă sub semnul întrebării recent, după ce un cercetător de securitate cunoscut sub pseudonimul \"lostfnm\" a făcut public un exploit de tip zero-day. Vulnerabilitatea, denumită \"hotd0g\", vizează o gamă largă de versiuni iOS, de la iOS 15 până la cea mai recentă iterație stabilă, iOS 27.3. Această breșă permite unui atacator să depășească restricțiile de tip sandbox ale sistemului de operare.</p><h2>Cum funcționează exploit-ul hotd0g</h2><p>În mod normal, iOS izolează aplicațiile între ele pentru a proteja datele utilizatorilor. Exploit-ul hotd0g profită de o eroare în <strong>siriactionsd</strong>, serviciul din fundal utilizat de aplicația Scurtături (Shortcuts). Prin omiterea unor verificări de securitate esențiale, atacatorul poate obține acces de citire și scriere la containerele altor aplicații. Combinat cu o altă eroare de tip path traversal în PhotosFileProvider, acest atac poate expune fișierele și mediile stocate în aplicațiile terțe.</p><p>Este important de menționat că acest exploit nu poate accesa datele din aplicația Parole (Passwords) sau din aplicația Sănătate (Health), iar permisiunile de confidențialitate nu pot fi modificate prin această metodă. Totuși, accesul la datele altor aplicații reprezintă o problemă serioasă de confidențialitate.</p><h2>De ce a fost făcut public?</h2><p>Cercetătorul susține că a raportat problema către Apple pe 24 iulie 2026, însă după cinci luni de așteptare și promisiuni nerespectate privind o remediere, a decis să publice detaliile. Apple se confruntă în prezent cu un volum uriaș de rapoarte de securitate, multe dintre ele fiind generate eronat de AI, ceea ce a dus la limitarea numărului de vulnerabilități pe care un cercetător le poate avea deschise simultan. Această birocrație a împiedicat plata recompensei pentru descoperirea \"hotd0g\", forțând cercetătorul să aleagă calea expunerii publice.</p><h2>Cum te poți proteja</h2><p>Deși nu există atacuri cunoscute în acest moment, natura publică a exploit-ului crește riscul ca acesta să fie integrat în aplicații malițioase. Cea mai bună metodă de protecție rămâne vigilența: evitați instalarea aplicațiilor din surse neoficiale sau a celor care nu provin din App Store. De asemenea, mențineți-vă dispozitivul actualizat, chiar dacă remedierea completă pentru această vulnerabilitate nu a fost încă confirmată în versiunile beta curente.</p>",
+    "body_en": "<h2>A New Security Threat for iPhone Users</h2><p>The security of the Apple ecosystem has been called into question after a researcher known as \"lostfnm\" publicly disclosed a zero-day exploit. The vulnerability, dubbed \"hotd0g,\" affects a wide range of iOS versions, from iOS 15 up to iOS 27.3. This flaw allows an attacker to bypass the system's sandbox restrictions, which are designed to keep apps isolated from one another.</p><h2>How the hotd0g Exploit Works</h2><p>Typically, iOS enforces strict sandboxing to ensure that apps cannot access each other's data. The hotd0g exploit targets <strong>siriactionsd</strong>, the background service powering the Shortcuts app. By skipping essential security checks, the exploit allows an attacker to gain read and write access to other app containers. When combined with a path traversal bug in PhotosFileProvider, it can expose sensitive app data and media files.</p><p>It is worth noting that the exploit cannot access data from the Passwords app or the Health app, and it cannot modify privacy permissions. However, unauthorized access to other app data remains a significant privacy concern for any user.</p><h2>Why the Researcher Went Public</h2><p>The researcher claims to have reported the issue to Apple on July 24, 2026. After five months of silence and missed fix targets, they decided to disclose the details publicly. Apple's bug bounty program has been overwhelmed by a surge in reports, many of which are AI-hallucinated, leading the company to cap the number of open reports per researcher. This bureaucratic bottleneck prevented the researcher from receiving a bounty, leading to the public disclosure.</p><h2>How to Stay Protected</h2><p>While there are no active attacks reported at this time, the public nature of this exploit makes it a target for malicious actors. The most effective way to stay safe is to avoid installing apps from untrusted or sideloaded sources. Stick to the official App Store and keep your device updated, even though a definitive fix for this vulnerability has not yet been confirmed in current beta versions.</p>",
+    "highlights_ro": [
+      "Un cercetător a publicat un exploit numit hotd0g după ce Apple a ignorat raportul timp de 5 luni.",
+      "Vulnerabilitatea permite accesul neautorizat la datele din alte aplicații prin serviciul siriactionsd.",
+      "Riscul este limitat la aplicații instalate manual; evită sursele neoficiale pentru a rămâne în siguranță."
+    ],
+    "highlights_en": [
+      "Researcher publicly disclosed the hotd0g exploit after Apple ignored the report for five months.",
+      "The vulnerability allows sandbox escapes via siriactionsd, exposing data from other apps.",
+      "Users should avoid sideloading apps from untrusted sources to mitigate the risk until a patch arrives."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-15T22:04:52+00:00",
+    "source_names": [
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-15-ios-zero-day-hotd0g-exploit_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-15-samsung-global-goals-impact",
     "slug_ro": "samsung-global-goals-impact",
     "url": "https://news.samsung.com/global/beyond-the-global-goals-app-young-leaders-turn-galaxy-users-support-into-real-world-change",
