@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-16-samsung-researchers-named-ieee-fellows",
+    "slug_ro": "cercetatori-samsung-numiti-ieee-fellows",
+    "url": "https://news.samsung.com/global/samsung-researchers-named-ieee-fellows-for-contributions-to-multimedia-and-imaging-technologies",
+    "category": "TECH",
+    "virality_score": 4,
+    "focus_keyword_ro": "Samsung IEEE Fellows",
+    "focus_keyword_en": "Samsung IEEE Fellows",
+    "title_ro": "Cercetători Samsung, numiți IEEE Fellows pentru inovații tehnologice",
+    "title_en": "Samsung Researchers Named IEEE Fellows for Tech Contributions",
+    "summary": "Two Samsung researchers have been named 2027 IEEE Fellows, the highest grade of membership in the world's largest technical professional organization.",
+    "summary_ro": "Doi cercetători Samsung au primit titlul de IEEE Fellow, cea mai înaltă distincție oferită de organizația mondială de inginerie electrică.",
+    "summary_en": "Two Samsung researchers have been named 2027 IEEE Fellows, the highest grade of membership in the world's largest technical professional organization.",
+    "body_ro": "<h2>Recunoaștere globală pentru inovația Samsung</h2><p>Samsung Electronics a anunțat recent că doi dintre cercetătorii săi de top au fost incluși în rândul membrilor IEEE Fellows pentru anul 2027. Această distincție reprezintă cel mai înalt grad de apartenență în cadrul Institute of Electrical and Electronics Engineers, fiind un indicator al excelenței tehnice recunoscute la nivel mondial.</p><h2>Cine sunt experții premiați</h2><p>Printre cei nominalizați se numără Kwangpyo Choi, Master și șef al grupului de standarde de conectivitate din cadrul echipei de cercetare și standardizare tehnologică a Samsung. Activitatea sa a fost esențială pentru dezvoltarea protocoalelor care stau la baza dispozitivelor moderne. Această recunoaștere subliniază investiția constantă a companiei în cercetare și dezvoltare.</p><h2>Impactul asupra tehnologiilor viitoare</h2><p>Contribuțiile aduse de acești cercetători vizează în mod direct îmbunătățirea tehnologiilor multimedia și a sistemelor de imagistică. Într-o lume în care procesarea vizuală și conectivitatea devin piloni centrali ai experienței utilizatorului, munca lor va influența viitoarele generații de smartphone-uri și dispozitive inteligente. IEEE, prin procesul său riguros de selecție, confirmă că inovațiile dezvoltate în laboratoarele Samsung sunt la standardele industriei globale.</p><h2>De ce contează pentru ecosistemul tech</h2><p>Deși știrile despre premii academice pot părea îndepărtate de utilizatorul de rând, ele sunt motorul din spatele funcțiilor pe care le folosim zilnic. Standardizarea conectivității și algoritmii de procesare a imaginii sunt rezultatul direct al muncii acestor experți. Fără aceste progrese, experiența utilizatorului pe dispozitivele mobile nu ar fi atins nivelul de fluiditate și calitate pe care îl vedem astăzi pe piață.</p>",
+    "body_en": "<h2>Global recognition for Samsung innovation</h2><p>Samsung Electronics recently announced that two of its leading researchers have been named IEEE Fellows for the year 2027. This distinction represents the highest grade of membership within the Institute of Electrical and Electronics Engineers, serving as a global benchmark for technical excellence and professional achievement.</p><h2>Meet the distinguished experts</h2><p>Among those honored is Kwangpyo Choi, Master and Head of the Connectivity Standards Group within Samsung's Tech Standardization Research Team. His work has been instrumental in shaping the protocols that support modern device connectivity. This recognition highlights the company's ongoing commitment to deep-tech research and long-term development.</p><h2>Impact on future technologies</h2><p>The contributions made by these researchers directly impact the evolution of multimedia technologies and advanced imaging systems. In an era where visual processing and seamless connectivity are central to the user experience, their work will influence future generations of smartphones and smart devices. The IEEE, through its rigorous peer-review process, confirms that the innovations developed in Samsung's labs meet the highest industry standards.</p><h2>Why this matters for the tech ecosystem</h2><p>While news of academic awards may seem distant from the average consumer, they are the engine driving the features we use every day. Connectivity standards and image processing algorithms are the direct results of this expertise. Without these advancements, the user experience on mobile devices would not have reached the level of quality and reliability we see in the market today.</p>",
+    "highlights_ro": [
+      "Doi experți Samsung au fost desemnați IEEE Fellows pentru anul 2027.",
+      "Distincția recunoaște contribuțiile majore în multimedia și tehnologii de imagistică.",
+      "IEEE este cea mai prestigioasă organizație profesională tehnică din lume."
+    ],
+    "highlights_en": [
+      "Two Samsung experts named 2027 IEEE Fellows.",
+      "Recognition for contributions to multimedia and imaging technologies.",
+      "IEEE membership is the highest honor in the electrical engineering field."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-16T08:00:00+00:00",
+    "source_names": [
+      "Samsung Newsroom"
+    ],
+    "images": [
+      "assets/images/2026-12-16-samsung-researchers-named-ieee-fellows_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-15-ios-zero-day-hotd0g-exploit",
     "slug_ro": "vulnerabilitate-zero-day-ios-hotd0g",
     "url": "https://www.macrumors.com/2026/12/15/ios-zero-day-exploit-shared/",
