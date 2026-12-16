@@ -72,6 +72,40 @@
     ]
   },
   {
+    "slug": "2026-12-16-apple-micron-us-chip-manufacturing",
+    "slug_ro": "apple-micron-productie-cipuri-sua",
+    "url": "https://9to5mac.com/2026/12/16/apple-5g-modem-memory-micron-virginia/",
+    "category": "TECH",
+    "virality_score": 5,
+    "focus_keyword_ro": "Apple Micron cipuri SUA",
+    "focus_keyword_en": "Apple Micron US chip manufacturing",
+    "title_ro": "Apple și Micron investesc 8,5 miliarde dolari în cipuri fabricate în SUA",
+    "title_en": "Apple and Micron sign $8.5 billion deal for US-made memory chips",
+    "summary": "Apple and Micron partner for an $8.5 billion investment to produce LPDDR5X memory in Virginia, starting in 2028.",
+    "summary_ro": "Apple și Micron anunță un parteneriat de 8,5 miliarde dolari pentru producția de memorie LPDDR5X în Virginia, începând din 2028.",
+    "summary_en": "Apple and Micron partner for an $8.5 billion investment to produce LPDDR5X memory in Virginia, starting in 2028.",
+    "body_ro": "<h2>O nouă etapă pentru producția Apple în SUA</h2><p>Apple continuă strategia de diversificare a lanțului de aprovizionare, anunțând un acord major cu Micron pentru producția de memorie pe teritoriul Statelor Unite. Investiția, evaluată la aproximativ 8,5 miliarde de dolari, vizează uzina Micron din Manassas, Virginia. Această colaborare este menită să susțină dezvoltarea modemurilor 5G proprii ale Apple, care au început să înlocuiască soluțiile Qualcomm în ultimele generații de iPhone.</p><h2>Memorie LPDDR5X „Made in USA”</h2><p>Punctul central al acestui parteneriat este producția de memorie LPDDR5X, un tip de RAM cu consum redus de energie esențial pentru performanța dispozitivelor mobile moderne. Micron intenționează să investească peste 1 miliard de dolari pentru extinderea facilităților din Virginia, ridicând investiția totală în regiune la peste 3,5 miliarde de dolari. Companiile au confirmat că acesta va fi primul proiect de acest tip care aduce producția de LPDDR5X în SUA.</p><h2>Contextul modemurilor proprii Apple</h2><p>Apple a făcut tranziția către propriile modemuri începând cu cipul C1, introdus pe iPhone 16e, urmat de cipul C2 prezent pe iPhone 18 Pro și iPhone Duo. Deși Apple integrează tehnologia proprie, dependența de furnizori externi rămâne o provocare, mai ales în contextul penuriei globale de memorie. John Ternus, CEO-ul Apple, a subliniat că acest acord reprezintă un pas necesar pentru securizarea componentelor critice într-o piață marcată de constrângeri constante.</p><h2>Strategia de producție americană</h2><p>Acest anunț vine la scurt timp după ce Apple a confirmat livrarea primelor unități de Mac mini asamblate în Houston, Texas. Aceste inițiative fac parte din angajamentul mai larg al companiei de a investi 600 de miliarde de dolari în economia americană. Deși producția efectivă a memoriei Micron va începe abia în 2028, cu o perspectivă de funcționare dincolo de anul 2030, mișcarea indică o schimbare structurală pe termen lung în modul în care Apple își gestionează componentele hardware esențiale.</p>",
+    "body_en": "<h2>A new chapter for Apple's US manufacturing</h2><p>Apple is further diversifying its supply chain by partnering with Micron to produce memory chips within the United States. The deal, valued at approximately $8.5 billion, centers on Micron's facility in Manassas, Virginia. This collaboration is designed to support the development of Apple's proprietary 5G modems, which have been gradually replacing Qualcomm components in recent iPhone models.</p><h2>LPDDR5X memory made in the USA</h2><p>The core of this agreement is the production of LPDDR5X memory, a low-power RAM type crucial for the performance of modern mobile devices. Micron plans to invest over $1 billion to expand its Virginia plant, bringing its total regional investment to over $3.5 billion. Both companies have confirmed that this will be the first time this specific type of RAM is manufactured on American soil.</p><h2>The evolution of Apple's proprietary modems</h2><p>Apple began the transition to its own modem technology with the C1 chip in the iPhone 16e, followed by the C2 chip in the iPhone 18 Pro and iPhone Duo. While Apple is increasingly relying on internal hardware, global memory shortages remain a significant hurdle. Apple CEO John Ternus noted that this announcement is a strategic step toward securing critical components in a market that continues to face supply constraints.</p><h2>Expanding American production</h2><p>This news follows Apple's recent confirmation that the first Mac mini units assembled in Houston, Texas, are now shipping to customers. These efforts are part of Apple's broader $600 billion commitment to the US economy. While Micron's memory production is slated to begin in 2028 and continue beyond 2030, the move signals a long-term structural shift in how Apple manages its essential hardware components.</p>",
+    "highlights_ro": [
+      "Apple și Micron au semnat un acord de 8,5 miliarde dolari pentru producția de memorie în SUA.",
+      "Proiectul vizează fabricarea de memorie LPDDR5X la uzina Micron din Manassas, Virginia.",
+      "Producția va începe în 2028, marcând o premieră pentru acest tip de RAM fabricat pe teritoriul american."
+    ],
+    "highlights_en": [
+      "Apple and Micron announced an $8.5 billion deal to produce memory chips in the US.",
+      "The project focuses on manufacturing LPDDR5X RAM at Micron's plant in Manassas, Virginia.",
+      "Production is scheduled to begin in 2028, marking a first for US-based LPDDR5X manufacturing."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-16T14:24:59+00:00",
+    "source_names": [
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-16-apple-micron-us-chip-manufacturing_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-16-apple-micron-us-memory-partnership",
     "slug_ro": "apple-micron-parteneriat-memorie-sua",
     "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
