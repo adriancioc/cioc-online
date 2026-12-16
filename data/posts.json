@@ -737,6 +737,45 @@
     ]
   },
   {
+    "slug": "2026-12-15-apple-releases-ios-27-4-beta",
+    "slug_ro": "apple-lanseaza-ios-27-4-beta",
+    "url": "https://9to5mac.com/2026/12/15/apple-releases-ios-27-4-beta-1-for-iphone/",
+    "category": "TECH",
+    "virality_score": 8,
+    "focus_keyword_ro": "iOS 27.4 beta",
+    "focus_keyword_en": "iOS 27.4 beta",
+    "title_ro": "Apple lansează iOS 27.4 beta: Ce aduce nou pentru iPhone",
+    "title_en": "Apple releases iOS 27.4 beta: New features for iPhone",
+    "summary": "Apple has released the first iOS 27.4 developer beta. Discover new Safari image search, Siri AI updates, and upcoming conversational search features.",
+    "summary_ro": "Apple a lansat prima versiune beta pentru iOS 27.4. Află noutățile despre căutarea vizuală în Safari, Siri AI și noile funcții de căutare inteligentă.",
+    "summary_en": "Apple has released the first iOS 27.4 developer beta. Discover new Safari image search, Siri AI updates, and upcoming conversational search features.",
+    "body_ro": "<h2>iOS 27.4 beta: Noutăți importante pentru iPhone</h2><p>La doar o zi după lansarea versiunii iOS 27.3, Apple a surprins utilizatorii prin publicarea primei versiuni beta pentru iOS 27.4. Această actualizare se concentrează pe rafinarea experienței de utilizare și introducerea unor funcții inteligente care extind capabilitățile actuale ale sistemului de operare.</p><h2>Căutare vizuală în Safari</h2><p>Una dintre cele mai notabile schimbări este integrarea unei funcții de căutare vizuală direct în browserul Safari. Utilizatorii pot acum să încarce fișiere sau fotografii direct din interfața de căutare pentru a obține rezultate relevante prin Google sau motorul de căutare preferat. Această funcție este accesibilă prin noul buton de cameră din câmpul de căutare sau prin butonul plus din bara de adrese.</p><h2>Siri AI și îmbunătățiri de interfață</h2><p>Apple continuă să lucreze la Siri AI, introducând opțiuni pentru ajustarea ritmului și expresivității vocii, în special pentru variantele de engleză din Irlanda, Africa de Sud și Australia. De asemenea, utilizatorii de iPhone Duo vor observa că fundalurile dinamice suportă acum schimbarea automată între modurile light și dark, sincronizându-se cu setările sistemului.</p><h2>Viitorul căutării în Apple Music și App Store</h2><p>Analiza codului sursă din iOS 27.4 beta dezvăluie planuri ambițioase pentru viitor. Apple lucrează la funcții denumite Ask Music și Ask the App Store. Acestea vor folosi inteligența artificială pentru a oferi o experiență de căutare conversațională, permițând utilizatorilor să descopere muzică, să creeze playlist-uri sau să compare aplicații într-un mod mult mai natural și personalizat.</p><p>Deși aceste funcții nu sunt încă active pentru toți utilizatorii, ele marchează o direcție clară în care Apple dorește să integreze AI-ul în ecosistemul său. Se așteaptă ca versiunea publică a acestor funcții să fie rafinată în următoarele iterații beta, pe măsură ce feedback-ul dezvoltatorilor este colectat și procesat de către inginerii companiei.</p>",
+    "body_en": "<h2>iOS 27.4 beta: Key updates for iPhone</h2><p>Just one day after the release of iOS 27.3, Apple has pushed out the first developer beta for iOS 27.4. This update focuses on refining the user experience and introducing intelligent features that expand the current capabilities of the mobile operating system.</p><h2>Visual Search in Safari</h2><p>One of the most significant changes is the integration of a visual search feature directly into the Safari browser. Users can now upload files or photos directly from the search interface to get results via Google or their preferred search engine. This feature is accessible via a new camera icon in the search field or the plus button next to the address bar.</p><h2>Siri AI and Interface Improvements</h2><p>Apple continues to refine Siri AI, adding options to adjust voice pace and expressivity, specifically for Irish, South African, and Australian English. Additionally, iPhone Duo users will notice that dynamic wallpapers now support automatic switching between light and dark modes, syncing perfectly with system settings.</p><h2>The Future of Search in Apple Music and App Store</h2><p>Analysis of the iOS 27.4 beta source code reveals ambitious plans for the future. Apple is working on features tentatively called Ask Music and Ask the App Store. These will utilize artificial intelligence to provide a conversational search experience, allowing users to discover music, create playlists, or compare apps in a much more natural and personalized way.</p><p>While these features are not yet active for all users, they signal a clear direction for Apple's AI integration within its ecosystem. We expect these features to be refined in upcoming beta iterations as developer feedback is collected and processed by the company's engineers.</p>",
+    "highlights_ro": [
+      "Apple a lansat prima versiune beta a iOS 27.4 pentru dezvoltatori.",
+      "Safari primește funcție de căutare vizuală, iar Siri AI devine mai expresiv.",
+      "Codul sursă indică viitoare funcții de căutare conversațională în Apple Music și App Store."
+    ],
+    "highlights_en": [
+      "Apple has released the first iOS 27.4 developer beta.",
+      "Safari introduces image search, while Siri AI gets more expressive voice options.",
+      "Code hints at future conversational search features for Apple Music and the App Store."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-15T18:06:28+00:00",
+    "source_names": [
+      "9to5Mac",
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-15-apple-releases-ios-27-4-beta_1.jpg",
+      "assets/images/2026-12-15-apple-releases-ios-27-4-beta_2.jpg",
+      "assets/images/2026-12-15-apple-releases-ios-27-4-beta_3.jpg",
+      "assets/images/2026-12-15-apple-releases-ios-27-4-beta_4.jpg",
+      "assets/images/2026-12-15-apple-releases-ios-27-4-beta_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-15-ai-transforms-cybersecurity-threats",
     "slug_ro": "ai-schimba-securitatea-cibernetica",
     "url": "https://openai.com/index/dynamic-weird-machine-programming",

@@ -464,6 +464,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-15-apple-releases-ios-27-4-beta/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:06:28+00:00</news:publication_date>
+      <news:title>Apple releases iOS 27.4 beta: New features for iPhone</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-15-apple-releases-ios-27-4-beta/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:06:28+00:00</news:publication_date>
+      <news:title>Apple lansează iOS 27.4 beta: Ce aduce nou pentru iPhone</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-15-ai-transforms-cybersecurity-threats/</loc>
     <news:news>
       <news:publication>
@@ -1363,50 +1385,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T16:34:59+00:00</news:publication_date>
       <news:title>iOS 27.4 aduce Siri AI cu voci expresive pentru mai mulți utilizatori</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-backup-is-now-security-control/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T15:01:11+00:00</news:publication_date>
-      <news:title>Backup is now a critical security control in 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-backup-is-now-security-control/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T15:01:11+00:00</news:publication_date>
-      <news:title>Backup-ul devine o măsură critică de securitate în 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-anthropic-ai-agent-infrastructure/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T14:25:31+00:00</news:publication_date>
-      <news:title>Anthropic: Infrastructure blocks AI agent deployment</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-anthropic-ai-agent-infrastructure/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T14:25:31+00:00</news:publication_date>
-      <news:title>Anthropic: Infrastructura, nu modelul, blochează agenții AI</news:title>
     </news:news>
   </url>
 </urlset>

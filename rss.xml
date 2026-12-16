@@ -152,6 +152,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-15-google-updates-android-wear-os_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Apple releases iOS 27.4 beta: New features for iPhone</title>
+    <link>https://cioc.online/en/posts/2026-12-15-apple-releases-ios-27-4-beta/</link>
+    <guid>https://cioc.online/en/posts/2026-12-15-apple-releases-ios-27-4-beta/</guid>
+    <description>Apple has released the first iOS 27.4 developer beta. Discover new Safari image search, Siri AI updates, and upcoming conversational search features.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-15-apple-releases-ios-27-4-beta_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>GPT-6 Cyber can now automate complex cyber attacks</title>
     <link>https://cioc.online/en/posts/2026-12-15-ai-transforms-cybersecurity-threats/</link>
     <guid>https://cioc.online/en/posts/2026-12-15-ai-transforms-cybersecurity-threats/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-15-hcp-terraform-security-breach-analysis/</guid>
     <description>HCP Terraform remains suspended after a breach. Learn why rotating keys isn&#x27;t enough and how to manage federated trust relationships in your cloud.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-15-hcp-terraform-security-breach-analysis_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple Music Introduces Selfie Sing Feature</title>
-    <link>https://cioc.online/en/posts/2026-12-15-apple-music-introduces-selfie-sing/</link>
-    <guid>https://cioc.online/en/posts/2026-12-15-apple-music-introduces-selfie-sing/</guid>
-    <description>Apple Music launches Selfie Sing, allowing users to record themselves singing along to tracks. Check out the compatible devices and new features.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-15-apple-music-introduces-selfie-sing_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
