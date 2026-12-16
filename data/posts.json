@@ -106,6 +106,40 @@
     ]
   },
   {
+    "slug": "2026-12-16-android-18-beta-shortcuts-badges",
+    "slug_ro": "android-18-beta-shortcuts-badges",
+    "url": "https://9to5google.com/2026/12/15/android-18-beta-features-rollout/",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "Android 18 Beta",
+    "focus_keyword_en": "Android 18 Beta",
+    "title_ro": "Android 18 Beta: Scurtături noi și notificări numerice",
+    "title_en": "Android 18 Beta: New Lockscreen Shortcuts and Badges",
+    "summary": "Google is rolling out new Android 18 Beta features via server-side updates, including lockscreen shortcuts and numerical notification badges.",
+    "summary_ro": "Google activează prin server-side noi funcții în Android 18 Beta: scurtături pe ecranul de blocare și notificări cu numere. Află ce s-a schimbat.",
+    "summary_en": "Google is rolling out new Android 18 Beta features via server-side updates, including lockscreen shortcuts and numerical notification badges.",
+    "body_ro": "<h2>Android 18 Beta primește funcții noi prin server-side</h2><p>Google continuă dezvoltarea sistemului de operare Android 18, iar cea mai recentă versiune Beta aduce îmbunătățiri vizibile pentru ecranul de blocare și sistemul de notificări. Deși aceste funcții au fost observate încă de la lansarea primei versiuni Beta, Google a început acum distribuția lor mai largă către utilizatori prin actualizări server-side.</p><p>Cea mai importantă schimbare vizează personalizarea ecranului de blocare. Utilizatorii pot acum să înlocuiască scurtăturile implicite din colțurile inferioare cu aplicații preferate sau acțiuni rapide specifice acestora. Această flexibilitate permite un acces mult mai rapid la instrumentele utilizate frecvent, fără a mai fi nevoie de deblocarea completă a telefonului.</p><h2>Notificări cu numere pentru o mai bună organizare</h2><p>Pe lângă scurtăturile de pe lockscreen, Google a introdus opțiunea de a afișa numere pe badge-urile de notificare. Până acum, sistemul se baza pe puncte simple pentru a semnala activitatea într-o aplicație. Noua setare permite utilizatorilor să vadă exact câte notificări au acumulat, oferind o imagine mult mai precisă asupra volumului de mesaje sau alerte primite.</p><p>Această funcție este extrem de utilă pentru cei care gestionează un număr mare de email-uri sau mesaje zilnic, oferind un control vizual sporit asupra priorităților. Trecerea de la puncte la numere este o cerință veche a comunității Android, iar implementarea sa în Android 18 arată o atenție sporită pentru productivitate.</p><h2>Distribuție graduală și testare A/B</h2><p>Este important de menționat că aceste funcții nu sunt disponibile simultan pentru toți utilizatorii. Google utilizează frecvent actualizări server-side și teste A/B pentru a monitoriza stabilitatea noilor implementări înainte de lansarea oficială. Dacă nu vezi încă aceste opțiuni pe dispozitivul tău, este recomandat să verifici periodic meniul de setări al ecranului de blocare.</p><p>Această strategie de lansare permite companiei să colecteze feedback în timp real și să ajusteze comportamentul funcțiilor fără a fi nevoie de un update complet al sistemului de operare. Android 18 promite să fie una dintre cele mai personalizabile versiuni de până acum, punând accent pe controlul utilizatorului asupra interfeței.</p>",
+    "body_en": "<h2>Android 18 Beta receives new server-side features</h2><p>Google is pushing forward with the development of Android 18, and the latest Beta version brings noticeable improvements to the lockscreen and notification system. While these features were spotted as early as the first Beta release, Google has now begun a wider rollout to users via server-side updates.</p><p>The most significant change concerns lockscreen customization. Users can now replace the default shortcuts in the bottom corners with their preferred apps or specific quick actions. This flexibility allows for much faster access to frequently used tools without needing to fully unlock the phone.</p><h2>Numerical badges for better organization</h2><p>In addition to lockscreen shortcuts, Google has introduced the option to display numbers on notification badges. Previously, the system relied on simple dots to signal activity within an app. The new setting allows users to see exactly how many notifications have accumulated, providing a much clearer picture of the volume of messages or alerts received.</p><p>This feature is extremely useful for those who manage a large number of emails or messages daily, offering increased visual control over priorities. The shift from dots to numbers is a long-standing request from the Android community, and its implementation in Android 18 shows an increased focus on productivity.</p><h2>Gradual rollout and A/B testing</h2><p>It is important to note that these features are not available simultaneously for all users. Google frequently uses server-side updates and A/B testing to monitor the stability of new implementations before the official launch. If you do not see these options on your device yet, it is recommended to periodically check the lockscreen settings menu.</p><p>This release strategy allows the company to collect real-time feedback and adjust feature behavior without needing a full operating system update. Android 18 promises to be one of the most customizable versions yet, emphasizing user control over the interface.</p>",
+    "highlights_ro": [
+      "Google a început activarea server-side a unor funcții noi în Android 18 Beta.",
+      "Utilizatorii pot acum seta scurtături personalizate pe ecranul de blocare și activa numere pe iconițele de notificări.",
+      "Aceste funcții sunt distribuite gradual, fiind necesară verificarea setărilor pe dispozitivele compatibile."
+    ],
+    "highlights_en": [
+      "Google is rolling out new features for Android 18 Beta via server-side updates.",
+      "Users can now set custom lockscreen shortcuts and enable numerical notification badges.",
+      "The features are rolling out gradually, so check your device settings for availability."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-16T00:59:00+00:00",
+    "source_names": [
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-16-android-18-beta-shortcuts-badges_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-15-ios-zero-day-hotd0g-exploit",
     "slug_ro": "vulnerabilitate-zero-day-ios-hotd0g",
     "url": "https://www.macrumors.com/2026/12/15/ios-zero-day-exploit-shared/",

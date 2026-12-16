@@ -26,6 +26,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-16-samsung-researchers-named-ieee-fellows_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Android 18 Beta: New Lockscreen Shortcuts and Badges</title>
+    <link>https://cioc.online/en/posts/2026-12-16-android-18-beta-shortcuts-badges/</link>
+    <guid>https://cioc.online/en/posts/2026-12-16-android-18-beta-shortcuts-badges/</guid>
+    <description>Google is rolling out new Android 18 Beta features via server-side updates, including lockscreen shortcuts and numerical notification badges.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-16-android-18-beta-shortcuts-badges_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Major iOS Zero-Day Exploit Exposed: What You Need to Know</title>
     <link>https://cioc.online/en/posts/2026-12-15-ios-zero-day-hotd0g-exploit/</link>
     <guid>https://cioc.online/en/posts/2026-12-15-ios-zero-day-hotd0g-exploit/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-15-android-17-motorola-razr-fold-update/</guid>
     <description>Motorola Razr Fold is receiving the stable Android 17 update in the US. Check out the new features, including stackable widgets and notification upgrades.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-15-android-17-motorola-razr-fold-update_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Windows 11 Performance Issues on Non-TPM PCs</title>
-    <link>https://cioc.online/en/posts/2026-12-15-windows-11-tpm-performance-issues/</link>
-    <guid>https://cioc.online/en/posts/2026-12-15-windows-11-tpm-performance-issues/</guid>
-    <description>Microsoft warns that Windows 11 systems without TPM 2.0 may experience freezes and high CPU usage after recent security updates.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-15-windows-11-tpm-performance-issues_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
