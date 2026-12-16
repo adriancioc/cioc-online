@@ -26,6 +26,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-16-apple-holiday-shipping-deadlines_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Microsoft fixes Windows Hello and boot issues</title>
+    <link>https://cioc.online/en/posts/2026-12-16-microsoft-fixes-windows-hello-boot-issues/</link>
+    <guid>https://cioc.online/en/posts/2026-12-16-microsoft-fixes-windows-hello-boot-issues/</guid>
+    <description>Microsoft has released fixes for Windows Hello authentication problems and startup errors caused by the December 2026 security updates.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-16-microsoft-fixes-windows-hello-boot-issues_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Motorola Signature 27 Launches with 7000mAh Battery and GrapheneOS</title>
     <link>https://cioc.online/en/posts/2026-12-16-motorola-signature-27-india-launch/</link>
     <guid>https://cioc.online/en/posts/2026-12-16-motorola-signature-27-india-launch/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-15-iphone-20-no-design-changes/</guid>
     <description>Rumors suggest the iPhone 20 will stick to the current design language. Here is what to expect from Apple&#x27;s 2028 standard smartphone lineup.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-15-iphone-20-no-design-changes_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple Begins Shipping Mac Minis Assembled in Texas</title>
-    <link>https://cioc.online/en/posts/2026-12-15-apple-begins-shipping-texas-mac-minis/</link>
-    <guid>https://cioc.online/en/posts/2026-12-15-apple-begins-shipping-texas-mac-minis/</guid>
-    <description>Apple has started shipping the first Mac mini units assembled at its Houston, Texas facility, marking a shift in its domestic production strategy.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-15-apple-begins-shipping-texas-mac-minis_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

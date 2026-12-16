@@ -102,6 +102,44 @@
     ]
   },
   {
+    "slug": "2026-12-16-microsoft-fixes-windows-hello-boot-issues",
+    "slug_ro": "microsoft-repara-erori-windows-hello",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+    "category": "SECURITATE",
+    "virality_score": 8,
+    "focus_keyword_ro": "Windows Hello erori",
+    "focus_keyword_en": "Windows Hello issues",
+    "title_ro": "Microsoft repară erorile Windows Hello și problemele de boot",
+    "title_en": "Microsoft fixes Windows Hello and boot issues",
+    "summary": "Microsoft has released fixes for Windows Hello authentication problems and startup errors caused by the December 2026 security updates.",
+    "summary_ro": "Microsoft a lansat soluții pentru problemele de autentificare Windows Hello și erorile de pornire apărute după actualizările din decembrie 2026.",
+    "summary_en": "Microsoft has released fixes for Windows Hello authentication problems and startup errors caused by the December 2026 security updates.",
+    "body_ro": "<h2>Microsoft rezolvă problemele critice apărute în decembrie</h2><p>Luna decembrie 2026 a adus o serie de provocări tehnice pentru utilizatorii de Windows 11 și Windows Server 2025. După instalarea pachetelor de securitate, mulți utilizatori au raportat dificultăți majore în utilizarea funcției Windows Hello, dar și erori critice la pornirea sistemelor de operare. Microsoft a confirmat oficial aceste probleme și a început deja procesul de remediere.</p><h2>Erorile Windows Hello și soluția KIR</h2><p>Problemele de autentificare au vizat în special dispozitivele gestionate prin Microsoft Intune, care utilizează politica <strong>EnableESSwithSupportedPeripherals</strong>. Mai exact, o actualizare recentă a cerințelor pentru <em>Windows Enhanced Sign-in Security (ESS)</em> a creat conflicte cu senzorii biometrici și codurile PIN. Utilizatorii au fost blocați din sistem din cauza incapacității Windows-ului de a recunoaște amprentele sau recunoașterea facială.</p><p>Pentru a remedia această situație, Microsoft a implementat un <strong>Known Issue Rollback (KIR)</strong>. Această funcționalitate permite administratorilor IT să inverseze automat modificările problematice fără a fi nevoie de reinstalarea completă a update-urilor. Detalii specifice despre implementarea KIR pot fi găsite în portalul de sănătate a versiunilor Windows, sub identificatorul WI1588583.</p><h2>Probleme de boot și hotpatch-uri de urgență</h2><p>Pe lângă problemele de autentificare, un număr limitat de sisteme enterprise au întâmpinat erori de pornire, afișând codul <strong>0xC0000428</strong>. Această eroare apare atunci când sistemul nu poate verifica semnăturile digitale ale driverelor care sunt încărcate prin procesul de hotpatching la startup. Problema a fost identificată pe sistemele care au instalat update-urile de tip hotpatch din decembrie 2026 (KB5135659, KB5143587 sau KB5143900).</p><p>Microsoft a reacționat rapid, lansând patch-uri de urgență care sunt instalate automat pe dispozitivele înrolate în sistemul de hotpatching. Aceste măsuri vizează exclusiv mediile enterprise, unde disponibilitatea sistemelor este critică. Compania a declarat că revizuiește procedurile interne de testare pentru a înțelege de ce aceste conflicte nu au fost detectate înainte de lansarea generală a actualizărilor.</p><h2>Ce trebuie să facă utilizatorii</h2><p>Dacă administrați o rețea de calculatoare sau utilizați sisteme enterprise, este esențial să monitorizați mesajele din <em>Microsoft 365 Admin Center</em>. Deși majoritatea patch-urilor sunt aplicate automat, verificarea manuală a conformității este recomandată pentru a evita blocajele neașteptate. Microsoft continuă să investigheze și alte rapoarte legate de stabilitatea sistemelor, după ce în ultimele luni au fost necesare mai multe intervenții de tip out-of-band pentru a corecta erorile apărute în urma update-urilor lunare.</p>",
+    "body_en": "<h2>Microsoft addresses December update glitches</h2><p>The month of December 2026 has proven challenging for Windows 11 and Windows Server 2025 users. Following the deployment of the latest security updates, a significant number of users reported issues with Windows Hello authentication and critical boot failures. Microsoft has officially acknowledged these problems and has begun rolling out necessary fixes to stabilize affected systems.</p><h2>Windows Hello authentication failures</h2><p>The sign-in issues primarily affected devices managed via Microsoft Intune that had the <strong>EnableESSwithSupportedPeripherals</strong> policy active. A recent update to the <em>Windows Enhanced Sign-in Security (ESS)</em> requirements triggered authentication conflicts, preventing users from accessing their devices via facial recognition, fingerprint scanners, or PIN codes.</p><p>To address this, Microsoft has utilized the <strong>Known Issue Rollback (KIR)</strong> feature. This allows IT administrators to revert the problematic changes without requiring a full system update or reinstall. Further instructions on how to deploy this fix are available on the official Windows release health portal under the reference ID WI1588583.</p><h2>Boot errors and emergency hotpatches</h2><p>In addition to sign-in problems, some enterprise systems encountered boot failures, displaying the error code <strong>0xC0000428</strong>. This issue occurs when the Windows bootloader fails to verify the signatures of hotpatched drivers during startup. This specifically impacts systems running Windows Server 2025 or Windows 11 24H2 that have the December 2026 hotpatch updates (KB5135659, KB5143587, or KB5143900) installed.</p><p>Microsoft is currently pushing emergency out-of-band hotpatches to automatically resolve these startup failures on enrolled enterprise devices. The company has stated that this issue was observed in a limited number of environments and is working to refine its update procedures to prevent similar incidents in the future. The firm is currently reviewing its internal testing protocols to understand why these impacts were not caught during the validation phase.</p><h2>Action items for administrators</h2><p>For IT professionals managing enterprise environments, it is critical to monitor the <em>Microsoft 365 Admin Center</em> for status updates. While the hotpatches are designed to install automatically, verifying system health is highly recommended to ensure business continuity. Microsoft remains committed to addressing these stability concerns, following a series of out-of-band fixes released throughout late 2026 to resolve various update-related regressions.</p>",
+    "highlights_ro": [
+      "Update-urile din decembrie 2026 au cauzat probleme de autentificare Windows Hello și erori de boot pe anumite sisteme enterprise.",
+      "Microsoft a lansat un Known Issue Rollback (KIR) pentru Windows Hello și hotpatch-uri automate pentru erorile de pornire (cod 0xC0000428).",
+      "Utilizatorii afectați trebuie să verifice statusul sistemelor prin portalul de administrare Microsoft pentru a aplica patch-urile necesare."
+    ],
+    "highlights_en": [
+      "December 2026 updates caused Windows Hello sign-in failures and boot errors on certain enterprise systems.",
+      "Microsoft deployed a Known Issue Rollback (KIR) for authentication issues and automatic hotpatches for boot errors (0xC0000428).",
+      "Affected administrators should check the Windows release health page for deployment details."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-16T10:54:04+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-16-microsoft-fixes-windows-hello-boot-issues_1.jpg",
+      "assets/images/2026-12-16-microsoft-fixes-windows-hello-boot-issues_2.jpg",
+      "assets/images/2026-12-16-microsoft-fixes-windows-hello-boot-issues_3.jpg",
+      "assets/images/2026-12-16-microsoft-fixes-windows-hello-boot-issues_4.jpg",
+      "assets/images/2026-12-16-microsoft-fixes-windows-hello-boot-issues_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-16-motorola-signature-27-india-launch",
     "slug_ro": "motorola-signature-27-lansare-india",
     "url": "https://www.gsmarena.com/the_motorola_signature_27_is_now_available_in_india-news-75928.php",
