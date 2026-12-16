@@ -68,6 +68,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-15-android-xr-on-htc-vive_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Google Launches Gemini Decision 2: Faster AI for Complex Decisions</title>
+    <link>https://cioc.online/en/posts/2026-12-15-google-launches-gemini-decision-2/</link>
+    <guid>https://cioc.online/en/posts/2026-12-15-google-launches-gemini-decision-2/</guid>
+    <description>Google introduces Gemini Decision 2, a specialized AI model for fast, low-latency decision-making and efficient data processing for developers.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-15-google-launches-gemini-decision-2_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Samsung Global Goals: Turning Galaxy Usage Into Real-World Change</title>
     <link>https://cioc.online/en/posts/2026-12-15-samsung-global-goals-impact/</link>
     <guid>https://cioc.online/en/posts/2026-12-15-samsung-global-goals-impact/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-15-apple-begins-mac-mini-houston-assembly/</guid>
     <description>Apple has officially started assembling the Mac mini at its Houston facility, marking a key milestone in its U.S. manufacturing strategy.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-15-apple-begins-mac-mini-houston-assembly_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google Launches Gemini Agent: The AI That Manages Your Life</title>
-    <link>https://cioc.online/en/posts/2026-12-15-google-launches-gemini-agent-globally/</link>
-    <guid>https://cioc.online/en/posts/2026-12-15-google-launches-gemini-agent-globally/</guid>
-    <description>Google introduces Gemini Agent, a proactive assistant integrated into the Gemini app that manages your Gmail, Calendar, and daily tasks.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-15-google-launches-gemini-agent-globally_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

@@ -310,6 +310,44 @@
     ]
   },
   {
+    "slug": "2026-12-15-google-launches-gemini-decision-2",
+    "slug_ro": "google-lanseaza-gemini-decision-2",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Gemini Decision 2",
+    "focus_keyword_en": "Gemini Decision 2",
+    "title_ro": "Google lansează Gemini Decision 2: AI mai rapid pentru decizii complexe",
+    "title_en": "Google Launches Gemini Decision 2: Faster AI for Complex Decisions",
+    "summary": "Google introduces Gemini Decision 2, a specialized AI model for fast, low-latency decision-making and efficient data processing for developers.",
+    "summary_ro": "Google a lansat Gemini Decision 2, un model AI optimizat pentru luarea deciziilor rapide, cu latență scăzută și costuri eficiente pentru dezvoltatori.",
+    "summary_en": "Google introduces Gemini Decision 2, a specialized AI model for fast, low-latency decision-making and efficient data processing for developers.",
+    "body_ro": "<h2>O nouă eră pentru deciziile automatizate</h2><p>Google a anunțat oficial lansarea <strong>Gemini Decision 2</strong>, cel mai nou model din portofoliul său, conceput special pentru a eficientiza sarcinile de luare a deciziilor la scară largă. Spre deosebire de modelele generative tradiționale care scriu text cuvânt cu cuvânt, acest model procesează intrări complexe și returnează direct scoruri de probabilitate.</p><h2>Performanță și latență redusă</h2><p>Gemini Decision 2 a atins un scor de 79 pe <strong>Artificial Analysis Decision Index</strong>, plasându-se în topul industriei. Unul dintre cele mai importante avantaje pentru dezvoltatori este reducerea latenței API-ului la un interval de 120-170 milisecunde. Această viteză permite procesarea unor volume masive de date în timp real, fiind ideal pentru scenarii precum clasificarea suportului pentru clienți sau analiza documentelor legale.</p><h2>Capabilități multimodale avansate</h2><p>Modelul poate analiza simultan text, imagini, fișiere audio, video și PDF-uri. De exemplu, sistemul poate scana 100 de contracte PDF în mai puțin de o secundă pentru a identifica semnăturile lipsă sau poate clasifica apelurile audio de suport tehnic fără a fi nevoie de un pas separat de transcriere (speech-to-text).</p><h2>Costuri și disponibilitate</h2><p>Google menține o structură de prețuri competitivă: <strong>0,10 USD per 1 milion de tokenuri de intrare</strong>, cu zero costuri pentru tokenurile de ieșire. Această abordare elimină incertitudinea facturării variabile pentru companii. Dezvoltatorii pot accesa deja modelul prin <strong>Google AI Studio</strong> și prin Gemini for business, beneficiind de un nivel gratuit pentru prototipare.</p>",
+    "body_en": "<h2>A New Standard for Automated Decisions</h2><p>Google has officially unveiled <strong>Gemini Decision 2</strong>, its latest model specifically engineered to streamline large-scale decision-making tasks. Unlike traditional generative models that output text word by word, this model processes complex inputs and directly returns probability scores for predefined options in a single step.</p><h2>Performance and Latency Improvements</h2><p>Gemini Decision 2 has reached a score of 79 on the <strong>Artificial Analysis Decision Index</strong>, placing it at the forefront of the industry. A major benefit for developers is the reduction of API latency to just 120-170 milliseconds. This speed enables the processing of massive data volumes in real-time, making it ideal for scenarios like customer support classification or legal document analysis.</p><h2>Advanced Multimodal Capabilities</h2><p>The model can analyze text, images, audio, video, and PDFs simultaneously. For instance, the system can scan 100 PDF agreements in under one second to flag missing vendor signatures or classify incoming customer support audio across different departments without requiring a separate speech-to-text step.</p><h2>Pricing and Availability</h2><p>Google maintains a competitive pricing structure: <strong>$0.10 per 1M input tokens</strong>, with zero charges for output tokens. This approach eliminates the uncertainty of variable billing for enterprises. Developers can access the model today via <strong>Google AI Studio</strong> and Gemini for business, with a no-cost tier available for prototyping.</p>",
+    "highlights_ro": [
+      "Google a lansat Gemini Decision 2, un model AI specializat în analiză și luarea deciziilor.",
+      "Modelul scade latența la 120-170 ms și menține prețul de 0,10 USD per 1 milion de tokenuri de intrare.",
+      "Acesta procesează nativ text, imagini, audio și video pentru a returna scoruri de probabilitate instantaneu."
+    ],
+    "highlights_en": [
+      "Google released Gemini Decision 2, a frontier model optimized for decision-making tasks.",
+      "The model achieves 120-170ms latency at $0.10 per 1M input tokens with zero output costs.",
+      "It natively processes text, images, audio, and video to provide instant probability scores."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-15T21:00:00+00:00",
+    "source_names": [
+      "Google The Keyword"
+    ],
+    "images": [
+      "assets/images/2026-12-15-google-launches-gemini-decision-2_1.jpg",
+      "assets/images/2026-12-15-google-launches-gemini-decision-2_2.jpg",
+      "assets/images/2026-12-15-google-launches-gemini-decision-2_3.jpg",
+      "assets/images/2026-12-15-google-launches-gemini-decision-2_4.jpg",
+      "assets/images/2026-12-15-google-launches-gemini-decision-2_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-15-samsung-global-goals-impact",
     "slug_ro": "samsung-global-goals-impact",
     "url": "https://news.samsung.com/global/beyond-the-global-goals-app-young-leaders-turn-galaxy-users-support-into-real-world-change",
