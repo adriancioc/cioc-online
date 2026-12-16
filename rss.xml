@@ -26,6 +26,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-16-apple-holiday-shipping-deadlines_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Motorola Signature 27 Launches with 7000mAh Battery and GrapheneOS</title>
+    <link>https://cioc.online/en/posts/2026-12-16-motorola-signature-27-india-launch/</link>
+    <guid>https://cioc.online/en/posts/2026-12-16-motorola-signature-27-india-launch/</guid>
+    <description>Motorola Signature 27 arrives in India featuring a 7000mAh battery, Snapdragon 8 Elite Extreme, and official GrapheneOS support.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-16-motorola-signature-27-india-launch_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Run iOS on Android: The iDroid Project Explained</title>
     <link>https://cioc.online/en/posts/2026-12-16-run-ios-on-android-idroid/</link>
     <guid>https://cioc.online/en/posts/2026-12-16-run-ios-on-android-idroid/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-15-apple-begins-shipping-texas-mac-minis/</guid>
     <description>Apple has started shipping the first Mac mini units assembled at its Houston, Texas facility, marking a shift in its domestic production strategy.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-15-apple-begins-shipping-texas-mac-minis_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple Begins Mac mini Final Assembly in Houston</title>
-    <link>https://cioc.online/en/posts/2026-12-15-apple-begins-mac-mini-houston-assembly/</link>
-    <guid>https://cioc.online/en/posts/2026-12-15-apple-begins-mac-mini-houston-assembly/</guid>
-    <description>Apple has officially started assembling the Mac mini at its Houston facility, marking a key milestone in its U.S. manufacturing strategy.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-15-apple-begins-mac-mini-houston-assembly_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

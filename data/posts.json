@@ -102,6 +102,40 @@
     ]
   },
   {
+    "slug": "2026-12-16-motorola-signature-27-india-launch",
+    "slug_ro": "motorola-signature-27-lansare-india",
+    "url": "https://www.gsmarena.com/the_motorola_signature_27_is_now_available_in_india-news-75928.php",
+    "category": "TELEFOANE",
+    "virality_score": 7,
+    "focus_keyword_ro": "Motorola Signature 27",
+    "focus_keyword_en": "Motorola Signature 27",
+    "title_ro": "Motorola Signature 27: Flagship cu baterie de 7000mAh și GrapheneOS",
+    "title_en": "Motorola Signature 27 Launches with 7000mAh Battery and GrapheneOS",
+    "summary": "Motorola Signature 27 arrives in India featuring a 7000mAh battery, Snapdragon 8 Elite Extreme, and official GrapheneOS support.",
+    "summary_ro": "Motorola Signature 27 ajunge în India cu baterie de 7000mAh, procesor Snapdragon 8 Elite Extreme și suport oficial pentru GrapheneOS.",
+    "summary_en": "Motorola Signature 27 arrives in India featuring a 7000mAh battery, Snapdragon 8 Elite Extreme, and official GrapheneOS support.",
+    "body_ro": "<h2>Motorola Signature 27 debutează cu specificații impresionante</h2><p>Motorola a extins disponibilitatea modelului Signature 27, acesta fiind acum disponibil oficial pe piața din India. Spre deosebire de varianta comercializată în Germania, versiunea indiană aduce o îmbunătățire majoră în ceea ce privește autonomia, oferind o baterie completă de 7000mAh, o cifră impresionantă pentru un flagship modern.</p><h2>Performanță și display de top</h2><p>Sub carcasă, Motorola Signature 27 integrează chipset-ul Snapdragon 8 Elite Extreme Gen 6, garantând performanțe de top în orice scenariu de utilizare. Ecranul este un alt punct forte: un panou OLED de 6.78 inchi cu rată de refresh de 120Hz, capabil să atingă o luminozitate locală de până la 12000 nits și 3000 nits la nivel global. Tehnologia 10-bit, alături de suportul Dolby Vision și HDR10+, asigură o experiență vizuală de referință.</p><h2>Sistem foto avansat și colaborare audio</h2><p>Sistemul de camere este la fel de ambițios. Senzorul principal de 50MP utilizează tehnologia LOFIC (Sony Lytia L910), fiind completat de un periscop de 200MP pentru zoom 3x și un ultra-wide de 50MP. Pentru iubitorii de muzică, Motorola a colaborat cu Bang & Olufsen, integrând difuzoare stereo tunate de experții danezi. Totul este împachetat într-un corp de 8mm grosime, deși greutatea dispozitivului ajunge la 227g.</p><h2>GrapheneOS: O premieră pentru securitate</h2><p>Cea mai interesantă noutate pentru utilizatorii avansați este suportul pentru GrapheneOS. Motorola Signature 27 devine primul telefon al brandului care oferă compatibilitate oficială cu acest sistem de operare bazat pe Android, dar care elimină serviciile Google în favoarea unor alternative open-source. Această mișcare atrage o nișă importantă de utilizatori preocupați de confidențialitate și controlul total asupra datelor personale.</p>",
+    "body_en": "<h2>Motorola Signature 27 Debuts with Flagship Specs</h2><p>Motorola has expanded the availability of its Signature 27 model, which is now officially available in India. Unlike the version sold in Germany, this iteration boasts a massive 7000mAh battery capacity, setting a new standard for flagship endurance in the current market.</p><h2>Power and Display Excellence</h2><p>Under the hood, the Motorola Signature 27 is powered by the Snapdragon 8 Elite Extreme Gen 6 chipset, ensuring top-tier performance. The display is equally impressive, featuring a 6.78-inch 120Hz tandem OLED panel. This screen is capable of reaching a staggering 12,000 nits of local peak brightness and 3,000 nits of global brightness, with 10-bit color depth and full Dolby Vision and HDR10+ support.</p><h2>Advanced Camera System and Audio</h2><p>The camera setup is built for enthusiasts, featuring a 50MP 1/1.28-inch LOFIC sensor (Sony Lytia L910) as the main shooter. It is paired with a 200MP periscope lens for 3x zoom and a 50MP ultra-wide sensor. Audio quality is handled by Bang & Olufsen stereo speakers, clearly marked by the B&O logo on the device's rear. Despite the large battery, the phone maintains a relatively slim 8mm profile, though it weighs in at 227g.</p><h2>GrapheneOS Support</h2><p>Perhaps the most significant feature for privacy-conscious users is the official support for GrapheneOS. The Motorola Signature 27 is the first Moto device to support this privacy-focused operating system. GrapheneOS removes Google services by default, opting for open-source alternatives, making this a unique flagship for those looking to de-Google their digital lives.</p>",
+    "highlights_ro": [
+      "Motorola Signature 27 a fost lansat oficial pe piața din India.",
+      "Include o baterie masivă de 7000mAh, procesor Snapdragon 8 Elite Extreme și ecran OLED de 12000 nits.",
+      "Este primul telefon Motorola care oferă suport oficial pentru sistemul de operare axat pe securitate, GrapheneOS."
+    ],
+    "highlights_en": [
+      "Motorola Signature 27 has officially launched in the Indian market.",
+      "It features a massive 7000mAh battery, Snapdragon 8 Elite Extreme, and a 12000-nit peak brightness OLED display.",
+      "It is the first Motorola device to offer official support for the privacy-focused GrapheneOS."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-16T10:11:02+00:00",
+    "source_names": [
+      "GSMArena"
+    ],
+    "images": [
+      "assets/images/2026-12-16-motorola-signature-27-india-launch_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-16-run-ios-on-android-idroid",
     "slug_ro": "ios-pe-android-prin-idroid",
     "url": "https://www.androidauthority.com/run-ios-on-android-poll-results-3747056/",
