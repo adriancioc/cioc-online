@@ -178,6 +178,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-16-apple-savings-hikes-interest-rate-375/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T13:16:02+00:00</news:publication_date>
+      <news:title>Apple Hikes Savings Account Interest Rate to 3.75% APY</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-16-apple-savings-hikes-interest-rate-375/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T13:16:02+00:00</news:publication_date>
+      <news:title>Apple crește dobânda contului Apple Savings la 3,75% APY</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-16-apple-fixes-200-mac-vulnerabilities/</loc>
     <news:news>
       <news:publication>

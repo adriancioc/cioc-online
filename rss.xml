@@ -61,6 +61,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-16-samsung-s26-ultra-vs-iphone-18_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Apple Hikes Savings Account Interest Rate to 3.75% APY</title>
+    <link>https://cioc.online/en/posts/2026-12-16-apple-savings-hikes-interest-rate-375/</link>
+    <guid>https://cioc.online/en/posts/2026-12-16-apple-savings-hikes-interest-rate-375/</guid>
+    <description>Apple has increased its Apple Savings account annual percentage yield to 3.75% APY. Read all the key details and banking updates here.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-16-apple-savings-hikes-interest-rate-375_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple fixes over 200 security vulnerabilities on Macs</title>
     <link>https://cioc.online/en/posts/2026-12-16-apple-fixes-200-mac-vulnerabilities/</link>
     <guid>https://cioc.online/en/posts/2026-12-16-apple-fixes-200-mac-vulnerabilities/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-15-google-updates-android-wear-os/</guid>
     <description>Google introduces a Gemini-powered feature tour for Android and rebrands Wear OS Tiles to Widgets to improve app discoverability.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-15-google-updates-android-wear-os_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple releases iOS 27.4 beta: New features for iPhone</title>
-    <link>https://cioc.online/en/posts/2026-12-15-apple-releases-ios-27-4-beta/</link>
-    <guid>https://cioc.online/en/posts/2026-12-15-apple-releases-ios-27-4-beta/</guid>
-    <description>Apple has released the first iOS 27.4 developer beta. Discover new Safari image search, Siri AI updates, and upcoming conversational search features.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-15-apple-releases-ios-27-4-beta_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
