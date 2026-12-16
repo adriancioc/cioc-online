@@ -24,6 +24,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-16-samsung-s26-ultra-vs-iphone-18/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T13:30:05.344441+00:00</news:publication_date>
+      <news:title>Samsung Galaxy S26 Ultra vs iPhone 18 Pro: 2026 Showdown</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-16-samsung-s26-ultra-vs-iphone-18/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T13:30:05.344441+00:00</news:publication_date>
+      <news:title>Samsung Galaxy S26 Ultra vs iPhone 18 Pro: Duelul anului 2026</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-16-apple-fixes-200-mac-vulnerabilities/</loc>
     <news:news>
       <news:publication>
@@ -1385,50 +1407,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T14:25:31+00:00</news:publication_date>
       <news:title>Anthropic: Infrastructura, nu modelul, blochează agenții AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-galaxy-s26-ultra-vs-iphone-21/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T13:30:05.291419+00:00</news:publication_date>
-      <news:title>Galaxy S26 Ultra vs iPhone 21 Pro: The 2026 Flagship Duel</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-galaxy-s26-ultra-vs-iphone-21/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T13:30:05.291419+00:00</news:publication_date>
-      <news:title>Galaxy S26 Ultra vs iPhone 21 Pro: Duelul Titanilor în 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-malware-in-zotero-and-mailbird/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T13:16:08+00:00</news:publication_date>
-      <news:title>Official Zotero and Mailbird software compromised by malware</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-malware-in-zotero-and-mailbird/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T13:16:08+00:00</news:publication_date>
-      <news:title>Atenție la software: Zotero și Mailbird, compromise de atacatori</news:title>
     </news:news>
   </url>
 </urlset>
