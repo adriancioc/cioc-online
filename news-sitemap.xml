@@ -24,6 +24,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-16-run-ios-on-android-idroid/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T08:47:14+00:00</news:publication_date>
+      <news:title>Run iOS on Android: The iDroid Project Explained</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-16-run-ios-on-android-idroid/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T08:47:14+00:00</news:publication_date>
+      <news:title>iOS pe Android: Cum rulezi sistemul Apple fără root</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-16-samsung-researchers-named-ieee-fellows/</loc>
     <news:news>
       <news:publication>

@@ -34,6 +34,44 @@
     ]
   },
   {
+    "slug": "2026-12-16-run-ios-on-android-idroid",
+    "slug_ro": "ios-pe-android-prin-idroid",
+    "url": "https://www.androidauthority.com/run-ios-on-android-poll-results-3747056/",
+    "category": "TECH",
+    "virality_score": 8,
+    "focus_keyword_ro": "iDroid iOS pe Android",
+    "focus_keyword_en": "run iOS on Android iDroid",
+    "title_ro": "iOS pe Android: Cum rulezi sistemul Apple fără root",
+    "title_en": "Run iOS on Android: The iDroid Project Explained",
+    "summary": "Learn how to run iOS on your Android device using the open-source iDroid app. Hardware requirements, performance, and limitations detailed.",
+    "summary_ro": "Află cum poți rula iOS pe telefonul tău Android folosind proiectul open-source iDroid. Cerințe hardware, performanță și limitări explicate.",
+    "summary_en": "Learn how to run iOS on your Android device using the open-source iDroid app. Hardware requirements, performance, and limitations detailed.",
+    "body_ro": "<h2>O nouă eră pentru emularea mobilă</h2><p>Dezbaterea dintre iOS și Android a fost mereu una aprinsă, însă curiozitatea utilizatorilor de a experimenta „cealaltă tabără” rămâne constantă. Recent, un proiect open-source numit iDroid a schimbat regulile jocului, permițând utilizatorilor de Android să ruleze iOS direct dintr-o aplicație, fără a fi nevoie de proceduri complexe de root sau flash.</p><h2>Cum funcționează iDroid</h2><p>Spre deosebire de emulatoarele tradiționale care simulează procesorul altui dispozitiv, iDroid rulează codul iOS nativ pe arhitectura Arm64 a procesoarelor moderne. Această abordare permite integrarea senzorilor telefonului, inclusiv a camerei foto, oferind o experiență surprinzător de apropiată de cea a unui iPhone autentic. Proiectul a evoluat rapid, adăugând suport pentru microfon, locație și accelerare grafică hardware.</p><h2>Cerințe tehnice și limitări</h2><p>Pentru a testa iDroid, nu este suficient să ai orice telefon. Proiectul impune cerințe hardware stricte pentru a funcționa corect:</p><ul><li><strong>RAM:</strong> Minim 6GB, recomandat 8GB pentru o stabilitate sporită.</li><li><strong>Stocare:</strong> Ai nevoie de cel puțin 50GB spațiu liber, firmware-ul iOS ocupând aproximativ 11GB.</li><li><strong>Configurare:</strong> Utilizatorii trebuie să activeze Developer Options și să ajusteze restricțiile de procese ale sistemului Android.</li></ul><p>Chiar dacă instalarea este relativ simplă prin sideloading-ul unui fișier APK, experiența de utilizare nu este încă perfectă. Pe dispozitive de top, precum cele echipate cu Snapdragon 8 Elite sau Tensor G6, interfața prezintă lag, iar animațiile nu rulează întotdeauna fluid, cu scăderi frecvente sub 30 fps.</p><h2>Merită efortul?</h2><p>Rezultatele sondajelor arată că peste 80% dintre utilizatorii Android sunt interesați să încerce iOS pe dispozitivele lor, chiar dacă majoritatea declară că nu ar renunța definitiv la Android pentru un iPhone. iDroid rămâne un experiment tehnic fascinant, ideal pentru pasionații care vor să exploreze limitele hardware-ului actual, dar nu poate înlocui încă experiența nativă oferită de un iPhone dedicat.</p>",
+    "body_en": "<h2>A New Era for Mobile Emulation</h2><p>The debate between iOS and Android has always been intense, yet the curiosity to experience the other side remains constant. Recently, an open-source project called iDroid has changed the game, allowing Android users to run iOS directly from an app without needing complex root or flash procedures.</p><h2>How iDroid Works</h2><p>Unlike traditional emulators that simulate another device's processor, iDroid runs iOS code natively on the Arm64 architecture of modern processors. This approach allows for the integration of phone sensors, including the camera, providing an experience surprisingly close to a real iPhone. The project has evolved rapidly, adding support for microphones, location, and hardware-accelerated graphics.</p><h2>Technical Requirements and Limitations</h2><p>To test iDroid, you cannot use just any phone. The project imposes strict hardware requirements to function correctly:</p><ul><li><strong>RAM:</strong> At least 6GB, with 8GB recommended for better stability.</li><li><strong>Storage:</strong> You need at least 50GB of free space, as the iOS firmware occupies approximately 11GB.</li><li><strong>Configuration:</strong> Users must enable Developer Options and adjust Android's child-process restrictions.</li></ul><p>Even though installation is relatively simple via sideloading an APK, the user experience is not yet perfect. On top-tier devices, such as those equipped with Snapdragon 8 Elite or Tensor G6 chips, the interface shows lag, and animations do not always run smoothly, with frequent dips below 30 fps.</p><h2>Is It Worth It?</h2><p>Poll results show that over 80% of Android users are interested in trying iOS on their devices, even if most state they would not permanently switch to an iPhone. iDroid remains a fascinating technical experiment, ideal for enthusiasts who want to push the limits of current hardware, but it cannot yet replace the native experience offered by a dedicated iPhone.</p>",
+    "highlights_ro": [
+      "Proiectul open-source iDroid permite rularea iOS direct pe Android ca o aplicație, fără root sau flash.",
+      "Necesită minim 8GB RAM și 50GB spațiu liber, plus setări avansate în Developer Options.",
+      "Deși impresionant, performanța rămâne sub așteptări, cu lag vizibil în meniuri și aplicații."
+    ],
+    "highlights_en": [
+      "The open-source iDroid project allows running iOS as an app on Android without root or flashing.",
+      "Requires at least 8GB of RAM and 50GB of free storage, plus advanced Developer Options tweaks.",
+      "While technically impressive, performance is currently sluggish with noticeable lag in UI and apps."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-16T08:47:14+00:00",
+    "source_names": [
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-16-run-ios-on-android-idroid_1.jpg",
+      "assets/images/2026-12-16-run-ios-on-android-idroid_2.jpg",
+      "assets/images/2026-12-16-run-ios-on-android-idroid_3.jpg",
+      "assets/images/2026-12-16-run-ios-on-android-idroid_4.jpg",
+      "assets/images/2026-12-16-run-ios-on-android-idroid_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-16-samsung-researchers-named-ieee-fellows",
     "slug_ro": "cercetatori-samsung-numiti-ieee-fellows",
     "url": "https://news.samsung.com/global/samsung-researchers-named-ieee-fellows-for-contributions-to-multimedia-and-imaging-technologies",
