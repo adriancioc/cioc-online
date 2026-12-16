@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Google Launches Immersive Audio Overviews for Gemini Notebook</title>
+    <link>https://cioc.online/en/posts/2026-12-16-gemini-notebook-immersive-audio/</link>
+    <guid>https://cioc.online/en/posts/2026-12-16-gemini-notebook-immersive-audio/</guid>
+    <description>Google introduces Immersive Audio Overviews in Gemini Notebook, allowing users to create custom audio documentaries with music and up to 10 voices.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-16-gemini-notebook-immersive-audio_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple and Micron Partner for US-Made 5G Modem Memory</title>
     <link>https://cioc.online/en/posts/2026-12-16-apple-micron-us-memory-partnership/</link>
     <guid>https://cioc.online/en/posts/2026-12-16-apple-micron-us-memory-partnership/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-15-apple-home-collection-lg-launch/</guid>
     <description>Apple launches Apple Home Collection with LG. Discover the new smart cameras featuring native iOS 27.3 integration and advanced privacy controls.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-15-apple-home-collection-lg-launch_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple to Start Mass Production of iPhone 18 and Air 2</title>
-    <link>https://cioc.online/en/posts/2026-12-15-apple-iphone-18-production-march/</link>
-    <guid>https://cioc.online/en/posts/2026-12-15-apple-iphone-18-production-march/</guid>
-    <description>Apple is set to begin mass production of the iPhone 18, 18e, and Air 2 in March 2027. Featuring A20 chips and 9GB RAM.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-15-apple-iphone-18-production-march_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

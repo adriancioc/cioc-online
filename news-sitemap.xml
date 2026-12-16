@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-16-gemini-notebook-immersive-audio/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T17:00:00+00:00</news:publication_date>
+      <news:title>Google Launches Immersive Audio Overviews for Gemini Notebook</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-16-gemini-notebook-immersive-audio/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T17:00:00+00:00</news:publication_date>
+      <news:title>Gemini Notebook introduce Audio Overviews imersiv cu AI</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-16-apple-micron-us-memory-partnership/</loc>
     <news:news>
       <news:publication>
@@ -1055,226 +1077,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T21:02:41+00:00</news:publication_date>
       <news:title>Anthropic extinde Claude prin noi parteneriate strategice</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-claude-ai-custom-widgets/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T20:20:13.188986+00:00</news:publication_date>
-      <news:title>Claude AI lets you build custom home screen widgets</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-claude-ai-custom-widgets/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T20:20:13.188986+00:00</news:publication_date>
-      <news:title>Claude AI îți permite să creezi widget-uri personalizate pe telefon</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-openai-norad-holiday-magic/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T20:00:00+00:00</news:publication_date>
-      <news:title>OpenAI and NORAD Bring Holiday Magic to ChatGPT</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-openai-norad-holiday-magic/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T20:00:00+00:00</news:publication_date>
-      <news:title>OpenAI și NORAD aduc magia Crăciunului în ChatGPT</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-google-play-app-game-deals/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T19:33:30+00:00</news:publication_date>
-      <news:title>Google Play App and Game Deals: Best Discounts This Week</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-google-play-app-game-deals/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T19:33:30+00:00</news:publication_date>
-      <news:title>Reduceri și aplicații gratuite pe Google Play: Ce merită instalat</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-macos-golden-gate-27-3-features/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:20:46+00:00</news:publication_date>
-      <news:title>macOS Golden Gate 27.3: New Features and Privacy Updates</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-macos-golden-gate-27-3-features/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:20:46+00:00</news:publication_date>
-      <news:title>macOS Golden Gate 27.3: Tot ce trebuie să știi despre noutăți</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-apple-releases-macos-sequoia-tahoe-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:19:27+00:00</news:publication_date>
-      <news:title>Apple releases macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-apple-releases-macos-sequoia-tahoe-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:19:27+00:00</news:publication_date>
-      <news:title>Apple lansează macOS Sequoia 15.8.4 și macOS Tahoe 26.7.4</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-apple-siri-ai-update-27-3/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:17:32+00:00</news:publication_date>
-      <news:title>Apple Launches Siri AI 27.3: Health and Safari Upgrades</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-apple-siri-ai-update-27-3/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:17:32+00:00</news:publication_date>
-      <news:title>Apple lansează Siri AI 27.3: Funcții noi pentru sănătate și Safari</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-apple-delays-siri-recap-live-rewind/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:16:12+00:00</news:publication_date>
-      <news:title>Apple Delays Siri Recap and Live Rewind for Apple Watch</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-apple-delays-siri-recap-live-rewind/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:16:12+00:00</news:publication_date>
-      <news:title>Apple amână funcțiile Siri Recap și Live Rewind pe Apple Watch</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-redesigned-apple-health-apple-intelligence/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:16:05+00:00</news:publication_date>
-      <news:title>Redesigned Apple Health App: Apple Intelligence Integration</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-redesigned-apple-health-apple-intelligence/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:16:05+00:00</news:publication_date>
-      <news:title>Noua aplicație Apple Health: Apple Intelligence schimbă totul</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-ipados-27-3-released-features/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:13:12+00:00</news:publication_date>
-      <news:title>iPadOS 27.3 Released: Here Is Everything New</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-ipados-27-3-released-features/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:13:12+00:00</news:publication_date>
-      <news:title>iPadOS 27.3 a fost lansat: Ce noutăți aduce pe tablete</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-siri-ai-homepod-mini-2-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:12:00+00:00</news:publication_date>
-      <news:title>Siri AI Arrives on HomePod mini 2: Key Features</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-siri-ai-homepod-mini-2-update/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T18:12:00+00:00</news:publication_date>
-      <news:title>Siri AI vine pe HomePod mini 2: Ce trebuie să știi</news:title>
     </news:news>
   </url>
 </urlset>
