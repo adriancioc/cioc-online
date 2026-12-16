@@ -140,6 +140,46 @@
     ]
   },
   {
+    "slug": "2026-12-16-apple-home-collection-launch",
+    "slug_ro": "apple-home-collection-lansata",
+    "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/",
+    "category": "GADGETURI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Apple Home Collection",
+    "focus_keyword_en": "Apple Home Collection",
+    "title_ro": "Apple Home Collection: Noua gamă de accesorii smart este disponibilă",
+    "title_en": "Apple Home Collection: New Smart Home Accessories Now Available",
+    "summary": "Apple officially launches the Apple Home Collection, a new line of smart home accessories focused on privacy and seamless iPhone integration.",
+    "summary_ro": "Apple lansează oficial Apple Home Collection, o gamă de accesorii smart create cu LG, axată pe confidențialitate și configurare rapidă prin iPhone.",
+    "summary_en": "Apple officially launches the Apple Home Collection, a new line of smart home accessories focused on privacy and seamless iPhone integration.",
+    "body_ro": "<h2>O nouă eră pentru casa inteligentă Apple</h2><p>Apple a făcut un pas important în segmentul smart home prin lansarea oficială a gamei <strong>Apple Home Collection</strong>. Această colecție de accesorii, dezvoltată în colaborare cu LG Electronics, promite să elimine frustrările obișnuite ale utilizatorilor de dispozitive inteligente: configurarea complicată și problemele de confidențialitate.</p><p>Dispozitivele din această gamă, care includ sonerii video, camere de supraveghere de interior și exterior, yale inteligente și termostate, sunt acum disponibile pentru achiziție direct din Apple Store și prin aplicația dedicată. Un aspect definitoriu pentru aceste produse este integrarea nativă cu aplicația Home de pe iPhone.</p><h2>Configurare simplificată și securitate avansată</h2><p>Unul dintre cele mai mari avantaje ale Apple Home Collection este procesul de setup. Utilizatorii pot configura noile dispozitive printr-o singură atingere, folosind tehnologia NFC, fără a mai fi nevoie de aplicații terțe sau conturi suplimentare la producători. Această abordare simplifică radical experiența utilizatorului, transformând instalarea într-un proces de câteva secunde.</p><p>Confidențialitatea rămâne pilonul central al strategiei Apple. Compania subliniază că toate datele colectate de aceste dispozitive, inclusiv înregistrările video, sunt stocate cu criptare end-to-end în iCloud. Mai mult, Apple garantează că aceste informații nu sunt accesibile nici către Apple, nici către partenerii de producție, LG sau Schneider Electric. Procesarea imaginilor se face local pe hub-ul Apple Home sau prin tehnologia Private Cloud Compute.</p><h2>Disponibilitate și detalii tehnice</h2><p>Gama include produse precum yala inteligentă <em>Smart Deadbolt Lock</em>, disponibilă în variantele Essence Graphite și Essence Silver, la un preț de aproximativ 330 EUR (aprox. 1650 RON). Deși lansarea inițială vizează în principal piețele din SUA și Canada, Apple a confirmat că anumite accesorii vor ajunge treptat și în alte regiuni, precum Marea Britanie, cu planuri de extindere pentru viitor.</p><p>Schneider Electric va contribui de asemenea la această colecție, însă momentan produsele lor nu sunt disponibile pentru comandă. Utilizatorii care preferă o instalare profesională pot apela la servicii specializate, precum cele oferite de ADT în Statele Unite. Pentru a beneficia de funcționalitățile complete, este necesară utilizarea iOS 27.3 sau a unei versiuni ulterioare, asigurând astfel compatibilitatea cu noile protocoale de comunicare NFC.</p>",
+    "body_en": "<h2>A New Standard for Apple Smart Home</h2><p>Apple has officially entered a new phase of smart home integration with the launch of the <strong>Apple Home Collection</strong>. Co-designed with LG Electronics, this new line of accessories aims to solve the industry's biggest pain points: complex setup processes and privacy concerns regarding smart home data.</p><p>The collection features a wide range of devices, including video doorbells, indoor and outdoor security cameras, smart deadbolt locks, and smart thermostats. These products are now available for purchase through the Apple Store online, the Apple Store app, and physical retail locations, marking a significant expansion of Apple's hardware ecosystem.</p><h2>Seamless Setup and Privacy-First Design</h2><p>The standout feature of the Apple Home Collection is the simplified setup process. By leveraging NFC technology, users can pair their devices with the Home app on their iPhone with just a single tap. This eliminates the need for third-party apps or creating separate accounts with hardware manufacturers, providing a truly unified experience.</p><p>Privacy is at the core of this collection. Apple has confirmed that all Home app data, including camera footage and sensor logs, is stored with end-to-end encryption in iCloud. Crucially, this data is never accessible to Apple, LG Electronics, or Schneider Electric. Processing is handled locally on the Apple Home hub or via Private Cloud Compute, ensuring that user data remains private even during analysis.</p><h2>Pricing and Market Availability</h2><p>The lineup includes the <em>Smart Deadbolt Lock</em>, available in Essence Graphite and Essence Silver, priced at $349.95. While the initial rollout is focused on the U.S. and Canada, select accessories are already making their way to the U.K., with further global expansion expected in 2027.</p><p>Schneider Electric is also slated to offer accessories for the collection, though availability for those products is currently pending. For those requiring professional installation, services like ADT are available in the U.S. to handle the setup for a fee. To ensure full compatibility and NFC pairing functionality, users must be running iOS 27.3 or later on their devices.</p>",
+    "highlights_ro": [
+      "Apple a lansat oficial gama Apple Home Collection, dezvoltată în parteneriat cu LG Electronics.",
+      "Include video doorbells, camere de securitate, yale inteligente și termostate, cu configurare NFC prin iPhone.",
+      "Toate datele sunt criptate end-to-end în iCloud, nefiind accesibile nici măcar către Apple sau LG."
+    ],
+    "highlights_en": [
+      "Apple has officially launched the Apple Home Collection, developed in partnership with LG Electronics.",
+      "The lineup includes video doorbells, security cameras, smart locks, and thermostats with one-tap NFC setup.",
+      "All data is end-to-end encrypted in iCloud, ensuring privacy from Apple and hardware partners."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-16T13:59:05+00:00",
+    "source_names": [
+      "Apple Newsroom",
+      "MacRumors",
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-16-apple-home-collection-launch_1.jpg",
+      "assets/images/2026-12-16-apple-home-collection-launch_2.jpg",
+      "assets/images/2026-12-16-apple-home-collection-launch_3.jpg",
+      "assets/images/2026-12-16-apple-home-collection-launch_4.jpg",
+      "assets/images/2026-12-16-apple-home-collection-launch_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-16-samsung-s26-ultra-vs-iphone-18",
     "slug_ro": "samsung-s26-ultra-vs-iphone-18",
     "url": "https://cioc.online/evergreen/vs-auto-24",
