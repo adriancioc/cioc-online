@@ -75,6 +75,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-16-samsung-s26-ultra-vs-iphone-18_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Meta rolls out new safety features for teens</title>
+    <link>https://cioc.online/en/posts/2026-12-16-meta-rolls-out-new-teen-safety/</link>
+    <guid>https://cioc.online/en/posts/2026-12-16-meta-rolls-out-new-teen-safety/</guid>
+    <description>Meta is launching the first phase of new teen safety features on Instagram and Facebook, including algorithmic controls and usage reminders.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-16-meta-rolls-out-new-teen-safety_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple Hikes Savings Account Interest Rate to 3.75% APY</title>
     <link>https://cioc.online/en/posts/2026-12-16-apple-savings-hikes-interest-rate-375/</link>
     <guid>https://cioc.online/en/posts/2026-12-16-apple-savings-hikes-interest-rate-375/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-15-claude-science-integrated-into-platform/</guid>
     <description>Anthropic is integrating Claude Science into web and desktop. Learn how to migrate your projects and what new features are coming to the Claude ecosystem.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-15-claude-science-integrated-into-platform_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple releases first betas for iPadOS 27.4 and watchOS 27.4</title>
-    <link>https://cioc.online/en/posts/2026-12-15-apple-releases-beta-ipados-watchos-27/</link>
-    <guid>https://cioc.online/en/posts/2026-12-15-apple-releases-beta-ipados-watchos-27/</guid>
-    <description>Apple has kicked off beta testing for iPadOS 27.4 and watchOS 27.4, bringing back delayed AI features for Apple Watch Series 12 and Ultra 4.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-15-apple-releases-beta-ipados-watchos-27_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

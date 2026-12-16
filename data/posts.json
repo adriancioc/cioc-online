@@ -357,6 +357,45 @@
     ]
   },
   {
+    "slug": "2026-12-16-meta-rolls-out-new-teen-safety",
+    "slug_ro": "meta-introduce-noi-functii-siguranta-adolescenti",
+    "url": "https://www.engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement/",
+    "category": "SECURITATE",
+    "virality_score": 6,
+    "focus_keyword_ro": "siguranta adolescenti Meta",
+    "focus_keyword_en": "Meta teen safety features",
+    "title_ro": "Meta introduce noi funcții de siguranță pentru adolescenți",
+    "title_en": "Meta rolls out new safety features for teens",
+    "summary": "Meta is launching the first phase of new teen safety features on Instagram and Facebook, including algorithmic controls and usage reminders.",
+    "summary_ro": "Meta lansează prima fază a noilor funcții de siguranță pentru adolescenți pe Instagram și Facebook, incluzând controlul algoritmilor și limite de timp.",
+    "summary_en": "Meta is launching the first phase of new teen safety features on Instagram and Facebook, including algorithmic controls and usage reminders.",
+    "body_ro": "<h2>Noi măsuri de protecție pentru utilizatorii tineri</h2><p>Meta a început lansarea primei faze a noilor funcții de siguranță destinate adolescenților, ca urmare a unui acord legal substanțial încheiat cu autoritățile din Statele Unite. Aceste schimbări vizează direct modul în care tinerii interacționează cu platformele Instagram și Facebook, punând un accent sporit pe controlul parental și gestionarea timpului petrecut în aplicații.</p><h2>Controlul algoritmilor și feed-uri cronologice</h2><p>Una dintre cele mai semnificative modificări este posibilitatea oferită părinților de a seta feed-ul implicit al adolescenților pe varianta „Following” (Urmărire). Această setare elimină recomandările algoritmice, afișând postările în ordine cronologică de la prieteni și conturile urmărite. Deși Meta a rezistat mult timp acestei cerințe, considerând că scade implicarea utilizatorilor, noua funcționalitate oferă acum un control mai transparent asupra conținutului vizualizat.</p><h2>Gestionarea timpului și pauze obligatorii</h2><p>Pe lângă modificările de feed, Meta introduce un sistem de alerte pentru gestionarea timpului. Adolescenții vor primi notificări care îi îndeamnă să ia o pauză după fiecare 15 minute de utilizare continuă a aplicațiilor. Aceste mesaje sunt concepute pentru a încuraja activitățile alternative și pentru a oferi sugestii de explorare a unor interese noi, mai puțin axate pe consumul nesfârșit de conținut video.</p><p>După pragurile de 60 și 90 de minute, aplicațiile vor afișa notificări mai insistente, sugerând închiderea platformei. Deși aceste alerte sunt în prezent ignorabile, ele fac parte dintr-o strategie mai amplă de a promova o utilizare intenționată a rețelelor sociale. În plus, Meta pregătește pentru anul viitor opțiuni suplimentare, precum setarea unei limite zilnice de două ore pentru ambele platforme și restricționarea accesului în intervalul orar 00:00 - 06:00.</p><h2>Extinderea regulilor în industrie</h2><p>Meta a precizat că aceste schimbări sunt implementate treptat, începând cu statele participante din SUA. Compania a făcut apel și către alte platforme, precum TikTok și YouTube, să adopte măsuri similare de protecție. O parte din fondurile rezultate în urma procesului legal sunt condiționate de adoptarea acestor noi standarde de siguranță la nivelul întregii industrii de social media.</p>",
+    "body_en": "<h2>New safety measures for young users</h2><p>Meta has begun rolling out the first phase of new safety features for teens, following a multibillion-dollar legal settlement with state attorneys general in the United States. These measures are designed to provide parents with more control and to help teens manage their time on Instagram and Facebook more effectively.</p><h2>Algorithmic controls and chronological feeds</h2><p>A major change in this rollout is the ability for parents to set their teen's default feed to \"Following.\" This allows parents to bypass algorithmic recommendations, ensuring that teens see posts in chronological order from friends and accounts they actually follow. While Meta has historically resisted making the chronological feed the default due to potential engagement drops, this update marks a significant shift in the company's approach to teen safety.</p><h2>Time management and break reminders</h2><p>Meta is also introducing proactive reminders to encourage teens to take breaks. Users will receive prompts to consider stepping away from the app after every 15 minutes of continuous usage. These notifications are intended to nudge teens toward other interests and prevent \"doomscrolling.\"</p><p>More forceful reminders will appear after 60 and 90 minutes of total daily usage. While these current reminders are skippable, they represent a broader push toward intentional app usage. Looking ahead to next year, Meta plans to introduce even stricter controls, including a default two-hour daily usage limit and restricted access to the apps between midnight and 6 a.m.</p><h2>Industry-wide implications</h2><p>These features are currently rolling out to participating U.S. states. Meta has also urged competitors like TikTok and YouTube to adopt similar safety measures, as a portion of the settlement funds is tied to the industry's compliance with these new rules. By tightening age detection and limiting notification windows, Meta is attempting to set a new standard for teen protection on social media platforms.</p>",
+    "highlights_ro": [
+      "Meta implementează noi măsuri de siguranță pentru adolescenți în urma unui acord legal major.",
+      "Funcțiile includ feed-uri cronologice implicite pentru părinți și alerte de pauză la fiecare 15 minute.",
+      "Aceste schimbări sunt momentan limitate la anumite state din SUA, cu extinderi programate pentru anul viitor."
+    ],
+    "highlights_en": [
+      "Meta is implementing new teen safety measures following a major legal settlement.",
+      "Features include default chronological feeds for parents and 15-minute break reminders.",
+      "Changes are currently limited to participating US states, with more updates coming next year."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-16T13:30:00+00:00",
+    "source_names": [
+      "Engadget",
+      "TechCrunch"
+    ],
+    "images": [
+      "assets/images/2026-12-16-meta-rolls-out-new-teen-safety_1.jpg",
+      "assets/images/2026-12-16-meta-rolls-out-new-teen-safety_2.jpg",
+      "assets/images/2026-12-16-meta-rolls-out-new-teen-safety_3.jpg",
+      "assets/images/2026-12-16-meta-rolls-out-new-teen-safety_4.jpg",
+      "assets/images/2026-12-16-meta-rolls-out-new-teen-safety_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-16-apple-savings-hikes-interest-rate-375",
     "slug_ro": "apple-savings-craste-dobanda-375-apy",
     "url": "https://www.gsmarena.com/apple_savings_account_now_pays_more_interest-news-75929.php",
