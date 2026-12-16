@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-16-samsung-kddi-ai-6g-partnership",
+    "slug_ro": "samsung-kddi-parteneriat-ai-6g",
+    "url": "https://news.samsung.com/global/samsung-and-kddi-deepen-strategic-partnership-to-advance-ai-driven-network-evolution",
+    "category": "TECH",
+    "virality_score": 5,
+    "focus_keyword_ro": "Samsung KDDI AI RAN",
+    "focus_keyword_en": "Samsung KDDI AI RAN",
+    "title_ro": "Samsung și KDDI accelerează rețelele AI și pregătesc 6G",
+    "title_en": "Samsung and KDDI Partner for AI-Driven 6G Networks",
+    "summary": "Samsung and KDDI announce a strategic partnership to advance AI-native Open RAN and build a foundation for future 6G mobile networks in Japan.",
+    "summary_ro": "Samsung și KDDI colaborează pentru modernizarea rețelelor din Japonia prin tehnologii AI-native și infrastructură pregătită pentru 6G.",
+    "summary_en": "Samsung and KDDI announce a strategic partnership to advance AI-native Open RAN and build a foundation for future 6G mobile networks in Japan.",
+    "body_ro": "<h2>O nouă etapă în infrastructura mobilă</h2><p>Samsung Electronics și operatorul japonez KDDI au oficializat un nou acord strategic menit să transforme modul în care rețelele mobile gestionează traficul de date. Această colaborare se concentrează pe adoptarea tehnologiilor AI-native, esențiale pentru eficiența rețelelor moderne.</p><h2>Open RAN și puterea AI</h2><p>Nucleul acestui parteneriat este implementarea pe scară largă a soluțiilor Open RAN (Radio Access Network). Prin trecerea la o platformă bazată pe software, KDDI va putea optimiza resursele rețelei în timp real, utilizând algoritmi de inteligență artificială pentru a gestiona sarcini de lucru complexe. Această abordare reduce dependența de hardware-ul tradițional și permite o scalabilitate mult mai rapidă.</p><h2>Pregătirea pentru era 6G</h2><p>Dincolo de optimizarea rețelelor actuale, acordul are o componentă de viitor clară: pregătirea infrastructurii pentru 6G. Samsung furnizează expertiza necesară pentru ca rețelele KDDI să fie capabile să susțină cerințele de viteză și latență pe care le va impune viitoarea generație de comunicații. Această tranziție este crucială pentru dezvoltarea serviciilor autonome și a ecosistemelor conectate la scară largă.</p><h2>Impactul tehnologic pe termen lung</h2><p>Parteneriatul dintre cei doi giganți demonstrează tendința industriei de a migra către rețele inteligente, capabile să se auto-ajusteze. Deși utilizatorii finali nu vor vedea o schimbare imediată în interfața telefonului, aceste îmbunătățiri de fundal sunt cele care vor permite, în viitor, funcționarea aplicațiilor AI complexe direct pe dispozitivele mobile, fără a supraîncărca procesorul local.</p>",
+    "body_en": "<h2>Advancing Mobile Infrastructure</h2><p>Samsung Electronics and Japanese operator KDDI have formalized a new strategic agreement aimed at transforming how mobile networks handle data traffic. This collaboration focuses on the adoption of AI-native technologies, which are essential for the efficiency of modern networks.</p><h2>Open RAN and AI Integration</h2><p>The core of this partnership is the widespread deployment of Open RAN (Radio Access Network) solutions. By shifting to a software-based platform, KDDI will be able to optimize network resources in real-time, using artificial intelligence algorithms to manage complex workloads. This approach reduces reliance on traditional hardware and allows for much faster scalability.</p><h2>Building the Foundation for 6G</h2><p>Beyond optimizing current networks, the agreement has a clear future-facing component: preparing infrastructure for 6G. Samsung is providing the expertise necessary for KDDI's networks to support the speed and latency requirements that the next generation of communications will demand. This transition is crucial for the development of autonomous services and large-scale connected ecosystems.</p><h2>Long-term Technological Impact</h2><p>The partnership between the two giants demonstrates the industry's trend toward intelligent networks capable of self-adjustment. While end-users may not see an immediate change in their phone's interface, these backend improvements are what will eventually allow complex AI applications to run seamlessly on mobile devices without overloading local processors.</p>",
+    "highlights_ro": [
+      "Samsung și operatorul KDDI au semnat un parteneriat strategic pentru modernizarea rețelelor mobile în Japonia.",
+      "Colaborarea vizează implementarea Open RAN și soluții software capabile să gestioneze sarcini de lucru AI.",
+      "Proiectul pune bazele tehnice necesare pentru viitoarea generație de comunicații 6G."
+    ],
+    "highlights_en": [
+      "Samsung and KDDI have signed a strategic agreement to modernize mobile networks in Japan.",
+      "The partnership focuses on deploying AI-native Open RAN solutions to handle complex AI workloads.",
+      "The infrastructure is designed to be 6G-ready, setting the stage for future connectivity standards."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-16T14:00:00+00:00",
+    "source_names": [
+      "Samsung Newsroom"
+    ],
+    "images": [
+      "assets/images/2026-12-16-samsung-kddi-ai-6g-partnership_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-16-apple-fixes-200-mac-vulnerabilities",
     "slug_ro": "apple-repara-200-vulnerabilitati-mac",
     "url": "https://www.macrumors.com/2026/12/16/apple-fixes-security-vulnerabilities-on-older-macs/",

@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-16-samsung-kddi-ai-6g-partnership/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T14:00:00+00:00</news:publication_date>
+      <news:title>Samsung and KDDI Partner for AI-Driven 6G Networks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-16-samsung-kddi-ai-6g-partnership/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T14:00:00+00:00</news:publication_date>
+      <news:title>Samsung și KDDI accelerează rețelele AI și pregătesc 6G</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-16-apple-fixes-200-mac-vulnerabilities/</loc>
     <news:news>
       <news:publication>

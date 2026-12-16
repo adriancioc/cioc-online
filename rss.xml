@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Samsung and KDDI Partner for AI-Driven 6G Networks</title>
+    <link>https://cioc.online/en/posts/2026-12-16-samsung-kddi-ai-6g-partnership/</link>
+    <guid>https://cioc.online/en/posts/2026-12-16-samsung-kddi-ai-6g-partnership/</guid>
+    <description>Samsung and KDDI announce a strategic partnership to advance AI-native Open RAN and build a foundation for future 6G mobile networks in Japan.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-16-samsung-kddi-ai-6g-partnership_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple fixes over 200 security vulnerabilities on Macs</title>
     <link>https://cioc.online/en/posts/2026-12-16-apple-fixes-200-mac-vulnerabilities/</link>
     <guid>https://cioc.online/en/posts/2026-12-16-apple-fixes-200-mac-vulnerabilities/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-15-ai-in-film-industry-2026-review/</guid>
     <description>We analyze how AI technology transformed the film industry in 2026, from David Fincher&#x27;s projects to the failures of AI-generated content.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-15-ai-in-film-industry-2026-review_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Motorola Razr Fold Gets Android 17: Key Features and Details</title>
-    <link>https://cioc.online/en/posts/2026-12-15-android-17-motorola-razr-fold-update/</link>
-    <guid>https://cioc.online/en/posts/2026-12-15-android-17-motorola-razr-fold-update/</guid>
-    <description>Motorola Razr Fold is receiving the stable Android 17 update in the US. Check out the new features, including stackable widgets and notification upgrades.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-15-android-17-motorola-razr-fold-update_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
