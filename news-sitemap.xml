@@ -68,6 +68,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-16-germany-warns-keenadu-infected-tablets/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T17:00:55+00:00</news:publication_date>
+      <news:title>Germany warns users of Keenadu-infected Android tablets</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-16-germany-warns-keenadu-infected-tablets/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T17:00:55+00:00</news:publication_date>
+      <news:title>Germania avertizează utilizatorii de tablete infectate cu Keenadu</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-16-gemini-notebook-immersive-audio/</loc>
     <news:news>
       <news:publication>

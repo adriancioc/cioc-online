@@ -26,6 +26,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-16-iphone-duo-vs-iphone-18-pro_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Germany warns users of Keenadu-infected Android tablets</title>
+    <link>https://cioc.online/en/posts/2026-12-16-germany-warns-keenadu-infected-tablets/</link>
+    <guid>https://cioc.online/en/posts/2026-12-16-germany-warns-keenadu-infected-tablets/</guid>
+    <description>German authorities are using the Keenadu backdoor to push security alerts directly to the screens of infected low-cost Android tablets.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-16-germany-warns-keenadu-infected-tablets_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Google Launches Immersive Audio Overviews for Gemini Notebook</title>
     <link>https://cioc.online/en/posts/2026-12-16-gemini-notebook-immersive-audio/</link>
     <guid>https://cioc.online/en/posts/2026-12-16-gemini-notebook-immersive-audio/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-15-apple-releases-beta-ipados-watchos-27/</guid>
     <description>Apple has kicked off beta testing for iPadOS 27.4 and watchOS 27.4, bringing back delayed AI features for Apple Watch Series 12 and Ultra 4.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-15-apple-releases-beta-ipados-watchos-27_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple releases macOS 27.4 beta 1: What to expect</title>
-    <link>https://cioc.online/en/posts/2026-12-15-macos-27-4-beta-1-released/</link>
-    <guid>https://cioc.online/en/posts/2026-12-15-macos-27-4-beta-1-released/</guid>
-    <description>Apple has released macOS 27.4 beta 1 for developers. Discover the new features being tested and what changes this update might bring to your Mac.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-15-macos-27-4-beta-1-released_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

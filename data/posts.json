@@ -107,6 +107,42 @@
     ]
   },
   {
+    "slug": "2026-12-16-germany-warns-keenadu-infected-tablets",
+    "slug_ro": "germania-avertizeaza-tablete-infectate-keenadu",
+    "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+    "category": "SECURITATE",
+    "virality_score": 6,
+    "focus_keyword_ro": "tablete infectate Keenadu",
+    "focus_keyword_en": "Keenadu infected tablets",
+    "title_ro": "Germania avertizează utilizatorii de tablete infectate cu Keenadu",
+    "title_en": "Germany warns users of Keenadu-infected Android tablets",
+    "summary": "German authorities are using the Keenadu backdoor to push security alerts directly to the screens of infected low-cost Android tablets.",
+    "summary_ro": "Autoritățile germane folosesc backdoor-ul Keenadu pentru a trimite alerte de securitate direct pe ecranele tabletelor infectate din fabrică.",
+    "summary_en": "German authorities are using the Keenadu backdoor to push security alerts directly to the screens of infected low-cost Android tablets.",
+    "body_ro": "<h2>O abordare inedită în securitatea cibernetică</h2><p>Oficiul Federal pentru Securitatea Informației din Germania (BSI) a adoptat o metodă neconvențională pentru a combate o amenințare cibernetică persistentă. Autoritățile germane au început să afișeze mesaje de avertizare direct pe ecranele tabletelor Android infectate cu backdoor-ul Keenadu. Această acțiune vizează dispozitivele low-cost care vin cu malware-ul preinstalat direct din fabrică, ascuns adânc în firmware și în aplicațiile de sistem.</p><h2>Cum funcționează intervenția BSI</h2><p>Problema principală a acestor tablete este că malware-ul Keenadu nu este o simplă aplicație instalată de utilizator, ci o componentă integrată în sistemul de operare. Deoarece eliminarea sa prin metode tradiționale este aproape imposibilă pentru utilizatorul obișnuit, BSI a decis să preia controlul asupra comunicațiilor malware-ului. Autoritățile au reușit să redirecționeze conexiunile pe care backdoor-ul le stabilește cu serverele de comandă și control către infrastructura proprie a agenției.</p><p>Prin această metodă, BSI trimite comenzi către malware, determinându-l să afișeze o notificare oficială de securitate pe ecranul dispozitivului. Aceasta este o premieră pentru o agenție guvernamentală, care folosește practic un instrument malițios pentru a-și avertiza victimele despre existența acestuia pe propriul hardware.</p><h2>Riscurile tabletelor ieftine</h2><p>Cazul Keenadu subliniază riscurile majore asociate cu achiziționarea de tablete și dispozitive Android extrem de ieftine, adesea provenind de la producători necunoscuți. Aceste dispozitive nu primesc actualizări de securitate, iar firmware-ul lor este adesea compromis încă din etapa de producție. Utilizatorii care dețin astfel de tablete sunt expuși nu doar la colectarea datelor personale, ci și la posibilitatea ca dispozitivul lor să fie utilizat în rețele botnet.</p><p>Intervenția BSI este un semnal de alarmă necesar, dar și o soluție temporară. Deși avertizarea informează utilizatorii, ea nu elimină complet riscul de securitate. Singura metodă sigură pentru a scăpa de o astfel de amenințare rămâne înlocuirea dispozitivului cu unul de la un producător care respectă standardele de securitate și oferă suport software constant.</p>",
+    "body_en": "<h2>A unique approach to cybersecurity</h2><p>Germany's Federal Office for Information Security (BSI) has taken an unconventional step to combat a persistent cyber threat. German authorities have started displaying security warnings directly on the screens of Android tablets infected with the Keenadu backdoor. This action targets low-cost devices that come with the malware pre-installed from the factory, hidden deep within the firmware and pre-installed applications.</p><h2>How the BSI intervention works</h2><p>The core issue with these tablets is that the Keenadu malware is not a standard app installed by the user, but a component integrated into the operating system. Because removing it through traditional methods is nearly impossible for the average user, the BSI decided to take control of the malware's communications. Authorities successfully rerouted the connections the backdoor establishes with command-and-control servers to the agency's own infrastructure.</p><p>Using this method, the BSI sends commands to the malware, forcing it to display an official security notification on the device's screen. This is a first for a government agency, which is essentially using a malicious tool to warn victims about its presence on their own hardware.</p><h2>The risks of cheap hardware</h2><p>The Keenadu case highlights the major risks associated with purchasing extremely cheap Android tablets, often from unknown manufacturers. These devices do not receive security updates, and their firmware is often compromised during the production stage. Users who own such tablets are exposed not only to data harvesting but also to the possibility that their device could be used in botnet networks.</p><p>The BSI's intervention is a necessary wake-up call, but it is only a temporary solution. While the warning informs users, it does not fully eliminate the security risk. The only safe way to get rid of such a threat remains replacing the device with one from a manufacturer that adheres to security standards and provides consistent software support.</p>",
+    "highlights_ro": [
+      "BSI Germania a început să trimită alerte de securitate direct pe tabletele infectate cu backdoor-ul Keenadu.",
+      "Malware-ul este preinstalat în firmware-ul unor tablete ieftine, fiind imposibil de eliminat prin metode standard.",
+      "Autoritățile au redirecționat conexiunile malware-ului către serverele proprii pentru a notifica utilizatorii afectați."
+    ],
+    "highlights_en": [
+      "Germany's BSI is pushing security warnings directly to Android tablets infected with the Keenadu backdoor.",
+      "The malware is pre-installed in the firmware of low-cost tablets, making it impossible to remove via standard means.",
+      "Authorities rerouted the malware's connections to their own servers to notify affected users."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-16T17:00:55+00:00",
+    "source_names": [
+      "The Hacker News"
+    ],
+    "images": [
+      "assets/images/2026-12-16-germany-warns-keenadu-infected-tablets_1.jpg",
+      "assets/images/2026-12-16-germany-warns-keenadu-infected-tablets_2.jpg",
+      "assets/images/2026-12-16-germany-warns-keenadu-infected-tablets_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-16-gemini-notebook-immersive-audio",
     "slug_ro": "gemini-notebook-audio-imersiv",
     "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
