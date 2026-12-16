@@ -46,6 +46,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-15-android-xr-on-htc-vive/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T21:12:44+00:00</news:publication_date>
+      <news:title>Android XR running on HTC Vive: Impressive VR Mod</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-15-android-xr-on-htc-vive/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T21:12:44+00:00</news:publication_date>
+      <news:title>Android XR rulează pe HTC Vive: Modding spectaculos pentru VR</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-15-samsung-global-goals-impact/</loc>
     <news:news>
       <news:publication>

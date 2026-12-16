@@ -19,6 +19,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-15-ios-zero-day-hotd0g-exploit_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Android XR running on HTC Vive: Impressive VR Mod</title>
+    <link>https://cioc.online/en/posts/2026-12-15-android-xr-on-htc-vive/</link>
+    <guid>https://cioc.online/en/posts/2026-12-15-android-xr-on-htc-vive/</guid>
+    <description>A tech enthusiast successfully ported Android XR to the HTC Vive XR Elite. Here is why this experiment matters for the future of VR.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-15-android-xr-on-htc-vive_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Samsung Global Goals: Turning Galaxy Usage Into Real-World Change</title>
     <link>https://cioc.online/en/posts/2026-12-15-samsung-global-goals-impact/</link>
     <guid>https://cioc.online/en/posts/2026-12-15-samsung-global-goals-impact/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-14-claude-ai-custom-widgets/</guid>
     <description>Anthropic introduces custom AI-powered widgets for Claude on iOS and Android. Learn how to build your own personalized home screen tools.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-14-claude-ai-custom-widgets_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>OpenAI and NORAD Bring Holiday Magic to ChatGPT</title>
-    <link>https://cioc.online/en/posts/2026-12-14-openai-norad-holiday-magic/</link>
-    <guid>https://cioc.online/en/posts/2026-12-14-openai-norad-holiday-magic/</guid>
-    <description>OpenAI partners with NORAD to bring interactive holiday activities to ChatGPT. Create custom elves, toys, and stories this festive season.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-14-openai-norad-holiday-magic_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

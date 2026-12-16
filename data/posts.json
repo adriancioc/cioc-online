@@ -68,6 +68,40 @@
     ]
   },
   {
+    "slug": "2026-12-15-android-xr-on-htc-vive",
+    "slug_ro": "android-xr-pe-htc-vive",
+    "url": "https://9to5google.com/2026/12/15/someone-put-android-xr-on-an-htc-vive-headset-and-i-have-a-lot-of-questions/",
+    "category": "TECH",
+    "virality_score": 6,
+    "focus_keyword_ro": "Android XR HTC Vive",
+    "focus_keyword_en": "Android XR HTC Vive",
+    "title_ro": "Android XR rulează pe HTC Vive: Modding spectaculos pentru VR",
+    "title_en": "Android XR running on HTC Vive: Impressive VR Mod",
+    "summary": "A tech enthusiast successfully ported Android XR to the HTC Vive XR Elite. Here is why this experiment matters for the future of VR.",
+    "summary_ro": "Un entuziast a reușit să instaleze Android XR pe HTC Vive XR Elite. Află cum funcționează și de ce acest experiment pune presiune pe Google.",
+    "summary_en": "A tech enthusiast successfully ported Android XR to the HTC Vive XR Elite. Here is why this experiment matters for the future of VR.",
+    "body_ro": "<h2>O nouă viață pentru hardware-ul VR vechi</h2><p>HTC Vive XR Elite, un headset lansat în urmă cu patru ani, a primit recent o actualizare neoficială neașteptată. Un entuziast a reușit să porteze sistemul de operare Android XR pe acest dispozitiv, demonstrând că hardware-ul încă mai are potențial. Această reușită tehnică a fost documentată pe Reddit, unde utilizatorul a explicat cum a reușit să facă sistemul să ruleze stabil pe un dispozitiv care nu a fost niciodată destinat acestui software.</p><h2>Performanță surprinzătoare în condiții de modding</h2><p>Ceea ce face acest experiment cu adevărat impresionant este nivelul de funcționalitate atins. Nu vorbim doar despre o interfață care se deschide, ci despre un sistem complet funcțional. Utilizatorul a confirmat că passthrough-ul video color, sunetul spațial și tracking-ul capului funcționează impecabil. Mai mult, controllerele originale ale HTC Vive XR Elite sunt recunoscute și funcționează ca dispozitive de control cu tracking de mișcare, o realizare tehnică remarcabilă având în vedere complexitatea driverelor necesare.</p><h2>De ce contează pentru viitorul Android XR</h2><p>Succesul acestui port se datorează în mare parte chipset-ului Qualcomm utilizat de HTC, același care se regăsește și în dispozitive mai noi precum Meta Quest 3 sau Galaxy XR. Totuși, acest experiment scoate la iveală o problemă mai mare: închiderea platformei Android XR. În prezent, Google limitează accesul la acest sistem de operare, ceea ce împiedică utilizatorii să își revitalizeze hardware-ul vechi cu acces la ecosistemul Google Play Store.</p><h2>Concluzii pentru comunitatea tech</h2><p>Dacă un singur dezvoltator pasionat poate aduce Android XR pe un headset vechi, ne putem întreba de ce Google nu oferă mai multă libertate producătorilor și utilizatorilor. Android XR are potențialul de a deveni standardul în VR, dar atâta timp cât rămâne o platformă restrictivă, inovația va fi limitată la experimente de nișă. Pe cioc.online, vom continua să monitorizăm cum evoluează acest ecosistem și dacă Google va decide să deschidă porțile pentru mai multe dispozitive în viitorul apropiat.</p>",
+    "body_en": "<h2>Breathing new life into older VR hardware</h2><p>The HTC Vive XR Elite, a headset that debuted nearly four years ago, has received a surprising, unofficial software upgrade. A dedicated enthusiast has successfully ported the Android XR operating system onto this aging hardware. This technical feat, documented on Reddit, showcases how older standalone VR headsets can still compete with modern devices when paired with the right software environment.</p><h2>Impressive functionality through reverse engineering</h2><p>What makes this mod particularly impressive is the depth of functionality. This is not just a basic interface; the user reports that color passthrough, spatial audio, and full head tracking are all fully operational. Even more striking is that the original HTC Vive XR Elite controllers work as motion-tracked inputs. Achieving this level of driver-level compatibility on hardware never designed for Android XR is a significant accomplishment in the modding community.</p><h2>The broader implications for Android XR</h2><p>The technical success of this port is largely due to the shared Qualcomm chipset architecture between the Vive XR Elite and newer devices like the Meta Quest 3 and Galaxy XR. However, this experiment raises a critical question about Google's strategy: why is Android XR not more open? Currently, the full Android XR OS, which includes the Google Play Store and GMS suite, is restricted to a very small number of devices, leaving older hardware behind.</p><h2>A call for a more open VR ecosystem</h2><p>If a single enthusiast can bring the full Android XR experience to a four-year-old headset, it begs the question of what could be achieved if Google allowed broader support. Android XR has the potential to unify the VR landscape, but its current closed nature limits innovation. At cioc.online, we believe that open standards are the key to the next generation of spatial computing, and we will keep watching how Google handles this platform's evolution.</p>",
+    "highlights_ro": [
+      "Un utilizator a portat Android XR pe HTC Vive XR Elite prin reverse engineering.",
+      "Funcții precum passthrough color, tracking și controllerele originale sunt complet operaționale.",
+      "Succesul experimentului ridică semne de întrebare privind deschiderea platformei Android XR de la Google."
+    ],
+    "highlights_en": [
+      "A user successfully ported Android XR to the HTC Vive XR Elite via reverse engineering.",
+      "Features like color passthrough, tracking, and controllers are fully functional.",
+      "The project highlights the potential of Android XR if Google were to open the platform."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-15T21:12:44+00:00",
+    "source_names": [
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-15-android-xr-on-htc-vive_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-15-samsung-global-goals-impact",
     "slug_ro": "samsung-global-goals-impact",
     "url": "https://news.samsung.com/global/beyond-the-global-goals-app-young-leaders-turn-galaxy-users-support-into-real-world-change",
