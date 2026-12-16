@@ -46,6 +46,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-15-macos-27-4-beta-1-released/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:07:20+00:00</news:publication_date>
+      <news:title>Apple releases macOS 27.4 beta 1: What to expect</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-15-macos-27-4-beta-1-released/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15T18:07:20+00:00</news:publication_date>
+      <news:title>Apple lansează macOS 27.4 beta 1: Ce aduce nou pentru utilizatori</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-15-google-updates-android-wear-os/</loc>
     <news:news>
       <news:publication>
@@ -1253,72 +1275,6 @@
       </news:publication>
       <news:publication_date>2026-12-14T08:00:00+00:00</news:publication_date>
       <news:title>Samsung lansează modul Sensory-Friendly pentru televizoarele sale</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-pixel-11-and-galaxy-s26-deals/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T00:51:02+00:00</news:publication_date>
-      <news:title>Pixel 11 and Galaxy S26 deals: Are they worth it?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-pixel-11-and-galaxy-s26-deals/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T00:51:02+00:00</news:publication_date>
-      <news:title>Reduceri la seria Pixel 11 și Galaxy S26: merită atenția ta?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-13-apple-massive-2027-product-roadmap/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T21:51:05+00:00</news:publication_date>
-      <news:title>Apple prepares biggest product frenzy in history for 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-13-apple-massive-2027-product-roadmap/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T21:51:05+00:00</news:publication_date>
-      <news:title>Apple pregătește cel mai mare val de produse din istoria sa în 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-13-ai-agents-and-apple-ecosystem-future/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T21:41:36+00:00</news:publication_date>
-      <news:title>AI Agents and the Future of Automation in the Apple Ecosystem</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-13-ai-agents-and-apple-ecosystem-future/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13T21:41:36+00:00</news:publication_date>
-      <news:title>Agentii AI si viitorul automatizarii in ecosistemul Apple</news:title>
     </news:news>
   </url>
 </urlset>

@@ -70,6 +70,40 @@
     ]
   },
   {
+    "slug": "2026-12-15-macos-27-4-beta-1-released",
+    "slug_ro": "macos-27-4-beta-1-lansat",
+    "url": "https://9to5mac.com/2026/12/15/apple-releases-macos-27-4-beta-1-for-developers-heres-what-to-expect/",
+    "category": "TECH",
+    "virality_score": 7,
+    "focus_keyword_ro": "macOS 27.4 beta",
+    "focus_keyword_en": "macOS 27.4 beta",
+    "title_ro": "Apple lansează macOS 27.4 beta 1: Ce aduce nou pentru utilizatori",
+    "title_en": "Apple releases macOS 27.4 beta 1: What to expect",
+    "summary": "Apple has released macOS 27.4 beta 1 for developers. Discover the new features being tested and what changes this update might bring to your Mac.",
+    "summary_ro": "Apple a lansat macOS 27.4 beta 1 pentru dezvoltatori. Află ce funcții noi sunt testate și ce schimbări ar putea aduce acest update pentru Mac-ul tău.",
+    "summary_en": "Apple has released macOS 27.4 beta 1 for developers. Discover the new features being tested and what changes this update might bring to your Mac.",
+    "body_ro": "<h2>Apple începe testarea macOS 27.4</h2><p>La scurt timp după lansarea macOS 27.3, Apple a demarat oficial ciclul de testare pentru următoarea actualizare majoră, macOS 27.4. Prima versiune beta, identificată prin numărul de build 26D5036g, a fost pusă la dispoziția dezvoltatorilor pentru evaluare și optimizare.</p><p>Deși Apple nu a oferit încă o listă detaliată a schimbărilor, acest update este privit cu interes datorită funcțiilor promise anterior care au fost amânate. Utilizatorii așteaptă în special îmbunătățiri legate de securitatea conturilor și integrarea mai profundă a inteligenței artificiale în ecosistemul desktop.</p><h2>Funcții așteptate: Parole și Siri AI</h2><p>Una dintre cele mai anticipate funcții care ar putea debuta în macOS 27.4 este capacitatea aplicației Passwords de a înlocui automat parolele compromise sau slabe pe site-urile compatibile. Această funcție a fost prezentată inițial la WWDC 2026, dar a fost retrasă chiar înainte de lansarea publică a versiunii macOS 27, cu promisiunea că va reveni într-un update ulterior.</p><p>În plus, zvonurile sugerează că Apple lucrează la extinderea capabilităților Siri AI. Se speculează că vocile expresive ale asistentului virtual vor primi suport pentru varianta australiană a limbii engleze, cu planuri de extindere ulterioară pentru engleza irlandeză și sud-africană. Aceste modificări ar face experiența Siri mult mai naturală pentru utilizatorii din aceste regiuni.</p><h2>Ce a adus macOS 27.3</h2><p>Pentru a înțelege contextul, macOS 27.3 a fost un update semnificativ care a introdus funcții noi de confidențialitate legate de accesul la disc, suport lingvistic extins pentru Siri AI și lansarea Apple Intelligence în China. De asemenea, Safari a primit tab-uri verticale și un mod întunecat adaptiv, îmbunătățind considerabil experiența de navigare.</p><p>Alte noutăți recente includ previzualizări native Markdown în Quick Look și suport pentru podcasturi video în aplicația Apple TV. macOS 27.4 pare a fi o continuare a acestei strategii de rafinare, concentrându-se pe stabilitate și pe livrarea promisiunilor tehnologice făcute la începutul anului.</p><p>Rămâne de văzut dacă această primă versiune beta va ascunde și alte surprize pe care Apple nu le-a menționat oficial. Dezvoltatorii care testează acum build-ul 26D5036g vor descoperi în zilele următoare dacă funcțiile de securitate promise sunt într-adevăr gata pentru o lansare publică la începutul anului viitor.</p>",
+    "body_en": "<h2>Apple begins testing macOS 27.4</h2><p>Shortly after the release of macOS 27.3, Apple has officially kicked off the testing cycle for its next major update, macOS 27.4. The first beta version, identified by build number 26D5036g, has been made available to developers for evaluation and optimization.</p><p>While Apple has not yet provided a detailed list of changes, this update is highly anticipated due to previously promised features that were delayed. Users are particularly looking forward to improvements regarding account security and deeper integration of artificial intelligence within the desktop ecosystem.</p><h2>Expected features: Passwords and Siri AI</h2><p>One of the most anticipated features that could debut in macOS 27.4 is the ability for the Passwords app to automatically replace compromised or weak passwords on supported websites. This feature was originally showcased at WWDC 2026 but was pulled just before the public release of macOS 27, with the promise that it would return in a future software update.</p><p>Additionally, rumors suggest that Apple is working on expanding Siri AI's capabilities. It is speculated that the virtual assistant's expressive voices will receive support for Australian English, with plans for further expansion to Irish and South African English. These changes would make the Siri experience much more natural for users in those regions.</p><h2>What macOS 27.3 brought</h2><p>To understand the context, macOS 27.3 was a significant update that introduced new privacy features regarding Full Disk Access, expanded Siri AI language support, and the rollout of Apple Intelligence in China. Safari also received vertical tabs and an adaptive dark mode, significantly improving the browsing experience.</p><p>Other recent additions include native Markdown previews in Quick Look and support for video podcasts in the Apple TV app. macOS 27.4 appears to be a continuation of this refinement strategy, focusing on stability and delivering on the technological promises made earlier this year.</p><p>It remains to be seen if this first beta version hides other surprises that Apple has not officially mentioned. Developers currently testing build 26D5036g will discover in the coming days whether the promised security features are indeed ready for a public release early next year.</p>",
+    "highlights_ro": [
+      "Apple a lansat prima versiune beta pentru macOS 27.4.",
+      "Update-ul se concentrează pe rafinarea Siri AI și posibila introducere a înlocuirii automate a parolelor compromise.",
+      "Funcția de înlocuire automată a parolelor, promisă la WWDC 2026, ar putea debuta oficial în acest ciclu de testare."
+    ],
+    "highlights_en": [
+      "Apple has released the first beta version of macOS 27.4.",
+      "The update focuses on refining Siri AI and potentially introducing automatic replacement for compromised passwords.",
+      "The automatic password replacement feature, promised at WWDC 2026, may finally debut in this testing cycle."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-15T18:07:20+00:00",
+    "source_names": [
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-15-macos-27-4-beta-1-released_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-15-google-updates-android-wear-os",
     "slug_ro": "google-actualizeaza-android-wear-os",
     "url": "https://www.androidauthority.com/gemini-feature-tour-and-wear-os-tile-rename-3746840/",
