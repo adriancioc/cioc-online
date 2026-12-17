@@ -244,6 +244,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-16-the-problem-with-apple-health-age/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:00:00+00:00</news:publication_date>
+      <news:title>The problem with Apple&#x27;s Health Age feature</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-16-the-problem-with-apple-health-age/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:00:00+00:00</news:publication_date>
+      <news:title>De ce conceptul de &#x27;Health Age&#x27; de la Apple este problematic</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-16-germany-warns-keenadu-infected-tablets/</loc>
     <news:news>
       <news:publication>

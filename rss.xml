@@ -82,6 +82,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-16-best-apple-holiday-deals_1.jpg" medium="image" />
   </item>
   <item>
+    <title>The problem with Apple&#x27;s Health Age feature</title>
+    <link>https://cioc.online/en/posts/2026-12-16-the-problem-with-apple-health-age/</link>
+    <guid>https://cioc.online/en/posts/2026-12-16-the-problem-with-apple-health-age/</guid>
+    <description>We analyze the new Health Age feature in iOS 27.3 and why experts warn about the psychological risks of these digital health metrics.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-16-the-problem-with-apple-health-age_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Germany warns users of Keenadu-infected Android tablets</title>
     <link>https://cioc.online/en/posts/2026-12-16-germany-warns-keenadu-infected-tablets/</link>
     <guid>https://cioc.online/en/posts/2026-12-16-germany-warns-keenadu-infected-tablets/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-16-samsung-researchers-named-ieee-fellows/</guid>
     <description>Two Samsung researchers have been named 2027 IEEE Fellows, the highest grade of membership in the world&#x27;s largest technical professional organization.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-16-samsung-researchers-named-ieee-fellows_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Android 18 Beta: New Lockscreen Shortcuts and Badges</title>
-    <link>https://cioc.online/en/posts/2026-12-16-android-18-beta-shortcuts-badges/</link>
-    <guid>https://cioc.online/en/posts/2026-12-16-android-18-beta-shortcuts-badges/</guid>
-    <description>Google is rolling out new Android 18 Beta features via server-side updates, including lockscreen shortcuts and numerical notification badges.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-16-android-18-beta-shortcuts-badges_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
