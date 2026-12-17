@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Samsung Unveils New Smart Kitchen Lineup at CES 2027</title>
+    <link>https://cioc.online/en/posts/2026-12-17-samsung-unveils-smart-kitchen-lineup-ces/</link>
+    <guid>https://cioc.online/en/posts/2026-12-17-samsung-unveils-smart-kitchen-lineup-ces/</guid>
+    <description>Samsung announces a new kitchen appliance lineup at CES 2027, focusing on AI-driven automation to simplify daily meal preparation.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-17-samsung-unveils-smart-kitchen-lineup-ces_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Redmi Pad 3: Metal Design and 10,000mAh Battery</title>
     <link>https://cioc.online/en/posts/2026-12-17-redmi-pad-3-official-launch/</link>
     <guid>https://cioc.online/en/posts/2026-12-17-redmi-pad-3-official-launch/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-15-ios-zero-day-hotd0g-exploit/</guid>
     <description>Researcher releases hotd0g zero-day exploit affecting iOS 15 to 27.3 after Apple failed to patch it for months. Read the full analysis on cioc.online.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-15-ios-zero-day-hotd0g-exploit_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google Gemini bug breaks hands-free texting on Android</title>
-    <link>https://cioc.online/en/posts/2026-12-15-gemini-voice-texting-bug/</link>
-    <guid>https://cioc.online/en/posts/2026-12-15-gemini-voice-texting-bug/</guid>
-    <description>Google Gemini is failing to send text messages via voice commands, getting stuck on the &#x27;Connecting to Messages&#x27; prompt for many Android users.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-15-gemini-voice-texting-bug_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
