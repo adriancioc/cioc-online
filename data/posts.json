@@ -107,6 +107,40 @@
     ]
   },
   {
+    "slug": "2026-12-16-critical-ios-camera-vulnerability",
+    "slug_ro": "vulnerabilitate-critica-camera-ios",
+    "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "vulnerabilitate securitate iOS",
+    "focus_keyword_en": "iOS camera vulnerability",
+    "title_ro": "Vulnerabilitate critică în iOS: Aplicațiile pot accesa camera fără…",
+    "title_en": "Critical iOS Security Flaw: Apps Could Access Camera Without Permission",
+    "summary": "A major iOS vulnerability (CVE-2026-86990) allowed apps to access the camera despite user denial. Here is how the exploit worked and how to stay safe.",
+    "summary_ro": "O vulnerabilitate majoră în iOS (CVE-2026-86990) permitea aplicațiilor să acceseze camera chiar și după refuzul permisiunii. Află cum să te protejezi.",
+    "summary_en": "A major iOS vulnerability (CVE-2026-86990) allowed apps to access the camera despite user denial. Here is how the exploit worked and how to stay safe.",
+    "body_ro": "<h2>O breșă majoră de securitate în iOS</h2><p>Securitatea dispozitivelor Apple a fost pusă la încercare de o vulnerabilitate critică, identificată sub codul CVE-2026-86990. Această eroare permitea unei aplicații malițioase să acceseze fluxul video al camerei foto, chiar și în cazul în care utilizatorul refuza explicit permisiunea de acces la cameră. Problema a fost descoperită în framework-ul privat CMCapture, care gestionează sursele de captură video.</p><h2>Cum funcționa atacul</h2><p>Conform cercetărilor, aplicația malițioasă reușea să păcălească sistemul prin utilizarea unui \"source token\" preluat de la o aplicație legitimă, precum aplicația Measure (Măsurătoare) de la Apple. Deoarece daemon-ul camerei verifica permisiunile asociate acelui token și nu identitatea aplicației care solicita fluxul, atacatorul putea primi cadre video în timp real fără a avea drepturile necesare.</p><p>Procesul era simplu: aplicația malițioasă deschidea aplicația Measure, \"fura\" token-ul de sursă și îl injecta în propria configurație AVFoundation. Deși sistemul de permisiuni intern al aplicației atacatoare raporta \"refuzat\", fluxul video era livrat totuși, deoarece daemon-ul camerei considera că permisiunea fusese deja validată pentru sursa legitimă.</p><h2>Impactul și remedierea</h2><p>Această vulnerabilitate a afectat o gamă largă de dispozitive, inclusiv iPhone, iPad și Mac. Apple a intervenit rapid și a lansat patch-uri de securitate pe 26 octombrie 2026. Utilizatorii care rulează versiuni mai vechi de iOS 27.2, 26.7.2 sau 18.7.11 sunt expuși acestui risc și ar trebui să verifice imediat disponibilitatea unei actualizări.</p><h2>Cum să rămâi protejat</h2><p>Deși Apple a rezolvat problema, acest incident subliniază importanța actualizărilor constante ale sistemului de operare. Nu ignora notificările de update, deoarece acestea conțin adesea remedieri critice pentru breșe de securitate care pot compromite intimitatea ta. Verifică secțiunea de setări a dispozitivului tău și asigură-te că ai instalat cea mai recentă versiune de software disponibilă pentru a închide orice poartă de acces neautorizat.</p>",
+    "body_en": "<h2>A Major Security Breach in iOS</h2><p>Apple's device security was recently challenged by a critical vulnerability, identified as CVE-2026-86990. This flaw allowed a malicious app to access the camera feed even if the user had explicitly denied camera permissions. The issue was discovered within the private CMCapture framework, which manages video capture sources on Apple devices.</p><h2>How the Exploit Worked</h2><p>According to security researchers, the malicious app managed to trick the system by using a \"source token\" taken from a legitimate app, such as Apple's Measure app. Because the camera daemon verified the permissions associated with that specific token rather than the identity of the app requesting the feed, the attacker could receive live video frames without having the required authorization.</p><p>The process was straightforward: the malicious app would launch the Measure app, hijack the source token, and inject it into its own AVFoundation configuration. Even though the app's internal permission settings reported \"denied,\" the video feed was still delivered because the camera daemon assumed the permission had already been validated for the legitimate source.</p><h2>Impact and Resolution</h2><p>This vulnerability affected a wide range of devices, including iPhone, iPad, and Mac. Apple responded quickly and released security patches on October 26, 2026. Users running older versions of iOS 27.2, 26.7.2, or 18.7.11 are exposed to this risk and should check for available updates immediately.</p><h2>How to Stay Protected</h2><p>While Apple has resolved the issue, this incident highlights the importance of constant operating system updates. Do not ignore update notifications, as they often contain critical fixes for security breaches that can compromise your privacy. Check your device settings and ensure you have installed the latest software version available to close any unauthorized access doors.</p>",
+    "highlights_ro": [
+      "O eroare în framework-ul CMCapture permitea aplicațiilor să acceseze camera folosind permisiunile altor aplicații.",
+      "Vulnerabilitatea CVE-2026-86990 a fost remediată de Apple în octombrie 2026 prin actualizări de sistem.",
+      "Actualizează imediat dispozitivul la cea mai recentă versiune de iOS, iPadOS sau macOS disponibilă."
+    ],
+    "highlights_en": [
+      "A flaw in the CMCapture framework allowed apps to hijack camera permissions from other apps.",
+      "The CVE-2026-86990 vulnerability was patched by Apple in October 2026.",
+      "Update your iPhone, iPad, and Mac to the latest software version immediately to stay protected."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-16T19:19:40+00:00",
+    "source_names": [
+      "Hacker News Viral"
+    ],
+    "images": [
+      "assets/images/2026-12-16-critical-ios-camera-vulnerability_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-16-germany-warns-keenadu-infected-tablets",
     "slug_ro": "germania-avertizeaza-tablete-infectate-keenadu",
     "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",

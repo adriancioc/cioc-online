@@ -68,6 +68,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-16-critical-ios-camera-vulnerability/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T19:19:40+00:00</news:publication_date>
+      <news:title>Critical iOS Security Flaw: Apps Could Access Camera Without Permission</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-16-critical-ios-camera-vulnerability/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T19:19:40+00:00</news:publication_date>
+      <news:title>Vulnerabilitate critică în iOS: Aplicațiile pot accesa camera fără…</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-16-germany-warns-keenadu-infected-tablets/</loc>
     <news:news>
       <news:publication>
@@ -1187,94 +1209,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T08:00:00+00:00</news:publication_date>
       <news:title>Samsung, premiat pentru accesibilitatea televizoarelor Smart</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-15-motorola-razr-flex-2027-vs-iphone/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T03:12:17+00:00</news:publication_date>
-      <news:title>Motorola Razr Flex 2027 vs iPhone Duo: First Real-World Look</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-15-motorola-razr-flex-2027-vs-iphone/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T03:12:17+00:00</news:publication_date>
-      <news:title>Motorola Razr Flex 2027 vs iPhone Duo: Primele imagini reale</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-google-system-updates-december-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T23:59:00+00:00</news:publication_date>
-      <news:title>Google System Updates December 2026: What&#x27;s New</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-google-system-updates-december-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T23:59:00+00:00</news:publication_date>
-      <news:title>Google System Updates decembrie 2026: Ce noutăți aduce</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-huawei-pura-x-max-european-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T23:02:02+00:00</news:publication_date>
-      <news:title>Huawei Pura X Max: The Wide Foldable Hits Europe</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-huawei-pura-x-max-european-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T23:02:02+00:00</news:publication_date>
-      <news:title>Huawei Pura X Max: Pliabilul cu format inedit ajunge în Europa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-14-anthropic-launches-claude-reseller-program/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T21:02:41+00:00</news:publication_date>
-      <news:title>Anthropic Expands Claude via New Reseller Program</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-14-anthropic-launches-claude-reseller-program/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14T21:02:41+00:00</news:publication_date>
-      <news:title>Anthropic extinde Claude prin noi parteneriate strategice</news:title>
     </news:news>
   </url>
 </urlset>

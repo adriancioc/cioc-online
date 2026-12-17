@@ -26,6 +26,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-16-iphone-duo-vs-iphone-18-pro_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Critical iOS Security Flaw: Apps Could Access Camera Without Permission</title>
+    <link>https://cioc.online/en/posts/2026-12-16-critical-ios-camera-vulnerability/</link>
+    <guid>https://cioc.online/en/posts/2026-12-16-critical-ios-camera-vulnerability/</guid>
+    <description>A major iOS vulnerability (CVE-2026-86990) allowed apps to access the camera despite user denial. Here is how the exploit worked and how to stay safe.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-16-critical-ios-camera-vulnerability_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Germany warns users of Keenadu-infected Android tablets</title>
     <link>https://cioc.online/en/posts/2026-12-16-germany-warns-keenadu-infected-tablets/</link>
     <guid>https://cioc.online/en/posts/2026-12-16-germany-warns-keenadu-infected-tablets/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-15-skylight-smart-calendar-deals/</guid>
     <description>Skylight Calendar 2 and Max are back to their lowest prices. We analyze the features and whether these smart home tools are worth the investment.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-15-skylight-smart-calendar-deals_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Anthropic moves Claude Science into the main Claude platform</title>
-    <link>https://cioc.online/en/posts/2026-12-15-claude-science-integrated-into-platform/</link>
-    <guid>https://cioc.online/en/posts/2026-12-15-claude-science-integrated-into-platform/</guid>
-    <description>Anthropic is integrating Claude Science into web and desktop. Learn how to migrate your projects and what new features are coming to the Claude ecosystem.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-15-claude-science-integrated-into-platform_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
