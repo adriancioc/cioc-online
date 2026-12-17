@@ -90,6 +90,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-17-apple-sports-update-weather-playoff/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:00:55+00:00</news:publication_date>
+      <news:title>Apple Sports App Gets Weather Updates and Playoff Brackets</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-17-apple-sports-update-weather-playoff/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:00:55+00:00</news:publication_date>
+      <news:title>Apple Sports primește actualizări: vreme în timp real și playoff</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-17-watch-mls-cup-2026-apple-tv/</loc>
     <news:news>
       <news:publication>
@@ -1209,138 +1231,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T20:53:52+00:00</news:publication_date>
       <news:title>Breach major la Redsys: 500.000 de carduri bancare expuse</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-15-skylight-smart-calendar-deals/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T20:30:00+00:00</news:publication_date>
-      <news:title>Skylight Smart Calendar Deals: Are They Worth It?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-15-skylight-smart-calendar-deals/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T20:30:00+00:00</news:publication_date>
-      <news:title>Reduceri pentru calendarele smart Skylight: Merită investiția?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-15-claude-science-integrated-into-platform/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:57:21+00:00</news:publication_date>
-      <news:title>Anthropic moves Claude Science into the main Claude platform</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-15-claude-science-integrated-into-platform/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:57:21+00:00</news:publication_date>
-      <news:title>Anthropic mută Claude Science direct în platforma Claude</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-15-apple-releases-beta-ipados-watchos-27/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:10:42+00:00</news:publication_date>
-      <news:title>Apple releases first betas for iPadOS 27.4 and watchOS 27.4</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-15-apple-releases-beta-ipados-watchos-27/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:10:42+00:00</news:publication_date>
-      <news:title>Apple lansează primele versiuni beta pentru iPadOS 27.4 și watchOS 27.4</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-15-macos-27-4-beta-1-released/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:07:20+00:00</news:publication_date>
-      <news:title>Apple releases macOS 27.4 beta 1: What to expect</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-15-macos-27-4-beta-1-released/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:07:20+00:00</news:publication_date>
-      <news:title>Apple lansează macOS 27.4 beta 1: Ce aduce nou pentru utilizatori</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-15-google-updates-android-wear-os/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:06:44+00:00</news:publication_date>
-      <news:title>Google adds Gemini tour to Android and renames Wear OS tiles</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-15-google-updates-android-wear-os/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:06:44+00:00</news:publication_date>
-      <news:title>Google aduce Gemini pe Android și rebranduiește Wear OS</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-15-apple-releases-ios-27-4-beta/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:06:28+00:00</news:publication_date>
-      <news:title>Apple releases iOS 27.4 beta: New features for iPhone</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-15-apple-releases-ios-27-4-beta/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T18:06:28+00:00</news:publication_date>
-      <news:title>Apple lansează iOS 27.4 beta: Ce aduce nou pentru iPhone</news:title>
     </news:news>
   </url>
 </urlset>

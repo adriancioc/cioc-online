@@ -33,6 +33,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-17-fitbit-air-edge-first-discounts_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Apple Sports App Gets Weather Updates and Playoff Brackets</title>
+    <link>https://cioc.online/en/posts/2026-12-17-apple-sports-update-weather-playoff/</link>
+    <guid>https://cioc.online/en/posts/2026-12-17-apple-sports-update-weather-playoff/</guid>
+    <description>Apple Sports version 4.7 adds real-time weather tracking for events, NCAA playoff brackets, and new soccer leagues to the iPhone app.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-17-apple-sports-update-weather-playoff_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Watch the 2026 MLS Cup Live on Apple TV</title>
     <link>https://cioc.online/en/posts/2026-12-17-watch-mls-cup-2026-apple-tv/</link>
     <guid>https://cioc.online/en/posts/2026-12-17-watch-mls-cup-2026-apple-tv/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-16-gemini-notebook-immersive-audio/</guid>
     <description>Google introduces Immersive Audio Overviews in Gemini Notebook, allowing users to create custom audio documentaries with music and up to 10 voices.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-16-gemini-notebook-immersive-audio_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Claude AI simplifies plugin logins and Spotify tests cloud sync</title>
-    <link>https://cioc.online/en/posts/2026-12-16-claude-login-plugin-spotify-cloud/</link>
-    <guid>https://cioc.online/en/posts/2026-12-16-claude-login-plugin-spotify-cloud/</guid>
-    <description>Anthropic launches Claude login for plugins, while Spotify tests cloud-syncing local files for all devices.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-16-claude-login-plugin-spotify-cloud_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

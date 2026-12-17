@@ -146,6 +146,40 @@
     ]
   },
   {
+    "slug": "2026-12-17-apple-sports-update-weather-playoff",
+    "slug_ro": "update-apple-sports-vreme-playoff",
+    "url": "https://www.macrumors.com/2026/12/17/apple-sports-app-updated-with-these-new-features/",
+    "category": "APLICAȚII",
+    "virality_score": 7,
+    "focus_keyword_ro": "Apple Sports app",
+    "focus_keyword_en": "Apple Sports app",
+    "title_ro": "Apple Sports primește actualizări: vreme în timp real și playoff",
+    "title_en": "Apple Sports App Gets Weather Updates and Playoff Brackets",
+    "summary": "Apple Sports version 4.7 adds real-time weather tracking for events, NCAA playoff brackets, and new soccer leagues to the iPhone app.",
+    "summary_ro": "Aplicația Apple Sports a fost actualizată la versiunea 4.7, aducând prognoza meteo pentru evenimente și suport pentru noi ligi de fotbal.",
+    "summary_en": "Apple Sports version 4.7 adds real-time weather tracking for events, NCAA playoff brackets, and new soccer leagues to the iPhone app.",
+    "body_ro": "<h2>Noutăți în Apple Sports 4.7</h2><p>Apple a lansat o nouă actualizare pentru aplicația Apple Sports, aducând funcționalități menite să ofere fanilor o experiență mai detaliată în timpul vizionării evenimentelor sportive. Versiunea 4.7 se concentrează pe contextul meteo și pe extinderea acoperirii competiționale.</p><h2>Prognoza meteo în timp real</h2><p>Cea mai notabilă adăugare este integrarea datelor meteo live pentru evenimentele sportive. Utilizatorii pot acum să monitorizeze temperatura, viteza vântului, precipitațiile și umiditatea direct din interfața aplicației. Această funcție este utilă pentru a înțelege cum condițiile atmosferice pot influența desfășurarea jocului, oferind un strat suplimentar de analiză pentru fanii care urmăresc meciuri în aer liber.</p><h2>Playoff-uri și ligi noi</h2><p>Pentru pasionații de fotbal american, Apple a introdus bracket-ul complet pentru College Football Playoff 2026-27. Această secțiune permite vizualizarea rapidă a meciurilor, a rezultatelor și a parcursului echipelor către campionatul din luna ianuarie. Totodată, portofoliul de fotbal european a fost extins, aplicația incluzând acum suport pentru Belgian Challenger Pro League și Dutch Eerste Divisie.</p><h2>Disponibilitate și context</h2><p>Lansată inițial în 2024, Apple Sports a devenit rapid un instrument esențial pentru cei care doresc scoruri, statistici și clasamente centralizate. Aplicația acoperă o gamă largă de sporturi, de la NFL și NBA până la F1 și Premier League. În prezent, Apple Sports rămâne o aplicație exclusivă pentru utilizatorii de iPhone, fără o versiune dedicată pentru iPad sau Mac, menținându-și filozofia de simplitate și accesibilitate pentru utilizatorii de dispozitive mobile Apple.</p>",
+    "body_en": "<h2>Apple Sports 4.7 Update Overview</h2><p>Apple has released a significant update for its Apple Sports app, introducing features designed to provide fans with more context during live events. Version 4.7 focuses on environmental data and expanded league coverage to improve the match-day experience for users.</p><h2>Real-Time Weather Integration</h2><p>The most significant addition is the integration of real-time weather updates for sporting events. Users can now track temperature, wind speed, precipitation, and humidity directly within the app. This feature provides valuable context, as weather conditions often play a critical role in the outcome of outdoor sporting events, allowing fans to understand how the environment might impact player performance.</p><h2>Playoff Brackets and Soccer Expansion</h2><p>For college football fans, Apple has introduced the 2026-27 College Football Playoff bracket. This feature allows users to view matchups and results at a glance, keeping them updated on the road to the championship in January. Additionally, the soccer lineup has grown, with the app now supporting the Belgian Challenger Pro League and the Dutch Eerste Divisie, further broadening its international appeal.</p><h2>App Ecosystem and Availability</h2><p>Since its launch in 2024, Apple Sports has established itself as a go-to tool for scores, stats, and standings across major leagues like the NFL, NBA, and Premier League. The app continues to prioritize a clean, data-focused interface. Apple Sports remains exclusively available on the iPhone, maintaining its focus on mobile-first sports consumption without expanding to other platforms like iPad or Mac at this time.</p>",
+    "highlights_ro": [
+      "Apple Sports a ajuns la versiunea 4.7 cu funcții noi.",
+      "Include prognoză meteo live pentru meciuri și bracket-ul NCAA.",
+      "Au fost adăugate ligile de fotbal Belgian Challenger Pro și Dutch Eerste Divisie."
+    ],
+    "highlights_en": [
+      "Apple Sports updated to version 4.7.",
+      "Adds live weather data for games and NCAA playoff brackets.",
+      "Expands soccer coverage with two new European leagues."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-17T16:00:55+00:00",
+    "source_names": [
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-17-apple-sports-update-weather-playoff_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-17-watch-mls-cup-2026-apple-tv",
     "slug_ro": "finala-mls-cup-2026-apple-tv",
     "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
