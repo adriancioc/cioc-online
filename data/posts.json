@@ -34,6 +34,41 @@
     ]
   },
   {
+    "slug": "2026-12-17-iphone-xs-max-now-obsolete",
+    "slug_ro": "iphone-xs-max-devine-obsolet",
+    "url": "https://9to5mac.com/2026/12/17/apple-says-iphone-xs-max-is-now-obsolete/",
+    "category": "TELEFOANE",
+    "virality_score": 7,
+    "focus_keyword_ro": "iPhone XS Max obsolet",
+    "focus_keyword_en": "iPhone XS Max obsolete",
+    "title_ro": "Apple a scos din service iPhone XS Max și iPhone 6s Plus",
+    "title_en": "Apple designates iPhone XS Max and 6s Plus as obsolete",
+    "summary": "Apple has updated its obsolete products list. iPhone XS Max and iPhone 6s Plus are no longer eligible for official hardware repairs.",
+    "summary_ro": "Apple a actualizat lista de produse obsolete. iPhone XS Max și iPhone 6s Plus nu mai beneficiază de reparații oficiale în service-urile autorizate.",
+    "summary_en": "Apple has updated its obsolete products list. iPhone XS Max and iPhone 6s Plus are no longer eligible for official hardware repairs.",
+    "body_ro": "<h2>Sfârșitul unei ere pentru iPhone XS Max</h2><p>Apple a actualizat recent lista sa oficială de produse vintage și obsolete, adăugând două modele emblematice de iPhone: iPhone XS Max și iPhone 6s Plus. Această decizie înseamnă că utilizatorii care încă folosesc aceste terminale nu vor mai putea beneficia de reparații oficiale în cadrul Apple Store sau prin intermediul furnizorilor de service autorizați.</p><h2>Ce înseamnă statutul de produs obsolet</h2><p>Conform politicii Apple, un produs este clasificat drept „obsolet” atunci când au trecut șapte ani de la data la care compania a încetat distribuția acestuia pentru vânzare. Odată ce un dispozitiv atinge acest prag, Apple nu mai furnizează piese de schimb și nici nu mai acceptă reparații hardware pentru acesta. Spre deosebire de categoria „vintage”, unde reparațiile mai pot fi posibile în funcție de disponibilitatea stocurilor, categoria „obsolet” închide complet accesul la service-ul oficial.</p><h2>Impactul pentru posesorii de iPhone XS Max</h2><p>iPhone XS Max ocupă un loc special în istoria Apple, fiind primul model „Max” lansat în septembrie 2018. Acesta a adus designul modern inaugurat de iPhone X la o scară mai mare, devenind rapid unul dintre cele mai populare telefoane ale acelei perioade. Deși dispozitivul a primit actualizări de software timp de mai mulți ani, trecerea la statutul de produs obsolet reprezintă un semnal clar că hardware-ul a ajuns la finalul ciclului său de viață susținut oficial.</p><p>În mod similar, iPhone 6s Plus, un model lansat inițial în 2015, a fost scos din lista de suport. Deși a fost vândut pentru o perioadă mai lungă în anumite regiuni ca variantă de buget, acesta a ajuns acum la același prag de șapte ani, fiind considerat neeligibil pentru intervenții tehnice. Modelele mai mici, precum iPhone 6s și iPhone XS standard, rămân deocamdată în categoria „vintage”, deoarece au fost scoase de la vânzare mai târziu decât variantele „Plus” sau „Max”.</p><h2>Recomandări pentru utilizatori</h2><p>Dacă dețineți încă un iPhone XS Max sau un 6s Plus, este recomandat să fiți extrem de precauți cu integritatea fizică a acestora. În cazul în care ecranul se sparge sau bateria cedează, opțiunile de reparație vor fi limitate la service-uri terțe care utilizează piese aftermarket sau recuperate, deoarece Apple nu mai oferă suport pentru aceste componente. Această schimbare este un memento natural că tehnologia mobilă, oricât de performantă ar fi fost la lansare, are limitele sale de mentenanță pe termen lung.</p>",
+    "body_en": "<h2>The end of the road for iPhone XS Max</h2><p>Apple has updated its official list of vintage and obsolete products, adding two iconic iPhone models: the iPhone XS Max and the iPhone 6s Plus. This update means that users still relying on these handsets will no longer be able to obtain official repairs through Apple Stores or Authorized Service Providers.</p><h2>Understanding the obsolete status</h2><p>According to Apple's internal policy, a product is classified as 'obsolete' once seven years have passed since the company last distributed it for sale. Once a device reaches this milestone, Apple ceases all hardware service and no longer stocks spare parts. Unlike 'vintage' products, which may still receive limited support depending on parts availability, the 'obsolete' designation effectively ends official service support.</p><h2>What this means for iPhone XS Max users</h2><p>The iPhone XS Max holds a unique place in Apple's history as the first 'Max' model released in September 2018. It brought the modern iPhone X design language to a larger form factor, becoming one of the most popular devices of its time. While the device received software updates for several years, its transition to obsolete status signals that the hardware has reached the end of its supported lifecycle.</p><p>Similarly, the iPhone 6s Plus, originally launched in 2015, has also been moved to the obsolete list. Although it was sold for a longer period in some markets as a budget-friendly option, it has now hit the seven-year mark, making it ineligible for official repairs. The smaller iPhone 6s and iPhone XS models currently remain in the 'vintage' category, as they were discontinued later than their larger counterparts.</p><h2>Advice for current owners</h2><p>If you are still using an iPhone XS Max or a 6s Plus, it is advisable to be extra careful with your device. Should the screen crack or the battery fail, your repair options will be limited to third-party repair shops using aftermarket or salvaged parts, as Apple no longer provides support for these models. This update serves as a natural reminder that mobile technology, regardless of its initial performance, has clear limits regarding long-term maintenance.</p>",
+    "highlights_ro": [
+      "Apple a mutat oficial modelele iPhone XS Max și iPhone 6s Plus pe lista de produse obsolete.",
+      "Dispozitivele obsolete nu mai sunt eligibile pentru reparații hardware sau piese de schimb oficiale.",
+      "Această schimbare marchează finalul suportului de service pentru primul model 'Max' lansat de Apple."
+    ],
+    "highlights_en": [
+      "Apple has officially moved the iPhone XS Max and iPhone 6s Plus to the obsolete products list.",
+      "Obsolete devices are no longer eligible for official hardware repairs or spare parts from Apple.",
+      "This marks the end of service support for Apple's first-ever 'Max' model."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-17T20:06:07+00:00",
+    "source_names": [
+      "9to5Mac",
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-17-iphone-xs-max-now-obsolete_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-17-google-finance-launches-on-ios",
     "slug_ro": "google-finance-disponibila-pe-ios",
     "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
