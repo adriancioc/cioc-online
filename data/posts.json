@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-16-google-launches-gemini-live-duplex-1",
+    "slug_ro": "google-lanseaza-gemini-live-duplex-1",
+    "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
+    "category": "AI",
+    "virality_score": 9,
+    "focus_keyword_ro": "Gemini Live Duplex 1",
+    "focus_keyword_en": "Gemini Live Duplex 1",
+    "title_ro": "Google lansează Gemini Live Duplex 1: AI-ul care vede și ascultă",
+    "title_en": "Google Launches Gemini Live Duplex 1: The AI That Sees and Listens",
+    "summary": "Google introduces Gemini Live Duplex 1, a new full-duplex AI model capable of real-time interaction, seeing, listening, and speaking simultaneously.",
+    "summary_ro": "Google a lansat Gemini Live Duplex 1, un model AI capabil de interacțiune full-duplex în timp real, cu capacități avansate de ascultare și reacție.",
+    "summary_en": "Google introduces Gemini Live Duplex 1, a new full-duplex AI model capable of real-time interaction, seeing, listening, and speaking simultaneously.",
+    "body_ro": "<h2>O nouă eră pentru asistenții vocali</h2><p>La doar două săptămâni după anunțul Gemini 4 Live, Google schimbă din nou regulile jocului în domeniul inteligenței artificiale. Compania a lansat oficial Gemini Live 1 și Gemini Live Duplex 1, modele audio care promit o experiență de colaborare mult mai naturală și fluidă decât tot ce am văzut până acum.</p><p>Gemini Live Duplex 1 se remarcă drept primul model full-duplex al Google care poate procesa simultan fluxuri video, audio și vorbire. Această capacitate tehnică îi permite asistentului să „vadă” ceea ce arăți prin camera telefonului în timp ce poartă o conversație, fără a încetini procesarea sau a întrerupe fluxul logic al discuției.</p><h2>Interacțiune umană, fără pauze forțate</h2><p>Una dintre cele mai mari frustrări cu asistenții AI actuali este natura lor rigidă: trebuie să aștepți ca AI-ul să termine de vorbit pentru a interveni. Gemini Live Duplex 1 elimină acest obstacol. Utilizatorii pot acum să întrerupă AI-ul la jumătatea frazei, să corecteze informații sau să adauge detalii, exact ca într-o conversație cu o persoană reală.</p><p>Sistemul este capabil să emită semnale auditive scurte, precum „mm-hmm” sau „înțeles”, confirmând că urmărește firul discuției. Mai mult, modelul poate interveni proactiv pentru a contrazice sau a sugera idei noi în timpul unei sesiuni de brainstorming, oferind o experiență de colaborare mult mai dinamică.</p><h2>Performanță de top în benchmark-uri</h2><p>Din punct de vedere tehnic, Gemini Live Duplex 1 a debutat direct pe primul loc în indexul Artificial Analysis Speech-to-Speech, care măsoară capacitatea modelelor audio de a finaliza sarcini și de a raționa corect. Gemini Live 1, varianta optimizată pentru agenți vocali la scară globală, ocupă locul 3 în același clasament.</p><p>Această nouă arhitectură integrează audio, video și vorbire într-un singur flux continuu. Rezultatul este un asistent care nu mai are nevoie de fraze de tipul „lasă-mă să caut asta”, ci oferă răspunsuri prompte și coerente, menținând un ton mai cald și mai natural pe parcursul conversațiilor lungi.</p><p>Google pare să accelereze masiv cercetarea în acest domeniu, iar Gemini Live Duplex 1 este dovada clară că viitorul asistenților AI nu mai este doar despre text, ci despre o prezență activă, capabilă să înțeleagă contextul vizual și auditiv în timp real.</p>",
+    "body_en": "<h2>A New Era for Voice Assistants</h2><p>Just two weeks after announcing Gemini 4 Live, Google is once again changing the rules of the game in artificial intelligence. The company has officially launched Gemini Live 1 and Gemini Live Duplex 1, audio models that promise a much more natural and fluid collaboration experience than anything we have seen so far.</p><p>Gemini Live Duplex 1 stands out as Google's first full-duplex model that can simultaneously process video, audio, and speech streams. This technical capability allows the assistant to 'see' what you show through your phone's camera while carrying on a conversation, without slowing down processing or breaking the logic of the discussion.</p><h2>Human-like Interaction, No Forced Pauses</h2><p>One of the biggest frustrations with current AI assistants is their rigid nature: you have to wait for the AI to finish speaking before you can intervene. Gemini Live Duplex 1 removes this obstacle. Users can now interrupt the AI mid-sentence, correct information, or add details, just like in a conversation with a real person.</p><p>The system is capable of emitting short audio cues, such as 'mm-hmm' or 'right,' confirming that it is following the thread of the discussion. Furthermore, the model can proactively intervene to contradict or suggest new ideas during a brainstorming session, providing a much more dynamic collaboration experience.</p><h2>Top Performance in Benchmarks</h2><p>Technically, Gemini Live Duplex 1 has debuted directly at number one on the Artificial Analysis Speech-to-Speech index, which measures audio models' ability to complete tasks and reason correctly. Gemini Live 1, the variant optimized for voice agents at global scale, occupies the third spot in the same ranking.</p><p>This new architecture weaves audio, video, and speech into a single continuous stream. The result is an assistant that no longer needs phrases like 'let me look that up,' but offers prompt and coherent responses, maintaining a warmer and more natural tone throughout long conversations.</p><p>Google seems to be massively accelerating research in this area, and Gemini Live Duplex 1 is clear proof that the future of AI assistants is no longer just about text, but about an active presence capable of understanding visual and auditory context in real time.</p>",
+    "highlights_ro": [
+      "Google a introdus Gemini Live Duplex 1, primul său model AI full-duplex capabil să vadă, asculte și vorbească simultan.",
+      "Modelul permite întreruperi naturale, reacții în timp real și monitorizarea camerei în timpul conversației.",
+      "Gemini Live Duplex 1 ocupă locul 1 în benchmark-ul Artificial Analysis pentru modele audio."
+    ],
+    "highlights_en": [
+      "Google has introduced Gemini Live Duplex 1, its first full-duplex model capable of seeing, listening, and talking simultaneously.",
+      "The model allows for natural interruptions, real-time reactions, and camera monitoring during active conversations.",
+      "Gemini Live Duplex 1 debuts at #1 on the Artificial Analysis Speech-to-Speech Index."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-16T20:43:51+00:00",
+    "source_names": [
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-16-google-launches-gemini-live-duplex-1_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-16-apple-vision-pro-stock-dries-up",
     "slug_ro": "apple-vision-pro-stocuri-epuizate",
     "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
