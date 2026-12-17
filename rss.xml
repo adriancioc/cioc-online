@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Redmi Pad 3: Metal Design and 10,000mAh Battery</title>
+    <link>https://cioc.online/en/posts/2026-12-17-redmi-pad-3-official-launch/</link>
+    <guid>https://cioc.online/en/posts/2026-12-17-redmi-pad-3-official-launch/</guid>
+    <description>Xiaomi unveils the Redmi Pad 3 launching December 18. Check out the key specs, metal unibody design, and massive battery life of the new tablet.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-17-redmi-pad-3-official-launch_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>New Apple Arcade Updates and Pro Tips</title>
     <link>https://cioc.online/en/posts/2026-12-17-apple-arcade-tips-and-updates/</link>
     <guid>https://cioc.online/en/posts/2026-12-17-apple-arcade-tips-and-updates/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-15-google-launches-gemini-decision-2/</guid>
     <description>Google introduces Gemini Decision 2, a specialized AI model for fast, low-latency decision-making and efficient data processing for developers.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-15-google-launches-gemini-decision-2_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Samsung Global Goals: Turning Galaxy Usage Into Real-World Change</title>
-    <link>https://cioc.online/en/posts/2026-12-15-samsung-global-goals-impact/</link>
-    <guid>https://cioc.online/en/posts/2026-12-15-samsung-global-goals-impact/</guid>
-    <description>Discover how the Samsung Global Goals app turns daily interactions into support for UNDP projects and global sustainable development.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-15-samsung-global-goals-impact_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
