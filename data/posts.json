@@ -69,6 +69,42 @@
     ]
   },
   {
+    "slug": "2026-12-17-apple-self-service-repair-india",
+    "slug_ro": "apple-self-service-repair-india",
+    "url": "https://www.gsmarena.com/apple_self_service_repair_india-news-75955.php",
+    "category": "TECH",
+    "virality_score": 6,
+    "focus_keyword_ro": "Apple Self Service Repair India",
+    "focus_keyword_en": "Apple Self Service Repair India",
+    "title_ro": "Apple Self Service Repair ajunge oficial în India",
+    "title_en": "Apple Self Service Repair Program Expands to India",
+    "summary": "Apple has expanded its Self Service Repair program to India, allowing users to purchase genuine parts and tools for iPhone, iPad, and Mac via Servify.",
+    "summary_ro": "Apple extinde programul Self Service Repair în India, oferind acces la piese și unelte originale pentru iPhone, iPad și Mac prin platforma Servify.",
+    "summary_en": "Apple has expanded its Self Service Repair program to India, allowing users to purchase genuine parts and tools for iPhone, iPad, and Mac via Servify.",
+    "body_ro": "<h2>Apple extinde programul de reparații în India</h2><p>Apple a anunțat extinderea programului său de reparații în regim propriu, Self Service Repair, pe piața din India. Această inițiativă, lansată inițial în Statele Unite în 2022, permite acum utilizatorilor indieni să acceseze aceleași piese și unelte originale utilizate în centrele de service autorizate Apple sau în magazinele oficiale. Programul vizează o gamă variată de dispozitive, inclusiv modele de iPhone, iPad, Mac și Studio Display.</p><p>Prin intermediul acestui program, posesorii de dispozitive Apple pot efectua singuri operațiuni de mentenanță, cum ar fi înlocuirea ecranelor crăpate sau a bateriilor uzate. Apple subliniază că acest serviciu este destinat persoanelor care dețin cunoștințele și experiența necesare pentru a lucra cu echipamente electronice complexe.</p><h2>Acces prin platforma Servify</h2><p>Pentru a facilita acest proces în India, Apple a încheiat un parteneriat cu Servify. Utilizatorii pot comanda piesele și uneltele necesare direct prin portalul dedicat trustedspareparts.com. Această colaborare asigură că piesele livrate sunt autentice, menținând standardele de calitate impuse de producător pentru longevitatea dispozitivelor.</p><p>Pe lângă opțiunea pentru utilizatorii individuali, Apple a introdus în India și programul Genuine Parts Distributor. Această componentă a strategiei de service oferă atelierelor de reparații independente posibilitatea de a achiziționa componente originale Apple, chiar dacă nu dețin un contract de service formal cu producătorul. Această mișcare este menită să crească disponibilitatea reparațiilor autorizate în regiune.</p><h2>Impactul asupra ecosistemului de reparații</h2><p>Extinderea acestui program în India reflectă dorința Apple de a oferi mai multă flexibilitate utilizatorilor săi, reducând în același timp dependența exclusivă de centrele de service autorizate. Deși programul a fost primit cu interes în alte regiuni precum Europa și America de Nord, succesul său în India va depinde de ușurința cu care utilizatorii pot naviga prin procesul tehnic de reparație.</p><p>Pentru atelierele locale, accesul la piese originale reprezintă un pas important către profesionalizarea serviciilor de reparații. Prin eliminarea barierelor de aprovizionare, Apple speră să reducă numărul de reparații efectuate cu piese contrafăcute sau de calitate inferioară, protejând astfel experiența utilizatorului final și integritatea hardware-ului.</p>",
+    "body_en": "<h2>Apple Expands Repair Options to India</h2><p>Apple has officially expanded its Self Service Repair program to the Indian market. First introduced in the United States in 2022, the program provides individuals with access to the same genuine Apple parts and tools used by Apple Authorized Service Providers and Apple Stores. The initiative covers a wide range of devices, including various models of iPhone, iPad, Mac, and the Studio Display.</p><p>The program is designed for users who possess the technical knowledge and experience required to perform repairs on electronic devices. It allows customers to handle common maintenance tasks, such as replacing a damaged display or a degraded battery, using official components that ensure the device remains in optimal working condition.</p><h2>Partnership with Servify</h2><p>To support this rollout in India, Apple has partnered with Servify. Customers can order the necessary genuine spare parts and tools through the dedicated portal at trustedspareparts.com. This partnership ensures that consumers have a reliable supply chain for authentic components, which is critical for maintaining the performance and safety of Apple hardware.</p><p>In addition to the individual repair program, Apple has launched the Genuine Parts Distributor program in India. This initiative allows independent repair shops to source genuine Apple components even if they do not have a formal service agreement with the company. This expansion follows similar rollouts in Europe and Canada, aiming to increase the availability of authorized repair parts globally.</p><h2>Strategic Shift in Repair Accessibility</h2><p>The expansion of the Self Service Repair program into India is a significant move for Apple, signaling a broader commitment to repairability. By providing tools and parts directly to consumers and independent shops, Apple is addressing long-standing criticisms regarding the difficulty of repairing its devices outside of official channels.</p><p>For independent repair businesses in India, this move provides a significant opportunity to offer high-quality, authorized repairs to their customers. By reducing the reliance on third-party, non-genuine parts, the program aims to improve the overall repair landscape in the region, ensuring that users have more options to extend the lifespan of their devices while maintaining the standards expected from Apple products.</p>",
+    "highlights_ro": [
+      "Apple a lansat programul Self Service Repair în India.",
+      "Utilizatorii pot cumpăra piese și unelte originale pentru iPhone, iPad și Mac prin Servify.",
+      "Magazinele de reparații independente au acum acces la componente prin Genuine Parts Distributor."
+    ],
+    "highlights_en": [
+      "Apple has launched the Self Service Repair program in India.",
+      "Users can purchase genuine parts and tools for iPhone, iPad, and Mac via Servify.",
+      "Independent repair shops now have access to parts via the Genuine Parts Distributor program."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-17T19:02:02+00:00",
+    "source_names": [
+      "GSMArena",
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-17-apple-self-service-repair-india_1.jpg",
+      "assets/images/2026-12-17-apple-self-service-repair-india_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-17-google-green-light-ai-traffic",
     "slug_ro": "google-green-light-ai-trafic",
     "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/",
