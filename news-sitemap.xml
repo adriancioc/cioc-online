@@ -266,6 +266,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-17-apple-2027-roadmap-and-ps6/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T13:15:00+00:00</news:publication_date>
+      <news:title>Apple 2027 Roadmap: iPhone 20 and Smart Glasses</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-17-apple-2027-roadmap-and-ps6/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T13:15:00+00:00</news:publication_date>
+      <news:title>Apple pregateste anul 2027: iPhone 20 si ochelari smart</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-17-windows-update-failure-reinstall/</loc>
     <news:news>
       <news:publication>

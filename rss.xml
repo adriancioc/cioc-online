@@ -89,6 +89,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-17-3-hidden-phone-tips-2026_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Apple 2027 Roadmap: iPhone 20 and Smart Glasses</title>
+    <link>https://cioc.online/en/posts/2026-12-17-apple-2027-roadmap-and-ps6/</link>
+    <guid>https://cioc.online/en/posts/2026-12-17-apple-2027-roadmap-and-ps6/</guid>
+    <description>Apple plans a major design overhaul for the iPhone 20 in 2027, while Sony confirms no rush for the PlayStation 6. Here is the latest tech news.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-17-apple-2027-roadmap-and-ps6_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Microsoft: Windows update failures may require a reinstall</title>
     <link>https://cioc.online/en/posts/2026-12-17-windows-update-failure-reinstall/</link>
     <guid>https://cioc.online/en/posts/2026-12-17-windows-update-failure-reinstall/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-16-critical-ios-camera-vulnerability/</guid>
     <description>A major iOS vulnerability (CVE-2026-86990) allowed apps to access the camera despite user denial. Here is how the exploit worked and how to stay safe.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-16-critical-ios-camera-vulnerability_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple Vision Pro: The End of an Ambitious Product?</title>
-    <link>https://cioc.online/en/posts/2026-12-16-apple-vision-pro-dead-product/</link>
-    <guid>https://cioc.online/en/posts/2026-12-16-apple-vision-pro-dead-product/</guid>
-    <description>Apple Vision Pro appears to be reaching the end of the road. Inventory is shrinking, and Apple staff describe the $3,699 headset as a dead product.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-16-apple-vision-pro-dead-product_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
