@@ -354,6 +354,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-16-apple-vision-pro-dead-product/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:49:55+00:00</news:publication_date>
+      <news:title>Apple Vision Pro: The End of an Ambitious Product?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-16-apple-vision-pro-dead-product/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T18:49:55+00:00</news:publication_date>
+      <news:title>Apple Vision Pro: Sfârșitul unui produs ambițios?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-16-best-apple-holiday-deals/</loc>
     <news:news>
       <news:publication>

@@ -117,6 +117,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-16-critical-ios-camera-vulnerability_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Apple Vision Pro: The End of an Ambitious Product?</title>
+    <link>https://cioc.online/en/posts/2026-12-16-apple-vision-pro-dead-product/</link>
+    <guid>https://cioc.online/en/posts/2026-12-16-apple-vision-pro-dead-product/</guid>
+    <description>Apple Vision Pro appears to be reaching the end of the road. Inventory is shrinking, and Apple staff describe the $3,699 headset as a dead product.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-16-apple-vision-pro-dead-product_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Best Apple Holiday Deals for Last-Minute Gifting</title>
     <link>https://cioc.online/en/posts/2026-12-16-best-apple-holiday-deals/</link>
     <guid>https://cioc.online/en/posts/2026-12-16-best-apple-holiday-deals/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-16-apple-savings-hikes-interest-rate-375/</guid>
     <description>Apple has increased its Apple Savings account annual percentage yield to 3.75% APY. Read all the key details and banking updates here.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-16-apple-savings-hikes-interest-rate-375_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple fixes over 200 security vulnerabilities on Macs</title>
-    <link>https://cioc.online/en/posts/2026-12-16-apple-fixes-200-mac-vulnerabilities/</link>
-    <guid>https://cioc.online/en/posts/2026-12-16-apple-fixes-200-mac-vulnerabilities/</guid>
-    <description>Apple has released critical updates for macOS Tahoe and Sequoia, patching over 200 security vulnerabilities. Update your Mac immediately.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-16-apple-fixes-200-mac-vulnerabilities_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
