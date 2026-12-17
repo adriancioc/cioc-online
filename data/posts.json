@@ -72,6 +72,45 @@
     ]
   },
   {
+    "slug": "2026-12-17-claude-custom-ai-widgets",
+    "slug_ro": "claude-widgets-ai-pe-telefon",
+    "url": "https://www.tomsguide.com/ai/claude/claude-can-now-build-custom-widgets-for-your-iphone-and-android-i-made-4-and-already-have-a-favorite",
+    "category": "AI",
+    "virality_score": 9,
+    "focus_keyword_ro": "Claude AI widget telefon",
+    "focus_keyword_en": "Claude AI mobile widgets",
+    "title_ro": "Claude AI poate crea acum widget-uri personalizate pentru telefon",
+    "title_en": "Claude AI can now build custom widgets for your phone",
+    "summary": "Anthropic launches custom AI widgets for Claude on iOS and Android. Learn how to create personalized AI tools directly on your home screen.",
+    "summary_ro": "Anthropic a lansat widget-uri personalizate pentru Claude pe iOS și Android. Află cum poți crea propriile unelte AI direct pe ecranul principal.",
+    "summary_en": "Anthropic launches custom AI widgets for Claude on iOS and Android. Learn how to create personalized AI tools directly on your home screen.",
+    "body_ro": "<h2>Claude aduce AI-ul direct pe ecranul tău principal</h2><p>Anthropic a introdus o funcție nouă și extrem de utilă pentru utilizatorii Claude: posibilitatea de a genera widget-uri personalizate pentru smartphone-uri. Această actualizare transformă modul în care interacționăm cu asistentul AI, mutându-l din fereastra de chat direct pe ecranul principal al dispozitivelor iOS și Android.</p><p>Spre deosebire de widget-urile statice tradiționale, cele create prin Claude sunt dinamice și pot fi configurate prin simple comenzi în limbaj natural. Utilizatorii pot cere AI-ului să creeze un widget care afișează informații specifice, cum ar fi următoarea ședință din calendar, un contor pentru un proiect sau chiar un tabel de scor pentru activități sportive.</p><h2>Cum funcționează și cine are acces</h2><p>Pentru a accesa această funcționalitate, utilizatorii trebuie să dețină un abonament activ Claude Pro, Max sau Ultra. Prețul pentru planul Pro începe de la aproximativ 19 EUR pe lună. În acest moment, funcția se află în faza de testare beta și nu este disponibilă pentru utilizatorii versiunii gratuite.</p><p>Procesul de creare este simplu: utilizatorul trebuie doar să solicite AI-ului crearea unui widget și să specifice funcția dorită. De exemplu, poți cere un widget care să monitorizeze progresul unui proiect sau să afișeze detalii despre un eveniment viitor. Anthropic a demonstrat deja utilizări creative, precum un widget de tip tabel de scor pentru jocuri de pickleball.</p><h2>Ecosistemul Claude se extinde</h2><p>Pe lângă widget-uri, Anthropic a anunțat și alte îmbunătățiri majore pentru platforma sa. Funcția Skills over MCP (Model Context Protocol) este acum în versiune beta publică, permițând serverelor să publice abilități specifice pe care Claude le poate accesa doar atunci când este necesar. Aceasta reduce consumul de context și permite AI-ului să gestioneze fluxuri de lucru complexe, multi-pas.</p><p>De asemenea, au fost lansate funcțiile Tasks și Elicitation, care permit serverelor să ruleze sarcini de lungă durată în fundal și să solicite input de la utilizator în timpul proceselor complexe. Aceste actualizări poziționează Claude ca un instrument mult mai capabil pentru automatizarea sarcinilor zilnice, dincolo de simpla generare de text.</p><p>În sectorul de securitate, Anthropic a adus modelele Claude Mythos 5.2 și Opus 5.5 în AWS GovCloud, oferind echipelor guvernamentale unelte avansate pentru identificarea vulnerabilităților software. Aceste inovații subliniază ambiția companiei de a integra AI-ul în infrastructuri critice, menținând în același timp controlul necesar pentru misiunile de securitate cibernetică.</p>",
+    "body_en": "<h2>Claude brings AI directly to your home screen</h2><p>Anthropic has introduced a powerful new feature for Claude users: the ability to generate custom widgets for smartphones. This update shifts the AI assistant from a simple chat interface to a dynamic tool that lives directly on the home screen of iOS and Android devices.</p><p>Unlike traditional static widgets, those created via Claude are interactive and can be configured using natural language prompts. Users can instruct the AI to build widgets that display specific information, such as upcoming meeting details, project countdowns, or even live scoreboards for sports activities.</p><h2>Access and Requirements</h2><p>To access this functionality, users must have an active Claude Pro, Max, or Ultra subscription. The Pro plan starts at approximately 19 EUR per month. Currently, this feature is in beta and is not available to free-tier users.</p><p>The creation process is straightforward: simply prompt the AI to build a widget and describe its function. Anthropic has showcased creative examples, including a retro scoreboard for tracking sports wins and a countdown widget for product launches. The AI handles the logic and formatting, making it accessible even to those without coding experience.</p><h2>Expanding the Claude Ecosystem</h2><p>Beyond mobile widgets, Anthropic has rolled out significant updates to its broader platform. Skills over MCP (Model Context Protocol) is now in public beta, allowing servers to publish specific skills that Claude can load on demand. This approach optimizes context usage and enables the AI to handle complex, multi-step workflows more efficiently.</p><p>Additionally, new features like Tasks and Elicitation are now generally available. These allow servers to execute long-running operations in the background and request user input during complex processes, such as financial transactions or data deletions. This makes Claude significantly more capable as an agentic assistant for professional tasks.</p><p>On the security front, Anthropic has brought Claude Mythos 5.2 and Opus 5.5 to AWS GovCloud. This provides verified public sector security teams with advanced capabilities to identify and fix software vulnerabilities. These updates demonstrate Anthropic's commitment to scaling AI utility across both consumer and enterprise environments, ensuring that Claude remains at the forefront of the agentic AI revolution.</p>",
+    "highlights_ro": [
+      "Claude poate genera acum widget-uri personalizate pentru ecranele principale de pe iOS și Android.",
+      "Funcția necesită un abonament Claude Pro, Max sau Ultra (aprox. 19 EUR/lună).",
+      "Poți crea widget-uri pentru monitorizarea sarcinilor, numărători inverse sau scoruri sportive."
+    ],
+    "highlights_en": [
+      "Claude can now generate custom home screen widgets for iOS and Android.",
+      "Feature requires a Claude Pro, Max, or Ultra subscription (approx. 19 EUR/month).",
+      "Users can create widgets for task tracking, countdowns, or live data updates."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-17T05:15:00+00:00",
+    "source_names": [
+      "Tom's Guide",
+      "Anthropic Newsroom"
+    ],
+    "images": [
+      "assets/images/2026-12-17-claude-custom-ai-widgets_1.jpg",
+      "assets/images/2026-12-17-claude-custom-ai-widgets_2.jpg",
+      "assets/images/2026-12-17-claude-custom-ai-widgets_3.jpg",
+      "assets/images/2026-12-17-claude-custom-ai-widgets_4.jpg",
+      "assets/images/2026-12-17-claude-custom-ai-widgets_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-17-redmi-pad-3-official-launch",
     "slug_ro": "redmi-pad-3-lansare-specificatii",
     "url": "https://www.gsmarena.com/redmi_pad_3_design_and_key_features_revealed_launch_set_for_december_18-news-75940.php",

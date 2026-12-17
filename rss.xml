@@ -19,6 +19,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-17-samsung-unveils-smart-kitchen-lineup-ces_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Claude AI can now build custom widgets for your phone</title>
+    <link>https://cioc.online/en/posts/2026-12-17-claude-custom-ai-widgets/</link>
+    <guid>https://cioc.online/en/posts/2026-12-17-claude-custom-ai-widgets/</guid>
+    <description>Anthropic launches custom AI widgets for Claude on iOS and Android. Learn how to create personalized AI tools directly on your home screen.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-17-claude-custom-ai-widgets_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Redmi Pad 3: Metal Design and 10,000mAh Battery</title>
     <link>https://cioc.online/en/posts/2026-12-17-redmi-pad-3-official-launch/</link>
     <guid>https://cioc.online/en/posts/2026-12-17-redmi-pad-3-official-launch/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-16-ios-27-3-new-features-iphone/</guid>
     <description>iOS 27.3 brings exclusive features for iPhone Duo, Siri AI enhancements in Calendar and Notes, plus new options for Apple Home and Fitness+.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-16-ios-27-3-new-features-iphone_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Motorola Signature 27 Launches with 7000mAh Battery and GrapheneOS</title>
-    <link>https://cioc.online/en/posts/2026-12-16-motorola-signature-27-india-launch/</link>
-    <guid>https://cioc.online/en/posts/2026-12-16-motorola-signature-27-india-launch/</guid>
-    <description>Motorola Signature 27 arrives in India featuring a 7000mAh battery, Snapdragon 8 Elite Extreme, and official GrapheneOS support.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-16-motorola-signature-27-india-launch_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
