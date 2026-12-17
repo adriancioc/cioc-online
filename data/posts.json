@@ -174,6 +174,40 @@
     ]
   },
   {
+    "slug": "2026-12-16-plexamp-brings-pins-to-carplay",
+    "slug_ro": "plexamp-aduce-pins-in-carplay",
+    "url": "https://9to5mac.com/2026/12/16/plexamp-carplay-music-pins-iphone-update/",
+    "category": "APLICAȚII",
+    "virality_score": 7,
+    "focus_keyword_ro": "Plexamp CarPlay",
+    "focus_keyword_en": "Plexamp CarPlay update",
+    "title_ro": "Plexamp primește cea mai mare actualizare: Pins vin în CarPlay",
+    "title_en": "Plexamp gets massive update with CarPlay music pins",
+    "summary": "Plexamp 4.75.0 introduces music pins to CarPlay, unlimited offline downloads, and performance improvements for your personal music library.",
+    "summary_ro": "Plexamp 4.75.0 aduce funcția de Pins în CarPlay, permițând organizarea rapidă a muzicii preferate și îmbunătățiri majore pentru offline.",
+    "summary_en": "Plexamp 4.75.0 introduces music pins to CarPlay, unlimited offline downloads, and performance improvements for your personal music library.",
+    "body_ro": "<h2>O actualizare majoră pentru colecționarii de muzică</h2><p>Plexamp, aplicația preferată a celor care își gestionează propria bibliotecă muzicală prin Plex Media Server, a lansat versiunea 4.75.0. Aceasta este considerată cea mai importantă actualizare din ultimii ani, aducând funcționalități cerute insistent de comunitate, în special pentru utilizatorii Apple CarPlay.</p><h2>Funcția Pins ajunge în CarPlay</h2><p>Cea mai vizibilă noutate este introducerea funcției de <strong>Pins</strong>. Similar cu opțiunea introdusă de Apple în iOS 26, acum poți fixa albume, artiști, playlist-uri sau chiar genuri muzicale și stări în partea de sus a tab-ului Home. Această organizare se sincronizează automat între dispozitive, iar elementele fixate apar prioritar în interfața CarPlay, facilitând accesul rapid la muzica preferată fără a naviga prin meniuri complexe în timpul condusului.</p><h2>Performanță și descărcări nelimitate</h2><p>Pe lângă organizare, dezvoltatorii au lucrat intens la stabilitatea CarPlay. Utilizatorii vor observa o încărcare mai rapidă a coperților albumelor și o fiabilitate crescută a conexiunii. Mai mult, sistemul de descărcări a fost complet regândit: nu mai există limite privind cantitatea de muzică salvată local, iar funcția <strong>Keep Played Music</strong> permite descărcarea automată a pieselor ascultate recent, fiind ideală pentru zonele cu acoperire celulară slabă.</p><h2>Detalii tehnice suplimentare</h2><p>O altă noutate interesantă este funcția <strong>Signal Path</strong>, care oferă o vizualizare detaliată a modului în care semnalul audio călătorește de la fișierul original până la boxele mașinii. Plexamp rămâne o soluție gratuită pentru iPhone și iPad, însă anumite funcții avansate, precum descărcările offline, necesită un abonament Plex Pass. Această actualizare transformă Plexamp într-o alternativă mult mai robustă pentru cei care nu doresc să depindă exclusiv de serviciile de streaming comerciale.</p>",
+    "body_en": "<h2>A major overhaul for music enthusiasts</h2><p>Plexamp has released version 4.75.0, marking its most significant update in years. Designed for users who prefer hosting their own music via Plex Media Server rather than relying on streaming services, the update brings long-awaited features that enhance the experience, particularly for those using Apple CarPlay.</p><h2>Music Pins come to CarPlay</h2><p>The standout feature is the introduction of <strong>Pins</strong>. Much like the functionality Apple introduced in iOS 26, users can now pin albums, artists, playlists, genres, and even record labels to the top of their Home tab. These pins sync across all devices and appear at the top of the Plexamp interface in CarPlay. This makes it significantly easier to access your most-listened-to content without distractions while driving.</p><h2>Unlimited downloads and better performance</h2><p>Plex has completely overhauled the download system. The app no longer imposes limits on how much music you can store offline, and you can now browse your entire offline library with ease. A new <strong>Keep Played Music</strong> setting automatically caches streamed tracks, ensuring your favorite music is always available during road trips through areas with poor cellular reception. Additionally, CarPlay performance has been optimized for faster artwork loading and better reliability.</p><h2>Advanced audio insights</h2><p>The update also includes a new <strong>Signal Path</strong> feature, allowing audiophiles to see exactly how their music files are processed from the source to the speakers. While Plexamp is free to download on the App Store, some premium features like offline downloads require a Plex Pass subscription. With these improvements, Plexamp continues to solidify its position as the premier choice for power users who want full control over their digital music collections on the road.</p>",
+    "highlights_ro": [
+      "Plexamp a lansat versiunea 4.75.0, cea mai mare actualizare din ultimii ani.",
+      "Funcția de Pins permite fixarea albumelor și playlist-urilor în partea de sus a interfeței CarPlay.",
+      "Aplicația a eliminat limitele de descărcare și a îmbunătățit performanța generală în mașină."
+    ],
+    "highlights_en": [
+      "Plexamp 4.75.0 is the biggest update to the platform in years.",
+      "New music pins feature allows pinning albums and playlists directly to the CarPlay Home tab.",
+      "Unlimited offline downloads and improved CarPlay reliability are now available."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-16T20:40:00+00:00",
+    "source_names": [
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-16-plexamp-brings-pins-to-carplay_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-16-beats-solo-buds-firmware-update",
     "slug_ro": "update-firmware-beats-solo-buds",
     "url": "https://www.macrumors.com/2026/12/16/beats-solo-buds-firmware-3b326/",
