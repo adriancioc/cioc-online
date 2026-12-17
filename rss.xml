@@ -68,6 +68,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-16-critical-ios-camera-vulnerability_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Best Apple Holiday Deals for Last-Minute Gifting</title>
+    <link>https://cioc.online/en/posts/2026-12-16-best-apple-holiday-deals/</link>
+    <guid>https://cioc.online/en/posts/2026-12-16-best-apple-holiday-deals/</guid>
+    <description>Check out the best Apple deals still available for Christmas delivery. Save on MacBooks, AirPods, and iPads before the holiday deadline.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-16-best-apple-holiday-deals_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Germany warns users of Keenadu-infected Android tablets</title>
     <link>https://cioc.online/en/posts/2026-12-16-germany-warns-keenadu-infected-tablets/</link>
     <guid>https://cioc.online/en/posts/2026-12-16-germany-warns-keenadu-infected-tablets/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-16-openai-daybreak-brex-security/</guid>
     <description>Brex is testing OpenAI&#x27;s Daybreak cybersecurity suite to automate code reviews and reduce false alarms in critical software development.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-16-openai-daybreak-brex-security_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Major iOS Zero-Day Exploit Exposed: What You Need to Know</title>
-    <link>https://cioc.online/en/posts/2026-12-15-ios-zero-day-hotd0g-exploit/</link>
-    <guid>https://cioc.online/en/posts/2026-12-15-ios-zero-day-hotd0g-exploit/</guid>
-    <description>Researcher releases hotd0g zero-day exploit affecting iOS 15 to 27.3 after Apple failed to patch it for months. Read the full analysis on cioc.online.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-15-ios-zero-day-hotd0g-exploit_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
