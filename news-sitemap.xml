@@ -398,6 +398,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-16-how-to-check-iphone-system-data/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:00:10+00:00</news:publication_date>
+      <news:title>How to identify what is using your iPhone System Data</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-16-how-to-check-iphone-system-data/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:00:10+00:00</news:publication_date>
+      <news:title>Cum să afli ce ocupă spațiul din System Data pe iPhone</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-16-google-launches-gemini-titanium-cybersecurity/</loc>
     <news:news>
       <news:publication>

@@ -645,6 +645,41 @@
     ]
   },
   {
+    "slug": "2026-12-16-how-to-check-iphone-system-data",
+    "slug_ro": "cum-vezi-ce-ocupa-system-data",
+    "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+    "category": "TECH",
+    "virality_score": 8,
+    "focus_keyword_ro": "System Data iPhone",
+    "focus_keyword_en": "iPhone System Data storage",
+    "title_ro": "Cum să afli ce ocupă spațiul din System Data pe iPhone",
+    "title_en": "How to identify what is using your iPhone System Data",
+    "summary": "Struggling with high System Data usage on your iPhone? Learn how to use developer logs to pinpoint exactly what is eating up your storage space.",
+    "summary_ro": "Te confrunți cu spațiul ocupat de System Data pe iPhone? Află cum poți identifica exact fișierele care îți consumă stocarea folosind log-urile iOS.",
+    "summary_en": "Struggling with high System Data usage on your iPhone? Learn how to use developer logs to pinpoint exactly what is eating up your storage space.",
+    "body_ro": "<h2>Problema misterioasă a stocării System Data</h2><p>Dacă ai observat că secțiunea System Data de pe iPhone-ul tău ocupă zeci de gigaocteți fără un motiv aparent, nu ești singur. Această problemă, care poate face ca stocarea să crească de la 10GB la 50GB în câteva luni, a fost mult timp un mister pentru utilizatori. De cele mai multe ori, singura soluție „oficială” sugerată este resetarea completă a telefonului, dar acum există o metodă prin care poți vedea exact ce fișiere cauzează acest consum.</p><h2>Cum să investighezi fișierele ascunse</h2><p>Pentru a înțelege ce se ascunde în spatele acestor cifre, trebuie să accesezi log-urile de sistem ale dispozitivului. O metodă eficientă implică utilizarea instrumentului <strong>pymobiledevice3</strong>. Prin conectarea iPhone-ului la un computer, poți extrage fișierele de tip <em>FilesystemMeta</em>, care îți oferă o imagine detaliată asupra ocupării spațiului pe disc.</p><p>După ce ai extras log-urile, poți analiza fișierele <em>.fslisting</em>. Acestea conțin dimensiunile exacte ale fiecărui folder și fișier de pe dispozitivul tău, permițându-ți să identifici exact unde se află „balastul” care îți blochează memoria.</p><h2>Vinovatul principal: Cache-ul aplicațiilor</h2><p>În multe cazuri analizate, System Data nu este ocupat de iOS în sine, ci de fișiere temporare sau cache-uri abandonate de aplicații terțe. Un exemplu concret identificat recent este folderul <em>com.apple.CacheDeleteAppContainerCaches.discardedCaches</em>. Analiza a arătat că aplicații precum <strong>Google Photos</strong> pot stoca zeci de gigaocteți în cache-uri care nu sunt șterse automat de sistem.</p><h2>Ce poți face pentru a recupera spațiul</h2><p>Odată ce ai identificat aplicația responsabilă prin log-urile de sistem, poți lua măsuri punctuale. De multe ori, simpla ștergere și reinstalare a aplicației respective forțează curățarea cache-ului corupt. Deși Apple nu oferă o interfață grafică simplă pentru a vedea aceste detalii, utilizarea acestor unelte de diagnosticare îți oferă controlul pe care sistemul de operare îl ascunde în mod obișnuit. Este un proces tehnic, dar extrem de util pentru cei care nu vor să recurgă la o resetare completă din fabrică.</p>",
+    "body_en": "<h2>The mystery of iPhone System Data</h2><p>If you have noticed that the System Data section on your iPhone is taking up tens of gigabytes for no apparent reason, you are not alone. This issue, which can cause storage to balloon from 10GB to 50GB over a few months, has long been a mystery. Most of the time, the only suggested solution is a full factory reset, but now there is a way to see exactly which files are causing this consumption.</p><h2>How to investigate hidden files</h2><p>To understand what is hiding behind these numbers, you need to access the device's system logs. An effective method involves using the <strong>pymobiledevice3</strong> tool. By connecting your iPhone to a computer, you can extract <em>FilesystemMeta</em> files, which provide a detailed view of storage usage on your device.</p><p>Once you have extracted the logs, you can analyze the <em>.fslisting</em> files. These contain the exact sizes of every folder and file on your device, allowing you to pinpoint exactly where the bloat is located. This level of granularity is usually hidden from the average user.</p><h2>The main culprit: App Caches</h2><p>In many analyzed cases, System Data is not occupied by iOS itself, but by temporary files or caches abandoned by third-party apps. A concrete example recently identified is the <em>com.apple.CacheDeleteAppContainerCaches.discardedCaches</em> folder. Analysis showed that apps like <strong>Google Photos</strong> can store dozens of gigabytes in caches that are not automatically cleared by the system.</p><h2>How to reclaim your storage</h2><p>Once you have identified the responsible app through system logs, you can take targeted action. Often, simply deleting and reinstalling the app forces the cleanup of the corrupted cache. Although Apple does not provide a simple graphical interface to view these details, using these diagnostic tools gives you the control that the operating system hides by default. It is a technical process, but extremely useful for those who do not want to resort to a full factory reset.</p>",
+    "highlights_ro": [
+      "Utilizatorii de iPhone se confruntă des cu umflarea inexplicabilă a secțiunii System Data.",
+      "Poți identifica fișierele problematice folosind un profil de log-uri pentru dezvoltatori sau utilitarul pymobiledevice3.",
+      "În multe cazuri, cache-ul aplicațiilor terțe, precum Google Photos, este principalul vinovat pentru ocuparea stocării."
+    ],
+    "highlights_en": [
+      "iPhone users often face mysterious storage bloat in the System Data section.",
+      "You can pinpoint the exact files using developer logging profiles or the pymobiledevice3 utility.",
+      "Third-party app caches, such as Google Photos, are often the primary cause of excessive storage usage."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-16T16:00:10+00:00",
+    "source_names": [
+      "Hacker News Viral"
+    ],
+    "images": [
+      "assets/images/2026-12-16-how-to-check-iphone-system-data_1.jpg",
+      "assets/images/2026-12-16-how-to-check-iphone-system-data_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-16-google-launches-gemini-titanium-cybersecurity",
     "slug_ro": "google-lanseaza-gemini-titanium-securitate",
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",

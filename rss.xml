@@ -131,6 +131,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-16-gemini-notebook-immersive-audio_1.jpg" medium="image" />
   </item>
   <item>
+    <title>How to identify what is using your iPhone System Data</title>
+    <link>https://cioc.online/en/posts/2026-12-16-how-to-check-iphone-system-data/</link>
+    <guid>https://cioc.online/en/posts/2026-12-16-how-to-check-iphone-system-data/</guid>
+    <description>Struggling with high System Data usage on your iPhone? Learn how to use developer logs to pinpoint exactly what is eating up your storage space.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-16-how-to-check-iphone-system-data_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Google Launches Gemini Titanium: AI for Cyber Defense</title>
     <link>https://cioc.online/en/posts/2026-12-16-google-launches-gemini-titanium-cybersecurity/</link>
     <guid>https://cioc.online/en/posts/2026-12-16-google-launches-gemini-titanium-cybersecurity/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-16-critical-gitlab-vite-security-flaws/</guid>
     <description>GitLab and Vite have patched critical vulnerabilities that could allow arbitrary code execution. Update your systems immediately to stay secure.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-16-critical-gitlab-vite-security-flaws_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Microsoft fixes Windows Hello and boot issues</title>
-    <link>https://cioc.online/en/posts/2026-12-16-microsoft-fixes-windows-hello-boot-issues/</link>
-    <guid>https://cioc.online/en/posts/2026-12-16-microsoft-fixes-windows-hello-boot-issues/</guid>
-    <description>Microsoft has released fixes for Windows Hello authentication problems and startup errors caused by the December 2026 security updates.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-16-microsoft-fixes-windows-hello-boot-issues_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
