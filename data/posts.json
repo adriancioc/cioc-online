@@ -74,6 +74,43 @@
     ]
   },
   {
+    "slug": "2026-12-17-tesla-quits-car-business-for-robots",
+    "slug_ro": "tesla-renunta-la-masini-pentru-roboti",
+    "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
+    "category": "TECH",
+    "virality_score": 8,
+    "focus_keyword_ro": "Tesla renunta la masini",
+    "focus_keyword_en": "Tesla quits car business",
+    "title_ro": "Tesla renunță la mașini: Model S, X și Cybertruck dispar",
+    "title_en": "Tesla quits car business: Model S, X, and Cybertruck axed",
+    "summary": "Tesla is drastically shrinking its vehicle lineup. Model S, Model X, and Cybertruck are being discontinued to prioritize humanoid robots and AI.",
+    "summary_ro": "Tesla își restrânge drastic gama de vehicule. Model S, Model X și Cybertruck sunt eliminate pentru a face loc producției de roboți umanoizi și AI.",
+    "summary_en": "Tesla is drastically shrinking its vehicle lineup. Model S, Model X, and Cybertruck are being discontinued to prioritize humanoid robots and AI.",
+    "body_ro": "<h2>O schimbare radicală de strategie pentru Tesla</h2><p>Anul 2026 marchează un punct de cotitură pentru Tesla, compania condusă de Elon Musk luând decizia controversată de a renunța la modelele sale emblematice: Model S, Model X și Cybertruck. Această mișcare strategică vine ca urmare a dorinței lui Musk de a transforma Tesla dintr-un producător auto într-o companie axată exclusiv pe inteligență artificială și robotică.</p><p>Decizia a fost justificată prin necesitatea de a elibera spațiu în fabricile Tesla, în special în unitatea din Fremont, pentru a demara producția în masă a robotului umanoid Optimus. Musk consideră că viitorul companiei nu mai rezidă în vehiculele electrice tradiționale, ci în sistemele de conducere autonomă și automatizarea avansată.</p><h2>De la mașini de lux la roboți</h2><p>Model S și Model X au fost pilonii care au stabilit reputația Tesla pe piața globală, oferind performanțe și inovații care au forțat întreaga industrie auto să accelereze tranziția către electric. Eliminarea acestora, împreună cu Cybertruck, lasă portofoliul Tesla extrem de subțire, bazându-se acum aproape exclusiv pe Model 3 și Model Y.</p><p>Investitorii și fanii brandului au primit vestea cu un amestec de confuzie și îngrijorare. Mulți consideră că renunțarea la modelele care au definit credibilitatea brandului este un risc major, mai ales în contextul în care produsele viitoare, precum robotaxi-urile sau roboții umanoizi, sunt încă departe de a fi adoptate pe scară largă de către publicul larg.</p><h2>Riscurile unei viziuni centrate pe AI</h2><p>Elon Musk a declarat în repetate rânduri că viitorul transportului este autonom și că proprietatea personală a mașinilor va deveni o raritate. Totuși, această viziune se lovește de realitatea pieței. În timp ce vânzările de vehicule electrice cresc global, competiția din China devine tot mai agresivă, iar Tesla pare să își piardă interesul pentru aspectele cotidiene ale industriei auto, cum ar fi conformitatea reglementărilor și cerințele clienților.</p><p>Mai mult, comportamentul public al lui Musk și polarizarea politică au afectat încrederea consumatorilor. Într-o piață în care încrederea este esențială pentru a convinge oamenii să urce într-o mașină fără șofer, poziționarea actuală a Tesla ridică semne de întrebare serioase. Rămâne de văzut dacă pariul pe AI va reuși să compenseze pierderea identității de producător auto de top.</p>",
+    "body_en": "<h2>A radical strategic shift for Tesla</h2><p>The year 2026 marks a turning point for Tesla, as the company led by Elon Musk makes the controversial decision to discontinue its iconic models: the Model S, Model X, and the Cybertruck. This strategic move follows Musk's desire to transform Tesla from an automotive manufacturer into a company focused exclusively on artificial intelligence and robotics.</p><p>The decision was justified by the need to free up capacity in Tesla's factories, particularly the Fremont facility, to begin mass production of the Optimus humanoid robot. Musk believes that the company's future no longer lies in traditional electric vehicles, but in autonomous driving systems and advanced automation.</p><h2>From luxury cars to robots</h2><p>The Model S and Model X were the pillars that established Tesla's reputation in the global market, offering performance and innovations that forced the entire auto industry to accelerate the transition to electric. Eliminating these, along with the Cybertruck, leaves Tesla's portfolio extremely thin, now relying almost exclusively on the Model 3 and Model Y.</p><p>Investors and brand fans received the news with a mix of confusion and concern. Many believe that abandoning the models that defined the brand's credibility is a major risk, especially given that future products, such as robotaxis or humanoid robots, are still far from being widely adopted by the general public.</p><h2>The risks of an AI-centric vision</h2><p>Elon Musk has repeatedly stated that the future of transport is autonomous and that personal car ownership will become a rarity. However, this vision clashes with market reality. While electric vehicle sales are growing globally, competition from China is becoming increasingly aggressive, and Tesla seems to be losing interest in the day-to-day aspects of the auto industry, such as regulatory compliance and customer requirements.</p><p>Furthermore, Musk's public behavior and political polarization have affected consumer trust. In a market where trust is essential to convince people to get into a driverless car, Tesla's current positioning raises serious questions. It remains to be seen whether the AI bet will succeed in compensating for the loss of its identity as a top-tier automaker.</p>",
+    "highlights_ro": [
+      "Tesla a decis să oprească producția modelelor S, X și Cybertruck în 2026.",
+      "Compania se concentrează exclusiv pe vehicule autonome și roboți umanoizi Optimus.",
+      "Gama Tesla rămâne limitată doar la modelele de volum Model 3 și Model Y."
+    ],
+    "highlights_en": [
+      "Tesla is ending production of the Model S, Model X, and Cybertruck in 2026.",
+      "The company is pivoting focus entirely to autonomous vehicles and Optimus robots.",
+      "Tesla's consumer lineup is now reduced to only the mass-market Model 3 and Model Y."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-17T12:00:00+00:00",
+    "source_names": [
+      "The Verge"
+    ],
+    "images": [
+      "assets/images/2026-12-17-tesla-quits-car-business-for-robots_1.jpg",
+      "assets/images/2026-12-17-tesla-quits-car-business-for-robots_2.jpg",
+      "assets/images/2026-12-17-tesla-quits-car-business-for-robots_3.jpg",
+      "assets/images/2026-12-17-tesla-quits-car-business-for-robots_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-17-critical-php-security-update-december",
     "slug_ro": "update-critic-securitate-php-decembrie",
     "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
