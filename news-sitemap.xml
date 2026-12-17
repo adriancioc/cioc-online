@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-17-watch-mls-cup-2026-apple-tv/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T14:59:13+00:00</news:publication_date>
+      <news:title>Watch the 2026 MLS Cup Live on Apple TV</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-17-watch-mls-cup-2026-apple-tv/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T14:59:13+00:00</news:publication_date>
+      <news:title>Finala MLS Cup 2026: Cum poți urmări meciul pe Apple TV</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-17-3-hidden-phone-tips-2026/</loc>
     <news:news>
       <news:publication>
@@ -1319,116 +1341,6 @@
       </news:publication>
       <news:publication_date>2026-12-15T17:00:20+00:00</news:publication_date>
       <news:title>Apple Home Collection: Noile camere LG cu integrare avansată</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-15-apple-iphone-18-production-march/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T15:47:02+00:00</news:publication_date>
-      <news:title>Apple to Start Mass Production of iPhone 18 and Air 2</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-15-apple-iphone-18-production-march/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T15:47:02+00:00</news:publication_date>
-      <news:title>Apple pregătește producția iPhone 18 și iPhone Air 2 în martie</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-15-samsung-ufs-5-0-ai-storage/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T15:25:00+00:00</news:publication_date>
-      <news:title>Samsung UFS 5.0: Next-Gen Storage for On-Device AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-15-samsung-ufs-5-0-ai-storage/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T15:25:00+00:00</news:publication_date>
-      <news:title>Samsung UFS 5.0: Revoluția stocării pentru AI pe telefoane</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-15-hcp-terraform-security-breach-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T15:01:11+00:00</news:publication_date>
-      <news:title>HCP Terraform Breach: Why Credential Rotation Isn&#x27;t Enough</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-15-hcp-terraform-security-breach-analysis/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T15:01:11+00:00</news:publication_date>
-      <news:title>Breșa HCP Terraform: De ce rotația parolelor nu mai este suficientă</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-15-apple-music-introduces-selfie-sing/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T14:59:07+00:00</news:publication_date>
-      <news:title>Apple Music Introduces Selfie Sing Feature</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-15-apple-music-introduces-selfie-sing/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T14:59:07+00:00</news:publication_date>
-      <news:title>Apple Music lansează Selfie Sing: Karaoke direct pe iPhone</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-15-iphone-duo-now-in-stores/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T13:39:02+00:00</news:publication_date>
-      <news:title>iPhone Duo is now available for immediate in-store pickup</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-15-iphone-duo-now-in-stores/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T13:39:02+00:00</news:publication_date>
-      <news:title>iPhone Duo este acum disponibil pentru ridicare din magazine</news:title>
     </news:news>
   </url>
 </urlset>
