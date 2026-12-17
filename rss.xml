@@ -19,6 +19,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-17-samsung-galaxy-z-trifold-2-leaks_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Critical PHP Security Update: What You Need to Know</title>
+    <link>https://cioc.online/en/posts/2026-12-17-critical-php-security-update-december/</link>
+    <guid>https://cioc.online/en/posts/2026-12-17-critical-php-security-update-december/</guid>
+    <description>PHP team announces a critical security release scheduled for December 17, 2026. Learn how to secure your servers against upcoming vulnerabilities.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-17-critical-php-security-update-december_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Samsung Unveils New Smart Kitchen Lineup at CES 2027</title>
     <link>https://cioc.online/en/posts/2026-12-17-samsung-unveils-smart-kitchen-lineup-ces/</link>
     <guid>https://cioc.online/en/posts/2026-12-17-samsung-unveils-smart-kitchen-lineup-ces/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-16-apple-holiday-shipping-deadlines/</guid>
     <description>Check the last dates to order from the Apple Store to ensure your gifts arrive by December 24 based on your region.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-16-apple-holiday-shipping-deadlines_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Critical Security Flaws Found in GitLab and Vite</title>
-    <link>https://cioc.online/en/posts/2026-12-16-critical-gitlab-vite-security-flaws/</link>
-    <guid>https://cioc.online/en/posts/2026-12-16-critical-gitlab-vite-security-flaws/</guid>
-    <description>GitLab and Vite have patched critical vulnerabilities that could allow arbitrary code execution. Update your systems immediately to stay secure.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-16-critical-gitlab-vite-security-flaws_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
