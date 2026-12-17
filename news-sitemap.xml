@@ -112,6 +112,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-17-lovable-native-ai-app-builder/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T18:09:35+00:00</news:publication_date>
+      <news:title>Lovable now lets you build native iOS and Android apps with AI</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-17-lovable-native-ai-app-builder/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T18:09:35+00:00</news:publication_date>
+      <news:title>Lovable permite acum crearea de aplicații native iOS și Android prin AI</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-17-google-green-light-ai-traffic/</loc>
     <news:news>
       <news:publication>

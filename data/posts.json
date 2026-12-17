@@ -176,6 +176,42 @@
     ]
   },
   {
+    "slug": "2026-12-17-lovable-native-ai-app-builder",
+    "slug_ro": "lovable-creare-aplicatii-native-ai",
+    "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Lovable AI aplicatii native",
+    "focus_keyword_en": "Lovable native AI app builder",
+    "title_ro": "Lovable permite acum crearea de aplicații native iOS și Android prin AI",
+    "title_en": "Lovable now lets you build native iOS and Android apps with AI",
+    "summary": "Lovable expands its AI no-code platform to support native iOS and Android app development, streamlining the store submission process.",
+    "summary_ro": "Platforma no-code Lovable introduce posibilitatea de a crea și publica aplicații native pentru iOS și Android folosind doar instrucțiuni text.",
+    "summary_en": "Lovable expands its AI no-code platform to support native iOS and Android app development, streamlining the store submission process.",
+    "body_ro": "<h2>Revoluția no-code: Aplicații native direct din prompt-uri</h2><p>Lovable, platforma cunoscută pentru dezvoltarea de aplicații web prin inteligență artificială, a făcut un pas major către maturitate. Începând de astăzi, utilizatorii pot construi și lansa aplicații native pentru iOS și Android, depășind limitările mediului web. Această funcționalitate este disponibilă pentru toate planurile de abonament ale platformei.</p><p>Procesul de dezvoltare păstrează experiența familiară bazată pe prompt-uri. Practic, poți descrie aplicația dorită, iar sistemul generează atât interfața, cât și backend-ul necesar. Această schimbare poziționează Lovable ca un competitor direct pentru platforme precum Replit, care au adoptat deja dezvoltarea mobilă nativă.</p><h2>Cum funcționează procesul de publicare</h2><p>Unul dintre cele mai mari obstacole pentru dezvoltatorii independenți este procesul de verificare din App Store și Google Play. Lovable încearcă să simplifice acest flux complex. Platforma ghidează utilizatorul prin pașii necesari: semnarea certificatelor, crearea listărilor pentru magazine, gestionarea politicilor de confidențialitate și configurarea conturilor de test.</p><p>Mai mult, dacă un recenzor din magazinul de aplicații respinge proiectul, utilizatorii pot introduce feedback-ul primit direct în Lovable. AI-ul analizează notele și propune soluții pentru remedierea problemelor semnalate, eficientizând astfel timpul de aprobare.</p><h2>Tehnologia din spatele aplicațiilor</h2><p>Aplicațiile generate sunt construite pe baza framework-urilor Expo și React Native. Această alegere tehnică asigură utilizarea componentelor native ale sistemului de operare, oferind o experiență fluidă și performantă, similară cu aplicațiile dezvoltate în mod tradițional. </p><p>Echipa Lovable a demonstrat deja capabilitățile serviciului prin lansarea mai multor proiecte proprii, cum ar fi aplicații pentru gestionarea cheltuielilor sau jocuri simple. Deși utilizarea serviciului consumă credite obișnuite, compania oferă o promoție temporară până la sfârșitul anului, permițând crearea primei aplicații mobile gratuit, în limita a 20 de credite per cont.</p><p>Această evoluție marchează o democratizare a dezvoltării software. Accesul la piața aplicațiilor mobile nu mai este rezervat exclusiv celor cu cunoștințe avansate de programare, ci devine o extensie a creativității asistate de AI.</p>",
+    "body_en": "<h2>Native App Development via AI</h2><p>Lovable, the popular no-code AI builder, has announced a significant expansion of its capabilities. Users can now build and launch native iOS and Android applications, moving beyond the previous web-only focus. This new offering is integrated across all of Lovable’s subscription plans, maintaining the same prompt-based experience that users are familiar with.</p><p>This move positions Lovable as a serious contender in the vibe-coding space, competing directly with platforms like Replit. By enabling native mobile app building, the company aims to bridge the gap between creative ideas and actual app store distribution for users without formal programming or design backgrounds.</p><h2>Streamlining the App Store Experience</h2><p>Submitting an app to the App Store or Google Play is notoriously complex for newcomers. Lovable addresses this by integrating the submission workflow directly into the app-building experience. The platform assists with signing certificates, creating store listings, managing privacy practices, and setting up test accounts for reviewers.</p><p>A standout feature is the feedback loop integration. If an app reviewer flags an issue, users can paste that feedback directly into Lovable. The AI then processes the notes and helps the user address the specific requirements, significantly reducing the friction often associated with the submission process.</p><h2>Built with Expo and React Native</h2><p>The applications generated by Lovable are built using Expo and React Native. This ensures that the resulting apps leverage native interface components, providing a high-quality user experience that feels indistinguishable from traditionally coded apps. The Lovable team has already successfully published several side-project apps using this exact service.</p><p>While building native apps uses the platform's standard credit system, Lovable is currently offering an incentive: through the end of the year, users can build their first mobile app for free, up to 20 credits. This expansion represents a major step forward in making native mobile development accessible to a broader audience, effectively lowering the barrier to entry for independent developers and creators alike.</p>",
+    "highlights_ro": [
+      "Lovable a lansat funcția de creare a aplicațiilor native iOS și Android prin AI.",
+      "Aplicațiile sunt construite folosind Expo și React Native, incluzând suport pentru publicarea în magazinele de profil.",
+      "Utilizatorii pot transforma aplicații web existente în aplicații native sau pot crea proiecte noi de la zero."
+    ],
+    "highlights_en": [
+      "Lovable has introduced native iOS and Android app building capabilities.",
+      "The platform uses Expo and React Native to ensure native performance and store compatibility.",
+      "Users can now handle the entire lifecycle, from prompt-based creation to app store submission, within the platform."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-17T18:09:35+00:00",
+    "source_names": [
+      "TechCrunch"
+    ],
+    "images": [
+      "assets/images/2026-12-17-lovable-native-ai-app-builder_1.jpg",
+      "assets/images/2026-12-17-lovable-native-ai-app-builder_2.jpg",
+      "assets/images/2026-12-17-lovable-native-ai-app-builder_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-17-google-green-light-ai-traffic",
     "slug_ro": "google-green-light-ai-trafic",
     "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/",
