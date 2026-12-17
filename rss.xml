@@ -26,6 +26,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-16-google-launches-gemini-live-duplex-1_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Apple Releases New Firmware for Beats Solo Buds</title>
+    <link>https://cioc.online/en/posts/2026-12-16-beats-solo-buds-firmware-update/</link>
+    <guid>https://cioc.online/en/posts/2026-12-16-beats-solo-buds-firmware-update/</guid>
+    <description>Apple has released a new firmware update for the Beats Solo Buds. Learn how to install version 3B326 on your device.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-16-beats-solo-buds-firmware-update_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple Vision Pro stock dries up: Is the headset failing?</title>
     <link>https://cioc.online/en/posts/2026-12-16-apple-vision-pro-stock-dries-up/</link>
     <guid>https://cioc.online/en/posts/2026-12-16-apple-vision-pro-stock-dries-up/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-15-android-xr-on-htc-vive/</guid>
     <description>A tech enthusiast successfully ported Android XR to the HTC Vive XR Elite. Here is why this experiment matters for the future of VR.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-15-android-xr-on-htc-vive_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google Launches Gemini Decision 2: Faster AI for Complex Decisions</title>
-    <link>https://cioc.online/en/posts/2026-12-15-google-launches-gemini-decision-2/</link>
-    <guid>https://cioc.online/en/posts/2026-12-15-google-launches-gemini-decision-2/</guid>
-    <description>Google introduces Gemini Decision 2, a specialized AI model for fast, low-latency decision-making and efficient data processing for developers.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-15-google-launches-gemini-decision-2_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

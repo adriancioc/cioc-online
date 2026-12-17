@@ -103,6 +103,40 @@
     ]
   },
   {
+    "slug": "2026-12-16-beats-solo-buds-firmware-update",
+    "slug_ro": "update-firmware-beats-solo-buds",
+    "url": "https://www.macrumors.com/2026/12/16/beats-solo-buds-firmware-3b326/",
+    "category": "GADGETURI",
+    "virality_score": 4,
+    "focus_keyword_ro": "Beats Solo Buds firmware",
+    "focus_keyword_en": "Beats Solo Buds firmware",
+    "title_ro": "Apple lansează un nou firmware pentru Beats Solo Buds",
+    "title_en": "Apple Releases New Firmware for Beats Solo Buds",
+    "summary": "Apple has released a new firmware update for the Beats Solo Buds. Learn how to install version 3B326 on your device.",
+    "summary_ro": "Apple a lansat o actualizare de firmware pentru căștile Beats Solo Buds. Află cum poți instala versiunea 3B326 pe dispozitivele tale.",
+    "summary_en": "Apple has released a new firmware update for the Beats Solo Buds. Learn how to install version 3B326 on your device.",
+    "body_ro": "<h2>Actualizare neașteptată pentru Beats Solo Buds</h2><p>Apple a surprins utilizatorii de Beats Solo Buds cu o nouă actualizare de firmware, marcând primul update pentru acest model după o pauză de doi ani. Versiunea curentă, 3B326, înlocuiește vechea versiune 3A130, însă compania a ales să nu publice note de lansare detaliate.</p><h2>Ce trebuie să știi despre acest update</h2><p>Beats Solo Buds reprezintă cea mai accesibilă opțiune din portofoliul audio al Apple, fiind lansate cu un preț de aproximativ 70 USD. Deși oferă o arhitectură acustică personalizată și un design ergonomic, acest model nu dispune de anulare activă a zgomotului, ceea ce face ca actualizările de software să fie esențiale pentru optimizarea performanței generale.</p><h2>Cum instalezi noul firmware</h2><p>Procesul de actualizare pentru căștile Beats este automat și se realizează prin tehnologia over-the-air. Pentru a iniția instalarea, trebuie să urmezi câțiva pași simpli:</p><ul><li>Conectează căștile la o sursă de alimentare.</li><li>Asigură-te că acestea se află în raza de acțiune Bluetooth a unui iPhone, iPad sau Mac conectat la Wi-Fi.</li><li>Dacă utilizezi un dispozitiv Android, asigură-te că ai aplicația Beats instalată și că dispozitivul este conectat la o sursă de curent.</li></ul><p>Deși Apple nu a comunicat schimbările specifice, instalarea acestor actualizări este recomandată pentru a asigura stabilitatea conexiunii și compatibilitatea cu cele mai recente versiuni ale sistemelor de operare. Este un proces pasiv, care se desfășoară în fundal, fără a necesita intervenția directă a utilizatorului odată ce condițiile de încărcare sunt îndeplinite.</p><p>În lipsa unor detalii oficiale, rămâne de văzut dacă acest firmware aduce îmbunătățiri la nivelul consumului de baterie sau al calității sunetului. Utilizatorii sunt sfătuiți să verifice dacă actualizarea a fost aplicată prin setările Bluetooth ale dispozitivului conectat.</p>",
+    "body_en": "<h2>Unexpected Update for Beats Solo Buds</h2><p>Apple has released a new firmware update for the Beats Solo Buds, marking the first update for this model in two years. The new firmware, build number 3B326, replaces the previous 3A130 version. As is typical with Beats updates, Apple has not provided any official documentation regarding the specific changes or improvements included in this release.</p><h2>Understanding the Beats Solo Buds</h2><p>The Beats Solo Buds are positioned as Apple's most affordable audio option, retailing for approximately $70. While they feature a custom-built acoustic architecture and an ergonomic design, they lack active noise cancellation. Consequently, firmware updates play a crucial role in maintaining the performance and connectivity standards of these earbuds.</p><h2>How to Update Your Firmware</h2><p>Updating Beats firmware is an automated process handled over-the-air. To ensure your device receives the update, follow these requirements:</p><ul><li>Place the earbuds in their charging case and connect to power.</li><li>Keep the earbuds within Bluetooth range of an iPhone, iPad, or Mac that is connected to Wi-Fi.</li><li>For Android users, ensure the Beats app is installed and the device is connected to a power source.</li></ul><p>The update installs automatically while the earbuds are charging. There is no manual trigger to force the update, so users should simply ensure the conditions are met for the background installation to proceed. While the lack of release notes is frustrating for power users, keeping firmware current is best practice for ensuring compatibility with the latest OS versions.</p><p>Whether this update addresses connectivity issues or optimizes power management remains unclear. Users can verify their current firmware version by checking the Bluetooth settings on their connected device. If you own these earbuds, it is recommended to leave them on the charger for a few hours to allow the update to complete successfully.</p>",
+    "highlights_ro": [
+      "Apple a lansat versiunea de firmware 3B326 pentru căștile Beats Solo Buds.",
+      "Aceasta este prima actualizare primită de model din decembrie 2024 până în prezent.",
+      "Apple nu a oferit detalii oficiale despre îmbunătățirile incluse în acest update."
+    ],
+    "highlights_en": [
+      "Apple released firmware version 3B326 for the Beats Solo Buds.",
+      "This is the first update for the earbuds since December 2024.",
+      "Apple has not provided official release notes regarding the changes."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-16T20:36:09+00:00",
+    "source_names": [
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-16-beats-solo-buds-firmware-update_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-16-apple-vision-pro-stock-dries-up",
     "slug_ro": "apple-vision-pro-stocuri-epuizate",
     "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
