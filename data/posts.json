@@ -357,6 +357,40 @@
     ]
   },
   {
+    "slug": "2026-12-17-googlebook-os-beta-tester-program",
+    "slug_ro": "googlebook-os-program-testare-beta",
+    "url": "https://www.androidauthority.com/googlebook-trusted-tester-program-launch-3747750/",
+    "category": "TECH",
+    "virality_score": 7,
+    "focus_keyword_ro": "Googlebook OS beta",
+    "focus_keyword_en": "Googlebook OS beta",
+    "title_ro": "Google lansează programul de testare beta pentru Googlebook OS",
+    "title_en": "Google launches beta tester program for Googlebook OS",
+    "summary": "Google has opened sign-ups for its new Googlebook Trusted Tester program, allowing users to test upcoming OS features and provide direct feedback.",
+    "summary_ro": "Google a deschis înscrierile pentru programul Trusted Tester, oferind utilizatorilor acces anticipat la funcțiile viitoare pentru Googlebook OS.",
+    "summary_en": "Google has opened sign-ups for its new Googlebook Trusted Tester program, allowing users to test upcoming OS features and provide direct feedback.",
+    "body_ro": "<h2>Acces anticipat la funcțiile Googlebook OS</h2><p>Google a anunțat oficial lansarea programului Trusted Tester pentru sistemul de operare Googlebook OS. Această inițiativă vine în contextul în care platforma a primit numeroase actualizări de la lansarea sa din octombrie, incluzând funcții precum maparea controalelor pentru gamepad-uri și posibilitatea de a instala orice pagină web ca aplicație.</p><p>Compania dorește să colecteze feedback direct de la utilizatori înainte de implementarea la scară largă a noilor funcționalități. Programul urmează modelul consacrat al altor inițiative Google, precum Android Beta sau Google Labs, oferind posesorilor de hardware compatibil șansa de a influența direcția de dezvoltare a sistemului.</p><h2>Cum te poți înscrie în program</h2><p>Pentru a deveni tester, utilizatorii trebuie să completeze un formular de înscriere disponibil pe pagina comunității Googlebook. Procesul solicită informații standard, precum datele de contact și detalii despre modelul de dispozitiv deținut. De asemenea, Google întreabă ce sistem de operare ați utilizat anterior, pentru a înțelege mai bine profilul utilizatorilor care migrează către Googlebook OS.</p><p>Participarea este voluntară și flexibilă. Google a precizat că utilizatorii pot opta pentru retragerea din program în orice moment, existând un formular dedicat pentru dezabonare și ștergerea datelor furnizate în timpul procesului de înscriere.</p><h2>De ce contează acest pas pentru utilizatori</h2><p>Prin acest program, Google încearcă să accelereze rafinarea experienței software pe laptopurile sale. Feedback-ul direct de la utilizatorii reali este esențial pentru a identifica bug-urile sau problemele de uzabilitate înainte ca acestea să ajungă la publicul larg. Dacă dețineți un Googlebook, aceasta este cea mai rapidă cale de a accesa inovațiile software, cu riscul inerent de a întâmpina erori specifice versiunilor beta.</p><p>Este o mișcare strategică ce demonstrează angajamentul Google față de ecosistemul său de laptopuri, încercând să creeze o comunitate activă în jurul dezvoltării software. Posesorii care doresc să contribuie la evoluția sistemului pot acum să se implice direct, oferind sugestii și rapoarte de erori echipei de ingineri.</p>",
+    "body_en": "<h2>Early access to Googlebook OS features</h2><p>Google has officially announced the launch of the Trusted Tester program for its Googlebook OS. This initiative follows a series of updates since the platform's October launch, which introduced features like gamepad input mapping and the ability to install any webpage as a web app.</p><p>The company aims to gather direct user feedback before rolling out new capabilities to the general public. This program follows the established model of other Google initiatives, such as the Android Beta program or Google Labs, providing owners of compatible hardware the chance to influence the software's development roadmap.</p><h2>How to join the program</h2><p>To become a tester, users must complete an enrollment form available on the Googlebook Community page. The process requires standard information, including contact details and specifics about the device model owned. Google also asks about the user's previous operating system to better understand the profile of users migrating to Googlebook OS.</p><p>Participation is voluntary and flexible. Google has confirmed that users can opt out of the program at any time, with a dedicated form available for unsubscribing and requesting the deletion of any data provided during the sign-up process.</p><h2>Why this matters for users</h2><p>Through this program, Google is attempting to accelerate the refinement of the software experience on its laptops. Direct feedback from real users is essential for identifying bugs or usability issues before they reach the wider public. If you own a Googlebook, this is the fastest way to access software innovations, with the inherent risk of encountering bugs typical of beta versions.</p><p>This is a strategic move demonstrating Google's commitment to its laptop ecosystem, aiming to build an active community around software development. Owners who wish to contribute to the system's evolution can now get directly involved, providing suggestions and error reports to the engineering team.</p>",
+    "highlights_ro": [
+      "Google a lansat oficial programul Trusted Tester pentru posesorii de laptopuri Googlebook.",
+      "Utilizatorii pot testa funcții noi înainte de lansarea publică și pot oferi feedback direct echipei de produs.",
+      "Înscrierea se face prin completarea unui formular oficial, iar participarea poate fi anulată oricând."
+    ],
+    "highlights_en": [
+      "Google has officially launched the Trusted Tester program for Googlebook owners.",
+      "Users can test new features before public release and provide direct product feedback.",
+      "Enrollment is handled via an official form, and users can opt out at any time."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-17T16:34:38+00:00",
+    "source_names": [
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-17-googlebook-os-beta-tester-program_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-17-apple-sports-update-weather-playoff",
     "slug_ro": "update-apple-sports-vreme-playoff",
     "url": "https://www.macrumors.com/2026/12/17/apple-sports-app-updated-with-these-new-features/",

@@ -222,6 +222,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-17-googlebook-os-beta-tester-program/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:34:38+00:00</news:publication_date>
+      <news:title>Google launches beta tester program for Googlebook OS</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-17-googlebook-os-beta-tester-program/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T16:34:38+00:00</news:publication_date>
+      <news:title>Google lansează programul de testare beta pentru Googlebook OS</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-17-apple-sports-update-weather-playoff/</loc>
     <news:news>
       <news:publication>
