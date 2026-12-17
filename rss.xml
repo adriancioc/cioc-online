@@ -19,6 +19,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-17-iphone-xs-max-now-obsolete_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Google Green Light: Using AI to Reduce Traffic Emissions</title>
+    <link>https://cioc.online/en/posts/2026-12-17-google-green-light-ai-traffic/</link>
+    <guid>https://cioc.online/en/posts/2026-12-17-google-green-light-ai-traffic/</guid>
+    <description>Google uses AI and Google Maps data to optimize traffic lights and reduce emissions in cities through the Green Light initiative.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-17-google-green-light-ai-traffic_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Google Finance Officially Launches on iOS</title>
     <link>https://cioc.online/en/posts/2026-12-17-google-finance-launches-on-ios/</link>
     <guid>https://cioc.online/en/posts/2026-12-17-google-finance-launches-on-ios/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-16-the-problem-with-apple-health-age/</guid>
     <description>We analyze the new Health Age feature in iOS 27.3 and why experts warn about the psychological risks of these digital health metrics.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-16-the-problem-with-apple-health-age_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Germany warns users of Keenadu-infected Android tablets</title>
-    <link>https://cioc.online/en/posts/2026-12-16-germany-warns-keenadu-infected-tablets/</link>
-    <guid>https://cioc.online/en/posts/2026-12-16-germany-warns-keenadu-infected-tablets/</guid>
-    <description>German authorities are using the Keenadu backdoor to push security alerts directly to the screens of infected low-cost Android tablets.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-16-germany-warns-keenadu-infected-tablets_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
