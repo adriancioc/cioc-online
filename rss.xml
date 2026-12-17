@@ -26,6 +26,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-17-apple-arcade-tips-and-updates_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Resy dining reservation service taken offline after security incident</title>
+    <link>https://cioc.online/en/posts/2026-12-16-resy-offline-security-incident/</link>
+    <guid>https://cioc.online/en/posts/2026-12-16-resy-offline-security-incident/</guid>
+    <description>Resy confirmed it investigated suspicious activity on its systems that knocked its restaurant booking service offline for over seven hours.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-16-resy-offline-security-incident_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Google Launches Gemini Live Duplex 1: The AI That Sees and Listens</title>
     <link>https://cioc.online/en/posts/2026-12-16-google-launches-gemini-live-duplex-1/</link>
     <guid>https://cioc.online/en/posts/2026-12-16-google-launches-gemini-live-duplex-1/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-16-android-18-beta-shortcuts-badges/</guid>
     <description>Google is rolling out new Android 18 Beta features via server-side updates, including lockscreen shortcuts and numerical notification badges.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-16-android-18-beta-shortcuts-badges_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>OpenAI Daybreak: How Brex Speeds Up Security Reviews</title>
-    <link>https://cioc.online/en/posts/2026-12-16-openai-daybreak-brex-security/</link>
-    <guid>https://cioc.online/en/posts/2026-12-16-openai-daybreak-brex-security/</guid>
-    <description>Brex is testing OpenAI&#x27;s Daybreak cybersecurity suite to automate code reviews and reduce false alarms in critical software development.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-16-openai-daybreak-brex-security_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

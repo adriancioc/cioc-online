@@ -103,6 +103,43 @@
     ]
   },
   {
+    "slug": "2026-12-16-resy-offline-security-incident",
+    "slug_ro": "resy-offline-incendiu-securitate",
+    "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+    "category": "SECURITATE",
+    "virality_score": 6,
+    "focus_keyword_ro": "Resy securitate",
+    "focus_keyword_en": "Resy security incident",
+    "title_ro": "Platforma Resy a fost oprită în urma unui incident de securitate",
+    "title_en": "Resy dining reservation service taken offline after security incident",
+    "summary": "Resy confirmed it investigated suspicious activity on its systems that knocked its restaurant booking service offline for over seven hours.",
+    "summary_ro": "Serviciul de rezervări Resy a fost scos offline timp de peste șapte ore în urma detectării unei activități suspecte în sistemele sale.",
+    "summary_en": "Resy confirmed it investigated suspicious activity on its systems that knocked its restaurant booking service offline for over seven hours.",
+    "body_ro": "<h2>Incident de securitate major la Resy</h2><p>Platforma populară de rezervări pentru restaurante Resy, achiziționată de American Express în 2019, a fost nevoită să își întrerupă activitatea în urma unui incident de securitate. Serviciul a fost scos offline pentru mai multe ore, afectând atât aplicațiile pentru consumatori, cât și software-ul ResyOS folosit de restaurante.</p><br><h2>Ce s-a întâmplat cu exactitate</h2><p>Compania a anunțat că a detectat activitate suspectă în sistemele sale și a luat măsuri proactive pentru a proteja datele clienților. Utilizatorii care au încercat să acceseze platforma au întâmpinat mesaje de eroare care anunțau întreruperea serviciilor de autentificare, gestionare a conturilor și rezervare.</p><br><h2>Impactul asupra utilizatorilor și a restaurantelor</h2><p>Întreruperea a afectat peste 25.000 de locații partenere, inclusiv restaurante și vii, widgetul de rezervare și integrarea Reserve with Google. Deși serviciile concurente precum Tock au rămas funcționale, indisponibilitatea Resy a creat dificultăți majore pentru clienții care încercau să își planifice mesele.</p><br><h2>Măsurile luate de companie</h2><p>Echipele tehnice au intervenit rapid pentru a izola problema și a investiga natura exactă a activității suspecte. Reprezentanții companiei au promis actualizări pe măsură ce investigația avansează și sistemele sunt repuse în siguranță în funcțiune.</p>",
+    "body_en": "<h2>Major security incident impacts Resy</h2><p>Popular restaurant reservation platform Resy, acquired by American Express in 2019, was forced to take its services offline following a security incident. The outage lasted for more than seven hours and impacted both consumer applications and the ResyOS software used by dining venues.</p><br><h2>What happened during the outage</h2><p>The company stated it detected suspicious activity on its systems early in the day and initiated proactive measures to protect customer data. Users trying to access the platform were greeted with error messages instead of the standard booking interface.</p><br><h2>Impact on venues and customers</h2><p>The service interruption affected over 25,000 partner locations, including restaurants and wineries, along with booking widgets and Reserve with Google integration. While competing platforms like Tock remained operational, the downtime caused significant disruptions for diners.</p><br><h2>Company response and next steps</h2><p>Technical teams worked rapidly to isolate the issue and investigate the suspicious activity. Company representatives pledged to provide further updates as systems are verified and safely restored to operation.</p>",
+    "highlights_ro": [
+      "Resy a detectat activitate suspectă și a oprit serviciile preventiv.",
+      "Aplicația mobilă, site-ul și ResyOS au fost indisponibile peste șapte ore.",
+      "Incidentul afectează rezervările la zeci de mii de restaurante partenere."
+    ],
+    "highlights_en": [
+      "Resy detected suspicious activity and took systems offline proactively.",
+      "Mobile apps, website, and ResyOS were down for over seven hours.",
+      "The outage affected over 25,000 partner restaurants and booking integrations."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-16T20:46:03+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-16-resy-offline-security-incident_1.jpg",
+      "assets/images/2026-12-16-resy-offline-security-incident_2.jpg",
+      "assets/images/2026-12-16-resy-offline-security-incident_3.jpg",
+      "assets/images/2026-12-16-resy-offline-security-incident_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-16-google-launches-gemini-live-duplex-1",
     "slug_ro": "google-lanseaza-gemini-live-duplex-1",
     "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",

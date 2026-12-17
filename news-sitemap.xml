@@ -68,6 +68,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-16-resy-offline-security-incident/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T20:46:03+00:00</news:publication_date>
+      <news:title>Resy dining reservation service taken offline after security incident</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-16-resy-offline-security-incident/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T20:46:03+00:00</news:publication_date>
+      <news:title>Platforma Resy a fost oprită în urma unui incident de securitate</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-16-google-launches-gemini-live-duplex-1/</loc>
     <news:news>
       <news:publication>
