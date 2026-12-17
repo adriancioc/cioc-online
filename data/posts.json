@@ -465,6 +465,44 @@
     ]
   },
   {
+    "slug": "2026-12-16-google-launches-gemini-live-duplex",
+    "slug_ro": "google-lanseaza-gemini-live-duplex",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "category": "AI",
+    "virality_score": 9,
+    "focus_keyword_ro": "Gemini Live Duplex 1",
+    "focus_keyword_en": "Gemini Live Duplex 1",
+    "title_ro": "Google lansează Gemini Live Duplex: Conversații AI în timp real",
+    "title_en": "Google Launches Gemini Live Duplex: Real-Time AI Conversations",
+    "summary": "Google introduces Gemini Live 1 and Gemini Live Duplex 1, new AI models capable of natural, real-time audio-video conversations without rigid pauses.",
+    "summary_ro": "Google introduce Gemini Live 1 și Gemini Live Duplex 1, noile modele AI capabile de conversații audio-video naturale, fără pauze rigide.",
+    "summary_en": "Google introduces Gemini Live 1 and Gemini Live Duplex 1, new AI models capable of natural, real-time audio-video conversations without rigid pauses.",
+    "body_ro": "<h2>O nouă eră a conversațiilor cu AI</h2><p>Google a anunțat oficial lansarea modelelor <strong>Gemini Live 1</strong> și <strong>Gemini Live Duplex 1</strong>, marcând un progres semnificativ în modul în care interacționăm cu inteligența artificială. Spre deosebire de sistemele anterioare care se bazau pe un schimb rigid de replici, noile modele sunt concepute pentru a simula fluxul natural al unei conversații umane.</p><p>Gemini Live Duplex 1 se remarcă prin capacitatea de a vedea, asculta și vorbi simultan. Această tehnologie permite utilizatorilor să întrerupă modelul în timpul discursului, să ofere feedback rapid sau să arate AI-ului obiecte prin intermediul camerei foto, totul fără a aștepta finalizarea unui răspuns predefinit.</p><h2>Performanță și benchmark-uri</h2><p>Conform indicelui <em>Artificial Analysis Speech-to-Speech</em>, Gemini Live Duplex 1 a debutat pe primul loc la nivel global în ceea ce privește calitatea conversației și preferințele utilizatorilor. Gemini Live 1 ocupă locul al treilea, confirmând avansul tehnologic al Google în acest domeniu. Ambele modele au fost optimizate pentru a menține o voce naturală și o înțelegere emoțională robustă, chiar și în condiții de utilizare complexe.</p><p>Un aspect tehnic important este introducerea suportului pentru <em>implicit context caching</em>. Această funcție oferă o reducere de 95% a costurilor pentru token-urile de intrare stocate, facilitând sesiuni lungi de utilizare pentru agenții vocali și aplicații complexe de tip enterprise.</p><h2>Disponibilitate și integrare</h2><p>Utilizatorii pot accesa Gemini Live 1 direct în aplicația mobilă Gemini, beneficiind de o experiență mai fluidă și mai expresivă. Pentru dezvoltatori, Google a pus la dispoziție ambele modele prin <em>Google AI Studio</em> și prin noul <em>Live Interactions API</em>. Această deschidere permite integrarea capacităților de conversație în timp real în diverse aplicații terțe.</p><p>Prin eliminarea pauzelor forțate și a structurii de tip „întrebare-răspuns”, Google transformă AI-ul dintr-un simplu asistent într-un colaborator activ. Fie că este vorba de sesiuni de brainstorming sau de analiză vizuală a mediului înconjurător, Gemini Live Duplex 1 redefinește standardele pentru interacțiunea om-mașină.</p>",
+    "body_en": "<h2>A New Era of AI Conversations</h2><p>Google has officially announced the launch of <strong>Gemini Live 1</strong> and <strong>Gemini Live Duplex 1</strong>, marking a significant leap in how we interact with artificial intelligence. Unlike previous systems that relied on rigid turn-taking, these new models are designed to simulate the natural flow of human conversation.</p><p>Gemini Live Duplex 1 stands out for its ability to see, listen, and speak simultaneously. This technology allows users to interrupt the model during speech, provide quick feedback, or show the AI objects through the camera, all without waiting for a pre-defined response to finish.</p><h2>Performance and Benchmarks</h2><p>According to the <em>Artificial Analysis Speech-to-Speech Index</em>, Gemini Live Duplex 1 has debuted at #1 globally in terms of conversation quality and user preference. Gemini Live 1 holds the third position, confirming Google's technological lead in this field. Both models have been optimized to maintain a natural voice and robust emotional understanding, even under complex usage conditions.</p><p>An important technical aspect is the introduction of support for <em>implicit context caching</em>. This feature offers a 95% discount on cached input tokens, facilitating long usage sessions for voice agents and complex enterprise applications.</p><h2>Availability and Integration</h2><p>Users can access Gemini Live 1 directly in the Gemini mobile app, benefiting from a smoother and more expressive experience. For developers, Google has made both models available through <em>Google AI Studio</em> and the new <em>Live Interactions API</em>. This openness allows for the integration of real-time conversation capabilities into various third-party applications.</p><p>By eliminating forced pauses and the question-answer structure, Google transforms AI from a simple assistant into an active collaborator. Whether it's brainstorming sessions or visual analysis of the environment, Gemini Live Duplex 1 redefines the standards for human-machine interaction.</p>",
+    "highlights_ro": [
+      "Google a lansat modelele Gemini Live 1 și Gemini Live Duplex 1 pentru interacțiuni vocale și vizuale avansate.",
+      "Gemini Live Duplex 1 permite întreruperi naturale și vizualizarea mediului prin cameră în timp real.",
+      "Noile modele sunt deja disponibile în aplicația Gemini și prin API-ul Google AI Studio pentru dezvoltatori."
+    ],
+    "highlights_en": [
+      "Google launched Gemini Live 1 and Gemini Live Duplex 1 for advanced voice and visual interactions.",
+      "Gemini Live Duplex 1 enables natural interruptions and real-time camera environment analysis.",
+      "The new models are available today in the Gemini app and via the Google AI Studio API."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-16T20:00:00+00:00",
+    "source_names": [
+      "Google The Keyword"
+    ],
+    "images": [
+      "assets/images/2026-12-16-google-launches-gemini-live-duplex_1.jpg",
+      "assets/images/2026-12-16-google-launches-gemini-live-duplex_2.jpg",
+      "assets/images/2026-12-16-google-launches-gemini-live-duplex_3.jpg",
+      "assets/images/2026-12-16-google-launches-gemini-live-duplex_4.jpg",
+      "assets/images/2026-12-16-google-launches-gemini-live-duplex_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-16-iphone-duo-vs-iphone-18-pro",
     "slug_ro": "iphone-duo-vs-iphone-18-pro",
     "url": "https://www.macrumors.com/2026/12/16/iphone-duo-vs-iphone-18-pro-ipad-mini/",
