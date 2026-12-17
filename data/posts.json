@@ -796,6 +796,43 @@
     ]
   },
   {
+    "slug": "2026-12-16-claude-login-plugin-spotify-cloud",
+    "slug_ro": "claude-login-plugin-spotify-cloud",
+    "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Claude AI login plugin",
+    "focus_keyword_en": "Claude AI login plugin",
+    "title_ro": "Claude AI simplifică logarea în pluginuri și Spotify testează cloud",
+    "title_en": "Claude AI simplifies plugin logins and Spotify tests cloud sync",
+    "summary": "Anthropic launches Claude login for plugins, while Spotify tests cloud-syncing local files for all devices.",
+    "summary_ro": "Anthropic lansează logarea cu Claude pentru pluginuri, iar Spotify testează sincronizarea fișierelor locale în cloud pentru toți utilizatorii.",
+    "summary_en": "Anthropic launches Claude login for plugins, while Spotify tests cloud-syncing local files for all devices.",
+    "body_ro": "<h2>Autentificare unificată cu Claude AI</h2><p>Anthropic a anunțat o schimbare majoră pentru ecosistemul său de pluginuri. Începând de astăzi, dezvoltatorii pot integra opțiunea de autentificare cu Claude direct în pluginurile lor. Această funcție, aflată în fază beta, elimină nevoia de a crea conturi separate pentru fiecare instrument utilizat în cadrul conversațiilor cu AI-ul.</p><p>Utilizatorii pot acum să se conecteze la platforme precum Airtable, Zapier, WordPress.com, Vercel sau Supabase folosind direct credențialele de Claude. Această abordare reduce fricțiunea la înregistrare, permițând utilizatorilor să acceseze funcționalități avansate fără a gestiona zeci de parole suplimentare. Integrarea este disponibilă pentru toate planurile, inclusiv Free, Pro și Team.</p><h2>Spotify aduce fișierele locale în cloud</h2><p>Într-o mișcare mult așteptată de comunitate, Spotify a început testarea unei funcții care permite utilizatorilor să își încarce fișierele muzicale locale direct în cloud. Până acum, muzica încărcată de pe computer putea fi ascultată doar pe acel dispozitiv, o limitare care a împins mulți utilizatori către alternative precum Apple Music sau YouTube Music.</p><p>Primele indicii apărute în aplicație sugerează că utilizatorii vor putea importa fișierele în cloud, având posibilitatea de a le reda pe orice dispozitiv conectat la contul lor. Deși funcția este în stadiu incipient, testele indică o limită de 100 de ore de import și posibilitatea de a partaja aceste fișiere cu până la 10 persoane.</p><h2>Impactul asupra experienței utilizatorului</h2><p>Aceste două actualizări, deși vin din sfere diferite ale tehnologiei, au un numitor comun: eliminarea barierelor tehnice. Anthropic se concentrează pe eficiența fluxului de lucru pentru utilizatorii de AI, în timp ce Spotify încearcă să rețină utilizatorii care își doresc o bibliotecă muzicală unificată și portabilă.</p><p>Pentru utilizatorii de Claude, noul sistem de autentificare înseamnă un acces mai rapid la instrumente de productivitate, fără a mai părăsi fereastra de chat pentru procese de înregistrare complicate. În cazul Spotify, posibilitatea de a accesa muzica personală de oriunde ar putea fi factorul decisiv care va opri migrarea utilizatorilor către platformele concurente.</p>",
+    "body_en": "<h2>Unified Authentication with Claude AI</h2><p>Anthropic has announced a major shift for its plugin ecosystem. Starting today, developers can integrate the 'Sign in with Claude' option directly into their plugins. This feature, currently in beta, removes the need to create separate accounts for every tool used within Claude conversations.</p><p>Users can now sign in to platforms like Airtable, Zapier, WordPress.com, Vercel, or Supabase using their existing Claude credentials. This approach reduces registration friction, allowing users to access advanced features without managing dozens of additional passwords. The integration is available across all plans, including Free, Pro, and Team.</p><h2>Spotify Brings Local Files to the Cloud</h2><p>In a move long awaited by the community, Spotify has begun testing a feature that allows users to upload their local music files directly to the cloud. Until now, music uploaded from a computer could only be listened to on that specific device, a limitation that has pushed many users toward alternatives like Apple Music or YouTube Music.</p><p>Early signs within the app suggest that users will be able to import files to the cloud, enabling playback on any device connected to their account. While the feature is in its early stages, tests indicate a 100-hour import limit and the ability to share these files with up to 10 other people.</p><h2>Impact on User Experience</h2><p>These two updates, while coming from different tech spheres, share a common goal: removing technical barriers. Anthropic is focusing on workflow efficiency for AI users, while Spotify is attempting to retain users who want a unified and portable music library.</p><p>For Claude users, the new authentication system means faster access to productivity tools without leaving the chat window for complex registration processes. For Spotify, the ability to access personal music from anywhere could be the deciding factor that prevents users from migrating to competing platforms.</p>",
+    "highlights_ro": [
+      "Anthropic permite acum utilizatorilor să se autentifice în pluginuri terțe folosind contul de Claude.",
+      "Spotify testează o funcție de import în cloud pentru fișierele locale, permițând streamingul pe orice dispozitiv.",
+      "Ambele noutăți elimină barierele de utilizare, fie că vorbim de productivitate AI sau de biblioteca muzicală personală."
+    ],
+    "highlights_en": [
+      "Anthropic now allows users to sign in to third-party plugins using their Claude account.",
+      "Spotify is testing a cloud import feature for local files, enabling streaming across all devices.",
+      "Both updates remove friction, whether for AI productivity tools or personal music libraries."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-16T16:44:43+00:00",
+    "source_names": [
+      "Anthropic Newsroom",
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-16-claude-login-plugin-spotify-cloud_1.jpg",
+      "assets/images/2026-12-16-claude-login-plugin-spotify-cloud_2.jpg",
+      "assets/images/2026-12-16-claude-login-plugin-spotify-cloud_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-16-how-to-check-iphone-system-data",
     "slug_ro": "cum-vezi-ce-ocupa-system-data",
     "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
