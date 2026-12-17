@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Samsung Galaxy Watch Detects Sleep Apnea Signs</title>
+    <link>https://cioc.online/en/posts/2026-12-17-samsung-galaxy-watch-sleep-apnea-study/</link>
+    <guid>https://cioc.online/en/posts/2026-12-17-samsung-galaxy-watch-sleep-apnea-study/</guid>
+    <description>A Stanford Medicine study confirms that the Samsung Galaxy Watch sleep apnea feature detects signs of the condition in 94% of affected participants.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-17-samsung-galaxy-watch-sleep-apnea-study_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Watch the 2026 MLS Cup Live on Apple TV</title>
     <link>https://cioc.online/en/posts/2026-12-17-watch-mls-cup-2026-apple-tv/</link>
     <guid>https://cioc.online/en/posts/2026-12-17-watch-mls-cup-2026-apple-tv/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-16-apple-micron-us-memory-partnership/</guid>
     <description>Apple and Micron announce an $8.5 billion partnership to manufacture LPDDR5X memory in Virginia, boosting US semiconductor supply chains.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-16-apple-micron-us-memory-partnership_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Samsung and KDDI Partner for AI-Driven 6G Networks</title>
-    <link>https://cioc.online/en/posts/2026-12-16-samsung-kddi-ai-6g-partnership/</link>
-    <guid>https://cioc.online/en/posts/2026-12-16-samsung-kddi-ai-6g-partnership/</guid>
-    <description>Samsung and KDDI announce a strategic partnership to advance AI-native Open RAN and build a foundation for future 6G mobile networks in Japan.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-16-samsung-kddi-ai-6g-partnership_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

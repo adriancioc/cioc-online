@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-17-samsung-galaxy-watch-sleep-apnea-study",
+    "slug_ro": "samsung-galaxy-watch-detecteaza-apneea",
+    "url": "https://news.samsung.com/global/new-study-finds-samsung-galaxy-watch-helped-detect-signs-of-moderate-to-severe-sleep-apnea",
+    "category": "GADGETURI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Samsung Galaxy Watch apnee",
+    "focus_keyword_en": "Samsung Galaxy Watch sleep apnea",
+    "title_ro": "Samsung Galaxy Watch poate detecta semnele de apnee în somn",
+    "title_en": "Samsung Galaxy Watch Detects Sleep Apnea Signs",
+    "summary": "A Stanford Medicine study confirms that the Samsung Galaxy Watch sleep apnea feature detects signs of the condition in 94% of affected participants.",
+    "summary_ro": "Un studiu realizat de Stanford confirmă că funcția de pe Samsung Galaxy Watch identifică corect semnele de apnee în somn în 94% din cazuri.",
+    "summary_en": "A Stanford Medicine study confirms that the Samsung Galaxy Watch sleep apnea feature detects signs of the condition in 94% of affected participants.",
+    "body_ro": "<h2>Validare medicală pentru Galaxy Watch</h2><p>Samsung Electronics a anunțat rezultatele unui studiu clinic important, desfășurat sub egida Universității Stanford, care confirmă capacitatea ceasurilor inteligente Galaxy Watch de a monitoriza sănătatea respiratorie în timpul somnului. Mai exact, funcția de detectare a apneei a demonstrat o eficiență remarcabilă în identificarea semnelor clinice asociate cu apneea obstructivă în somn.</p><h2>Rezultatele studiului Stanford</h2><p>Studiul, realizat de Stanford University School of Medicine și susținut de Samsung, a urmărit validarea modului în care un smartwatch purtat zilnic poate servi drept instrument de screening. Rezultatele sunt clare: funcția de pe Galaxy Watch a reușit să detecteze semnele de apnee moderată până la severă în 94% dintre participanții care sufereau de această afecțiune. Această rată de succes plasează tehnologia purtabilă într-o zonă de încredere clinică, oferind utilizatorilor o metodă accesibilă de a identifica problemele respiratorii nocturne.</p><h2>Cum funcționează monitorizarea</h2><p>Spre deosebire de echipamentele medicale tradiționale, care necesită o vizită la clinică și echipamente complexe, Galaxy Watch utilizează senzorii integrați pentru a monitoriza nivelul de oxigen din sânge și variațiile ritmului cardiac în timpul somnului. Algoritmii analizați în cadrul studiului procesează aceste date pentru a evidenția episoadele de întrerupere a respirației, oferind un raport detaliat direct în aplicația Samsung Health.</p><h2>Impactul asupra utilizatorilor</h2><p>Apneea în somn este o afecțiune subdiagnosticată, care poate duce la oboseală cronică, probleme cardiovasculare și scăderea calității vieții. Prin integrarea acestor funcții direct pe încheietura mâinii, Samsung transformă un gadget de consum într-un dispozitiv de monitorizare preventivă. Utilizatorii care observă alerte recurente din partea ceasului sunt încurajați să consulte un specialist pentru un diagnostic oficial. Această evoluție subliniază direcția în care industria tech se îndreaptă: prevenția prin date colectate pasiv, fără a schimba rutina zilnică a utilizatorului.</p>",
+    "body_en": "<h2>Medical validation for Galaxy Watch</h2><p>Samsung Electronics has announced the results of a significant clinical study conducted under the Stanford University School of Medicine, confirming the ability of Galaxy Watch devices to monitor respiratory health during sleep. Specifically, the sleep apnea detection feature has demonstrated remarkable efficiency in identifying clinical signs associated with obstructive sleep apnea.</p><h2>Stanford study results</h2><p>The study, led by Stanford University School of Medicine and supported by Samsung, aimed to validate how a smartwatch worn daily can serve as a screening tool. The results are clear: the feature on the Galaxy Watch successfully detected signs of moderate-to-severe sleep apnea in 94% of participants suffering from the condition. This success rate places wearable technology in a zone of clinical trust, offering users an accessible way to identify nocturnal respiratory issues.</p><h2>How monitoring works</h2><p>Unlike traditional medical equipment, which requires a clinic visit and complex setups, the Galaxy Watch uses integrated sensors to monitor blood oxygen levels and heart rate variations during sleep. The algorithms analyzed in the study process this data to highlight breathing interruption episodes, providing a detailed report directly in the Samsung Health app.</p><h2>Impact on users</h2><p>Sleep apnea is an underdiagnosed condition that can lead to chronic fatigue, cardiovascular issues, and decreased quality of life. By integrating these features directly on the wrist, Samsung transforms a consumer gadget into a preventive monitoring device. Users who notice recurring alerts from the watch are encouraged to consult a specialist for an official diagnosis. This development underscores the direction the tech industry is heading: prevention through passively collected data, without changing the user's daily routine.</p>",
+    "highlights_ro": [
+      "Un studiu clinic condus de Stanford Medicine validează funcția de detectare a apneei pe Galaxy Watch.",
+      "Dispozitivul a identificat semnele de apnee moderată până la severă în 94% din cazurile studiate.",
+      "Tehnologia purtabilă devine un instrument de monitorizare medicală tot mai precis pentru utilizatori."
+    ],
+    "highlights_en": [
+      "A clinical study led by Stanford Medicine validates the Galaxy Watch sleep apnea detection feature.",
+      "The device identified signs of moderate-to-severe sleep apnea in 94% of affected study participants.",
+      "Wearable technology is increasingly becoming a reliable tool for proactive health monitoring."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-17T21:00:00+00:00",
+    "source_names": [
+      "Samsung Newsroom"
+    ],
+    "images": [
+      "assets/images/2026-12-17-samsung-galaxy-watch-sleep-apnea-study_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-17-watch-mls-cup-2026-apple-tv",
     "slug_ro": "finala-mls-cup-2026-apple-tv",
     "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
