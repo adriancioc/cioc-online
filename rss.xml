@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Samsung Galaxy Z TriFold 2: New Design and Display Details</title>
+    <link>https://cioc.online/en/posts/2026-12-17-samsung-galaxy-z-trifold-2-leaks/</link>
+    <guid>https://cioc.online/en/posts/2026-12-17-samsung-galaxy-z-trifold-2-leaks/</guid>
+    <description>Samsung is developing the Galaxy Z TriFold 2 with a wider screen and premium materials. Here is everything we know about the upcoming tri-fold phone.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-17-samsung-galaxy-z-trifold-2-leaks_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Samsung Unveils New Smart Kitchen Lineup at CES 2027</title>
     <link>https://cioc.online/en/posts/2026-12-17-samsung-unveils-smart-kitchen-lineup-ces/</link>
     <guid>https://cioc.online/en/posts/2026-12-17-samsung-unveils-smart-kitchen-lineup-ces/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-16-motorola-signature-27-india-launch/</guid>
     <description>Motorola Signature 27 arrives in India featuring a 7000mAh battery, Snapdragon 8 Elite Extreme, and official GrapheneOS support.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-16-motorola-signature-27-india-launch_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Run iOS on Android: The iDroid Project Explained</title>
-    <link>https://cioc.online/en/posts/2026-12-16-run-ios-on-android-idroid/</link>
-    <guid>https://cioc.online/en/posts/2026-12-16-run-ios-on-android-idroid/</guid>
-    <description>Learn how to run iOS on your Android device using the open-source iDroid app. Hardware requirements, performance, and limitations detailed.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-16-run-ios-on-android-idroid_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
