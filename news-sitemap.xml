@@ -222,6 +222,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-16-google-launches-gemini-titanium-cybersecurity/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:00:00+00:00</news:publication_date>
+      <news:title>Google Launches Gemini Titanium: AI for Cyber Defense</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-16-google-launches-gemini-titanium-cybersecurity/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16T16:00:00+00:00</news:publication_date>
+      <news:title>Google lanseaza Gemini Titanium: AI pentru securitate cibernetica</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-16-apple-micron-us-chip-manufacturing/</loc>
     <news:news>
       <news:publication>

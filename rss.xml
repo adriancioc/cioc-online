@@ -75,6 +75,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-16-gemini-notebook-immersive-audio_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Google Launches Gemini Titanium: AI for Cyber Defense</title>
+    <link>https://cioc.online/en/posts/2026-12-16-google-launches-gemini-titanium-cybersecurity/</link>
+    <guid>https://cioc.online/en/posts/2026-12-16-google-launches-gemini-titanium-cybersecurity/</guid>
+    <description>Google introduces Gemini Titanium, a specialized AI model for cybersecurity, capable of discovering zero-day vulnerabilities in record time.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-16-google-launches-gemini-titanium-cybersecurity_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple and Micron sign $8.5 billion deal for US-made memory chips</title>
     <link>https://cioc.online/en/posts/2026-12-16-apple-micron-us-chip-manufacturing/</link>
     <guid>https://cioc.online/en/posts/2026-12-16-apple-micron-us-chip-manufacturing/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-15-gemini-voice-texting-bug/</guid>
     <description>Google Gemini is failing to send text messages via voice commands, getting stuck on the &#x27;Connecting to Messages&#x27; prompt for many Android users.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-15-gemini-voice-texting-bug_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Android XR running on HTC Vive: Impressive VR Mod</title>
-    <link>https://cioc.online/en/posts/2026-12-15-android-xr-on-htc-vive/</link>
-    <guid>https://cioc.online/en/posts/2026-12-15-android-xr-on-htc-vive/</guid>
-    <description>A tech enthusiast successfully ported Android XR to the HTC Vive XR Elite. Here is why this experiment matters for the future of VR.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-15-android-xr-on-htc-vive_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
