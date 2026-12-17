@@ -19,6 +19,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-17-iphone-xs-max-now-obsolete_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Redis Security Breach: Database Backups and Keys Compromised</title>
+    <link>https://cioc.online/en/posts/2026-12-17-redis-security-breach-database-backups/</link>
+    <guid>https://cioc.online/en/posts/2026-12-17-redis-security-breach-database-backups/</guid>
+    <description>Redis disclosed a security breach exposing customer backups and signing keys. Learn what actions to take if you use APT or RPM repositories.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-17-redis-security-breach-database-backups_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple Self Service Repair Program Expands to India</title>
     <link>https://cioc.online/en/posts/2026-12-17-apple-self-service-repair-india/</link>
     <guid>https://cioc.online/en/posts/2026-12-17-apple-self-service-repair-india/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-16-apple-vision-pro-dead-product/</guid>
     <description>Apple Vision Pro appears to be reaching the end of the road. Inventory is shrinking, and Apple staff describe the $3,699 headset as a dead product.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-16-apple-vision-pro-dead-product_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Best Apple Holiday Deals for Last-Minute Gifting</title>
-    <link>https://cioc.online/en/posts/2026-12-16-best-apple-holiday-deals/</link>
-    <guid>https://cioc.online/en/posts/2026-12-16-best-apple-holiday-deals/</guid>
-    <description>Check out the best Apple deals still available for Christmas delivery. Save on MacBooks, AirPods, and iPads before the holiday deadline.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-16-best-apple-holiday-deals_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

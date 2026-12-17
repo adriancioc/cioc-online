@@ -69,6 +69,42 @@
     ]
   },
   {
+    "slug": "2026-12-17-redis-security-breach-database-backups",
+    "slug_ro": "breach-securitate-redis-baze-date",
+    "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+    "category": "SECURITATE",
+    "virality_score": 6,
+    "focus_keyword_ro": "securitate Redis",
+    "focus_keyword_en": "Redis security breach",
+    "title_ro": "Incident de securitate la Redis: Backups expuse și chei compromise",
+    "title_en": "Redis Security Breach: Database Backups and Keys Compromised",
+    "summary": "Redis disclosed a security breach exposing customer backups and signing keys. Learn what actions to take if you use APT or RPM repositories.",
+    "summary_ro": "Redis a suferit o breșă de securitate ce a expus backup-uri ale clienților și chei de semnare. Află ce trebuie să faci dacă folosești depozite APT/RPM.",
+    "summary_en": "Redis disclosed a security breach exposing customer backups and signing keys. Learn what actions to take if you use APT or RPM repositories.",
+    "body_ro": "<h2>Breșă majoră în infrastructura Redis</h2><p>Redis, una dintre cele mai utilizate soluții de stocare în memorie pentru caching și baze de date, a raportat un incident de securitate sever. Atacatorii au reușit să pătrundă în infrastructura de dezvoltare și lansare a software-ului, compromițând fluxuri de lucru critice. Incidentul a început pe 13 decembrie, când atacatorii au obținut acces neautorizat prin intermediul unor token-uri GitHub compromise.</p><h2>Ce date au fost expuse?</h2><p>Conform raportului oficial, atacatorii au reușit să extragă aproximativ 8,4 MB de date din backup-uri aparținând unui număr limitat de 26 de baze de date Redis de tip entry-level. Deși numărul este mic în comparație cu baza globală de utilizatori, gravitatea atacului rezidă în accesul la infrastructura de build. Au fost identificate fișiere de flux de lucru malițioase în nouă depozite publice, inclusiv proiecte precum Redis Search și RedisJSON.</p><h2>Riscul pentru lanțul de aprovizionare software</h2><p>Cea mai îngrijorătoare parte a incidentului este compromiterea cheii private de semnare utilizate pentru depozitul APT al Redis. Această cheie este esențială pentru verificarea autenticității pachetelor pe distribuțiile Linux bazate pe Debian și Ubuntu. Deși nu există dovezi că atacatorii au reușit să modifice pachetele distribuite sau să abuzeze de cheia furată, Redis a luat măsuri preventive imediate.</p><h2>Ce trebuie să facă administratorii de sistem</h2><p>Redis a înlocuit deja cheia de semnare a pachetelor. Administratorii care utilizează depozitele oficiale APT și RPM pentru actualizarea software-ului trebuie să urmeze instrucțiunile oficiale pentru a elimina vechea cheie de încredere și a configura noua cheie de semnare. Această acțiune este critică pentru a preveni instalarea unor pachete malițioase în viitor. Deși nu s-au găsit semne de manipulare a software-ului distribuit până în prezent, prudența este esențială în gestionarea infrastructurii de servere.</p>",
+    "body_en": "<h2>Major Security Incident at Redis</h2><p>Redis, one of the world's most widely used in-memory data stores for caching and real-time applications, has reported a significant security incident. Attackers gained unauthorized access to the company's development and software release infrastructure. The breach began on December 13, when threat actors compromised GitHub tokens to inject malicious workflows into internal and public repositories.</p><h2>Scope of the Data Exposure</h2><p>According to the official disclosure, the attackers managed to retrieve 8.4 MB of backup data from a small set of 26 entry-level Redis databases. While this number is limited relative to the total global deployment, the breach of the build system is highly concerning. Malicious workflow files were identified in nine public repositories, including projects associated with Redis Search, RedisJSON, and Redis Time Series.</p><h2>Software Supply Chain Risks</h2><p>The most critical aspect of the attack involved the compromise of the private signing key used for the Redis APT repository. This key is vital for verifying the authenticity of packages on Debian and Ubuntu-based Linux distributions. While there is currently no evidence that the attackers successfully tampered with distributed software packages or abused the stolen key, the potential for supply chain attacks remains a major concern for the security community.</p><h2>Required Actions for System Administrators</h2><p>Redis has already replaced its package signing key as a precautionary measure. System administrators who rely on official APT and RPM repositories to manage their software updates must follow the official instructions to remove the old trusted key and configure the new one. This step is mandatory to ensure the integrity of future updates. Although no evidence of malicious package distribution has been found, immediate action is required to maintain the security posture of your server environments.</p>",
+    "highlights_ro": [
+      "Atacatorii au compromis infrastructura de dezvoltare Redis prin token-uri GitHub furate.",
+      "26 de baze de date de tip entry-level au avut backup-urile expuse, iar cheia de semnare APT a fost compromisă.",
+      "Utilizatorii Redis care folosesc depozite APT sau RPM trebuie să actualizeze cheia de semnare oficială imediat."
+    ],
+    "highlights_en": [
+      "Attackers compromised Redis development infrastructure using stolen GitHub tokens.",
+      "26 entry-level database backups were exposed, and the APT package signing key was compromised.",
+      "Users relying on official APT or RPM repositories must update their signing keys immediately."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-17T19:24:00+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-17-redis-security-breach-database-backups_1.jpg",
+      "assets/images/2026-12-17-redis-security-breach-database-backups_2.jpg",
+      "assets/images/2026-12-17-redis-security-breach-database-backups_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-17-apple-self-service-repair-india",
     "slug_ro": "apple-self-service-repair-india",
     "url": "https://www.gsmarena.com/apple_self_service_repair_india-news-75955.php",
