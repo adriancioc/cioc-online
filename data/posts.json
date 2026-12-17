@@ -1,5 +1,41 @@
 [
   {
+    "slug": "2026-12-17-windows-update-failure-reinstall",
+    "slug_ro": "eroare-update-windows-reinstalare",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+    "category": "SECURITATE",
+    "virality_score": 6,
+    "focus_keyword_ro": "eroare update Windows 11",
+    "focus_keyword_en": "Windows 11 update error",
+    "title_ro": "Microsoft: Erorile de update Windows 11 pot necesita reinstalare",
+    "title_en": "Microsoft: Windows update failures may require a reinstall",
+    "summary": "Microsoft warns that the December 2026 security update error 0x800f081f on Windows 11 might require a system reinstall to fix.",
+    "summary_ro": "Microsoft avertizează că eroarea 0x800f081f la update-ul de securitate din decembrie 2026 poate necesita reinstalarea sistemului Windows 11.",
+    "summary_en": "Microsoft warns that the December 2026 security update error 0x800f081f on Windows 11 might require a system reinstall to fix.",
+    "body_ro": "<h2>Probleme critice cu update-ul de securitate din decembrie</h2><p>Utilizatorii de Windows 11 versiunea 24H2 se confruntă cu dificultăți majore în instalarea update-ului de securitate din decembrie 2026. Microsoft a confirmat oficial existența unei erori persistente, identificată prin codul <strong>0x800f081f</strong>, care blochează procesul de actualizare, adesea chiar înainte de finalizare, la pragul de 99%.</p><p>Această problemă afectează în special sistemele care au instalat actualizări de sistem începând cu data de 28 octombrie 2026, cum ar fi KB5127936. Deși Microsoft a încercat să remedieze situația prin mecanisme automate de reparare, mulți utilizatori raportează că sistemul refuză în continuare să aplice patch-urile necesare, lăsând PC-urile vulnerabile.</p><h2>Cum poți încerca să repari eroarea 0x800f081f</h2><p>Dacă te confrunți cu această eroare, Microsoft sugerează utilizarea funcției de recuperare integrată. Nu este nevoie să ștergi datele personale, deoarece opțiunea de reparare vizează doar fișierele de sistem. Urmează acești pași pentru a încerca remedierea:</p><ul><li>Accesează meniul <strong>Start</strong> și deschide <strong>Settings</strong>.</li><li>Navighează către secțiunea <strong>System</strong> și selectează <strong>Recovery</strong>.</li><li>Caută opțiunea <strong>Fix problems using Windows Update</strong>.</li><li>Apasă butonul <strong>Reinstall now</strong> pentru a repara componentele Windows.</li></ul><p>Această procedură reinstalează versiunea curentă de Windows, reparând fișierele corupte și componentele sistemului, în timp ce păstrează intacte aplicațiile, fișierele și setările personale. Dacă opțiunea nu este vizibilă, Microsoft recomandă consultarea documentației oficiale de suport pentru pași suplimentari.</p><h2>Istoricul recent al problemelor de actualizare</h2><p>Aceasta nu este prima dată în 2026 când Microsoft se confruntă cu probleme de instalare a actualizărilor. De-a lungul anului, gigantul tech a fost nevoit să retragă sau să modifice mai multe pachete de update din cauza erorilor de tip 0x80073712 sau 0x800f0922, care au afectat atât versiunile preview, cât și cele de securitate. Compania a anunțat că lucrează la o soluție permanentă pentru acest incident, însă nu a oferit un termen clar pentru lansarea unui patch oficial care să rezolve definitiv conflictul între versiunile de sistem.</p>",
+    "body_en": "<h2>Critical issues with the December security update</h2><p>Windows 11 version 24H2 users are facing significant hurdles installing the December 2026 security update. Microsoft has officially acknowledged a persistent bug, identified by error code <strong>0x800f081f</strong>, which halts the update process, often stalling at 99% before failing completely.</p><p>This issue primarily affects systems that installed updates released on or after October 28, 2026, such as KB5127936. While Microsoft has attempted to address the situation through automatic repair mechanisms, many users report that their systems still refuse to apply the necessary patches, leaving PCs potentially vulnerable.</p><h2>How to attempt a fix for error 0x800f081f</h2><p>If you are encountering this error, Microsoft suggests using the built-in recovery feature. You do not need to wipe your personal data, as the repair option targets only system files. Follow these steps to attempt a fix:</p><ul><li>Open the <strong>Start</strong> menu and go to <strong>Settings</strong>.</li><li>Navigate to <strong>System</strong> and select <strong>Recovery</strong>.</li><li>Locate the <strong>Fix problems using Windows Update</strong> option.</li><li>Select <strong>Reinstall now</strong> to repair Windows components.</li></ul><p>This procedure reinstalls your current version of Windows, repairing system files and components while preserving your apps, files, and settings. If the option is not visible, Microsoft advises checking the official support documentation for further manual troubleshooting steps.</p><h2>A history of recent update struggles</h2><p>This is not the first time in 2026 that Microsoft has faced update installation issues. Throughout the year, the tech giant has been forced to pull or modify several update packages due to errors like 0x80073712 or 0x800f0922, which affected both preview and security builds. The company has announced that it is working on a permanent fix for this incident, but it has not provided a specific timeline for when an official patch will be released to resolve the conflict between system versions.</p>",
+    "highlights_ro": [
+      "Update-ul de securitate din decembrie 2026 eșuează pe Windows 11 24H2 cu eroarea 0x800f081f.",
+      "Microsoft recomandă funcția 'Fix problems using Windows Update' din meniul Recovery.",
+      "În cazuri extreme, reinstalarea sistemului de operare este singura soluție pentru a repara fișierele corupte."
+    ],
+    "highlights_en": [
+      "The December 2026 security update is failing on Windows 11 24H2 with error 0x800f081f.",
+      "Microsoft recommends using the 'Fix problems using Windows Update' recovery tool.",
+      "In persistent cases, users may need to perform an in-place reinstall to repair system files."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-17T12:21:42+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-17-windows-update-failure-reinstall_1.jpg",
+      "assets/images/2026-12-17-windows-update-failure-reinstall_2.jpg",
+      "assets/images/2026-12-17-windows-update-failure-reinstall_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-17-samsung-galaxy-z-trifold-2-leaks",
     "slug_ro": "samsung-galaxy-z-trifold-2-detalii",
     "url": "https://www.gsmarena.com/report_galaxy_z_trifold_2_will_bring_shorter_and_wider_display-news-75945.php",
