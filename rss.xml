@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>New Apple Arcade Updates and Pro Tips</title>
+    <link>https://cioc.online/en/posts/2026-12-17-apple-arcade-tips-and-updates/</link>
+    <guid>https://cioc.online/en/posts/2026-12-17-apple-arcade-tips-and-updates/</guid>
+    <description>Discover the latest Apple Arcade games, how to share your subscription, and how to identify Plus versions in the App Store.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-17-apple-arcade-tips-and-updates_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Google Launches Gemini Live Duplex 1: The AI That Sees and Listens</title>
     <link>https://cioc.online/en/posts/2026-12-16-google-launches-gemini-live-duplex-1/</link>
     <guid>https://cioc.online/en/posts/2026-12-16-google-launches-gemini-live-duplex-1/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-15-samsung-global-goals-impact/</guid>
     <description>Discover how the Samsung Global Goals app turns daily interactions into support for UNDP projects and global sustainable development.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-15-samsung-global-goals-impact_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Major Redsys Breach: 500,000 Credit Cards Exposed</title>
-    <link>https://cioc.online/en/posts/2026-12-15-redsys-payment-gateway-breach-500k-cards/</link>
-    <guid>https://cioc.online/en/posts/2026-12-15-redsys-payment-gateway-breach-500k-cards/</guid>
-    <description>Spanish payment processor Redsys confirms a security breach exposing 500,000 payment cards. Learn how to protect your financial data.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-15-redsys-payment-gateway-breach-500k-cards_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

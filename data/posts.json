@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-17-apple-arcade-tips-and-updates",
+    "slug_ro": "noutati-si-sfaturi-apple-arcade",
+    "url": "https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/",
+    "category": "APLICAȚII",
+    "virality_score": 7,
+    "focus_keyword_ro": "Apple Arcade",
+    "focus_keyword_en": "Apple Arcade",
+    "title_ro": "Noutăți și sfaturi esențiale pentru Apple Arcade",
+    "title_en": "New Apple Arcade Updates and Pro Tips",
+    "summary": "Discover the latest Apple Arcade games, how to share your subscription, and how to identify Plus versions in the App Store.",
+    "summary_ro": "Descoperă cele mai noi jocuri pe Apple Arcade, cum să partajezi abonamentul și cum să identifici versiunile Plus în App Store.",
+    "summary_en": "Discover the latest Apple Arcade games, how to share your subscription, and how to identify Plus versions in the App Store.",
+    "body_ro": "<h2>Jocuri noi și actualizări în Apple Arcade</h2><p>Apple Arcade continuă să evolueze, adăugând constant titluri noi în catalogul său vast care depășește acum 290 de jocuri. Printre cele mai recente adăugiri se numără o versiune remasterizată a clasicului Plants vs. Zombies, oferind utilizatorilor de iPhone, iPad și Mac o experiență nostalgică, dar optimizată pentru dispozitivele moderne.</p><p>Pe lângă Plants vs. Zombies, platforma introduce și titluri inovatoare de solitaire care permit modificarea regulilor în timpul jocului, oferind o abordare proaspătă a genului. Aceste titluri sunt programate să intre în bibliotecă începând cu 7 ianuarie 2027.</p><h2>Cum să gestionezi abonamentul eficient</h2><p>Dacă ești deja abonat la Apple One, probabil ai deja acces la Apple Arcade fără să știi. Un aspect crucial pe care mulți utilizatori îl ignoră este faptul că abonamentul individual permite partajarea cu până la cinci membri ai familiei. Aceasta înseamnă că întregul grup poate accesa jocurile pe iPhone, iPad, Mac, Apple TV și Apple Vision Pro fără costuri suplimentare.</p><p>Prețul standard pentru Apple Arcade este de 6,99 EUR pe lună sau 49,99 EUR pe an, în timp ce pachetele Apple One oferă o valoare mai bună pentru cei care utilizează deja iCloud, Apple Music sau Apple TV+.</p><h2>Sfaturi pentru navigarea în App Store</h2><p>Atunci când cauți jocuri, este important să faci distincția între versiunile standard și cele incluse în abonament. Versiunile incluse în Apple Arcade sunt marcate cu un simbol plus (+). De exemplu, Stardew Valley+ este versiunea completă, fără reclame și fără achiziții in-app, spre deosebire de versiunea standard care poate conține microtranzacții.</p><h2>Experiența pe diverse dispozitive</h2><p>Apple Arcade nu se limitează doar la telefoane. Pe Apple Vision Pro, utilizatorii pot experimenta jocuri spațiale precum Retrocade, care transformă camera într-o sală de jocuri arcade virtuală. De asemenea, titluri precum Crossy Road Castle devin experiențe sociale excelente atunci când sunt jucate pe Apple TV cu mai multe controllere conectate. Indiferent dacă preferi titluri relaxante precum DREDGE+ sau provocări strategice precum Balatro+, platforma oferă opțiuni pentru toate gusturile, eliminând complet frustrarea reclamelor invazive.</p>",
+    "body_en": "<h2>New Games and Updates on Apple Arcade</h2><p>Apple Arcade continues to grow, consistently adding new titles to its library of nearly 300 games. Recent additions include a remastered version of the classic Plants vs. Zombies, providing iPhone, iPad, and Mac users with a nostalgic yet optimized gaming experience.</p><p>In addition to Plants vs. Zombies, the platform is introducing innovative solitaire titles that allow players to change rules on the fly, offering a fresh take on the genre. These titles are scheduled to join the library starting January 7, 2027.</p><h2>Managing Your Subscription Efficiently</h2><p>If you are already subscribed to Apple One, you likely have access to Apple Arcade without realizing it. A crucial feature many users overlook is that the individual subscription allows sharing with up to five other family members. This means the entire household can access games on iPhone, iPad, Mac, Apple TV, and Apple Vision Pro at no extra cost.</p><p>The standalone price for Apple Arcade is $6.99 per month or $49.99 per year, while Apple One bundles offer better value for those already using iCloud, Apple Music, or Apple TV+.</p><h2>Tips for Navigating the App Store</h2><p>When searching for games, it is important to distinguish between standard versions and those included in the subscription. Versions included in Apple Arcade are marked with a plus sign (+). For example, Stardew Valley+ is the full version without ads or in-app purchases, unlike the standard version which may contain microtransactions.</p><h2>Gaming Across Devices</h2><p>Apple Arcade is not limited to phones. On Apple Vision Pro, users can experience spatial games like Retrocade, which turns your room into a virtual arcade cabinet. Titles like Crossy Road Castle also become excellent social experiences when played on Apple TV with multiple controllers connected. Whether you prefer relaxing titles like DREDGE+ or strategic challenges like Balatro+, the platform offers options for every taste, completely eliminating the frustration of invasive ads.</p>",
+    "highlights_ro": [
+      "Apple Arcade primește titluri noi, inclusiv o versiune remasterizată a Plants vs. Zombies.",
+      "Abonamentul de 6,99 EUR/lună include acces pentru 6 membri ai familiei prin Family Sharing.",
+      "Versiunile Plus din App Store sunt cele incluse în abonament, fără reclame sau achiziții in-app."
+    ],
+    "highlights_en": [
+      "Apple Arcade adds new titles including a remastered version of Plants vs. Zombies.",
+      "The $6.99/month subscription supports up to 6 family members via Family Sharing.",
+      "Plus versions in the App Store indicate titles included in the subscription without ads."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-17T00:09:01+00:00",
+    "source_names": [
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-17-apple-arcade-tips-and-updates_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-16-google-launches-gemini-live-duplex-1",
     "slug_ro": "google-lanseaza-gemini-live-duplex-1",
     "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
