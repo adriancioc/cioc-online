@@ -54,6 +54,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-17-apple-testing-ios-27-3-1_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Google suspended an entire GCP project without clear explanation</title>
+    <link>https://cioc.online/en/posts/2026-12-17-google-suspended-entire-gcp-project/</link>
+    <guid>https://cioc.online/en/posts/2026-12-17-google-suspended-entire-gcp-project/</guid>
+    <description>A startup lost access to their entire Google Cloud ecosystem due to an alleged Gemini terms violation. Here are the critical lessons learned.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-17-google-suspended-entire-gcp-project_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Fitbit Air and Fitbit Edge get first discounts in the US</title>
     <link>https://cioc.online/en/posts/2026-12-17-fitbit-air-edge-first-discounts/</link>
     <guid>https://cioc.online/en/posts/2026-12-17-fitbit-air-edge-first-discounts/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-16-iphone-duo-vs-iphone-18-pro/</guid>
     <description>We compare the foldable iPhone Duo against the iPhone 18 Pro and iPad mini combo. Which setup is better for your daily needs?</description>
     <media:content url="https://cioc.online/assets/images/2026-12-16-iphone-duo-vs-iphone-18-pro_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Critical iOS Security Flaw: Apps Could Access Camera Without Permission</title>
-    <link>https://cioc.online/en/posts/2026-12-16-critical-ios-camera-vulnerability/</link>
-    <guid>https://cioc.online/en/posts/2026-12-16-critical-ios-camera-vulnerability/</guid>
-    <description>A major iOS vulnerability (CVE-2026-86990) allowed apps to access the camera despite user denial. Here is how the exploit worked and how to stay safe.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-16-critical-ios-camera-vulnerability_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
