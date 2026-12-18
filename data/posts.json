@@ -323,6 +323,40 @@
     ]
   },
   {
+    "slug": "2026-12-17-apple-releases-safari-technology-preview-259",
+    "slug_ro": "apple-lanseaza-safari-technology-preview-259",
+    "url": "https://www.macrumors.com/2026/12/17/apple-releases-safari-technology-preview-259/",
+    "category": "APLICAȚII",
+    "virality_score": 4,
+    "focus_keyword_ro": "Safari Technology Preview 259",
+    "focus_keyword_en": "Safari Technology Preview 259",
+    "title_ro": "Apple lansează Safari Technology Preview 259: Ce este nou",
+    "title_en": "Apple Releases Safari Technology Preview 259: What's New",
+    "summary": "Apple has released Safari Technology Preview 259. Learn about the latest fixes and performance improvements for this experimental browser.",
+    "summary_ro": "Apple a lansat Safari Technology Preview 259. Află ce îmbunătățiri aduce acest browser experimental pentru dezvoltatori și utilizatori avansați.",
+    "summary_en": "Apple has released Safari Technology Preview 259. Learn about the latest fixes and performance improvements for this experimental browser.",
+    "body_ro": "<h2>Safari Technology Preview 259 este disponibil acum</h2><p>Apple a lansat o nouă actualizare pentru Safari Technology Preview, browserul experimental destinat dezvoltatorilor și utilizatorilor care doresc să testeze funcțiile viitoare ale Safari. Această versiune, numerotată 259, continuă efortul companiei de a rafina motorul WebKit înainte de implementarea acestuia în versiunile stabile ale sistemului de operare.</p><h2>Îmbunătățiri tehnice și optimizări</h2><p>Actualizarea aduce o listă extinsă de corecții și optimizări care vizează stabilitatea și performanța generală. Printre domeniile vizate se numără <strong>WebGPU</strong>, <strong>JavaScript</strong>, <strong>CSS</strong> și <strong>WebRTC</strong>. De asemenea, au fost aduse îmbunătățiri pentru <strong>Accessibility</strong>, <strong>Canvas</strong> și <strong>Web Inspector</strong>, instrumentul esențial pentru dezvoltatorii web care depanează codul.</p><p>Aceste modificări sunt menite să asigure o compatibilitate mai bună cu standardele web moderne și să reducă erorile de randare pe paginile complexe. Utilizatorii care testează această versiune pot observa o fluiditate sporită în animații și o gestionare mai eficientă a resurselor de sistem.</p><h2>Compatibilitate și instalare</h2><p>Safari Technology Preview 259 este compatibil cu cele mai noi versiuni de macOS, respectiv <strong>macOS Tahoe</strong> și <strong>macOS Golden Gate</strong>. Apple a proiectat acest browser pentru a rula independent, ceea ce înseamnă că poate fi utilizat simultan cu versiunea standard de Safari, fără a interfera cu setările sau istoricul acesteia.</p><p>Pentru a instala actualizarea, utilizatorii care au deja browserul instalat pot accesa secțiunea <em>Software Update</em> din <em>System Settings</em>. Pentru cei care doresc să îl testeze pentru prima dată, aplicația poate fi descărcată direct de pe site-ul oficial Apple, nefiind necesar un cont de dezvoltator plătit pentru acces.</p><h2>De ce contează acest browser?</h2><p>Scopul principal al Apple cu acest proiect este colectarea de feedback direct de la comunitatea de dezvoltatori. Prin testarea timpurie a noilor funcții, Apple poate identifica problemele de securitate sau de performanță înainte ca acestea să ajungă la milioane de utilizatori obișnuiți. Chiar dacă este o unealtă tehnică, Safari Technology Preview oferă o privire în direcția în care se îndreaptă navigarea web pe dispozitivele Apple.</p>",
+    "body_en": "<h2>Safari Technology Preview 259 is Now Available</h2><p>Apple has released a new update for Safari Technology Preview, the experimental browser designed for developers and power users who want to test upcoming Safari features. This release, version 259, continues the company's effort to refine the WebKit engine before it is implemented in stable versions of the operating system.</p><h2>Technical Improvements and Optimizations</h2><p>The update brings an extensive list of fixes and optimizations targeting general stability and performance. Key areas of improvement include <strong>WebGPU</strong>, <strong>JavaScript</strong>, <strong>CSS</strong>, and <strong>WebRTC</strong>. Additionally, updates were made to <strong>Accessibility</strong>, <strong>Canvas</strong>, and <strong>Web Inspector</strong>, the essential tool for web developers debugging their code.</p><p>These changes are intended to ensure better compatibility with modern web standards and reduce rendering errors on complex pages. Users testing this version may notice increased fluidity in animations and more efficient system resource management.</p><h2>Compatibility and Installation</h2><p>Safari Technology Preview 259 is compatible with the latest macOS versions, specifically <strong>macOS Tahoe</strong> and <strong>macOS Golden Gate</strong>. Apple designed this browser to run independently, meaning it can be used alongside the standard Safari version without interfering with its settings or history.</p><p>To install the update, users who already have the browser installed can access the <em>Software Update</em> section in <em>System Settings</em>. For those wishing to test it for the first time, the application can be downloaded directly from the Apple website, and no paid developer account is required for access.</p><h2>Why This Browser Matters</h2><p>Apple's primary goal with this project is to collect direct feedback from the developer community. By testing new features early, Apple can identify security or performance issues before they reach millions of regular users. While it is a technical tool, Safari Technology Preview offers a glimpse into the future direction of web browsing on Apple devices.</p>",
+    "highlights_ro": [
+      "Apple a lansat versiunea 259 a browserului experimental Safari Technology Preview.",
+      "Update-ul include optimizări pentru WebGPU, JavaScript, CSS și WebRTC.",
+      "Browserul este compatibil cu macOS Tahoe și macOS Golden Gate."
+    ],
+    "highlights_en": [
+      "Apple has released version 259 of the Safari Technology Preview experimental browser.",
+      "The update includes optimizations for WebGPU, JavaScript, CSS, and WebRTC.",
+      "The browser is compatible with macOS Tahoe and macOS Golden Gate."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-17T22:44:08+00:00",
+    "source_names": [
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-17-apple-releases-safari-technology-preview-259_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-17-airpods-pro-hearing-aid-mexico",
     "slug_ro": "airpods-pro-functie-aparat-auditiv-mexic",
     "url": "https://www.macrumors.com/2026/12/17/airpods-pro-hearing-health-mexico/",
