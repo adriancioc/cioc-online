@@ -72,6 +72,46 @@
     ]
   },
   {
+    "slug": "2026-12-18-google-launches-gemini-helium",
+    "slug_ro": "google-lanseaza-gemini-helium",
+    "url": "https://www.androidauthority.com/google-introduces-gemini-helium-3748410/",
+    "category": "AI",
+    "virality_score": 9,
+    "focus_keyword_ro": "Google Gemini Helium",
+    "focus_keyword_en": "Google Gemini Helium",
+    "title_ro": "Google lansează Gemini Helium: noul model AI mai rapid și eficient",
+    "title_en": "Google Launches Gemini Helium: Faster and More Efficient AI Model",
+    "summary": "Google replaces Hydrogen with the new Gemini Helium AI model, optimized for speed, complex tasks, and lower costs for users worldwide.",
+    "summary_ro": "Google înlocuiește modelul Hydrogen cu noul Gemini Helium, un AI optimizat pentru viteză, sarcini complexe și costuri reduse pentru utilizatori.",
+    "summary_en": "Google replaces Hydrogen with the new Gemini Helium AI model, optimized for speed, complex tasks, and lower costs for users worldwide.",
+    "body_ro": "<h2>O nouă eră pentru Gemini: Helium înlocuiește Hydrogen</h2><p>Google a anunțat oficial lansarea <strong>Gemini Helium</strong>, un nou model de inteligență artificială care devine baza pentru Gemini Agent. Această lansare vine la doar o lună după introducerea modelului Hydrogen, marcând o schimbare de strategie în ecosistemul AI al companiei. Mai mult, Google a decis să renunțe la numerotarea versiunilor, simplificând numele modelelor pentru a fi mai ușor de urmărit de către utilizatori și dezvoltatori.</p><h2>Performanță și eficiență sporită</h2><p>Gemini Helium a fost creat special pentru a gestiona sarcini de mare volum, subagenți paraleli și fluxuri de lucru complexe. Conform testelor interne, noul model atinge același nivel de inteligență ca predecesorul său, Hydrogen, dar utilizează cu 40% mai puține token-uri de ieșire. Această eficiență se traduce printr-o latență mai mică și costuri reduse pentru utilizatorii care rulează sarcini complexe.</p><p>În testele de codare live, Helium a demonstrat o viteză de execuție de până la două ori mai mare la setarea maximă de raționament (xhigh). De asemenea, modelul excelează în sarcini precum corectarea bug-urilor, investigarea bazelor de cod și iterarea interfețelor, reducând semnificativ erorile și acțiunile neintenționate.</p><h2>Funcționalități noi pentru dezvoltatori și utilizatori</h2><p>Pentru utilizatorii obișnuiți, Helium aduce răspunsuri mai rapide și mai bine fundamentate. Modelul este capabil să descompună informații dense în detalii cheie, oferind analize mai complete și nuanțate. De asemenea, securitatea a fost consolidată, Helium fiind mai rezistent la atacurile de tip prompt injection și beneficiind de monitorizare live pentru o mai bună supraveghere.</p><p>Dezvoltatorii primesc un nou nivel de control: pe lângă setările low, medium, high și xhigh, Google a reintrodus un nivel <strong>minimal</strong> de gândire. Acesta este optimizat pentru sarcini care necesită latență extrem de mică, cum ar fi rutarea și etichetarea de mare volum. Prețul rămâne neschimbat, fiind de 1,50 USD per milion de token-uri de intrare și 7,50 USD per milion de token-uri de ieșire.</p><h2>Disponibilitate globală</h2><p>Gemini Helium este deja disponibil pentru toți utilizatorii în aplicația Gemini și devine modelul implicit pentru Gemini Agent. Abonații AI Pro și Ultra vor avea acces la acest model și în AI Mode în cadrul Search și Google Workspace. Această tranziție rapidă de la Hydrogen la Helium subliniază ritmul accelerat de dezvoltare al Google în domeniul AI, oferind instrumente mai capabile și mai eficiente pentru sarcini de zi cu zi.</p>",
+    "body_en": "<h2>A New Chapter for Gemini: Helium Replaces Hydrogen</h2><p>Google has officially announced the launch of <strong>Gemini Helium</strong>, a new AI model that now serves as the foundation for the Gemini Agent. This release comes just one month after the introduction of the Hydrogen model, marking a shift in the company's AI ecosystem strategy. Furthermore, Google has decided to drop version numbering entirely, simplifying model names to make them easier for users and developers to track.</p><h2>Increased Performance and Efficiency</h2><p>Gemini Helium was specifically designed to handle high-volume workloads, parallel subagents, and complex everyday tasks. According to internal tests, the new model matches the intelligence score of its predecessor, Hydrogen, while using over 40% fewer output tokens. This efficiency results in lower latency and reduced costs for users running complex tasks.</p><p>In live coding tests, Helium demonstrated execution speeds up to twice as fast at the maximum reasoning setting (xhigh). The model also excels in tasks such as bug fixes, codebase investigations, and UI iteration, significantly reducing unrequested actions and fabricated claims.</p><h2>New Features for Developers and Users</h2><p>For the average user, Helium provides faster and more grounded responses. The model is capable of breaking down dense information into key details, offering more complete and nuanced analyses. Security has also been strengthened, with Helium being more resistant to prompt injection attacks and benefiting from live monitoring for improved oversight.</p><p>Developers gain a new level of control: in addition to the low, medium, high, and xhigh settings, Google has reintroduced a <strong>minimal</strong> thinking level. This is optimized for tasks requiring extremely low latency, such as high-volume routing and labeling. Pricing remains unchanged, at $1.50 per million input tokens and $7.50 per million output tokens.</p><h2>Global Availability</h2><p>Gemini Helium is now available to all users in the Gemini app and has become the default model for the Gemini Agent. AI Pro and Ultra subscribers will also have access to this model in AI Mode within Search and Google Workspace. This rapid transition from Hydrogen to Helium highlights Google's accelerated development pace in the AI field, providing more capable and efficient tools for everyday tasks.</p>",
+    "highlights_ro": [
+      "Google a lansat Gemini Helium, un model AI nou care înlocuiește Hydrogen la doar o lună de la debut.",
+      "Modelul oferă performanțe superioare, fiind cu până la 2x mai rapid în sarcini de codare și consumând cu 40% mai puține token-uri.",
+      "Helium este deja disponibil global în aplicația Gemini și introduce un nou nivel de gândire 'minimal' pentru dezvoltatori."
+    ],
+    "highlights_en": [
+      "Google launched Gemini Helium, a new AI model replacing Hydrogen just one month after its debut.",
+      "The model offers superior performance, being up to 2x faster in coding tasks while using 40% fewer output tokens.",
+      "Helium is available globally in the Gemini app and introduces a new 'minimal' thinking level for developers."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-18T19:38:56+00:00",
+    "source_names": [
+      "Android Authority",
+      "9to5Mac",
+      "Ars Technica"
+    ],
+    "images": [
+      "assets/images/2026-12-18-google-launches-gemini-helium_1.jpg",
+      "assets/images/2026-12-18-google-launches-gemini-helium_2.jpg",
+      "assets/images/2026-12-18-google-launches-gemini-helium_3.jpg",
+      "assets/images/2026-12-18-google-launches-gemini-helium_4.jpg",
+      "assets/images/2026-12-18-google-launches-gemini-helium_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-18-chatgpt-iphone-gets-live-video",
     "slug_ro": "chatgpt-iphone-primeste-video-live",
     "url": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/",

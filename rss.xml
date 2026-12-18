@@ -19,6 +19,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-18-moto-razr-flex-week-51-roundup_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Google Launches Gemini Helium: Faster and More Efficient AI Model</title>
+    <link>https://cioc.online/en/posts/2026-12-18-google-launches-gemini-helium/</link>
+    <guid>https://cioc.online/en/posts/2026-12-18-google-launches-gemini-helium/</guid>
+    <description>Google replaces Hydrogen with the new Gemini Helium AI model, optimized for speed, complex tasks, and lower costs for users worldwide.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-18-google-launches-gemini-helium_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>ChatGPT on iPhone gets live video and screen sharing</title>
     <link>https://cioc.online/en/posts/2026-12-18-chatgpt-iphone-gets-live-video/</link>
     <guid>https://cioc.online/en/posts/2026-12-18-chatgpt-iphone-gets-live-video/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-17-redis-security-breach-database-backups/</guid>
     <description>Redis disclosed a security breach exposing customer backups and signing keys. Learn what actions to take if you use APT or RPM repositories.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-17-redis-security-breach-database-backups_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>MacBook Air M5 returns to Black Friday pricing</title>
-    <link>https://cioc.online/en/posts/2026-12-17-macbook-air-m5-price-drop/</link>
-    <guid>https://cioc.online/en/posts/2026-12-17-macbook-air-m5-price-drop/</guid>
-    <description>The 13-inch M5 MacBook Air with 16GB RAM and 512GB storage is back at its $999.99 Black Friday low price at major US retailers.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-17-macbook-air-m5-price-drop_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
