@@ -1,5 +1,43 @@
 [
   {
+    "slug": "2026-12-18-openai-launches-skydive-ai",
+    "slug_ro": "openai-lanseaza-skydive-control-ai",
+    "url": "https://openai.com/index/meet-skydive/",
+    "category": "AI",
+    "virality_score": 10,
+    "focus_keyword_ro": "OpenAI Skydive",
+    "focus_keyword_en": "OpenAI Skydive",
+    "title_ro": "OpenAI lansează Skydive: AI-ul care îți controlează computerul",
+    "title_en": "OpenAI Launches Skydive: AI That Controls Your Computer",
+    "summary": "OpenAI introduces Skydive, a new AI agent for macOS that performs desktop tasks up to 26x faster than previous computer use capabilities.",
+    "summary_ro": "OpenAI introduce Skydive, un nou agent AI pentru macOS care execută sarcini pe desktop de până la 26 de ori mai rapid decât soluțiile anterioare.",
+    "summary_en": "OpenAI introduces Skydive, a new AI agent for macOS that performs desktop tasks up to 26x faster than previous computer use capabilities.",
+    "body_ro": "<h2>O nouă eră pentru productivitatea pe desktop</h2><p>OpenAI a anunțat oficial lansarea <strong>Skydive</strong>, o interfață revoluționară pentru aplicația ChatGPT de desktop pe macOS. Această tehnologie transformă modul în care interacționăm cu software-ul, permițând inteligenței artificiale să execute sarcini complexe direct pe ecranul utilizatorului, la o viteză fără precedent.</p><h2>Performanță și viteză de operare</h2><p>Spre deosebire de instrumentele anterioare, Skydive utilizează familia de modele <strong>GPT-6</strong> pentru a procesa informațiile vizuale și a acționa asupra interfeței grafice. Testele OpenAI indică o viteză de răspuns de până la 26 de ori mai mare în modul 'Fastest' comparativ cu funcțiile anterioare de utilizare a computerului. Această eficiență permite finalizarea sarcinilor complexe în doar două minute, comparativ cu cele 11 minute necesare anterior.</p><h2>Funcționalități cheie pentru utilizatori</h2><p>Skydive nu doar execută comenzi, ci colaborează activ cu utilizatorul. Printre funcțiile principale se numără:</p><ul><li><strong>Navigare în timp real:</strong> AI-ul poate vedea ecranul, poate da click-uri și poate tasta în orice aplicație desktop.</li><li><strong>Interfață vizuală:</strong> Poate suprapune grafice sau adnotări pe ecran pentru a ghida utilizatorul în procesul de învățare a unor unelte software.</li><li><strong>Control vocal și text:</strong> Utilizatorii pot alterna între comenzi vocale și text în aceeași sesiune, adaptându-se stilului de lucru preferat.</li></ul><h2>Disponibilitate și limitări</h2><p>În prezent, Skydive este disponibil pentru utilizatorii ChatGPT Pro și Business Premium pe macOS. OpenAI a precizat că funcționalitatea este momentan restricționată pentru utilizatorii din Spațiul Economic European, Regatul Unit și Elveția, însă lucrează activ la extinderea accesului în aceste regiuni, precum și pe platforma Windows. Utilizatorii pot accesa noua funcție printr-o pictogramă dedicată în colțul din stânga jos al aplicației ChatGPT.</p>",
+    "body_en": "<h2>A new era for desktop productivity</h2><p>OpenAI has officially announced the launch of <strong>Skydive</strong>, a revolutionary interface for the ChatGPT desktop app on macOS. This technology changes how we interact with software, allowing AI to execute complex tasks directly on the user's screen at unprecedented speeds.</p><h2>Performance and operating speed</h2><p>Unlike previous tools, Skydive utilizes the <strong>GPT-6</strong> model family to process visual information and act upon the graphical interface. OpenAI's tests indicate a response speed up to 26 times faster in 'Fastest' mode compared to previous computer use features. This efficiency allows complex tasks to be completed in just two minutes, compared to the 11 minutes required previously.</p><h2>Key features for users</h2><p>Skydive doesn't just execute commands; it actively collaborates with the user. Key features include:</p><ul><li><strong>Real-time navigation:</strong> The AI can see your screen, click, and type in any desktop application.</li><li><strong>Visual interface:</strong> It can overlay graphics or annotations on your screen to guide you through learning software tools.</li><li><strong>Voice and text control:</strong> Users can switch between voice and text commands within the same session, adapting to their preferred workflow.</li></ul><h2>Availability and limitations</h2><p>Currently, Skydive is available for ChatGPT Pro and Business Premium users on macOS. OpenAI noted that the feature is currently restricted for users in the European Economic Area, the United Kingdom, and Switzerland, but they are working to expand access to these regions and to the Windows platform soon. Users can access the new feature via a dedicated icon in the bottom-left corner of the ChatGPT app.</p>",
+    "highlights_ro": [
+      "OpenAI a lansat Skydive, o interfață AI pentru macOS care preia controlul cursorului și tastaturii.",
+      "Sistemul este de până la 26 de ori mai rapid decât funcția anterioară de 'computer use' a ChatGPT.",
+      "Skydive poate naviga, da click-uri și edita în timp real, fiind disponibil pentru utilizatorii Pro și Business."
+    ],
+    "highlights_en": [
+      "OpenAI launched Skydive, an AI interface for macOS that takes control of your mouse and keyboard.",
+      "The system is up to 26 times faster than the previous ChatGPT 'computer use' feature.",
+      "Skydive can navigate, click, and edit in real-time, available for Pro and Business users."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-18T12:23:28.581733+00:00",
+    "source_names": [
+      "OpenAI News"
+    ],
+    "images": [
+      "assets/images/2026-12-18-openai-launches-skydive-ai_1.jpg",
+      "assets/images/2026-12-18-openai-launches-skydive-ai_2.jpg",
+      "assets/images/2026-12-18-openai-launches-skydive-ai_3.jpg",
+      "assets/images/2026-12-18-openai-launches-skydive-ai_4.jpg",
+      "assets/images/2026-12-18-openai-launches-skydive-ai_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-18-chatgpt-apple-watch-dots-agents",
     "slug_ro": "chatgpt-pe-apple-watch-dots",
     "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",

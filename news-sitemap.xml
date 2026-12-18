@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-18-openai-launches-skydive-ai/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T12:23:28.581733+00:00</news:publication_date>
+      <news:title>OpenAI Launches Skydive: AI That Controls Your Computer</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-18-openai-launches-skydive-ai/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T12:23:28.581733+00:00</news:publication_date>
+      <news:title>OpenAI lansează Skydive: AI-ul care îți controlează computerul</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-18-chatgpt-apple-watch-dots-agents/</loc>
     <news:news>
       <news:publication>
@@ -1341,94 +1363,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T13:16:02+00:00</news:publication_date>
       <news:title>Apple crește dobânda contului Apple Savings la 3,75% APY</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-16-apple-fixes-200-mac-vulnerabilities/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T12:08:35+00:00</news:publication_date>
-      <news:title>Apple fixes over 200 security vulnerabilities on Macs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-16-apple-fixes-200-mac-vulnerabilities/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T12:08:35+00:00</news:publication_date>
-      <news:title>Apple repară peste 200 de vulnerabilități pe Mac-uri</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-16-apple-holiday-shipping-deadlines/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T12:04:49+00:00</news:publication_date>
-      <news:title>Apple Holiday Shipping Deadlines for Christmas Delivery</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-16-apple-holiday-shipping-deadlines/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T12:04:49+00:00</news:publication_date>
-      <news:title>Termene limită pentru livrarea cadourilor Apple de Crăciun</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-16-critical-gitlab-vite-security-flaws/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T11:24:34+00:00</news:publication_date>
-      <news:title>Critical Security Flaws Found in GitLab and Vite</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-16-critical-gitlab-vite-security-flaws/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T11:24:34+00:00</news:publication_date>
-      <news:title>Atenție la GitLab și Vite: Vulnerabilități critice descoperite</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-16-microsoft-fixes-windows-hello-boot-issues/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T10:54:04+00:00</news:publication_date>
-      <news:title>Microsoft fixes Windows Hello and boot issues</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-16-microsoft-fixes-windows-hello-boot-issues/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T10:54:04+00:00</news:publication_date>
-      <news:title>Microsoft repară erorile Windows Hello și problemele de boot</news:title>
     </news:news>
   </url>
 </urlset>
