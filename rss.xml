@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>ChatGPT Launches on Apple Watch with Dots Agent Support</title>
+    <link>https://cioc.online/en/posts/2026-12-18-chatgpt-apple-watch-dots-launch/</link>
+    <guid>https://cioc.online/en/posts/2026-12-18-chatgpt-apple-watch-dots-launch/</guid>
+    <description>OpenAI brings ChatGPT to Apple Watch. Access your AI Dots agents directly from your wrist or Mac menu bar with new task-oriented features.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-18-chatgpt-apple-watch-dots-launch_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Samsung Galaxy Watch Detects Sleep Apnea Signs</title>
     <link>https://cioc.online/en/posts/2026-12-17-samsung-galaxy-watch-sleep-apnea-study/</link>
     <guid>https://cioc.online/en/posts/2026-12-17-samsung-galaxy-watch-sleep-apnea-study/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-16-plexamp-brings-pins-to-carplay/</guid>
     <description>Plexamp 4.75.0 introduces music pins to CarPlay, unlimited offline downloads, and performance improvements for your personal music library.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-16-plexamp-brings-pins-to-carplay_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple Releases New Firmware for Beats Solo Buds</title>
-    <link>https://cioc.online/en/posts/2026-12-16-beats-solo-buds-firmware-update/</link>
-    <guid>https://cioc.online/en/posts/2026-12-16-beats-solo-buds-firmware-update/</guid>
-    <description>Apple has released a new firmware update for the Beats Solo Buds. Learn how to install version 3B326 on your device.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-16-beats-solo-buds-firmware-update_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
