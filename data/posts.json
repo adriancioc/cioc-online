@@ -142,6 +142,40 @@
     ]
   },
   {
+    "slug": "2026-12-17-google-better-together-update-sync",
+    "slug_ro": "update-google-better-together-android",
+    "url": "https://9to5google.com/2026/12/17/googlebook-better-together-updates/",
+    "category": "TECH",
+    "virality_score": 7,
+    "focus_keyword_ro": "Google Better Together update",
+    "focus_keyword_en": "Google Better Together update",
+    "title_ro": "Update pentru Google Better Together: Sincronizare mai bună",
+    "title_en": "Google Better Together Update Improves Sync Features",
+    "summary": "Google is rolling out improvements to the Better Together suite on Android and Googlebook, focusing on notification sync and app casting.",
+    "summary_ro": "Google îmbunătățește suita Better Together pe Android și Googlebook pentru o sincronizare mai rapidă a notificărilor și aplicațiilor.",
+    "summary_en": "Google is rolling out improvements to the Better Together suite on Android and Googlebook, focusing on notification sync and app casting.",
+    "body_ro": "<h2>Sincronizare îmbunătățită între dispozitivele tale</h2><p>Google continuă să rafineze ecosistemul său de dispozitive prin actualizări constante ale suitei <strong>Better Together</strong>. Această funcționalitate, care permite interconectarea fluidă între telefoanele Android și laptopurile Googlebook, a primit recent o serie de optimizări menite să elimine latențele și erorile de comunicare între terminale.</p><h2>Ce aduce nou actualizarea Better Together</h2><p>Principala noutate vizează <strong>sincronizarea notificărilor</strong>. În versiunile anterioare, utilizatorii raportau întârzieri în primirea alertelor pe laptop, chiar dacă telefonul era conectat. Noul update rezolvă aceste probleme, asigurând o oglindire aproape instantanee a notificărilor. Mai mult, funcția <strong>Cast My Apps</strong> a fost optimizată pentru a permite lansarea rapidă a aplicațiilor de pe telefon direct pe ecranul Googlebook, fără a mai fi necesară configurarea manuală a fiecărei sesiuni.</p><h2>Cum să instalezi update-ul</h2><p>Pentru a beneficia de aceste îmbunătățiri, procesul de actualizare este integrat direct în serviciile de sistem. Nu este nevoie de descărcarea unor pachete externe. Pașii sunt simpli și trebuie urmați pe ambele dispozitive:</p><ul><li>Accesează meniul <strong>Setări</strong> pe telefonul tău Android.</li><li>Navighează către secțiunea <strong>Google</strong> și apasă pe numele tău.</li><li>Selectează <strong>Toate serviciile</strong>, apoi intră în <strong>Servicii de sistem</strong>.</li><li>Verifică dacă există actualizări disponibile și instalează-le.</li><li>După finalizarea procesului, este obligatoriu să <strong>repornești ambele dispozitive</strong> pentru ca noile setări să fie aplicate corect.</li></ul><h2>De ce contează această integrare</h2><p>Într-o piață dominată de soluții proprietare, efortul Google de a crea un mediu de lucru unitar între Android și Googlebook este esențial pentru productivitate. Prin reducerea fricțiunii dintre dispozitive, utilizatorii pot trece de la lucrul pe mobil la cel pe laptop fără a pierde fluxul de lucru. Această actualizare demonstrează angajamentul companiei de a oferi o experiență coerentă, indiferent de hardware-ul utilizat, atâta timp cât acesta rulează serviciile Google actualizate la zi.</p>",
+    "body_en": "<h2>Enhanced Synchronization for Your Devices</h2><p>Google continues to refine its device ecosystem through constant updates to the <strong>Better Together</strong> suite. This functionality, which allows for seamless interconnection between Android phones and Googlebook laptops, has recently received a series of optimizations designed to eliminate latency and communication errors between terminals.</p><h2>What the Better Together Update Brings</h2><p>The main novelty targets <strong>notification synchronization</strong>. In previous versions, users reported delays in receiving alerts on their laptops, even when the phone was connected. The new update resolves these issues, ensuring near-instant mirroring of notifications. Furthermore, the <strong>Cast My Apps</strong> feature has been optimized to allow for the quick launch of apps from the phone directly to the Googlebook screen, without the need for manual configuration of each session.</p><h2>How to Install the Update</h2><p>To benefit from these improvements, the update process is integrated directly into system services. There is no need to download external packages. The steps are simple and must be followed on both devices:</p><ul><li>Access the <strong>Settings</strong> menu on your Android phone.</li><li>Navigate to the <strong>Google</strong> section and tap on your name.</li><li>Select <strong>All services</strong>, then enter <strong>System services</strong>.</li><li>Check for available updates and install them.</li><li>After the process is complete, it is mandatory to <strong>restart both devices</strong> for the new settings to be applied correctly.</li></ul><h2>Why This Integration Matters</h2><p>In a market dominated by proprietary solutions, Google's effort to create a unified work environment between Android and Googlebook is essential for productivity. By reducing friction between devices, users can switch from working on mobile to working on a laptop without losing their workflow. This update demonstrates the company's commitment to providing a coherent experience, regardless of the hardware used, as long as it runs updated Google services.</p>",
+    "highlights_ro": [
+      "Google lansează îmbunătățiri pentru suita Better Together pe Android și Googlebook.",
+      "Update-ul vizează sincronizarea notificărilor și funcția Cast My Apps între dispozitive.",
+      "Utilizatorii trebuie să verifice setările de sistem și să repornească ambele dispozitive."
+    ],
+    "highlights_en": [
+      "Google is rolling out improvements to the Better Together suite for Android and Googlebook.",
+      "The update enhances notification synchronization and the Cast My Apps functionality.",
+      "Users should check system services settings and restart both devices to apply changes."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-17T22:31:48+00:00",
+    "source_names": [
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-17-google-better-together-update-sync_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-17-most-popular-iphone-apps-2026",
     "slug_ro": "cele-mai-populare-aplicatii-iphone-2026",
     "url": "https://www.engadget.com/2348907/apple-top-free-iphone-apps-2026/",
