@@ -1,5 +1,44 @@
 [
   {
+    "slug": "2026-12-18-gta-vi-on-samsung-smart-tv",
+    "slug_ro": "gta-vi-pe-samsung-smart-tv",
+    "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
+    "category": "GADGETURI",
+    "virality_score": 10,
+    "focus_keyword_ro": "GTA VI Samsung Smart TV",
+    "focus_keyword_en": "GTA VI Samsung Smart TV",
+    "title_ro": "GTA VI este acum disponibil pe televizoarele Samsung prin cloud",
+    "title_en": "GTA VI is now playable on Samsung Smart TVs via Cloud",
+    "summary": "Play Grand Theft Auto VI directly on your Samsung TV via Xbox Cloud Gaming. Learn how it works and what you need for this gaming experience.",
+    "summary_ro": "Joacă Grand Theft Auto VI direct pe televizorul tău Samsung prin Xbox Cloud Gaming. Află cum funcționează și ce ai nevoie pentru această experiență.",
+    "summary_en": "Play Grand Theft Auto VI directly on your Samsung TV via Xbox Cloud Gaming. Learn how it works and what you need for this gaming experience.",
+    "body_ro": "<h2>GTA VI vine pe ecranele Samsung fără consolă</h2><p>Samsung Electronics a anunțat o schimbare majoră pentru fanii seriei Grand Theft Auto. Cel mai așteptat joc al generației, GTA VI, este acum disponibil pentru streaming direct pe televizoarele Samsung prin intermediul platformei Xbox Cloud Gaming, integrată în Samsung Gaming Hub. Această mișcare transformă televizoarele inteligente ale producătorului sud-coreean în console virtuale, eliminând necesitatea achiziționării unui hardware dedicat precum Xbox Series X sau PlayStation 5.</p><h2>Cum funcționează experiența de gaming în cloud</h2><p>Pentru a accesa jocul, utilizatorii trebuie să acceseze Samsung Gaming Hub direct de pe televizorul lor compatibil. Procesul este simplu: te loghezi în contul tău de Xbox, te asiguri că ai achiziționat titlul și poți începe sesiunea de joc. Testele recente realizate pe modele precum Samsung M70H au arătat că experiența este surprinzător de fluidă, oferind o calitate vizuală constantă și un input lag redus, chiar și în condiții de rețea Wi-Fi standard.</p><h2>Limitări și cerințe tehnice</h2><p>Deși tehnologia de streaming a evoluat considerabil, există câteva aspecte de luat în calcul. În primul rând, GTA VI nu este inclus în abonamentul Game Pass, ceea ce înseamnă că utilizatorii trebuie să cumpere jocul separat. În al doilea rând, calitatea finală a imaginii și stabilitatea sesiunii depind direct de viteza și latența conexiunii tale la internet. Deși streaming-ul elimină nevoia de consolă, o conexiune stabilă prin cablu Ethernet este recomandată pentru a evita eventualele artefacte vizuale sau sacadări în momentele intense de acțiune din joc.</p><h2>Viitorul gaming-ului pe Smart TV</h2><p>Această integrare marchează un pas important în strategia Samsung de a domina segmentul de divertisment digital. Prin transformarea televizoarelor în hub-uri de gaming, compania atrage o categorie de utilizatori care doresc acces la titluri AAA fără investiții masive în hardware. Rămâne de văzut cum va evolua această tehnologie pe măsură ce titlurile devin tot mai complexe, însă, pentru moment, GTA VI pe un ecran mare, fără consolă, reprezintă o realizare tehnică impresionantă.</p>",
+    "body_en": "<h2>GTA VI arrives on Samsung screens without a console</h2><p>Samsung Electronics has announced a major shift for fans of the Grand Theft Auto series. The most anticipated game of the generation, GTA VI, is now available for streaming directly on Samsung TVs through the Xbox Cloud Gaming platform, integrated into the Samsung Gaming Hub. This move turns the South Korean manufacturer's smart TVs into virtual consoles, eliminating the need to purchase dedicated hardware like the Xbox Series X or PlayStation 5.</p><h2>How the cloud gaming experience works</h2><p>To access the game, users need to open the Samsung Gaming Hub directly on their compatible TV. The process is straightforward: log into your Xbox account, ensure you have purchased the title, and you can start your gaming session. Recent tests conducted on models like the Samsung M70H have shown that the experience is surprisingly fluid, providing consistent visual quality and low input lag, even under standard Wi-Fi network conditions.</p><h2>Limitations and technical requirements</h2><p>While streaming technology has evolved significantly, there are a few aspects to consider. First, GTA VI is not included in the Game Pass subscription, meaning users must purchase the game separately. Second, the final image quality and session stability depend directly on the speed and latency of your internet connection. Although streaming eliminates the need for a console, a stable Ethernet cable connection is recommended to avoid potential visual artifacts or stuttering during intense moments of action in the game.</p><h2>The future of gaming on Smart TV</h2><p>This integration marks an important step in Samsung's strategy to dominate the digital entertainment segment. By turning TVs into gaming hubs, the company attracts a category of users who want access to AAA titles without massive hardware investments. It remains to be seen how this technology will evolve as titles become more complex, but for now, GTA VI on a big screen without a console is an impressive technical achievement.</p>",
+    "highlights_ro": [
+      "Samsung a integrat suportul pentru GTA VI prin Xbox Cloud Gaming în Samsung Gaming Hub.",
+      "Poți juca titlul direct pe televizoarele compatibile, fără a avea nevoie de o consolă fizică.",
+      "Experiența necesită achiziția jocului și un abonament Xbox activ pentru streaming."
+    ],
+    "highlights_en": [
+      "Samsung has integrated GTA VI support via Xbox Cloud Gaming in the Samsung Gaming Hub.",
+      "You can play the title directly on compatible TVs without needing a physical console.",
+      "The experience requires purchasing the game and an active Xbox account for streaming."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-18T08:00:00+00:00",
+    "source_names": [
+      "Samsung Newsroom",
+      "Tom's Guide"
+    ],
+    "images": [
+      "assets/images/2026-12-18-gta-vi-on-samsung-smart-tv_1.jpg",
+      "assets/images/2026-12-18-gta-vi-on-samsung-smart-tv_2.jpg",
+      "assets/images/2026-12-18-gta-vi-on-samsung-smart-tv_3.jpg",
+      "assets/images/2026-12-18-gta-vi-on-samsung-smart-tv_4.jpg",
+      "assets/images/2026-12-18-gta-vi-on-samsung-smart-tv_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-18-chatgpt-apple-watch-dots-launch",
     "slug_ro": "chatgpt-pe-apple-watch-dots",
     "url": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/",

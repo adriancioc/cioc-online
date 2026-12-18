@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>GTA VI is now playable on Samsung Smart TVs via Cloud</title>
+    <link>https://cioc.online/en/posts/2026-12-18-gta-vi-on-samsung-smart-tv/</link>
+    <guid>https://cioc.online/en/posts/2026-12-18-gta-vi-on-samsung-smart-tv/</guid>
+    <description>Play Grand Theft Auto VI directly on your Samsung TV via Xbox Cloud Gaming. Learn how it works and what you need for this gaming experience.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-18-gta-vi-on-samsung-smart-tv_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>ChatGPT Launches on Apple Watch with Dots Agent Support</title>
     <link>https://cioc.online/en/posts/2026-12-18-chatgpt-apple-watch-dots-launch/</link>
     <guid>https://cioc.online/en/posts/2026-12-18-chatgpt-apple-watch-dots-launch/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-16-resy-offline-security-incident/</guid>
     <description>Resy confirmed it investigated suspicious activity on its systems that knocked its restaurant booking service offline for over seven hours.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-16-resy-offline-security-incident_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google Launches Gemini Live Duplex 1: The AI That Sees and Listens</title>
-    <link>https://cioc.online/en/posts/2026-12-16-google-launches-gemini-live-duplex-1/</link>
-    <guid>https://cioc.online/en/posts/2026-12-16-google-launches-gemini-live-duplex-1/</guid>
-    <description>Google introduces Gemini Live Duplex 1, a new full-duplex AI model capable of real-time interaction, seeing, listening, and speaking simultaneously.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-16-google-launches-gemini-live-duplex-1_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
