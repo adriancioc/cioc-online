@@ -134,6 +134,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-17-google-play-2026-updates/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T17:00:00+00:00</news:publication_date>
+      <news:title>Google Play 2026: Key Features and Updates</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-17-google-play-2026-updates/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T17:00:00+00:00</news:publication_date>
+      <news:title>Google Play în 2026: Ce noutăți au apărut pentru utilizatori</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-17-google-green-light-ai-traffic/</loc>
     <news:news>
       <news:publication>
@@ -1253,182 +1275,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T08:00:00+00:00</news:publication_date>
       <news:title>Cercetători Samsung, numiți IEEE Fellows pentru inovații tehnologice</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-16-android-18-beta-shortcuts-badges/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T00:59:00+00:00</news:publication_date>
-      <news:title>Android 18 Beta: New Lockscreen Shortcuts and Badges</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-16-android-18-beta-shortcuts-badges/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T00:59:00+00:00</news:publication_date>
-      <news:title>Android 18 Beta: Scurtături noi și notificări numerice</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-16-openai-daybreak-brex-security/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T00:00:00+00:00</news:publication_date>
-      <news:title>OpenAI Daybreak: How Brex Speeds Up Security Reviews</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-16-openai-daybreak-brex-security/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T00:00:00+00:00</news:publication_date>
-      <news:title>OpenAI Daybreak: Cum accelerează Brex reviziile de securitate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-15-ios-zero-day-hotd0g-exploit/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T22:04:52+00:00</news:publication_date>
-      <news:title>Major iOS Zero-Day Exploit Exposed: What You Need to Know</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-15-ios-zero-day-hotd0g-exploit/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T22:04:52+00:00</news:publication_date>
-      <news:title>Vulnerabilitate zero-day majoră descoperită în iOS: Ce trebuie să știi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-15-gemini-voice-texting-bug/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T21:45:37+00:00</news:publication_date>
-      <news:title>Google Gemini bug breaks hands-free texting on Android</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-15-gemini-voice-texting-bug/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T21:45:37+00:00</news:publication_date>
-      <news:title>Google Gemini are probleme: Mesajele hands-free nu mai funcționează</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-15-android-xr-on-htc-vive/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T21:12:44+00:00</news:publication_date>
-      <news:title>Android XR running on HTC Vive: Impressive VR Mod</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-15-android-xr-on-htc-vive/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T21:12:44+00:00</news:publication_date>
-      <news:title>Android XR rulează pe HTC Vive: Modding spectaculos pentru VR</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-15-google-launches-gemini-decision-2/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T21:00:00+00:00</news:publication_date>
-      <news:title>Google Launches Gemini Decision 2: Faster AI for Complex Decisions</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-15-google-launches-gemini-decision-2/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T21:00:00+00:00</news:publication_date>
-      <news:title>Google lansează Gemini Decision 2: AI mai rapid pentru decizii complexe</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-15-samsung-global-goals-impact/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T21:00:00+00:00</news:publication_date>
-      <news:title>Samsung Global Goals: Turning Galaxy Usage Into Real-World Change</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-15-samsung-global-goals-impact/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T21:00:00+00:00</news:publication_date>
-      <news:title>Samsung Global Goals: Cum ajută utilizatorii Galaxy cauzele globale</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-15-redsys-payment-gateway-breach-500k-cards/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T20:53:52+00:00</news:publication_date>
-      <news:title>Major Redsys Breach: 500,000 Credit Cards Exposed</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-15-redsys-payment-gateway-breach-500k-cards/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15T20:53:52+00:00</news:publication_date>
-      <news:title>Breach major la Redsys: 500.000 de carduri bancare expuse</news:title>
     </news:news>
   </url>
 </urlset>

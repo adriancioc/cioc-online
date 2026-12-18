@@ -212,6 +212,41 @@
     ]
   },
   {
+    "slug": "2026-12-17-google-play-2026-updates",
+    "slug_ro": "noutati-google-play-2026",
+    "url": "https://blog.google/products-and-platforms/platforms/google-play/2026-wrapped/",
+    "category": "APLICAȚII",
+    "virality_score": 7,
+    "focus_keyword_ro": "Google Play 2026",
+    "focus_keyword_en": "Google Play 2026",
+    "title_ro": "Google Play în 2026: Ce noutăți au apărut pentru utilizatori",
+    "title_en": "Google Play 2026: Key Features and Updates",
+    "summary": "Google Play 2026 recap: Discover new features like Play Shorts, Ask Play, and Gemini integration for better app and game discovery.",
+    "summary_ro": "Google Play a introdus în 2026 funcții precum Play Shorts, Ask Play și integrarea Gemini pentru o descoperire mai rapidă a aplicațiilor și jocurilor.",
+    "summary_en": "Google Play 2026 recap: Discover new features like Play Shorts, Ask Play, and Gemini integration for better app and game discovery.",
+    "body_ro": "<h2>Evoluția Google Play în 2026</h2><p>Google a publicat recent bilanțul pentru ecosistemul Google Play pe anul 2026, evidențiind schimbările majore aduse platformei. Obiectivul principal a fost simplificarea modului în care utilizatorii descoperă aplicații și jocuri, dar și îmbunătățirea experienței de gaming pe mai multe dispozitive.</p><h2>Funcții noi pentru descoperire</h2><p>Cea mai vizibilă schimbare este introducerea <strong>Play Shorts</strong>, o funcție care permite previzualizarea rapidă a conținutului din aplicații și jocuri. Aceasta este completată de <strong>Ask Play</strong>, un instrument bazat pe inteligență artificială care ajută utilizatorii să găsească exact ceea ce caută prin interogări naturale. Mai mult, integrarea directă a magazinului în aplicația <strong>Gemini</strong> facilitează acum descoperirea de conținut fără a părăsi mediul de lucru al asistentului AI.</p><h2>Gaming și experiențe cross-platform</h2><p>Pentru pasionații de jocuri, Google a extins opțiunile de interacțiune. <strong>Play Games Sidekick</strong> a fost lansat pentru a menține jucătorii conectați la acțiune chiar și atunci când utilizează alte funcții pe mobil. De asemenea, sistemul de <strong>Leagues and Sprints</strong> aduce un element competitiv mai pronunțat, în timp ce <strong>Play Games Rewards</strong> oferă beneficii directe pentru activitatea din jocuri. Aceste funcții sunt concepute pentru a funcționa fluid atât pe telefoane, cât și pe PC-uri, consolidând ecosistemul Google.</p><h2>Instrumente pentru dezvoltatori</h2><p>Deși utilizatorii finali beneficiază de funcțiile noi, Google a investit masiv și în ecosistemul de dezvoltatori. Noile instrumente lansate în 2026 vizează trei piloni principali: îmbunătățirea calității aplicațiilor, eficientizarea fluxurilor de lucru zilnice și optimizarea veniturilor. De asemenea, au fost introduse măsuri suplimentare de securitate pentru a proteja afacerile dezvoltatorilor împotriva amenințărilor emergente. Aceste actualizări reflectă dorința Google de a menține Google Play ca fiind cea mai robustă platformă de distribuție digitală la nivel mondial.</p>",
+    "body_en": "<h2>The Evolution of Google Play in 2026</h2><p>Google has released its year-end recap for the Google Play ecosystem, highlighting significant shifts in how users interact with the platform. The primary focus throughout 2026 has been on simplifying discovery and enhancing the gaming experience across mobile and desktop environments.</p><h2>New Discovery Features</h2><p>The most notable addition is <strong>Play Shorts</strong>, a feature designed to provide quick, engaging previews of apps and games. This is paired with <strong>Ask Play</strong>, an AI-powered tool that helps users find specific content through natural language queries. Furthermore, the integration of Google Play directly into the <strong>Gemini app</strong> allows users to discover and install content seamlessly without leaving their AI assistant interface.</p><h2>Gaming and Cross-Platform Growth</h2><p>For gamers, Google has expanded its feature set significantly. <strong>Play Games Sidekick</strong> allows users to stay engaged with their games while multitasking on mobile devices. Competitive elements like <strong>Leagues and Sprints</strong> have been introduced to boost engagement, while <strong>Play Games Rewards</strong> provides tangible perks for active players. These features are built to function across both mobile and PC, bridging the gap between different hardware platforms.</p><h2>Developer Ecosystem Improvements</h2><p>Beyond user-facing features, Google has introduced a suite of tools for developers. The 2026 updates focus on elevating app quality, streamlining daily workflows, and optimizing revenue streams. Additionally, new security protocols have been implemented to protect developer businesses from evolving digital threats. These updates underscore Google's commitment to maintaining a robust, secure, and profitable environment for developers worldwide, ensuring that the Google Play Store remains a premier destination for high-quality software.</p>",
+    "highlights_ro": [
+      "Google a publicat recapitularea anuală pentru ecosistemul Play.",
+      "Au fost lansate funcții noi precum Play Shorts, Ask Play și integrarea Gemini.",
+      "Google pune accent pe experiențe cross-platform între mobil și PC."
+    ],
+    "highlights_en": [
+      "Google released its year-end recap for the Play ecosystem.",
+      "New features include Play Shorts, Ask Play, and Gemini integration.",
+      "Focus remains on cross-platform gaming and developer tools."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-17T17:00:00+00:00",
+    "source_names": [
+      "Google The Keyword"
+    ],
+    "images": [
+      "assets/images/2026-12-17-google-play-2026-updates_1.jpg",
+      "assets/images/2026-12-17-google-play-2026-updates_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-17-google-green-light-ai-traffic",
     "slug_ro": "google-green-light-ai-trafic",
     "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/",
