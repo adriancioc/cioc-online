@@ -54,6 +54,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-18-chatgpt-apple-watch-dots-agents_1.jpg" medium="image" />
   </item>
   <item>
+    <title>OpenAI Launches GPT-Live-1.2 with Full-Duplex Video</title>
+    <link>https://cioc.online/en/posts/2026-12-18-openai-launches-gpt-live-1-2/</link>
+    <guid>https://cioc.online/en/posts/2026-12-18-openai-launches-gpt-live-1-2/</guid>
+    <description>OpenAI introduces GPT-Live-1.2, a new AI model with native full-duplex video support, allowing real-time interaction on iOS and Android.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-18-openai-launches-gpt-live-1-2_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Samsung and NVIDIA Bring HDR10+ Gaming to GeForce NOW</title>
     <link>https://cioc.online/en/posts/2026-12-18-samsung-nvidia-hdr10-plus-gaming/</link>
     <guid>https://cioc.online/en/posts/2026-12-18-samsung-nvidia-hdr10-plus-gaming/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-17-google-green-light-ai-traffic/</guid>
     <description>Google uses AI and Google Maps data to optimize traffic lights and reduce emissions in cities through the Green Light initiative.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-17-google-green-light-ai-traffic_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google Finance Officially Launches on iOS</title>
-    <link>https://cioc.online/en/posts/2026-12-17-google-finance-launches-on-ios/</link>
-    <guid>https://cioc.online/en/posts/2026-12-17-google-finance-launches-on-ios/</guid>
-    <description>Google Finance is now available on iOS. Track real-time market data and financial insights directly from your iPhone.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-17-google-finance-launches-on-ios_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

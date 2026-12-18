@@ -256,6 +256,43 @@
     ]
   },
   {
+    "slug": "2026-12-18-openai-launches-gpt-live-1-2",
+    "slug_ro": "openai-lanseaza-gpt-live-1-2",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "category": "AI",
+    "virality_score": 10,
+    "focus_keyword_ro": "GPT-Live-1.2",
+    "focus_keyword_en": "GPT-Live-1.2",
+    "title_ro": "OpenAI lansează GPT-Live-1.2 cu suport video full-duplex",
+    "title_en": "OpenAI Launches GPT-Live-1.2 with Full-Duplex Video",
+    "summary": "OpenAI introduces GPT-Live-1.2, a new AI model with native full-duplex video support, allowing real-time interaction on iOS and Android.",
+    "summary_ro": "OpenAI introduce GPT-Live-1.2, noul model AI care vede, aude și vorbește simultan prin video full-duplex în timp real pe iOS și Android.",
+    "summary_en": "OpenAI introduces GPT-Live-1.2, a new AI model with native full-duplex video support, allowing real-time interaction on iOS and Android.",
+    "body_ro": "<h2>O nouă eră pentru interacțiunea cu AI</h2><p>OpenAI a anunțat oficial lansarea modelului <strong>GPT-Live-1.2</strong>, o evoluție semnificativă care aduce suport nativ pentru video full-duplex. Această tehnologie permite ChatGPT să vadă, să asculte și să vorbească în același timp, oferind o experiență de conversație mult mai naturală și utilă pentru utilizatorii de zi cu zi.</p><h2>Cum funcționează video-ul în timp real</h2><p>Spre deosebire de versiunile anterioare, GPT-Live-1.2 poate procesa fluxuri video live. Această capacitate transformă asistentul AI într-un partener vizual capabil să ofere ghidaj pas cu pas pentru diverse activități. De exemplu, poți îndrepta camera telefonului către un obiect pe care încerci să îl asamblezi, iar AI-ul îți va oferi instrucțiuni în timp real pe măsură ce progresezi.</p><p>De asemenea, funcția de partajare a ecranului permite utilizatorilor să discute despre documente sau aplicații direct cu modelul, facilitând rezolvarea problemelor complexe fără a fi nevoie de descrieri textuale detaliate. <strong>Securitatea rămâne o prioritate</strong>, camera fiind activă doar atunci când utilizatorul inițiază sesiunea video.</p><h2>Disponibilitate și îmbunătățiri lingvistice</h2><p>GPT-Live-1.2 devine modelul implicit pentru utilizatorii ChatGPT Plus, Pro, Business și Enterprise pe iOS și Android. Pentru planurile gratuite, OpenAI a introdus varianta <em>GPT-Live-1.2 Quip</em>, care aduce îmbunătățiri notabile în ceea ce privește percepția audio și respectarea instrucțiunilor.</p><p>Pe lângă capabilitățile tehnice, OpenAI a extins paleta de voci disponibile. Utilizatorii pot alege acum din 41 de voci unice, acoperind 11 limbi, inclusiv arabă egipteană, mandarină, spaniolă și turcă. Această diversitate asigură o experiență mai autentică pentru utilizatorii din întreaga lume.</p><h2>Performanță și API pentru dezvoltatori</h2><p>Conform benchmark-urilor interne, GPT-Live-1.2 a depășit sau egalat majoritatea modelelor concurente în testele de voce și video. Dezvoltatorii pot integra acum aceste capabilități video full-duplex în propriile aplicații prin intermediul OpenAI API, beneficiind de aceleași funcții avansate de procesare în timp real.</p><p>Această lansare marchează un pas important către un asistent AI care nu doar procesează informații, ci înțelege contextul vizual al utilizatorului, făcând tehnologia mult mai accesibilă și practică pentru sarcini din lumea reală.</p>",
+    "body_en": "<h2>A New Era for AI Interaction</h2><p>OpenAI has officially announced the launch of <strong>GPT-Live-1.2</strong>, a significant evolution that brings native support for full-duplex video. This technology allows ChatGPT to see, hear, and speak simultaneously, providing a much more natural and useful conversational experience for daily users.</p><h2>How Real-Time Video Works</h2><p>Unlike previous versions, GPT-Live-1.2 can process live video streams. This capability transforms the AI assistant into a visual partner capable of providing step-by-step guidance for various activities. For example, you can point your phone camera at an object you are trying to assemble, and the AI will provide real-time instructions as you progress.</p><p>Additionally, the screen sharing feature allows users to discuss documents or apps directly with the model, facilitating the resolution of complex problems without the need for detailed text descriptions. <strong>Security remains a priority</strong>, as the camera is only active when the user initiates the live video session.</p><h2>Availability and Language Improvements</h2><p>GPT-Live-1.2 is now the default model for ChatGPT Plus, Pro, Business, and Enterprise users on iOS and Android. For free plans, OpenAI has introduced the <em>GPT-Live-1.2 Quip</em> variant, which brings notable improvements in audio perception and instruction following.</p><p>Beyond technical capabilities, OpenAI has expanded the range of available voices. Users can now choose from 41 unique voices covering 11 languages, including Egyptian Arabic, Mandarin, Spanish, and Turkish. This diversity ensures a more authentic experience for users worldwide.</p><h2>Performance and API for Developers</h2><p>According to internal benchmarks, GPT-Live-1.2 has outperformed or tied most competing models in voice and video tests. Developers can now integrate these full-duplex video capabilities into their own applications via the OpenAI API, benefiting from the same advanced real-time processing features.</p><p>This launch marks an important step toward an AI assistant that not only processes information but understands the user's visual context, making technology much more accessible and practical for real-world tasks.</p>",
+    "highlights_ro": [
+      "OpenAI a lansat GPT-Live-1.2, un model AI capabil să proceseze video, voce și text simultan.",
+      "Funcția permite asistență video în timp real pentru sarcini practice, precum reparații sau traduceri.",
+      "Modelul este disponibil acum pentru utilizatorii Plus, Pro și Enterprise, cu 15 voci noi adăugate."
+    ],
+    "highlights_en": [
+      "OpenAI released GPT-Live-1.2, an AI model capable of processing video, audio, and text simultaneously.",
+      "The feature enables real-time visual assistance for tasks like repairs, translations, and screen sharing.",
+      "The model is now available for Plus, Pro, and Enterprise users, featuring 15 new voice options."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-18T08:00:00+00:00",
+    "source_names": [
+      "OpenAI News"
+    ],
+    "images": [
+      "assets/images/2026-12-18-openai-launches-gpt-live-1-2_1.jpg",
+      "assets/images/2026-12-18-openai-launches-gpt-live-1-2_2.jpg",
+      "assets/images/2026-12-18-openai-launches-gpt-live-1-2_3.jpg",
+      "assets/images/2026-12-18-openai-launches-gpt-live-1-2_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-18-samsung-nvidia-hdr10-plus-gaming",
     "slug_ro": "samsung-nvidia-hdr10-plus-gaming",
     "url": "https://news.samsung.com/global/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now",
