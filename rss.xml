@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Google Introduces Gemini Helium: Faster and More Efficient AI</title>
+    <link>https://cioc.online/en/posts/2026-12-18-google-introduces-gemini-helium/</link>
+    <guid>https://cioc.online/en/posts/2026-12-18-google-introduces-gemini-helium/</guid>
+    <description>Google launches Gemini Helium, a new AI model optimized for speed, efficiency, and complex coding tasks. Learn about its key features.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-18-google-introduces-gemini-helium_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>OpenAI Launches Skydive: AI That Controls Your Computer</title>
     <link>https://cioc.online/en/posts/2026-12-18-openai-launches-skydive-ai/</link>
     <guid>https://cioc.online/en/posts/2026-12-18-openai-launches-skydive-ai/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-17-google-finance-launches-on-ios/</guid>
     <description>Google Finance is now available on iOS. Track real-time market data and financial insights directly from your iPhone.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-17-google-finance-launches-on-ios_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple Begins Testing iOS 27.3.1: What to Expect</title>
-    <link>https://cioc.online/en/posts/2026-12-17-apple-testing-ios-27-3-1/</link>
-    <guid>https://cioc.online/en/posts/2026-12-17-apple-testing-ios-27-3-1/</guid>
-    <description>Apple has started internal testing for iOS 27.3.1. Learn what this minor update brings and when it might be released to users.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-17-apple-testing-ios-27-3-1_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

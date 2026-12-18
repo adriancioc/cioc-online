@@ -1,5 +1,43 @@
 [
   {
+    "slug": "2026-12-18-google-introduces-gemini-helium",
+    "slug_ro": "google-lanseaza-gemini-helium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "category": "AI",
+    "virality_score": 9,
+    "focus_keyword_ro": "Google Gemini Helium",
+    "focus_keyword_en": "Google Gemini Helium",
+    "title_ro": "Google lansează Gemini Helium: AI mai rapid și mai eficient",
+    "title_en": "Google Introduces Gemini Helium: Faster and More Efficient AI",
+    "summary": "Google launches Gemini Helium, a new AI model optimized for speed, efficiency, and complex coding tasks. Learn about its key features.",
+    "summary_ro": "Google introduce Gemini Helium, un nou model AI optimizat pentru viteză, eficiență și sarcini complexe de coding. Află ce aduce nou.",
+    "summary_en": "Google launches Gemini Helium, a new AI model optimized for speed, efficiency, and complex coding tasks. Learn about its key features.",
+    "body_ro": "<h2>O nouă eră a eficienței cu Gemini Helium</h2><p>Google a anunțat oficial lansarea Gemini Helium, cel mai nou model din familia sa de inteligență artificială, conceput special pentru a echilibra performanța ridicată cu viteza și eficiența necesare fluxurilor de lucru intense. Într-o piață dominată de modele masive, Helium se remarcă prin capacitatea de a gestiona sarcini multi-pas și proiecte complexe de programare cu o latență redusă.</p><h2>Performanță superioară și costuri reduse</h2><p>Conform datelor furnizate de Google, Gemini Helium depășește predecesorul său, Gemini Hydrogen, în aproape toate testele de productivitate. La setările implicite, Helium reușește să atingă același scor de inteligență ca Hydrogen, dar utilizând cu peste 40% mai puțini tokeni de ieșire. Această optimizare se traduce direct într-o eficiență financiară mai bună pentru dezvoltatori și companii.</p><p>În testele interne de programare, Helium a demonstrat o viteză de execuție de până la două ori mai mare în sarcinile complexe. Mai mult, rata de eroare în editarea codului a scăzut semnificativ, reducând nevoia de anulări sau refaceri ale proceselor automatizate. Aceste îmbunătățiri fac din Helium o soluție ideală pentru sarcini repetitive, cum ar fi trierea datelor, generarea de interfețe UI sau automatizarea fluxurilor de lucru în mediul enterprise.</p><h2>Disponibilitate și integrare</h2><p>Gemini Helium este disponibil începând de astăzi prin intermediul Google API și Google AI Studio. De asemenea, utilizatorii pot testa capabilitățile noului model direct în aplicația Gemini și prin funcțiile de căutare Google, dacă dețin un abonament Pro sau Ultra. Prețul este stabilit la 1,50 USD per milion de tokeni de intrare și 7,50 USD per milion de tokeni de ieșire, oferind o fereastră de context de 1 milion de tokeni.</p><p>Capacitatea modelului de a gestiona agenți paraleli și de a executa sarcini complexe în timp real deschide noi oportunități pentru dezvoltatori. De la generarea de active grafice SVG până la testarea automată a jocurilor 3D, Helium demonstrează că viitorul AI nu stă doar în dimensiunea modelului, ci în cât de rapid și precis poate acesta să livreze rezultate concrete.</p>",
+    "body_en": "<h2>A New Standard for AI Efficiency</h2><p>Google has officially introduced Gemini Helium, the latest addition to its AI model family, engineered specifically to balance high-end performance with the speed and efficiency required for demanding workflows. In a market often focused on sheer model size, Helium stands out by excelling at multi-step tasks and complex coding projects with significantly reduced latency.</p><h2>Superior Performance and Cost Optimization</h2><p>According to Google, Gemini Helium outperforms its predecessor, Gemini Hydrogen, across nearly all productivity benchmarks. At default settings, Helium matches Hydrogen's top intelligence score while consuming over 40% fewer output tokens. This optimization translates directly into improved financial efficiency for developers and enterprise users.</p><p>In internal coding tests, Helium demonstrated execution speeds up to twice as fast for complex turns. Furthermore, the error rate in code editing has decreased significantly, reducing the need for developer cancellations or reverts. These improvements make Helium an ideal solution for repetitive tasks, such as data triage, UI component generation, and automating complex business workflows.</p><h2>Availability and Integration</h2><p>Gemini Helium is available starting today via the Google API and Google AI Studio. Users can also test Helium's capabilities directly within the Gemini app and through Google Search, provided they have a Pro or Ultra subscription. The model is priced at $1.50 per million input tokens and $7.50 per million output tokens, supporting a 1 million-token context window.</p><p>The model's ability to manage parallel agents and execute complex tasks in real-time opens new doors for developers. From generating SVG assets to automated 3D game testing, Helium proves that the future of AI isn't just about model size, but about how quickly and accurately it can deliver concrete results for everyday and professional challenges.</p>",
+    "highlights_ro": [
+      "Google a lansat Gemini Helium, un model AI creat pentru sarcini de mare volum și fluxuri de lucru complexe.",
+      "Modelul oferă performanțe superioare lui Hydrogen, cu o reducere de 40% a tokenilor de ieșire și costuri mai mici.",
+      "Helium este disponibil deja în API, Google AI Studio și în aplicația Gemini pentru utilizatori."
+    ],
+    "highlights_en": [
+      "Google introduced Gemini Helium, an AI model built for high-volume tasks and complex workflows.",
+      "It delivers stronger performance than Hydrogen, using 40% fewer output tokens and reducing costs.",
+      "Helium is available now in the Gemini API, Google AI Studio, and the Gemini app."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-18T16:00:00+00:00",
+    "source_names": [
+      "Google The Keyword"
+    ],
+    "images": [
+      "assets/images/2026-12-18-google-introduces-gemini-helium_1.jpg",
+      "assets/images/2026-12-18-google-introduces-gemini-helium_2.jpg",
+      "assets/images/2026-12-18-google-introduces-gemini-helium_3.jpg",
+      "assets/images/2026-12-18-google-introduces-gemini-helium_4.jpg",
+      "assets/images/2026-12-18-google-introduces-gemini-helium_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-18-openai-launches-skydive-ai",
     "slug_ro": "openai-lanseaza-skydive-control-ai",
     "url": "https://openai.com/index/meet-skydive/",
