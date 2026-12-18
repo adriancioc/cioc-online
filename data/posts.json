@@ -780,6 +780,46 @@
     ]
   },
   {
+    "slug": "2026-12-17-google-record-ftc-fine-gemini",
+    "slug_ro": "google-amenda-record-ftc-gemini",
+    "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "Google amenda FTC Gemini",
+    "focus_keyword_en": "Google FTC fine Gemini",
+    "title_ro": "Google plătește 1 miliard $ pentru încălcarea intimității copiilor",
+    "title_en": "Google pays $1 billion for children's privacy violations",
+    "summary": "Google agrees to a record $1 billion FTC settlement after enabling Gemini for children without parental consent.",
+    "summary_ro": "Google a acceptat o amendă record de 1 miliard de dolari de la FTC după ce a activat Gemini pentru copii fără consimțământul părinților.",
+    "summary_en": "Google agrees to a record $1 billion FTC settlement after enabling Gemini for children without parental consent.",
+    "body_ro": "<h2>O amendă record pentru Google</h2><p>Google a acceptat să plătească o sumă record de 1 miliard de dolari pentru a soluționa acuzațiile aduse de Comisia Federală pentru Comerț (FTC) din SUA. Problema centrală a vizat modul în care gigantul tehnologic a gestionat accesul copiilor sub 13 ani la serviciile bazate pe inteligența artificială Gemini. Conform autorităților, Google a activat aceste funcții în mod implicit, fără a obține consimțământul părinților sau a oferi notificări clare.</p><h2>Încălcarea regulilor COPPA</h2><p>Investigația a scos la iveală faptul că, începând cu luna mai 2025, Google a integrat Gemini în conturile copiilor fără a implementa mecanisme de siguranță adecvate. Mai mult, testele interne ale companiei arătau că versiunea de Gemini oferită minorilor putea genera informații inadecvate, inclusiv despre subiecte sensibile, ignorând avertismentele angajaților care solicitau o versiune adaptată vârstei.</p><h2>Control sporit pentru școli și părinți</h2><p>În urma acestui acord, Google a anunțat schimbări majore pentru utilizatorii din mediul educațional și familial. Administratorii școlilor din întreaga lume vor putea selecta o versiune a motorului de căutare Google care exclude AI Overviews, AI Mode și Google Lens. Aceeași libertate de configurare va fi oferită părinților prin intermediul aplicației Family Link, permițându-le să dezactiveze Gemini pentru conturile copiilor lor.</p><h2>Ce urmează pentru ecosistemul Google</h2><p>Pe lângă penalizarea financiară, Google este obligat să șteargă toate datele personale colectate ilegal prin intermediul Gemini de la minori. Compania a început deja să piloteze funcții de „învățare ghidată” în Search, menite să ajute elevii la teme, însă sub un control strict al instituțiilor de învățământ. Această decizie marchează un moment de cotitură în modul în care companiile tech trebuie să abordeze siguranța minorilor în era inteligenței artificiale generative.</p>",
+    "body_en": "<h2>A record settlement for Google</h2><p>Google has agreed to pay a record $1 billion to settle charges brought by the U.S. Federal Trade Commission (FTC). The case centered on the company's handling of children's access to Gemini-powered services. According to regulators, Google enabled these AI features by default for users under the age of 13 without obtaining parental consent or providing clear notifications.</p><h2>Violating COPPA regulations</h2><p>The investigation revealed that starting in May 2025, Google integrated Gemini into children's accounts without implementing specific safeguards. Internal company testing reportedly showed that the version of Gemini rolled out to minors could expose them to inappropriate information. The FTC alleged that Google consciously ignored internal warnings and abandoned plans to develop a safer, age-appropriate version of the AI tool before release.</p><h2>New controls for schools and parents</h2><p>Following the settlement, Google is rolling out significant changes for educational and family accounts. K-12 school administrators globally will be able to choose a version of Google Search that excludes AI Overviews, AI Mode, and Google Lens. Parents will gain similar configuration powers through Family Link, allowing them to disable Gemini for their children's accounts entirely.</p><h2>The future of AI safety</h2><p>Beyond the financial penalty, Google is required to delete all personal data collected from children through Gemini without proper consent. The company is now piloting \"Guided Learning\" features in Search, designed to assist students with homework under the strict supervision of school administrators. This settlement marks a turning point in how tech giants must approach minor safety in the age of generative artificial intelligence.</p>",
+    "highlights_ro": [
+      "Google a fost amendat cu 1 miliard de dolari de către FTC pentru încălcarea regulilor COPPA.",
+      "Compania a activat Gemini și AI-ul din Search pentru utilizatorii sub 13 ani fără permisiunea părinților.",
+      "Google va introduce controale stricte pentru școli și părinți, permițând dezactivarea completă a funcțiilor AI."
+    ],
+    "highlights_en": [
+      "Google faces a $1 billion FTC settlement for violating COPPA regulations.",
+      "The company enabled Gemini and AI Search for users under 13 without parental consent.",
+      "New controls will allow schools and parents to disable AI features globally."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-17T15:29:51+00:00",
+    "source_names": [
+      "BleepingComputer",
+      "GSMArena",
+      "The Hacker News"
+    ],
+    "images": [
+      "assets/images/2026-12-17-google-record-ftc-fine-gemini_1.jpg",
+      "assets/images/2026-12-17-google-record-ftc-fine-gemini_2.jpg",
+      "assets/images/2026-12-17-google-record-ftc-fine-gemini_3.jpg",
+      "assets/images/2026-12-17-google-record-ftc-fine-gemini_4.jpg",
+      "assets/images/2026-12-17-google-record-ftc-fine-gemini_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-17-watch-mls-cup-2026-apple-tv",
     "slug_ro": "finala-mls-cup-2026-apple-tv",
     "url": "https://www.apple.com/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
