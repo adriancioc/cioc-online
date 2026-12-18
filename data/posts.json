@@ -108,6 +108,40 @@
     ]
   },
   {
+    "slug": "2026-12-18-meta-ai-data-center-energy-law",
+    "slug_ro": "meta-centru-date-energie-lege",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+    "category": "AI",
+    "virality_score": 6,
+    "focus_keyword_ro": "Meta AI data center",
+    "focus_keyword_en": "Meta AI data center",
+    "title_ro": "Meta și testul legii energetice: 7 noi centrale pe gaz pentru AI",
+    "title_en": "Meta's AI data center tests new energy permitting law",
+    "summary": "Meta's project to build seven gas plants for its data center is the first major test of the new BAAJA energy law in the US.",
+    "summary_ro": "Meta construiește 7 noi centrale pe gaz pentru centrul de date din Louisiana. Proiectul testează noua lege BAAJA privind costurile energetice.",
+    "summary_en": "Meta's project to build seven gas plants for its data center is the first major test of the new BAAJA energy law in the US.",
+    "body_ro": "<h2>O provocare majoră pentru infrastructura AI</h2><p>Meta se află în centrul unei dispute energetice majore în Louisiana. Compania a primit aprobarea autorităților locale pentru construcția a șapte noi centrale pe gaz, necesare pentru a susține cererea masivă de energie a centrului său de date din Richland Parish. Această decizie marchează primul test important pentru noua lege federală BAAJA (Bipartisan American Affordability and Jobs Act), semnată recent de Donald Trump.</p><h2>Conflictul privind costurile energetice</h2><p>Legea BAAJA a fost creată special pentru a preveni situațiile în care centrele de date gigantice ar putea duce la creșterea facturilor la energie pentru rezidenții obișnuiți. Conform noilor reglementări, companiile care solicită infrastructură energetică dedicată trebuie să suporte integral costurile acestor proiecte. Entergy, utilitatea locală, susține că Meta a agreat să acopere cheltuielile pe o perioadă de 20 de ani, promițând beneficii pentru clienți.</p><p>Totuși, Sierra Club și unii comisari locali contestă legalitatea acordului. Aceștia susțin că modelul de contabilitate creativ folosit de Meta și Entergy nu respectă spiritul legii BAAJA. Există temeri reale că, dacă Meta decide să nu reînnoiască contractul după cele două decenii, restul costurilor de infrastructură ar putea fi transferate către consumatorii locali.</p><h2>Impactul asupra mediului și viitorul AI</h2><p>Dincolo de aspectele economice, proiectul ridică semne de întrebare privind sustenabilitatea dezvoltării AI. Cele 10 centrale pe gaz necesare pentru alimentarea centrului de date Meta ar putea genera până la 18 milioane de tone de poluare cu carbon anual. Într-un stat precum Louisiana, deja afectat de creșterea nivelului mării, acest impact ecologic este privit cu îngrijorare de către organizațiile de mediu.</p><p>Comisarul Davante Lewis, singurul care a votat împotriva proiectului, a declarat că dovezile actuale nu susțin conformitatea cu BAAJA. Această decizie va fi, cel mai probabil, subiectul unor provocări juridice în perioada următoare. Cazul Meta devine astfel un precedent crucial pentru modul în care companiile tech vor interacționa cu rețelele electrice locale în viitorul apropiat.</p>",
+    "body_en": "<h2>A major test for AI infrastructure</h2><p>Meta is at the center of a significant energy dispute in Louisiana. The company has received approval from local regulators to build seven new gas-fired power plants to meet the massive energy demands of its data center in Richland Parish. This decision marks the first major test of the new federal BAAJA (Bipartisan American Affordability and Jobs Act), signed into law earlier this month.</p><h2>The energy cost controversy</h2><p>The BAAJA legislation was specifically designed to prevent massive data centers from causing utility bill hikes for local residents. Under the new rules, companies requiring dedicated energy infrastructure must bear the full cost of these projects. The local utility, Entergy, claims that Meta has agreed to cover infrastructure costs over a 20-year period, promising long-term benefits for the community.</p><p>However, the Sierra Club and some local commissioners are challenging the legality of the agreement. Critics argue that the accounting model used by Meta and Entergy fails to comply with the BAAJA mandate. There are significant concerns that if Meta chooses not to renew its contract after two decades, the remaining infrastructure costs could be passed on to local customers, effectively defeating the purpose of the new law.</p><h2>Environmental impact and the future of AI</h2><p>Beyond the economic concerns, the project raises serious questions about the sustainability of rapid AI expansion. The 10 power plants required to run the Meta data center could generate up to 18 million tons of carbon pollution annually. In a state like Louisiana, already vulnerable to rising sea levels, this environmental impact is causing alarm among local advocacy groups.</p><p>Commissioner Davante Lewis, the sole dissenter in the vote, stated that the evidence does not currently support compliance with BAAJA. The decision is expected to face legal challenges in the near future. Meta's project is now a critical precedent for how tech giants will interact with local power grids as they scramble to fuel the energy-hungry AI revolution.</p>",
+    "highlights_ro": [
+      "Autoritățile din Louisiana au aprobat construcția a șapte centrale pe gaz pentru a susține centrul de date Meta.",
+      "Proiectul este primul test major pentru noua lege federală BAAJA, care interzice transferul costurilor energetice către consumatori.",
+      "Criticii avertizează că acordul ar putea fi ilegal și ar putea crește facturile localnicilor pe termen lung."
+    ],
+    "highlights_en": [
+      "Louisiana regulators approved seven new gas plants to power Meta's massive data center.",
+      "The project is the first test of the BAAJA law, designed to prevent data centers from offloading energy costs to residents.",
+      "Critics and environmental groups argue the agreement violates federal law and poses long-term risks to local utility bills."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-18T02:01:55+00:00",
+    "source_names": [
+      "The Verge"
+    ],
+    "images": [
+      "assets/images/2026-12-18-meta-ai-data-center-energy-law_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-17-airpods-pro-hearing-aid-mexico",
     "slug_ro": "airpods-pro-functie-aparat-auditiv-mexic",
     "url": "https://www.macrumors.com/2026/12/17/airpods-pro-hearing-health-mexico/",
