@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>ChatGPT on iPhone gets live video and screen sharing</title>
+    <link>https://cioc.online/en/posts/2026-12-18-chatgpt-iphone-gets-live-video/</link>
+    <guid>https://cioc.online/en/posts/2026-12-18-chatgpt-iphone-gets-live-video/</guid>
+    <description>OpenAI brings live video and screen sharing to ChatGPT for iPhone with the new GPT-Live-1.2 model update.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-18-chatgpt-iphone-gets-live-video_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Google Introduces Gemini Helium: Faster and More Efficient AI</title>
     <link>https://cioc.online/en/posts/2026-12-18-google-introduces-gemini-helium/</link>
     <guid>https://cioc.online/en/posts/2026-12-18-google-introduces-gemini-helium/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-17-google-play-2026-updates/</guid>
     <description>Google Play 2026 recap: Discover new features like Play Shorts, Ask Play, and Gemini integration for better app and game discovery.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-17-google-play-2026-updates_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google Green Light: Using AI to Reduce Traffic Emissions</title>
-    <link>https://cioc.online/en/posts/2026-12-17-google-green-light-ai-traffic/</link>
-    <guid>https://cioc.online/en/posts/2026-12-17-google-green-light-ai-traffic/</guid>
-    <description>Google uses AI and Google Maps data to optimize traffic lights and reduce emissions in cities through the Green Light initiative.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-17-google-green-light-ai-traffic_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

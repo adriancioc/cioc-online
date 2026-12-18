@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-18-chatgpt-iphone-gets-live-video",
+    "slug_ro": "chatgpt-iphone-primeste-video-live",
+    "url": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/",
+    "category": "AI",
+    "virality_score": 9,
+    "focus_keyword_ro": "ChatGPT iPhone video live",
+    "focus_keyword_en": "ChatGPT iPhone live video",
+    "title_ro": "ChatGPT pe iPhone primește funcții video live și screen sharing",
+    "title_en": "ChatGPT on iPhone gets live video and screen sharing",
+    "summary": "OpenAI brings live video and screen sharing to ChatGPT for iPhone with the new GPT-Live-1.2 model update.",
+    "summary_ro": "OpenAI aduce funcționalități avansate de video live și screen sharing în ChatGPT pentru iPhone prin noul model GPT-Live-1.2.",
+    "summary_en": "OpenAI brings live video and screen sharing to ChatGPT for iPhone with the new GPT-Live-1.2 model update.",
+    "body_ro": "<h2>O nouă eră pentru interacțiunea vocală cu ChatGPT</h2><p>OpenAI a anunțat o actualizare majoră pentru aplicația ChatGPT pe iPhone, introducând capabilități mult așteptate de procesare video și partajare a ecranului. Modelul GPT-Live-1.2 permite acum asistentului AI să vadă ce se întâmplă pe ecranul tău sau prin intermediul camerei foto, chiar în timp ce purtați o conversație vocală fluidă. Această funcție, numită de OpenAI „full-duplex video”, elimină barierele dintre voce și vizual.</p><h2>Cum funcționează integrarea video live</h2><p>Până recent, funcțiile de video și screen sharing erau limitate la vechiul mod Advanced Voice, care a fost retras. Noul GPT-Live-1.2 integrează aceste capabilități direct în experiența de utilizare curentă. De exemplu, poți cere AI-ului să te oprească atunci când vede o anumită setare în meniul telefonului, fără a fi nevoie să întrebi constant dacă a observat elementul vizual. Această tehnologie a fost testată extensiv cu comunitatea Be My Eyes, ajutând persoanele cu deficiențe de vedere să identifice obiecte sau să primească asistență vizuală în timp real.</p><h2>Detalii tehnice și disponibilitate</h2><p>Pentru a activa aceste funcții, utilizatorii trebuie să inițieze o conversație vocală în aplicația ChatGPT, să apese butonul „+” și să selecteze „Share screen”. Pentru a utiliza camera video, se apasă pictograma video din colțul dreapta sus al ecranului vocal. OpenAI a îmbunătățit semnificativ și capacitatea modelului de a distinge vocile într-un mediu zgomotos, precum și capacitatea de a identifica dacă interlocutorul se adresează într-adevăr AI-ului.</p><p>Funcționalitățile sunt disponibile pentru abonații ChatGPT Plus, Pro, Business și Enterprise pe iOS și Android. În plus, utilizatorii versiunilor gratuite beneficiază de modelul GPT-Live-1.2 Quip, optimizat pentru o înțelegere mai bună a instrucțiunilor audio. OpenAI a extins și paleta de voci disponibile, adăugând 15 opțiuni noi, ridicând totalul la 41 de voci disponibile în 11 limbi diferite. Această actualizare marchează un pas important în transformarea ChatGPT dintr-un simplu chatbot într-un asistent multimodal capabil să perceapă mediul înconjurător la fel ca un utilizator uman.</p>",
+    "body_en": "<h2>A new standard for voice-based AI interaction</h2><p>OpenAI has announced a significant update for the ChatGPT app on iPhone, introducing long-awaited video processing and screen sharing capabilities. The GPT-Live-1.2 model now allows the AI assistant to follow along with what is on your screen or in front of your camera while you are engaged in a fluid voice conversation. This feature, dubbed by OpenAI as “full-duplex video,” effectively bridges the gap between voice and visual perception.</p><h2>How live video integration works</h2><p>Until recently, video and screen sharing functions were restricted to the older Advanced Voice mode, which has since been retired. The new GPT-Live-1.2 model integrates these capabilities directly into the current user experience. For instance, you can ask the AI to stop you when it sees a specific option while scrolling through your settings menu, eliminating the need to repeatedly ask if it has spotted the visual element. This technology has been extensively tested with the Be My Eyes community, assisting visually impaired users in identifying objects or receiving visual guidance in real-time.</p><h2>Technical details and availability</h2><p>To activate these features, users need to start a voice conversation in the ChatGPT app, tap the “+” button, and select “Share screen.” To use the camera feed, simply tap the video icon in the top right corner of the voice screen. OpenAI has significantly improved the model's ability to distinguish speakers in noisy environments and determine whether the user is actually addressing the AI. </p><p>These features are available to ChatGPT Plus, Pro, Business, and Enterprise subscribers on iOS and Android. Furthermore, free-tier users receive the GPT-Live-1.2 Quip model, which is optimized for better audio understanding and instruction following. OpenAI has also expanded the available voice library, adding 15 new voices to bring the total to 41 across 11 languages. This update represents a major milestone in evolving ChatGPT from a simple chatbot into a multimodal assistant capable of perceiving its environment much like a human user.</p>",
+    "highlights_ro": [
+      "OpenAI a lansat GPT-Live-1.2 pentru iPhone, aducând capabilități de procesare video în timp real.",
+      "Utilizatorii pot acum partaja ecranul sau camera video direct în conversațiile vocale cu AI-ul.",
+      "Funcția este disponibilă pentru utilizatorii ChatGPT Plus, Pro, Business și Enterprise pe iOS și Android."
+    ],
+    "highlights_en": [
+      "OpenAI released GPT-Live-1.2 for iPhone, enabling real-time video processing during voice chats.",
+      "Users can now share their screen or camera feed directly with the AI assistant.",
+      "The feature is available for ChatGPT Plus, Pro, Business, and Enterprise users on iOS and Android."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-18T16:15:00+00:00",
+    "source_names": [
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-18-chatgpt-iphone-gets-live-video_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-18-google-introduces-gemini-helium",
     "slug_ro": "google-lanseaza-gemini-helium",
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
