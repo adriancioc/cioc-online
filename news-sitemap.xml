@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-18-chatgpt-apple-watch-dots-agents/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T09:02:13+00:00</news:publication_date>
+      <news:title>ChatGPT on Apple Watch: Dots Personal Agents Are Now Available</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-18-chatgpt-apple-watch-dots-agents/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T09:02:13+00:00</news:publication_date>
+      <news:title>ChatGPT pe Apple Watch: Agenții AI Dots sunt acum pe încheietura ta</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-18-gta-vi-on-samsung-smart-tv/</loc>
     <news:news>
       <news:publication>
@@ -1407,94 +1429,6 @@
       </news:publication>
       <news:publication_date>2026-12-16T10:54:04+00:00</news:publication_date>
       <news:title>Microsoft repară erorile Windows Hello și problemele de boot</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-16-ios-27-3-new-features-iphone/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T10:30:00+00:00</news:publication_date>
-      <news:title>iOS 27.3: New Features for iPhone Duo and Siri AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-16-ios-27-3-new-features-iphone/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T10:30:00+00:00</news:publication_date>
-      <news:title>iOS 27.3: Ce aduce nou pentru iPhone Duo și Siri AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-16-motorola-signature-27-india-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T10:11:02+00:00</news:publication_date>
-      <news:title>Motorola Signature 27 Launches with 7000mAh Battery and GrapheneOS</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-16-motorola-signature-27-india-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T10:11:02+00:00</news:publication_date>
-      <news:title>Motorola Signature 27: Flagship cu baterie de 7000mAh și GrapheneOS</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-16-run-ios-on-android-idroid/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T08:47:14+00:00</news:publication_date>
-      <news:title>Run iOS on Android: The iDroid Project Explained</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-16-run-ios-on-android-idroid/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T08:47:14+00:00</news:publication_date>
-      <news:title>iOS pe Android: Cum rulezi sistemul Apple fără root</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-16-samsung-researchers-named-ieee-fellows/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T08:00:00+00:00</news:publication_date>
-      <news:title>Samsung Researchers Named IEEE Fellows for Tech Contributions</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-16-samsung-researchers-named-ieee-fellows/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T08:00:00+00:00</news:publication_date>
-      <news:title>Cercetători Samsung, numiți IEEE Fellows pentru inovații tehnologice</news:title>
     </news:news>
   </url>
 </urlset>

@@ -1,5 +1,42 @@
 [
   {
+    "slug": "2026-12-18-chatgpt-apple-watch-dots-agents",
+    "slug_ro": "chatgpt-pe-apple-watch-dots",
+    "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
+    "category": "AI",
+    "virality_score": 9,
+    "focus_keyword_ro": "ChatGPT Apple Watch",
+    "focus_keyword_en": "ChatGPT Apple Watch",
+    "title_ro": "ChatGPT pe Apple Watch: Agenții AI Dots sunt acum pe încheietura ta",
+    "title_en": "ChatGPT on Apple Watch: Dots Personal Agents Are Now Available",
+    "summary": "OpenAI launches its first ChatGPT app for Apple Watch, bringing personal AI agents to your wrist. Here is what you need to know about the new features.",
+    "summary_ro": "OpenAI lansează aplicația ChatGPT pentru Apple Watch, oferind acces la agenții personali Dots direct de pe ceas. Află ce pot face aceștia.",
+    "summary_en": "OpenAI launches its first ChatGPT app for Apple Watch, bringing personal AI agents to your wrist. Here is what you need to know about the new features.",
+    "body_ro": "<h2>ChatGPT ajunge oficial pe Apple Watch</h2><p>OpenAI a făcut un pas important în integrarea inteligenței artificiale în ecosistemul purtabilelor, lansând prima aplicație dedicată pentru Apple Watch. Această actualizare aduce agenții personali, cunoscuți sub numele de Dots, direct pe încheietura mâinii utilizatorilor, transformând ceasul într-un asistent proactiv mai capabil decât Siri în anumite scenarii complexe.</p><h2>Ce pot face agenții Dots pe ceas</h2><p>Integrarea Dots pe Apple Watch nu este doar o simplă interfață de chat. Agenții sunt concepuți pentru a automatiza sarcini repetitive și pentru a interacționa cu aplicațiile native Apple. Prin intermediul ceasului, poți solicita agentului tău să:</p><ul><li>Seteze alarme și să gestioneze mementouri în timp real.</li><li>Actualizeze informații în agenda de contacte.</li><li>Controleze dispozitivele inteligente din casă prin integrarea cu Apple Home.</li><li>Acceseze istoricul conversațiilor și să trimită mesaje dictate direct de pe ceas.</li></ul><p>Demo-urile oficiale arată cum un agent, precum cel numit „Croissant”, poate fi adăugat ca o complicație pe cadranul ceasului, oferind acces instantaneu la mesaje sau apeluri vocale cu AI-ul.</p><h2>Cerințe și disponibilitate</h2><p>Pentru a beneficia de aceste funcții, utilizatorii trebuie să ruleze watchOS 26 sau o versiune ulterioară. Este important de menționat că această funcționalitate nu este gratuită. Accesul la agenții Dots pe Apple Watch este restricționat utilizatorilor cu abonamente plătite: ChatGPT Plus, Pro sau planuri Business. Utilizatorii versiunii gratuite nu vor putea accesa acești agenți avansați pe dispozitivul purtabil.</p><p>Pe lângă lansarea pentru ceas, OpenAI a adus îmbunătățiri și pentru utilizatorii de Mac, permițând adăugarea agenților Dots în bara de meniu pentru un acces mai rapid. De asemenea, în perioada sărbătorilor, utilizatorii pot activa vocea lui „Moș Crăciun” în aplicația ChatGPT, o funcție temporară disponibilă pentru toate tipurile de conturi până la data de 1 ianuarie.</p>",
+    "body_en": "<h2>ChatGPT Officially Arrives on Apple Watch</h2><p>OpenAI has taken a significant step in integrating artificial intelligence into the wearable ecosystem by launching its first dedicated app for the Apple Watch. This update brings personal agents, known as Dots, directly to the user's wrist, turning the watch into a proactive assistant capable of handling tasks that go beyond standard voice commands.</p><h2>What Dots Agents Can Do on Your Wrist</h2><p>The integration of Dots on the Apple Watch is more than just a chat interface. These agents are designed to automate routine tasks and interact with native Apple applications. Through the watch, you can ask your agent to:</p><ul><li>Set alarms and manage reminders in real-time.</li><li>Update information within your contacts list.</li><li>Control smart home devices via Apple Home integration.</li><li>Access conversation history and send dictated messages directly from the watch.</li></ul><p>Official demos show how an agent, such as the one named \"Croissant,\" can be added as a complication on the watch face, providing instant access to messages or voice calls with the AI.</p><h2>Requirements and Availability</h2><p>To benefit from these features, users must be running watchOS 26 or later. It is important to note that this functionality is not free. Access to Dots agents on the Apple Watch is restricted to users with paid subscriptions: ChatGPT Plus, Pro, or Business plans. Free-tier users will not be able to access these advanced agents on their wearable devices.</p><p>Beyond the watch launch, OpenAI has also introduced improvements for Mac users, allowing them to add Dots agents to the menu bar for faster access. Additionally, during the holiday season, users can activate \"Santa's voice\" in the ChatGPT app, a temporary feature available to all account types until January 1.</p>",
+    "highlights_ro": [
+      "OpenAI a lansat prima aplicație oficială ChatGPT pentru Apple Watch, necesitând watchOS 26 sau o versiune ulterioară.",
+      "Utilizatorii pot interacționa cu agenții Dots pentru a gestiona alarme, mementouri, contacte și dispozitive HomeKit.",
+      "Funcționalitatea este disponibilă exclusiv pentru abonații ChatGPT Plus, Pro și Enterprise, nu și pentru utilizatorii gratuiti."
+    ],
+    "highlights_en": [
+      "OpenAI has released its first official ChatGPT app for Apple Watch, requiring watchOS 26 or later.",
+      "Users can interact with Dots agents to control alarms, reminders, contacts, and HomeKit devices directly from the watch.",
+      "The feature is exclusive to ChatGPT Plus, Pro, and Enterprise subscribers, excluding free-tier users."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-18T09:02:13+00:00",
+    "source_names": [
+      "Engadget",
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-18-chatgpt-apple-watch-dots-agents_1.jpg",
+      "assets/images/2026-12-18-chatgpt-apple-watch-dots-agents_2.jpg",
+      "assets/images/2026-12-18-chatgpt-apple-watch-dots-agents_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-18-gta-vi-on-samsung-smart-tv",
     "slug_ro": "gta-vi-pe-samsung-smart-tv",
     "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
