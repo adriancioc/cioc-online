@@ -72,6 +72,44 @@
     ]
   },
   {
+    "slug": "2026-12-18-are-smart-tvs-spying",
+    "slug_ro": "televizoarele-smart-te-spioneaza",
+    "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
+    "category": "SECURITATE",
+    "virality_score": 6,
+    "focus_keyword_ro": "confidențialitate smart tv",
+    "focus_keyword_en": "smart tv privacy",
+    "title_ro": "Televizoarele smart te spionează? Ce este ACR și cum te afectează",
+    "title_en": "Are Smart TVs Spying on You? The Truth About ACR Data",
+    "summary": "Discover how smart TVs collect data through ACR technology and why opting out doesn't always stop the tracking process.",
+    "summary_ro": "Află cum televizoarele smart colectează date prin tehnologia ACR și de ce opțiunea de opt-out nu garantează întotdeauna oprirea monitorizării.",
+    "summary_en": "Discover how smart TVs collect data through ACR technology and why opting out doesn't always stop the tracking process.",
+    "body_ro": "<h2>Televizoarele smart și colectarea datelor</h2><p>Anul 2026 a adus în prim-plan o discuție necesară despre modul în care televizoarele smart colectează, transmit și procesează datele utilizatorilor. Totul a pornit de la o investigație amplă care a scos la iveală practici îngrijorătoare ale producătorilor de televizoare, reaprinzând dezbaterea despre confidențialitate care părea să se fi domolit după reglementările din 2017.</p><p>În centrul acestui ecosistem de monitorizare se află tehnologia numită <strong>Automatic Content Recognition (ACR)</strong>. Aceasta este prezentă pe aproape orice televizor modern și funcționează prin crearea unor amprente digitale audio sau video ale conținutului pe care îl urmărești. Aceste date sunt trimise către baze de date externe pentru a identifica ce privești, cât timp și prin ce sursă.</p><h2>Cum funcționează capcana ACR</h2><p>Deși ACR este oferit, teoretic, ca un serviciu opțional (opt-in), procesul de activare este adesea învăluit în confuzie. Producătorii utilizează frecvent <strong>dark patterns</strong> – trucuri de interfață menite să te convingă să bifezi „da” fără să înțelegi pe deplin ce accepți. Odată activat, ACR nu doar că oferă recomandări de conținut, dar poate corela obiceiurile tale de vizionare cu informații personale, cum ar fi numele complet, adresa sau datele de plată, dacă ești logat cu un cont de producător.</p><p>Această combinație de date permite companiilor să creeze profiluri extrem de detaliate, utilizate pentru publicitate personalizată sau, în scenarii mai sumbre, pentru <strong>surveillance pricing</strong>, adică ajustarea prețurilor în funcție de profilul tău de consumator.</p><h2>Eficiența opțiunii de opt-out</h2><p>O întrebare legitimă este dacă poți opri cu adevărat acest proces. Un studiu realizat de cercetători de la Northeastern University a arătat rezultate mixte. În timp ce pentru televizoarele LG (webOS), Amazon Fire OS sau Sony (Google TV), opțiunea de opt-out a oprit majoritatea activității de rețea, situația este diferită la alți producători.</p><ul><li><strong>Samsung (Tizen OS):</strong> S-a observat activitate de rețea chiar și după dezactivarea ACR, în timpul utilizării aplicațiilor proprii sau a porturilor HDMI.</li><li><strong>Roku:</strong> Tehnologia ACR a continuat să funcționeze în interiorul aplicației Roku Channel.</li><li><strong>Vizio:</strong> În ciuda setărilor de confidențialitate, transmiterea datelor a rămas constantă, producătorul susținând că este vorba doar de date operaționale.</li></ul><h2>Ce urmează pentru confidențialitatea TV?</h2><p>În prezent, nu există angajamente clare din partea producătorilor de a reduce colectarea datelor, deoarece aceasta reprezintă o sursă majoră de venit. Consumatorii trebuie să rămână vigilenți și să ceară transparență totală. Procesul de consimțământ trebuie să fie clar, fără elemente de manipulare, iar ștergerea datelor colectate ar trebui să fie un drept fundamental, ușor de exercitat de către oricine.</p><p>Până când reglementările nu vor forța o schimbare radicală, cea mai bună strategie rămâne verificarea periodică a setărilor de confidențialitate din meniul televizorului și limitarea accesului acestuia la internet acolo unde este posibil.</p>",
+    "body_en": "<h2>The Reality of Smart TV Data Collection</h2><p>The end of 2026 brought a necessary conversation about how TV companies collect, transmit, and process our data. Driven by recent investigations into smart TV practices, the debate over privacy has returned to the forefront, highlighting that data collection has become both more sophisticated and more rampant than ever before.</p><p>At the heart of this issue is <strong>Automatic Content Recognition (ACR)</strong>. This technology is present on almost every TV sold today and works by creating audio or video digital fingerprints of what is on your screen. These fingerprints are sent to databases to identify exactly what you are watching, how long you are watching it, and the source of the content.</p><h2>The ACR Trap and Dark Patterns</h2><p>While ACR is typically presented as an opt-in service, the setup process is often intentionally confusing. TV manufacturers frequently employ <strong>dark patterns</strong>—deceptive interface tricks designed to lead users into checking \"yes\" without fully understanding the implications. Once enabled, ACR does more than just provide content recommendations.</p><p>If you are signed into your TV with an account linked to the manufacturer, your viewing data can be linked to your full name, address, and payment information. This combination of data is used for highly individualized advertising or, more concerningly, <em>surveillance pricing</em>, where your personal habits dictate the prices you see for products and services.</p><h2>Does Opting Out Actually Work?</h2><p>For privacy-conscious users, the immediate reaction is to opt out of ACR. However, research from Northeastern University suggests that this might not be a complete solution. While opting out effectively stopped most data transmission on platforms like LG's webOS, Amazon Fire OS, and Sony's Google TV, other platforms showed different behaviors.</p><ul><li><strong>Samsung (Tizen OS):</strong> Network activity continued even after opting out, particularly when using the antenna or the Samsung TV Plus app.</li><li><strong>Roku:</strong> ACR tracking persisted within the Roku Channel app despite global opt-out settings.</li><li><strong>Vizio:</strong> Opting out appeared to have little effect on data transmission, with the company claiming the traffic was merely routine operational data.</li></ul><h2>The Path Toward Transparency</h2><p>So far, there have been no major declarations from TV companies to scale back data harvesting, largely because this data is a significant revenue stream. As consumers, the burden remains on us to push for clarity. The process of opting in must be transparent, and fully opting out—including the deletion of previously collected data—should be a standard, easy-to-use feature.</p><p>Until industry-wide changes occur, users should regularly audit their TV's privacy settings and remain skeptical of default \"agree to all\" prompts. We deserve to know exactly how our personal data is handled, and it is time for manufacturers to stop the obfuscation and be honest with their customers.</p>",
+    "highlights_ro": [
+      "Televizoarele smart colectează date detaliate despre obiceiurile tale de vizionare prin tehnologia ACR.",
+      "Multe companii folosesc dark patterns pentru a te convinge să accepți colectarea datelor în timpul configurării.",
+      "Opțiunea de opt-out nu oprește întotdeauna transmiterea datelor, conform studiilor recente."
+    ],
+    "highlights_en": [
+      "Smart TVs collect detailed viewing habits through Automatic Content Recognition (ACR) technology.",
+      "Manufacturers often use dark patterns to trick users into enabling data collection during setup.",
+      "Opting out of ACR does not guarantee that data transmission stops on all TV platforms."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-18T12:00:00+00:00",
+    "source_names": [
+      "The Verge"
+    ],
+    "images": [
+      "assets/images/2026-12-18-are-smart-tvs-spying_1.jpg",
+      "assets/images/2026-12-18-are-smart-tvs-spying_2.jpg",
+      "assets/images/2026-12-18-are-smart-tvs-spying_3.jpg",
+      "assets/images/2026-12-18-are-smart-tvs-spying_4.jpg",
+      "assets/images/2026-12-18-are-smart-tvs-spying_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-18-samsung-xr-glasses-2027-launch",
     "slug_ro": "ochelari-samsung-xr-ecran-2027",
     "url": "https://www.androidauthority.com/samsung-android-xr-smart-glasses-with-screens-3748106/",
