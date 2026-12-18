@@ -109,6 +109,40 @@
     ]
   },
   {
+    "slug": "2026-12-18-samsung-nvidia-hdr10-plus-gaming",
+    "slug_ro": "samsung-nvidia-hdr10-plus-gaming",
+    "url": "https://news.samsung.com/global/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now",
+    "category": "GADGETURI",
+    "virality_score": 8,
+    "focus_keyword_ro": "HDR10+ Gaming GeForce NOW",
+    "focus_keyword_en": "HDR10+ Gaming GeForce NOW",
+    "title_ro": "Samsung și NVIDIA aduc HDR10+ Gaming pe GeForce NOW",
+    "title_en": "Samsung and NVIDIA Bring HDR10+ Gaming to GeForce NOW",
+    "summary": "Samsung and NVIDIA partner to bring HDR10+ Gaming and HDR10+ Adaptive to GeForce NOW cloud gaming, launching in the first half of 2027.",
+    "summary_ro": "Samsung și NVIDIA colaborează pentru a introduce standardele HDR10+ Gaming și HDR10+ Adaptive în serviciul de cloud gaming GeForce NOW din 2027.",
+    "summary_en": "Samsung and NVIDIA partner to bring HDR10+ Gaming and HDR10+ Adaptive to GeForce NOW cloud gaming, launching in the first half of 2027.",
+    "body_ro": "<h2>O nouă eră pentru calitatea vizuală în cloud gaming</h2><p>Samsung Electronics a oficializat recent o colaborare strategică cu NVIDIA, având ca obiectiv principal integrarea tehnologiilor HDR10+ Gaming și HDR10+ Adaptive în serviciul de cloud gaming GeForce NOW. Această mișcare marchează un pas important pentru industria jocurilor în cloud, unde fidelitatea vizuală a fost adesea limitată de compresia și standardele HDR standard.</p><h2>Ce aduce HDR10+ în experiența de joc</h2><p>Standardul HDR10+ Gaming oferă o experiență vizuală mult mai precisă decât HDR-ul convențional. Prin utilizarea metadatelor dinamice, acesta ajustează luminozitatea și contrastul cadru cu cadru, asigurându-se că detaliile din zonele întunecate și cele luminate sunt păstrate corect. În contextul GeForce NOW, acest lucru înseamnă că jocurile rulate pe serverele NVIDIA vor fi transmise către ecranele compatibile Samsung cu o fidelitate vizuală mult mai apropiată de cea a jocurilor rulate local pe un PC performant.</p><p>Pe de altă parte, HDR10+ Adaptive optimizează imaginea în funcție de condițiile de iluminare din camera utilizatorului. Senzorii televizorului analizează lumina ambientală și ajustează curba de ton a imaginii, astfel încât experiența de joc să rămână constantă, indiferent dacă te joci într-o cameră întunecată sau într-un spațiu puternic luminat natural.</p><h2>Disponibilitate și impactul asupra pieței</h2><p>Conform anunțului oficial, implementarea acestor tehnologii este programată pentru prima jumătate a anului 2027. Această fereastră de lansare sugerează o integrare profundă la nivel de infrastructură între serverele NVIDIA și ecranele Samsung. Pentru utilizatori, acest lucru înseamnă că televizoarele Samsung compatibile vor deveni hub-uri de gaming și mai capabile, eliminând necesitatea unei console dedicate pentru a beneficia de tehnologii vizuale de top.</p><p>Această colaborare subliniază dorința Samsung de a-și consolida ecosistemul de ecrane ca fiind destinația principală pentru gaming, indiferent de sursa conținutului. Prin eliminarea barierelor vizuale din cloud gaming, NVIDIA și Samsung pun presiune pe restul industriei să adopte standarde HDR mai avansate pentru a rămâne competitive în fața utilizatorilor care pun preț pe calitatea imaginii.</p>",
+    "body_en": "<h2>A new era for visual quality in cloud gaming</h2><p>Samsung Electronics has recently formalized a strategic collaboration with NVIDIA, aimed at integrating HDR10+ Gaming and HDR10+ Adaptive technologies into the GeForce NOW cloud gaming service. This move marks a significant step for the cloud gaming industry, where visual fidelity has often been limited by compression and standard HDR formats.</p><h2>What HDR10+ brings to the gaming experience</h2><p>The HDR10+ Gaming standard offers a much more accurate visual experience than conventional HDR. By using dynamic metadata, it adjusts brightness and contrast frame by frame, ensuring that details in both dark and bright areas are preserved correctly. In the context of GeForce NOW, this means that games running on NVIDIA's servers will be streamed to compatible Samsung displays with visual fidelity much closer to that of games running locally on a high-performance PC.</p><p>Furthermore, HDR10+ Adaptive optimizes the image based on the lighting conditions in the user's room. The TV's sensors analyze ambient light and adjust the image tone curve, ensuring the gaming experience remains consistent regardless of whether you are playing in a dark room or a space with bright natural light.</p><h2>Availability and market impact</h2><p>According to the official announcement, the implementation of these technologies is scheduled for the first half of 2027. This launch window suggests deep infrastructure integration between NVIDIA's servers and Samsung's displays. For users, this means that compatible Samsung TVs will become even more capable gaming hubs, eliminating the need for a dedicated console to benefit from top-tier visual technologies.</p><p>This collaboration highlights Samsung's desire to solidify its display ecosystem as the premier destination for gaming, regardless of content source. By removing visual barriers in cloud gaming, NVIDIA and Samsung are pressuring the rest of the industry to adopt more advanced HDR standards to remain competitive with users who prioritize image quality.</p>",
+    "highlights_ro": [
+      "Samsung și NVIDIA au anunțat un parteneriat pentru integrarea HDR10+ Gaming și HDR10+ Adaptive în GeForce NOW.",
+      "Tehnologia va fi disponibilă pentru utilizatori începând cu prima jumătate a anului 2027.",
+      "Această colaborare promite o experiență vizuală superioară în cloud gaming, cu contrast și culori optimizate automat."
+    ],
+    "highlights_en": [
+      "Samsung and NVIDIA announced a partnership to integrate HDR10+ Gaming and HDR10+ Adaptive into GeForce NOW.",
+      "The technology is scheduled to launch for users in the first half of 2027.",
+      "This collaboration aims to provide superior visual fidelity in cloud gaming through dynamic metadata optimization."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-18T08:00:00+00:00",
+    "source_names": [
+      "Samsung Newsroom"
+    ],
+    "images": [
+      "assets/images/2026-12-18-samsung-nvidia-hdr10-plus-gaming_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-18-gta-vi-on-samsung-smart-tv",
     "slug_ro": "gta-vi-pe-samsung-smart-tv",
     "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",

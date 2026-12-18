@@ -68,6 +68,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-18-samsung-nvidia-hdr10-plus-gaming/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T08:00:00+00:00</news:publication_date>
+      <news:title>Samsung and NVIDIA Bring HDR10+ Gaming to GeForce NOW</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-18-samsung-nvidia-hdr10-plus-gaming/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T08:00:00+00:00</news:publication_date>
+      <news:title>Samsung și NVIDIA aduc HDR10+ Gaming pe GeForce NOW</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-18-gta-vi-on-samsung-smart-tv/</loc>
     <news:news>
       <news:publication>
