@@ -72,6 +72,42 @@
     ]
   },
   {
+    "slug": "2026-12-18-google-pixel-11a-leaked-specs",
+    "slug_ro": "google-pixel-11a-specificatii-scurse",
+    "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+    "category": "TELEFOANE",
+    "virality_score": 9,
+    "focus_keyword_ro": "Google Pixel 11a",
+    "focus_keyword_en": "Google Pixel 11a",
+    "title_ro": "Google Pixel 11a: Specificatii scurse si procesor Tensor G6",
+    "title_en": "Google Pixel 11a Leaked Specs: Tensor G6 and Brighter Screen",
+    "summary": "Google Pixel 11a details leaked at a retail store. Discover the new Tensor G6 processor, display improvements, and battery life upgrades.",
+    "summary_ro": "Google Pixel 11a apare intr-o scurgere de informatii dintr-un magazin. Afla noutatile despre procesorul Tensor G6, ecran si baterie.",
+    "summary_en": "Google Pixel 11a details leaked at a retail store. Discover the new Tensor G6 processor, display improvements, and battery life upgrades.",
+    "body_ro": "<h2>Google Pixel 11a: Surpriza din magazin</h2><p>Viitorul telefon mid-range de la Google, Pixel 11a, a fost surprins intr-o ipostaza neasteptata. Un utilizator Reddit a descoperit informatii detaliate despre acest model pe un ecran interactiv dintr-un magazin JB Hi-Fi din Australia, cu mult inainte de lansarea oficiala asteptata pentru inceputul anului 2027. Aceasta scurgere confirma o serie de imbunatatiri hardware semnificative pentru gama accesibila a gigantului tech.</p><h2>Performanta cu Tensor G6</h2><p>Cea mai importanta schimbare este adoptarea procesorului Tensor G6. Dupa ce Google a refolosit chipset-ul Tensor G4 pentru doua generatii, Pixel 11a sare peste varianta G5, oferind utilizatorilor o putere de procesare mult mai mare. Materialele promotionale scurse promit o imbunatatire de 60% a vitezei de procesare, mentinand in acelasi timp memoria RAM de 8GB, o configuratie standard pentru acest segment de piata.</p><h2>Ecran mai luminos si design ajustat</h2><p>Ecranul de 6.3 inch primeste si el un upgrade notabil. Luminozitatea maxima creste de la 3000 la 3300 niti, oferind o vizibilitate mai buna in lumina directa a soarelui. La capitolul design, desi aspectul general ramane fidel seriei, se observa un inel ridicat in jurul modulului camerei foto, o schimbare de directie fata de spatele complet plat al modelului anterior. Culorile disponibile vor include verde, roz, argintiu si negru.</p><h2>Autonomie si camere foto</h2><p>Google pune accent pe eficienta energetica, estimand o autonomie de peste 36 de ore pentru Pixel 11a, o crestere fata de cele 30 de ore oferite de Pixel 10a. De asemenea, camera foto frontala primeste un sistem de autofocus imbunatatit, promitand selfie-uri mai clare. Desi informatiile despre incarcarea rapida nu sunt detaliate, prezenta acestei functii pe materialele de marketing sugereaza un pas inainte. Ramane de vazut care va fi pretul final, avand in vedere tendinta Google de a ajusta tarifele pentru dispozitivele sale.</p>",
+    "body_en": "<h2>Google Pixel 11a: The Retail Leak</h2><p>Google’s upcoming mid-range smartphone, the Pixel 11a, has appeared in an unexpected place. A Reddit user spotted detailed specifications for the unannounced device on an interactive display at a JB Hi-Fi store in Australia. This early leak provides a clear look at the hardware upgrades Google is planning for its 2027 mid-range lineup, well ahead of the official launch.</p><h2>Tensor G6 Power</h2><p>The most significant upgrade is the inclusion of the Tensor G6 chipset. After sticking with the older Tensor G4 for two consecutive generations, Google is skipping the G5 entirely for the 11a. The leaked marketing materials suggest a massive 60% improvement in processing speed compared to its predecessor. While the RAM remains at 8GB, the jump in chipset performance should provide a much snappier user experience for daily tasks.</p><h2>Display and Design Tweaks</h2><p>The 6.3-inch display is also getting a boost. Peak brightness is increasing from 3,000 to 3,300 nits, ensuring better outdoor visibility. Design-wise, the Pixel 11a retains the familiar Pixel aesthetic but introduces a slightly raised ring around the rear camera housing, a departure from the flat-back design seen on the Pixel 10a. The phone will be available in green, pink, silver, and black colorways.</p><h2>Battery and Camera Improvements</h2><p>Battery life is a major focus, with the leak promising over 36 hours of usage, an improvement over the 30-hour estimate for the previous model. Additionally, the selfie camera is receiving an autofocus upgrade, which should result in sharper images. While specific details on charging speeds remain vague, the mention of 'fast charging' in the marketing materials is a welcome addition. As we look toward the official release, the biggest remaining question is how these upgrades will impact the final retail price.</p>",
+    "highlights_ro": [
+      "Un retailer australian a expus accidental detalii despre viitorul Pixel 11a.",
+      "Telefonul va folosi procesorul Tensor G6 si un ecran mai luminos de 3300 niti.",
+      "Designul include un nou inel pentru camera, iar autonomia promite peste 36 de ore."
+    ],
+    "highlights_en": [
+      "An Australian retailer accidentally revealed details about the upcoming Pixel 11a.",
+      "The device will feature the Tensor G6 chip and a brighter 3300-nit display.",
+      "Design changes include a raised camera ring and improved selfie autofocus."
+    ],
+    "story_type": "rumor_leak",
+    "published_at": "2026-12-18T14:18:28+00:00",
+    "source_names": [
+      "The Verge",
+      "9to5Google",
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-18-google-pixel-11a-leaked-specs_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-18-openai-launches-skydive-ai",
     "slug_ro": "openai-lanseaza-skydive-control-ai",
     "url": "https://openai.com/index/meet-skydive/",
