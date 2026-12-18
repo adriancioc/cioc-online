@@ -144,6 +144,44 @@
     ]
   },
   {
+    "slug": "2026-12-18-google-gemini-free-mac-control",
+    "slug_ro": "gemini-gratis-control-mac",
+    "url": "https://www.tomsguide.com/ai/google-gemini/chatgpt-wants-usd100-a-month-to-control-your-mac-with-skydive-google-just-made-it-free",
+    "category": "AI",
+    "virality_score": 9,
+    "focus_keyword_ro": "Google Gemini Mac",
+    "focus_keyword_en": "Google Gemini Mac",
+    "title_ro": "Google Gemini oferă control gratuit pe Mac, rivalizând cu OpenAI",
+    "title_en": "Google Gemini brings free Mac desktop control to challenge OpenAI",
+    "summary": "Google adds desktop control to the Gemini Mac app, offering a free alternative to OpenAI's expensive $100/month Skydive feature.",
+    "summary_ro": "Google aduce funcția de control al desktop-ului în aplicația Gemini pentru Mac, oferind o alternativă gratuită la abonamentul scump de 100$ al OpenAI.",
+    "summary_en": "Google adds desktop control to the Gemini Mac app, offering a free alternative to OpenAI's expensive $100/month Skydive feature.",
+    "body_ro": "<h2>Google atacă dominația OpenAI pe macOS</h2><p>Într-o mișcare surprinzătoare, Google a anunțat că aplicația sa Gemini pentru Mac va include acum o funcție de „computer use”, disponibilă gratuit pentru utilizatori. Această actualizare vine la scurt timp după ce OpenAI a lansat Skydive, o funcție similară care permite AI-ului să preia controlul asupra mouse-ului și tastaturii utilizatorului, dar cu un cost prohibitiv de 100 de dolari pe lună pentru un pachet limitat de utilizare.</p><h2>Ce poate face Gemini pe Mac?</h2><p>Funcția de control desktop de la Google este concepută pentru a elimina sarcinile repetitive și plictisitoare. Utilizatorii pot lăsa Gemini să gestioneze fluxuri de lucru complexe, cum ar fi extragerea datelor din PDF-uri pentru formulare web, editarea în serie a fotografiilor sau compararea prețurilor pentru diverse produse. Totul se desfășoară într-un mediu controlat, utilizatorul având posibilitatea de a monitoriza acțiunile AI-ului în timp real și de a interveni printr-un simplu click.</p><h2>Integrare profundă cu ecosistemul Apple</h2><p>Mai mult decât simpla automatizare a mouse-ului, Gemini se integrează acum direct cu aplicațiile native Apple, precum Mail, Notes, Reminders și Calendar. Această capabilitate permite utilizatorilor să transforme detalii din e-mailuri în evenimente de calendar sau să creeze schițe de răspunsuri bazate pe notele din aplicația Notes. Această integrare pune o presiune imensă pe Apple, a cărui asistentă Siri rămâne mult în urma acestor funcționalități avansate de inteligență artificială.</p><h2>Siguranță și disponibilitate</h2><p>Google a pus accent pe siguranță, menționând că procesul rulează într-un afișaj virtual, oferind utilizatorului control total asupra aplicațiilor accesate de AI. Deși disponibilitatea inițială vizează piețe precum SUA, India, Japonia și Coreea, lansarea marchează un punct de cotitură în modul în care interacționăm cu sistemele de operare desktop. În timp ce OpenAI cere o sumă considerabilă pentru acces, Google a ales o strategie de adopție rapidă, oferind aceste instrumente fără costuri suplimentare pentru utilizatorii aplicației desktop Gemini.</p>",
+    "body_en": "<h2>Google challenges OpenAI on macOS</h2><p>In a surprising move, Google has announced that its Gemini app for Mac will now include a 'computer use' feature, available free of charge to users. This update arrives shortly after OpenAI launched Skydive, a similar feature that allows AI to take control of the user's mouse and keyboard, but at a steep cost of 100 dollars per month for limited usage.</p><h2>What Gemini can do on Mac</h2><p>Google's desktop control feature is designed to eliminate repetitive and tedious tasks. Users can let Gemini handle complex workflows, such as pulling data from PDFs for web forms, batch-editing photos, or comparing shipping quotes. Everything runs in a controlled environment, with the user having the ability to monitor the AI's actions in real-time and intervene with a single click.</p><h2>Deep integration with Apple ecosystem</h2><p>Beyond simple mouse automation, Gemini now integrates directly with native Apple apps like Mail, Notes, Reminders, and Calendar. This capability allows users to turn details from emails into calendar events or draft email responses based on notes. This integration puts immense pressure on Apple, whose Siri assistant remains far behind these advanced AI capabilities.</p><h2>Safety and availability</h2><p>Google has emphasized safety, noting that the process runs within a virtual display, giving the user total control over which apps the AI can access. While initial availability targets markets like the US, India, Japan, and Korea, the launch marks a turning point in how we interact with desktop operating systems. While OpenAI charges a significant fee for access, Google has chosen a rapid adoption strategy, offering these tools at no extra cost to Gemini desktop app users.</p>",
+    "highlights_ro": [
+      "Google a lansat funcția de control al desktop-ului pentru aplicația Gemini pe Mac.",
+      "Funcția este gratuită, spre deosebire de alternativa OpenAI (Skydive) care costă 100$ lunar.",
+      "Gemini poate automatiza sarcini repetitive în aplicații și fișiere locale în siguranță."
+    ],
+    "highlights_en": [
+      "Google launched desktop control features for the Gemini Mac app.",
+      "The feature is free, unlike OpenAI's Skydive which costs $100 per month.",
+      "Gemini can automate repetitive tasks across local files and desktop apps safely."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-18T12:07:55+00:00",
+    "source_names": [
+      "Tom's Guide"
+    ],
+    "images": [
+      "assets/images/2026-12-18-google-gemini-free-mac-control_1.jpg",
+      "assets/images/2026-12-18-google-gemini-free-mac-control_2.jpg",
+      "assets/images/2026-12-18-google-gemini-free-mac-control_3.jpg",
+      "assets/images/2026-12-18-google-gemini-free-mac-control_4.jpg",
+      "assets/images/2026-12-18-google-gemini-free-mac-control_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-18-are-smart-tvs-spying",
     "slug_ro": "televizoarele-smart-te-spioneaza",
     "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
