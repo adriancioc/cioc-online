@@ -1,5 +1,40 @@
 [
   {
+    "slug": "2026-12-18-gemini-skills-better-coding",
+    "slug_ro": "gemini-skills-codare-mai-buna",
+    "url": "https://github.com/google-gemini/gemini-skills",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Gemini API skills",
+    "focus_keyword_en": "Gemini API skills",
+    "title_ro": "Gemini Skills: Cum să obții cod mai bun cu AI",
+    "title_en": "Gemini Skills: Improving AI Code Generation",
+    "summary": "Google releases Gemini Skills on GitHub to boost AI coding accuracy. Learn how to integrate these tools into your development workflow.",
+    "summary_ro": "Google lansează Gemini Skills pentru a îmbunătăți acuratețea codului generat de AI. Află cum poți integra noile funcții în asistenții tăi de programare.",
+    "summary_en": "Google releases Gemini Skills on GitHub to boost AI coding accuracy. Learn how to integrate these tools into your development workflow.",
+    "body_ro": "<h2>O nouă abordare pentru codarea asistată de AI</h2><p>Modelele de limbaj mari (LLM) au o limitare fundamentală: cunoștințele lor sunt înghețate la momentul antrenării. În dezvoltarea software, unde bibliotecile și bunele practici se schimbă săptămânal, acest lucru creează un decalaj de performanță. Google încearcă să rezolve această problemă prin lansarea <strong>Gemini Skills</strong>, o bibliotecă de tehnici menite să ofere context relevant agenților AI.</p><h2>Ce sunt Gemini Skills și cum funcționează</h2><p>Gemini Skills nu reprezintă un produs oficial, ci un set de tehnici ușoare pentru a îmbunătăți interacțiunile cu API-ul Gemini. Acestea permit agenților AI să acceseze informații actualizate despre SDK-uri și bune practici, depășind limitările antrenamentului static. Practic, este un strat suplimentar de context care ghidează modelul către soluții mai precise.</p><p>Evaluările interne realizate de echipa Google au arătat rezultate impresionante. Utilizarea acestor skill-uri a ridicat capacitatea agenților de a genera cod corect la 87% pentru modelul <strong>Gemini 3 Flash</strong> și la un remarcabil 96% pentru <strong>Gemini 3.1 Pro</strong>.</p><h2>Integrare rapidă pentru programatori</h2><p>Pentru dezvoltatorii care utilizează asistenți de codare, integrarea este simplificată. Gemini Skills sunt deja disponibile în ecosistemul <strong>Antigravity</strong> și pot fi accesate prin meniul de configurări și plugin-uri Google. De asemenea, utilizatorii editorului <strong>Cursor</strong> pot instala aceste skill-uri direct din directorul de plugin-uri sau prin comenzi rapide în terminalul editorului.</p><p>Această inițiativă demonstrează direcția în care se îndreaptă programarea asistată: nu doar modele mai mari, ci modele mai bine conectate la ecosistemele de dezvoltare actuale. Deși nu este un produs Google oficial, biblioteca oferă un avantaj competitiv imediat pentru cei care lucrează zilnic cu API-ul Gemini și doresc să reducă erorile de sintaxă sau utilizarea bibliotecilor învechite.</p>",
+    "body_en": "<h2>Bridging the AI Coding Knowledge Gap</h2><p>Large Language Models (LLMs) suffer from a critical limitation: their knowledge is frozen at the time of training. In the fast-paced world of software development, where libraries and best practices evolve weekly, this creates a significant performance gap. Google is addressing this with the release of <strong>Gemini Skills</strong>, a library of techniques designed to provide relevant, up-to-date context to AI agents.</p><h2>What are Gemini Skills?</h2><p>Gemini Skills are a lightweight technique for adding context to agents powered by the Gemini API. Instead of relying solely on pre-trained data, these skills allow the model to access current SDK information and modern best practices. This ensures that the generated code is not only functional but also follows current industry standards.</p><p>Internal evaluations have shown significant improvements. By implementing these skills, the agent's ability to generate correct API code reached 87% with <strong>Gemini 3 Flash</strong> and an impressive 96% with <strong>Gemini 3.1 Pro</strong>.</p><h2>Seamless Integration for Developers</h2><p>For developers using AI coding assistants, integration is straightforward. The Gemini Skills are bundled with <strong>Antigravity</strong> and can be found under the plugin settings. Furthermore, users of the <strong>Cursor</strong> editor can install these skills directly from the plugin directory or via editor commands.</p><p>This project highlights the future of AI-assisted programming: moving beyond just larger models toward systems that are deeply integrated with modern development ecosystems. While this is not an officially supported Google product, it provides an immediate advantage for developers working with the Gemini API who want to reduce hallucinations and ensure their code remains compliant with the latest library updates.</p>",
+    "highlights_ro": [
+      "Google a lansat biblioteca Gemini Skills pe GitHub pentru a elimina lacunele de cunoștințe ale modelelor AI.",
+      "Implementarea acestor skill-uri crește rata de succes a generării de cod la 96% pe modelul Gemini 3.1 Pro.",
+      "Instrumentele sunt compatibile cu asistenți precum Cursor și pot fi instalate direct prin plugin-uri dedicate."
+    ],
+    "highlights_en": [
+      "Google released the Gemini Skills library on GitHub to bridge the knowledge gap in AI coding models.",
+      "Using these skills improves code generation accuracy to 96% on the Gemini 3.1 Pro model.",
+      "The tools are compatible with coding assistants like Cursor and integrate via plugin directories."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-18T20:30:19.201865+00:00",
+    "source_names": [
+      "GitHub Trending"
+    ],
+    "images": [
+      "assets/images/2026-12-18-gemini-skills-better-coding_1.jpg",
+      "assets/images/2026-12-18-gemini-skills-better-coding_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-18-1password-extension-vulnerability",
     "slug_ro": "vulnerabilitate-extensie-1password",
     "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
