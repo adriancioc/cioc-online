@@ -68,6 +68,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-17-iphone-xs-max-now-obsolete_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Gemini and Claude Get Major AI Updates: Speed and Widgets</title>
+    <link>https://cioc.online/en/posts/2026-12-17-gemini-claude-major-updates/</link>
+    <guid>https://cioc.online/en/posts/2026-12-17-gemini-claude-major-updates/</guid>
+    <description>Gemini Live now supports voice speed control, while Claude introduces custom home screen widgets for Android and iOS.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-17-gemini-claude-major-updates_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Redis Security Breach: Database Backups and Keys Compromised</title>
     <link>https://cioc.online/en/posts/2026-12-17-redis-security-breach-database-backups/</link>
     <guid>https://cioc.online/en/posts/2026-12-17-redis-security-breach-database-backups/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-17-samsung-galaxy-z-trifold-2-leaks/</guid>
     <description>Samsung is developing the Galaxy Z TriFold 2 with a wider screen and premium materials. Here is everything we know about the upcoming tri-fold phone.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-17-samsung-galaxy-z-trifold-2-leaks_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Tesla quits car business: Model S, X, and Cybertruck axed</title>
-    <link>https://cioc.online/en/posts/2026-12-17-tesla-quits-car-business-for-robots/</link>
-    <guid>https://cioc.online/en/posts/2026-12-17-tesla-quits-car-business-for-robots/</guid>
-    <description>Tesla is drastically shrinking its vehicle lineup. Model S, Model X, and Cybertruck are being discontinued to prioritize humanoid robots and AI.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-17-tesla-quits-car-business-for-robots_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

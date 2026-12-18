@@ -315,6 +315,46 @@
     ]
   },
   {
+    "slug": "2026-12-17-gemini-claude-major-updates",
+    "slug_ro": "gemini-si-claude-update-major",
+    "url": "https://9to5google.com/2026/12/17/gemini-live-voice-speed/",
+    "category": "AI",
+    "virality_score": 9,
+    "focus_keyword_ro": "Gemini Live si Claude AI",
+    "focus_keyword_en": "Gemini Live and Claude AI",
+    "title_ro": "Gemini si Claude primesc functii AI noi: Viteza si Widget-uri",
+    "title_en": "Gemini and Claude Get Major AI Updates: Speed and Widgets",
+    "summary": "Gemini Live now supports voice speed control, while Claude introduces custom home screen widgets for Android and iOS.",
+    "summary_ro": "Gemini Live permite acum ajustarea vitezei vocii, iar Claude aduce widget-uri personalizate pentru ecranul principal pe Android si iOS.",
+    "summary_en": "Gemini Live now supports voice speed control, while Claude introduces custom home screen widgets for Android and iOS.",
+    "body_ro": "<h2>Gemini Live devine mai flexibil</h2><p>Google a actualizat aplicatia Gemini, introducand o functie mult asteptata: controlul vitezei vocii pentru Gemini Live. Utilizatorii pot acum ajusta ritmul in care asistentul vorbeste, folosind un cursor care variaza de la 0.75x pana la 2x, cu incrementari fine de 0.05x. Aceasta schimbare este disponibila atat pe Android, cat si pe iOS, oferind o experienta mult mai personalizata.</p><p>Interfata a fost si ea redesenata, vocile fiind acum afisate intr-un carusel, iar controalele fiind grupate intr-o zona unificata la baza ecranului. Aceste modificari vin dupa lansarea recenta a modelului audio Gemini Live 1 si a noilor capabilitati agentice, care permit asistentului sa proceseze input-uri video sau de ecran in timp real.</p><h2>Claude revolutioneaza ecranul principal</h2><p>Pe de alta parte, Anthropic a adus actualizari semnificative pentru Claude. Cea mai importanta noutate este posibilitatea de a crea widget-uri personalizate pentru ecranul principal al telefonului. Utilizatorii pot cere asistentului sa genereze widget-uri pentru monitorizarea sarcinilor, numaratori inverse sau chiar tabele de scor, direct prin comenzi vocale sau text.</p><p>Aceasta functie transforma Claude dintr-un simplu chatbot intr-un instrument de productivitate care traieste pe ecranul tau. De asemenea, Claude a primit capabilitati avansate de dictare si executie de sarcini complexe, precum redactarea de documente sau actualizarea foilor de calcul, in timp ce utilizatorul continua sa interactioneze cu asistentul.</p><h2>Productivitate si interactiune</h2><p>Ambele companii se intrec in a oferi functii cat mai utile inainte de sarbatori. In timp ce Google se concentreaza pe fluiditatea conversatiei si controlul audio, Anthropic mizeaza pe integrarea profunda in sistemul de operare prin widget-uri si automatizarea sarcinilor zilnice. Pentru utilizatori, acest lucru inseamna ca telefoanele devin cu adevarat inteligente, capabile sa execute actiuni in locul nostru.</p><p>Este important de retinut ca noile functii Claude pentru widget-uri si sarcini complexe sunt disponibile pentru abonatii planurilor Pro, Max si Ultra. Google, in schimb, continua sa ruleze actualizarile Gemini catre toti utilizatorii stabili, consolidand pozitia asistentului in ecosistemul mobil.</p>",
+    "body_en": "<h2>Gemini Live gets a speed boost</h2><p>Google has updated the Gemini app, introducing a long-awaited feature: voice speed control for Gemini Live. Users can now adjust the pace at which the assistant speaks using a slider that ranges from 0.75x to 2x, with fine 0.05x increments. This change is available on both Android and iOS, providing a much more personalized experience.</p><p>The interface has also been redesigned, with voices now displayed in a carousel and controls grouped into a unified pill at the bottom of the screen. These changes follow the recent launch of the Gemini Live 1 audio model and new agentic capabilities that allow the assistant to process video or screen inputs in real-time.</p><h2>Claude revolutionizes the home screen</h2><p>On the other hand, Anthropic has brought significant updates to Claude. The most notable addition is the ability to create custom widgets for your phone's home screen. Users can ask the AI to generate widgets for task tracking, countdowns, or even scoreboards, directly through voice or text prompts.</p><p>This feature transforms Claude from a simple chatbot into a productivity tool that lives on your home screen. Claude has also received advanced dictation and task execution capabilities, such as drafting documents or updating spreadsheets, while the user continues to interact with the assistant.</p><h2>Productivity and interaction</h2><p>Both companies are racing to release useful features before the holidays. While Google focuses on conversational fluidity and audio control, Anthropic is betting on deep system integration through widgets and task automation. For users, this means phones are becoming truly intelligent, capable of performing actions on our behalf.</p><p>It is important to note that the new Claude features for widgets and complex task execution are available for Pro, Max, and Ultra plan subscribers. Google, meanwhile, continues to roll out Gemini updates to all stable users, strengthening the assistant's position in the mobile ecosystem.</p>",
+    "highlights_ro": [
+      "Gemini Live introduce un cursor pentru viteza vocii intre 0.75x si 2x.",
+      "Claude permite acum crearea de widget-uri personalizate pentru ecranul principal.",
+      "Ambele platforme aduc imbunatatiri majore pentru productivitate si interactiune vocala."
+    ],
+    "highlights_en": [
+      "Gemini Live adds a voice speed slider ranging from 0.75x to 2x.",
+      "Claude now allows users to create custom home screen widgets via AI prompts.",
+      "Both platforms are rolling out significant productivity enhancements for mobile users."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-17T19:41:43+00:00",
+    "source_names": [
+      "9to5Google",
+      "TechCrunch",
+      "Tom's Guide"
+    ],
+    "images": [
+      "assets/images/2026-12-17-gemini-claude-major-updates_1.jpg",
+      "assets/images/2026-12-17-gemini-claude-major-updates_2.jpg",
+      "assets/images/2026-12-17-gemini-claude-major-updates_3.jpg",
+      "assets/images/2026-12-17-gemini-claude-major-updates_4.jpg",
+      "assets/images/2026-12-17-gemini-claude-major-updates_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-17-redis-security-breach-database-backups",
     "slug_ro": "breach-securitate-redis-baze-date",
     "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
