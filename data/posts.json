@@ -432,6 +432,41 @@
     ]
   },
   {
+    "slug": "2026-12-18-google-gemini-schools-controversy",
+    "slug_ro": "google-gemini-scoli-controversa",
+    "url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Google Gemini școli",
+    "focus_keyword_en": "Google Gemini schools",
+    "title_ro": "Google știa riscurile integrării Gemini în școli",
+    "title_en": "Google knew the risks of Gemini in schools",
+    "summary": "Internal documents reveal Google ignored warnings about Gemini in schools, leading to a $1 billion FTC settlement. Read the full story.",
+    "summary_ro": "Google a ignorat avertismentele interne privind Gemini în școli, ducând la un acord de 1 miliard de dolari cu FTC. Află detaliile controversei.",
+    "summary_en": "Internal documents reveal Google ignored warnings about Gemini in schools, leading to a $1 billion FTC settlement. Read the full story.",
+    "body_ro": "<h2>Google a ignorat riscurile pentru elevi</h2><p>Documente recente citate într-o plângere FTC dezvăluie că Google a fost conștientă de opoziția părinților și a școlilor față de integrarea forțată a Gemini în mediul educațional. În ciuda avertismentelor interne, compania a prioritizat creșterea agresivă a produselor sale AI, adoptând o strategie descrisă intern drept „hardcore”.</p><h2>Avertismente ignorate și strategii agresive</h2><p>Încă din 2023, cercetările interne ale Google indicau clar că părinții se temeau de impactul AI-ului generativ asupra gândirii critice a copiilor. Înlocuirea rezultatelor tradiționale de căutare cu rezumate AI a fost văzută ca o barieră în calea explorării diverselor surse de informare. Un vicepreședinte al diviziei de educație a avertizat explicit că forțarea Gemini în școli implică un „potențial de risc ridicat”.</p><p>Cu toate acestea, Google a activat Gemini implicit pentru conturile supravegheate ale copiilor sub 13 ani în mai 2025. Mai mult, compania a mizat pe faptul că notificările trimise prin e-mail către administratori vor fi ignorate, datele arătând că doar un sfert dintre aceștia au deschis mesajele respective.</p><h2>Consecințe legale și schimbări de direcție</h2><p>Strategia „hardcore” a culminat cu ultimatumul dat școlilor în noiembrie 2026: controlul asupra funcțiilor AI era condiționat de acceptarea unor limitări drastice ale motorului de căutare. Această abordare a dus la reacții adverse severe, inclusiv procese colective și decizia districtului școlar din Los Angeles de a dezactiva complet AI Overviews.</p><p>În urma presiunilor, Google a acceptat să plătească 1 miliard de dolari pentru a soluționa plângerile FTC. Compania a anunțat ulterior că Gemini va fi dezactivat implicit pentru conturile educaționale și cele ale minorilor, promițând totodată o versiune de Search care exclude complet funcțiile AI. Deși Google susține că plângerea FTC a scos citatele din context, dovezile arată că gigantul tech a prevăzut cu exactitate reacția negativă a publicului, alegând să o ignore în favoarea expansiunii rapide.</p>",
+    "body_en": "<h2>Google ignored internal warnings</h2><p>Internal documents cited in a recent FTC complaint reveal that Google was well aware of the opposition from parents and schools regarding the forced integration of Gemini into educational environments. Despite internal warnings, the company prioritized the aggressive growth of its AI products, adopting a strategy internally described as being \"hardcore\" rather than cautious.</p><h2>Ignoring the risks to students</h2><p>As early as 2023, Google's own internal research indicated that parents were deeply concerned about the impact of generative AI on children's critical thinking. The replacement of traditional search results with AI summaries was viewed as a barrier to encouraging students to explore multiple perspectives. A Google education VP reportedly warned that pushing Gemini across K-12 carried \"a lot of risk potential.\"</p><p>Despite this, Google enabled Gemini by default for supervised accounts under 13 in May 2025. The company also relied on the fact that email notifications sent to school administrators would largely go unnoticed, with tracking metrics showing that only about a quarter of administrators actually opened the emails.</p><h2>Legal fallout and strategic shifts</h2><p>The company's aggressive stance culminated in a November 2026 ultimatum to schools: they could control AI features, but only by accepting significant restrictions on Search. This approach triggered severe backlash, including class-action lawsuits and the Los Angeles Unified School District's decision to disable AI Overviews entirely.</p><p>Following the pressure, Google agreed to pay $1 billion to settle with the FTC. The company has since announced that Gemini will be off by default for education and supervised under-13 accounts, and has promised a version of Search that excludes AI features. While a Google spokesperson claims the FTC complaint took quotes out of context, the evidence suggests the tech giant anticipated the backlash and chose to proceed with its expansion regardless.</p>",
+    "highlights_ro": [
+      "Google a forțat integrarea Gemini în conturile educaționale, ignorând avertismentele interne privind riscurile pentru elevi.",
+      "Compania a acceptat plata a 1 miliard de dolari pentru a soluționa plângerile FTC legate de practicile sale.",
+      "Google a fost forțată să ofere o variantă de Search fără AI după reacțiile negative masive ale părinților și școlilor."
+    ],
+    "highlights_en": [
+      "Google pushed Gemini into school accounts despite internal warnings about risks to student critical thinking.",
+      "The company agreed to pay $1 billion to settle FTC complaints regarding its AI rollout practices.",
+      "Google is now offering a version of Search without AI after massive backlash from parents and educators."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-18T00:09:49+00:00",
+    "source_names": [
+      "Engadget"
+    ],
+    "images": [
+      "assets/images/2026-12-18-google-gemini-schools-controversy_1.jpg",
+      "assets/images/2026-12-18-google-gemini-schools-controversy_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-17-apple-releases-safari-technology-preview-259",
     "slug_ro": "apple-lanseaza-safari-technology-preview-259",
     "url": "https://www.macrumors.com/2026/12/17/apple-releases-safari-technology-preview-259/",

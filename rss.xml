@@ -89,6 +89,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-18-meta-ai-data-center-energy-law_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Google knew the risks of Gemini in schools</title>
+    <link>https://cioc.online/en/posts/2026-12-18-google-gemini-schools-controversy/</link>
+    <guid>https://cioc.online/en/posts/2026-12-18-google-gemini-schools-controversy/</guid>
+    <description>Internal documents reveal Google ignored warnings about Gemini in schools, leading to a $1 billion FTC settlement. Read the full story.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-18-google-gemini-schools-controversy_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple Releases Safari Technology Preview 259: What&#x27;s New</title>
     <link>https://cioc.online/en/posts/2026-12-17-apple-releases-safari-technology-preview-259/</link>
     <guid>https://cioc.online/en/posts/2026-12-17-apple-releases-safari-technology-preview-259/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-17-apple-testing-ios-27-3-1/</guid>
     <description>Apple has started internal testing for iOS 27.3.1. Learn what this minor update brings and when it might be released to users.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-17-apple-testing-ios-27-3-1_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google suspended an entire GCP project without clear explanation</title>
-    <link>https://cioc.online/en/posts/2026-12-17-google-suspended-entire-gcp-project/</link>
-    <guid>https://cioc.online/en/posts/2026-12-17-google-suspended-entire-gcp-project/</guid>
-    <description>A startup lost access to their entire Google Cloud ecosystem due to an alleged Gemini terms violation. Here are the critical lessons learned.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-17-google-suspended-entire-gcp-project_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
