@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>1Password Browser Extension Vulnerability Explained</title>
+    <link>https://cioc.online/en/posts/2026-12-18-1password-extension-vulnerability/</link>
+    <guid>https://cioc.online/en/posts/2026-12-18-1password-extension-vulnerability/</guid>
+    <description>A side-channel vulnerability in the 1Password browser extension could leak user data. Learn how to secure your vault.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-18-1password-extension-vulnerability_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Moto Razr Flex and iPhone 18 leaks: Week 51 Tech Roundup</title>
     <link>https://cioc.online/en/posts/2026-12-18-moto-razr-flex-week-51-roundup/</link>
     <guid>https://cioc.online/en/posts/2026-12-18-moto-razr-flex-week-51-roundup/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-17-macbook-air-m5-price-drop/</guid>
     <description>The 13-inch M5 MacBook Air with 16GB RAM and 512GB storage is back at its $999.99 Black Friday low price at major US retailers.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-17-macbook-air-m5-price-drop_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple Self Service Repair Program Expands to India</title>
-    <link>https://cioc.online/en/posts/2026-12-17-apple-self-service-repair-india/</link>
-    <guid>https://cioc.online/en/posts/2026-12-17-apple-self-service-repair-india/</guid>
-    <description>Apple has expanded its Self Service Repair program to India, allowing users to purchase genuine parts and tools for iPhone, iPad, and Mac via Servify.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-17-apple-self-service-repair-india_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

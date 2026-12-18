@@ -1,5 +1,43 @@
 [
   {
+    "slug": "2026-12-18-1password-extension-vulnerability",
+    "slug_ro": "vulnerabilitate-extensie-1password",
+    "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+    "category": "SECURITATE",
+    "virality_score": 6,
+    "focus_keyword_ro": "securitate 1password",
+    "focus_keyword_en": "1password security vulnerability",
+    "title_ro": "Vulnerabilitate în extensia 1Password: Datele pot fi expuse",
+    "title_en": "1Password Browser Extension Vulnerability Explained",
+    "summary": "A side-channel vulnerability in the 1Password browser extension could leak user data. Learn how to secure your vault.",
+    "summary_ro": "O vulnerabilitate de tip side-channel în extensia 1Password poate expune datele utilizatorilor. Află detaliile și cum să te protejezi.",
+    "summary_en": "A side-channel vulnerability in the 1Password browser extension could leak user data. Learn how to secure your vault.",
+    "body_ro": "<h2>O problemă de securitate în 1Password</h2><p>Cercetătorii în securitate au descoperit o vulnerabilitate critică în extensia de browser 1Password care ar putea permite site-urilor web malițioase să extragă informații sensibile. Problema, de tip side-channel, exploatează modul în care extensia afișează sugestiile de completare automată. Atunci când seiful 1Password este deblocat, un site web poate măsura înălțimea meniului de autofill pentru a ghici caracterele salvate în contul utilizatorului.</p><h2>Cum funcționează atacul</h2><p>Atacul, raportat de Oren Yomtov de la platforma Terra, funcționează prin introducerea programatică de caractere în câmpurile de formulare. Site-ul malițios observă dacă meniul de sugestii dispare sau rămâne vizibil, reconstruind astfel informațiile salvate, precum nume, adrese de e-mail sau fragmente din numerele de card bancar. Această metodă poate extrage datele în aproximativ 15-30 de secunde, folosind tehnici similare cu cele prezentate anterior la conferința DEF CON.</p><h2>Măsuri de remediere și actualizări</h2><p>1Password a început deja să adreseze aceste probleme prin actualizări succesive. Versiunea 8.12.48.25 a remediat scurgerea de date a cardurilor, iar versiunea 8.12.50.20 a adăugat corecții pentru expunerea numelor. Totuși, cercetătorii avertizează că adresele de e-mail pot fi în continuare expuse în setările implicite. Utilizatorii sunt sfătuiți să verifice setările de <strong>Autofill & Save</strong> și să dezactiveze sugestiile automate pentru e-mail și nume dacă doresc un nivel maxim de protecție.</p><h2>Concluzii pentru utilizatori</h2><p>Deși testele independente au arătat rezultate mixte în replicarea atacului, este esențial ca utilizatorii de 1Password să mențină extensia actualizată la ultima versiune disponibilă. Verificarea constantă a setărilor de confidențialitate și limitarea permisiunilor de autofill pe site-urile neverificate rămân cele mai bune practici pentru a preveni orice scurgere de date în browser.</p>",
+    "body_en": "<h2>Security Flaw in 1Password Extension</h2><p>Security researchers have identified a side-channel vulnerability in the 1Password browser extension that could potentially leak sensitive user data to malicious websites. The flaw exploits the way the extension renders its autofill menu. When the 1Password vault is unlocked, a website can measure the height of the autofill menu to infer characters saved in the user's vault.</p><h2>How the Attack Works</h2><p>The attack, reported by researcher Oren Yomtov, involves programmatically entering characters into form fields. By observing whether the autofill menu persists or disappears, a malicious site can reconstruct information like names, email addresses, and partial credit card numbers. This process can successfully retrieve sensitive data in about 15 to 30 seconds, utilizing techniques previously discussed at the DEF CON hacker conference.</p><h2>Updates and Mitigation</h2><p>1Password has issued several updates to mitigate these issues. Version 8.12.48.25 addressed the credit card data exposure, while version 8.12.50.20 fixed the name exposure. However, researchers note that email addresses may still be exposed under default settings. Users are strongly advised to navigate to the <strong>Autofill & Save</strong> settings and disable automatic suggestions for email and usernames to enhance their security posture.</p><h2>Best Practices for Users</h2><p>While independent testing has shown inconsistent results in replicating the full attack, it remains critical for 1Password users to keep their browser extensions updated to the latest version. Regularly auditing privacy settings and restricting autofill permissions on untrusted websites are essential steps to ensure that your credentials remain secure against potential side-channel exploits.</p>",
+    "highlights_ro": [
+      "O vulnerabilitate în extensia de browser 1Password permite scurgerea de date prin măsurarea meniului de autofill.",
+      "Sunt vizate nume, adrese de e-mail și fragmente de carduri bancare prin tehnici de side-channel attack.",
+      "1Password a lansat actualizări, dar se recomandă dezactivarea sugestiilor automate de e-mail și nume."
+    ],
+    "highlights_en": [
+      "A side-channel vulnerability in the 1Password browser extension allows data leakage via autofill menu measurements.",
+      "Sensitive data like names, emails, and card fragments can be inferred by malicious websites.",
+      "Updates have been released, but users should manually disable email and username suggestions."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-18T19:54:51+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-18-1password-extension-vulnerability_1.jpg",
+      "assets/images/2026-12-18-1password-extension-vulnerability_2.jpg",
+      "assets/images/2026-12-18-1password-extension-vulnerability_3.jpg",
+      "assets/images/2026-12-18-1password-extension-vulnerability_4.jpg",
+      "assets/images/2026-12-18-1password-extension-vulnerability_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-18-moto-razr-flex-week-51-roundup",
     "slug_ro": "moto-razr-flex-si-noutati-saptamana",
     "url": "https://www.gsmarena.com/moto_razr_flex_pictured_next_to_iphone_duo_vivo_s70_arrives_week_51_in_review-news-75985.php",
