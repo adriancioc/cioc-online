@@ -72,6 +72,41 @@
     ]
   },
   {
+    "slug": "2026-12-18-samsung-xr-glasses-2027-launch",
+    "slug_ro": "ochelari-samsung-xr-ecran-2027",
+    "url": "https://www.androidauthority.com/samsung-android-xr-smart-glasses-with-screens-3748106/",
+    "category": "GADGETURI",
+    "virality_score": 8,
+    "focus_keyword_ro": "ochelari Samsung XR",
+    "focus_keyword_en": "Samsung XR glasses",
+    "title_ro": "Samsung pregătește ochelari XR cu ecran integrat pentru 2027",
+    "title_en": "Samsung developing XR smart glasses with screens for 2027",
+    "summary": "Samsung is working on XR smart glasses codenamed Haean, featuring OLEDoS or microLED displays, expected to launch in October 2027.",
+    "summary_ro": "Samsung dezvoltă ochelari inteligenți XR cu ecrane OLEDoS sau microLED, planificați pentru lansare în octombrie 2027 sub numele de cod Haean.",
+    "summary_en": "Samsung is working on XR smart glasses codenamed Haean, featuring OLEDoS or microLED displays, expected to launch in October 2027.",
+    "body_ro": "<h2>Samsung intră în cursa ochelarilor XR cu ecrane</h2><p>Samsung pare să accelereze dezvoltarea diviziei sale de ochelari inteligenți. După lansarea inițială a unor modele fără ecran, gigantul sud-coreean lucrează intens la o versiune avansată, capabilă să proiecteze imagini direct în câmpul vizual al utilizatorului. Proiectul, cunoscut intern sub numele de cod <strong>Haean</strong>, a fost deja reperat în codul sursă al interfeței One UI 9 sub numărul de model SM-O500.</p><h2>Tehnologie de afișare de ultimă generație</h2><p>Conform rapoartelor recente din presa coreeană, Samsung explorează două direcții tehnologice majore pentru ecranele acestor ochelari. Deși zvonurile inițiale indicau utilizarea panourilor microLED, cele mai noi informații sugerează implementarea tehnologiei <strong>RGB OLEDoS</strong> (OLED on Silicon). Această soluție tehnică este capabilă să atingă o luminozitate impresionantă de până la 40.000 de niți, oferind o claritate superioară în condiții de utilizare în exterior.</p><p>Există posibilitatea ca Samsung să lanseze două variante distincte: una echipată cu microLED și alta cu OLEDoS, pentru a acoperi segmente diferite de preț și performanță. Rămâne de clarificat dacă ecranele vor fi prezente pe ambele lentile sau doar pe una singură, o strategie adoptată de Meta pentru a reduce costurile și a evita problemele de paralaxă.</p><h2>O lansare strategică pentru 2027</h2><p>Data vehiculată pentru lansarea comercială a acestor ochelari XR este <strong>octombrie 2027</strong>. Samsung vizează un segment premium, încercând să recupereze terenul pierdut în fața Meta, care domină deja piața cu ochelarii Ray-Ban. Obiectivele de vânzări pentru prima generație de ochelari inteligenți Samsung sunt setate în jurul a 350.000 de unități, o cifră ambițioasă care reflectă încrederea companiei în această nouă categorie de produse.</p><p>Deși mai avem de așteptat până la lansarea oficială, integrarea ecosistemului Gemini și a capabilităților AI avansate în acest format hardware ar putea schimba modul în care interacționăm cu tehnologia mobilă. Rămâne de văzut dacă acești ochelari vor reuși să devină un înlocuitor viabil pentru smartphone-uri sau vor rămâne doar un accesoriu de nișă pentru entuziaștii tehnologiei.</p>",
+    "body_en": "<h2>Samsung's Next Move in XR Hardware</h2><p>Samsung is significantly ramping up its efforts in the smart eyewear market. Following the release of its initial non-display smart glasses, the company is now focusing on a high-end iteration that integrates actual screens into the lenses. The project, internally referred to as <strong>Haean</strong>, has been identified in One UI 9 firmware under the model number SM-O500, signaling that development is well underway.</p><h2>Cutting-Edge Display Technology</h2><p>Reports from Korean industry sources suggest that Samsung is evaluating two primary display technologies for these upcoming glasses. While early rumors pointed toward microLED, recent leaks suggest the company is leaning toward <strong>RGB OLEDoS</strong> (OLED on Silicon). This technology is capable of hitting a staggering 40,000 nits of peak brightness, which would be a game-changer for visibility in bright outdoor environments.</p><p>It is possible that Samsung might release two distinct versions: one utilizing microLED and another featuring OLEDoS, catering to different market segments. A key technical detail yet to be confirmed is whether the screens will be implemented in both lenses or just one, a design choice Meta currently uses to manage costs and parallax issues.</p><h2>Strategic Roadmap for 2027</h2><p>The current target for the commercial launch of these XR glasses is <strong>October 2027</strong>. Samsung is positioning this product as a premium offering, aiming to challenge Meta's dominance in the smart glasses space. The company is reportedly targeting sales of approximately 350,000 units for its initial display-equipped model, matching the early adoption rates seen with the first-generation Meta Ray-Ban glasses.</p><p>As we approach 2027, the integration of Gemini AI and Samsung's mobile ecosystem into a wearable form factor will be the critical factor for success. Whether these glasses will serve as a companion device or eventually evolve into a smartphone alternative remains to be seen, but the hardware foundation is clearly being built for a major market push.</p>",
+    "highlights_ro": [
+      "Samsung dezvoltă ochelari inteligenți XR cu ecrane integrate, cunoscuți sub numele de cod Haean (model SM-O500).",
+      "Dispozitivul ar putea utiliza ecrane OLEDoS cu luminozitate de până la 40.000 niți sau tehnologie microLED.",
+      "Lansarea comercială este estimată pentru octombrie 2027, poziționându-se ca un rival direct pentru Meta Ray-Ban."
+    ],
+    "highlights_en": [
+      "Samsung is developing advanced XR smart glasses under the codename Haean (model SM-O500).",
+      "The device may feature high-brightness OLEDoS displays reaching 40,000 nits or microLED technology.",
+      "A commercial launch is targeted for October 2027 to compete with Meta's smart glasses lineup."
+    ],
+    "story_type": "rumor_leak",
+    "published_at": "2026-12-18T11:48:33+00:00",
+    "source_names": [
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-18-samsung-xr-glasses-2027-launch_1.jpg",
+      "assets/images/2026-12-18-samsung-xr-glasses-2027-launch_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-18-critical-barracuda-esg-vulnerability",
     "slug_ro": "vulnerabilitate-critica-barracuda-esg",
     "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
