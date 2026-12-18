@@ -72,6 +72,42 @@
     ]
   },
   {
+    "slug": "2026-12-18-critical-barracuda-esg-vulnerability",
+    "slug_ro": "vulnerabilitate-critica-barracuda-esg",
+    "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+    "category": "SECURITATE",
+    "virality_score": 5,
+    "focus_keyword_ro": "vulnerabilitate Barracuda ESG",
+    "focus_keyword_en": "Barracuda ESG vulnerability",
+    "title_ro": "Vulnerabilitate critică în Barracuda ESG: Exploatare zero-day activă",
+    "title_en": "Critical Barracuda ESG Zero-Day Vulnerability Exploited in Attacks",
+    "summary": "Barracuda has released a patch for a critical zero-day vulnerability in its Email Security Gateway that is currently being exploited in the wild.",
+    "summary_ro": "Barracuda a lansat un patch pentru o vulnerabilitate critică de tip zero-day în Email Security Gateway, deja exploatată în atacuri cibernetice.",
+    "summary_en": "Barracuda has released a patch for a critical zero-day vulnerability in its Email Security Gateway that is currently being exploited in the wild.",
+    "body_ro": "<h2>O nouă amenințare pentru securitatea emailului</h2><p>Barracuda Networks a emis o alertă de securitate urgentă după descoperirea unei vulnerabilități critice în soluțiile sale Email Security Gateway (ESG). Identificată sub codul CVE-2026-151754, această breșă de securitate este deja exploatată activ în atacuri cibernetice, forțând compania să lanseze rapid un patch de remediere.</p><h2>Cum funcționează atacul</h2><p>Vulnerabilitatea, raportată inițial de Mandiant, permite unui atacator neautentificat să injecteze comenzi de sistem direct prin intermediul interfeței web a dispozitivului. Problema rezidă în modul în care componenta web a gateway-ului gestionează fișierele de log, fără a aplica filtrele de securitate necesare. Odată ce un atacator reușește să acceseze acest endpoint, poate executa comenzi cu privilegii de root.</p><p>Consecințele sunt severe: atacatorii pot instala malware persistent, pot extrage date sensibile și, cel mai îngrijorător, pot șterge urmele activității lor din log-urile sistemului, îngreunând procesul de investigație și remediere.</p><h2>Pași obligatorii pentru administratori</h2><p>Barracuda a confirmat că patch-ul BNSF-40690 a fost deja distribuit automat către echipamentele cu funcția de actualizare automată activată. Totuși, pentru sistemele care nu au această opțiune configurată, intervenția manuală este imperativă. Versiunea de firmware 9.4.0.033 este cea care conține remedierea necesară.</p><ul><li>Verificați imediat versiunea de firmware a dispozitivelor ESG.</li><li>Dacă actualizarea nu poate fi făcută imediat, restricționați accesul la interfața web doar către rețele de încredere prin firewall.</li><li>Monitorizați dispozitivele pentru fișiere suspecte, sarcini programate neobișnuite sau goluri în log-urile de sistem.</li></ul><p>CISA a inclus deja această vulnerabilitate în catalogul său de breșe exploatate activ, impunând agențiilor federale americane un termen limită strict pentru aplicarea patch-urilor. Având în vedere istoricul atacurilor asupra infrastructurii Barracuda, inclusiv campaniile de spionaj cibernetic din trecut, este esențial ca organizațiile să trateze această alertă cu maximă prioritate.</p>",
+    "body_en": "<h2>Critical Security Alert for Barracuda ESG</h2><p>Barracuda Networks has released an urgent security patch to address a critical vulnerability in its Email Security Gateway (ESG) appliances. Tracked as CVE-2026-151754, the flaw is currently being exploited in the wild, prompting immediate action from security teams worldwide.</p><h2>The Nature of the Exploit</h2><p>The vulnerability, discovered by Mandiant, allows unprivileged threat actors to inject operating-system commands via the ESG web interface. The flaw stems from a component that fails to enforce authentication when handling data from the appliance's own log files. By sending crafted content to a specific web endpoint, attackers can trigger the vulnerable component to execute arbitrary commands.</p><p>Successful exploitation grants attackers root-level access to the device. This level of access allows them to install persistent malware, manipulate system configurations, and delete log entries to hide their presence, making detection significantly more difficult for standard security monitoring tools.</p><h2>Immediate Remediation Steps</h2><p>Barracuda has pushed patch BNSF-40690 to all ESG appliances that have automatic updates enabled. However, for organizations that manage their updates manually, immediate action is required. The vulnerability is fully addressed in firmware version 9.4.0.033.</p><ul><li>Verify your current ESG firmware version immediately.</li><li>If immediate patching is not possible, restrict web interface access to trusted networks using network access controls.</li><li>Conduct a thorough audit of your appliances for signs of compromise, such as unexpected files or unexplained gaps in system logs.</li></ul><p>The US Cybersecurity and Infrastructure Security Agency (CISA) has already added this flaw to its catalog of actively exploited vulnerabilities, underscoring the severity of the threat. Given Barracuda's extensive customer base, including government agencies and large enterprises, the risk of widespread impact is significant. Organizations are advised to contact Barracuda support immediately if they suspect their appliances have been compromised.</p>",
+    "highlights_ro": [
+      "O nouă vulnerabilitate de tip zero-day (CVE-2026-151754) permite execuția de comenzi arbitrare pe dispozitivele Barracuda ESG.",
+      "Atacatorii pot obține acces root, instala malware persistent și șterge log-urile pentru a evita detectarea.",
+      "Administratorii trebuie să actualizeze imediat firmware-ul la versiunea 9.4.0.033 sau să restricționeze accesul la interfața web."
+    ],
+    "highlights_en": [
+      "A critical zero-day vulnerability (CVE-2026-151754) allows unauthenticated command injection on Barracuda ESG appliances.",
+      "Attackers can gain root access, install persistent malware, and clear logs to evade detection.",
+      "Administrators must update to firmware version 9.4.0.033 immediately or restrict web interface access."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-18T11:24:48+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-18-critical-barracuda-esg-vulnerability_1.jpg",
+      "assets/images/2026-12-18-critical-barracuda-esg-vulnerability_2.jpg",
+      "assets/images/2026-12-18-critical-barracuda-esg-vulnerability_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-18-chatgpt-apple-watch-dots-agents",
     "slug_ro": "chatgpt-pe-apple-watch-dots",
     "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",

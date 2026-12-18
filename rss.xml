@@ -19,6 +19,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-18-greyhound-2-apple-tv-release-date_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Critical Barracuda ESG Zero-Day Vulnerability Exploited in Attacks</title>
+    <link>https://cioc.online/en/posts/2026-12-18-critical-barracuda-esg-vulnerability/</link>
+    <guid>https://cioc.online/en/posts/2026-12-18-critical-barracuda-esg-vulnerability/</guid>
+    <description>Barracuda has released a patch for a critical zero-day vulnerability in its Email Security Gateway that is currently being exploited in the wild.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-18-critical-barracuda-esg-vulnerability_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>ChatGPT on Apple Watch: Dots Personal Agents Are Now Available</title>
     <link>https://cioc.online/en/posts/2026-12-18-chatgpt-apple-watch-dots-agents/</link>
     <guid>https://cioc.online/en/posts/2026-12-18-chatgpt-apple-watch-dots-agents/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-17-apple-sports-update-weather-playoff/</guid>
     <description>Apple Sports version 4.7 adds real-time weather tracking for events, NCAA playoff brackets, and new soccer leagues to the iPhone app.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-17-apple-sports-update-weather-playoff_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google pays $1 billion for children&#x27;s privacy violations</title>
-    <link>https://cioc.online/en/posts/2026-12-17-google-record-ftc-fine-gemini/</link>
-    <guid>https://cioc.online/en/posts/2026-12-17-google-record-ftc-fine-gemini/</guid>
-    <description>Google agrees to a record $1 billion FTC settlement after enabling Gemini for children without parental consent.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-17-google-record-ftc-fine-gemini_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
