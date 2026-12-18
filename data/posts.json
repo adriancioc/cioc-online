@@ -748,6 +748,40 @@
     ]
   },
   {
+    "slug": "2026-12-17-how-to-evaluate-ai-models-professionally",
+    "slug_ro": "cum-sa-testezi-modele-ai-profesional",
+    "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+    "category": "AI",
+    "virality_score": 6,
+    "focus_keyword_ro": "evaluare modele AI",
+    "focus_keyword_en": "AI model evaluation",
+    "title_ro": "Cum să testezi modele AI: 4 strategii de la experți",
+    "title_en": "How to Evaluate AI Models: 4 Expert Best Practices",
+    "summary": "Learn how top teams like Optiver and Deloitte evaluate AI models using real-world tasks instead of just public benchmarks.",
+    "summary_ro": "Află cum companii precum Optiver și Deloitte își testează modelele AI folosind sarcini reale, nu doar benchmark-uri publice.",
+    "summary_en": "Learn how top teams like Optiver and Deloitte evaluate AI models using real-world tasks instead of just public benchmarks.",
+    "body_ro": "<h2>Dincolo de benchmark-urile publice</h2><p>Benchmark-urile publice sunt un punct de plecare util pentru a înțelege capacitățile unui model AI, dar în contextul actual, acestea nu mai spun întreaga poveste. Modelele avansate încep să satureze multe dintre aceste teste standard. De exemplu, pe un subset de SWE-bench Pro, Claude Opus 5.5 a rezolvat 89,9% din sarcini, în timp ce Claude Fable 5.2 a atins 93%. Adesea, diferențele mici sunt cauzate de zgomotul din infrastructură, nu de performanța reală a modelului.</p><h2>Construirea evaluărilor pe sarcini reale</h2><p>Pentru a înțelege cum va performa un model în activitatea ta, trebuie să construiești evaluări bazate pe sarcini din lumea reală. Companii precum Rogo și Walleye Capital creează sarcini, răspunsuri de referință și grile de notare împreună cu experții care execută efectiv acea muncă. Rogo, de exemplu, a creat BigFinance Bench, cu 928 de sarcini de cercetare deschise, scrise de profesioniști din finanțe, pentru a evalua raționamentul, nu doar rezultatul final.</p><h2>Echilibrarea calității și a costurilor</h2><p>Un aspect critic atunci când testezi un model nou este reevaluarea setărilor de efort, care determină cât de mult raționează, verifică și explorează modelul înainte de a răspunde. Un efort mai mare înseamnă, de regulă, mai multe token-uri consumate. Optiver, Deloitte și Factory au descoperit că un model nou setat pe un nivel de efort mai scăzut poate egala sau depăși un model mai vechi rulat la un efort maxim.</p><h2>Ce poți învăța pentru proiectele tale</h2><p>Testarea internă, cum este cea realizată de Optiver pe examenele pentru stagiari, oferă o imagine clară asupra eficienței. În testele lor, Opus 5.5 la efort mediu a obținut 75,7%, depășind Opus 5 la efort extra-ridicat (75,0%), utilizând în același timp cu 53% mai puține token-uri de ieșire. Această abordare demonstrează că optimizarea setărilor de efort este cheia pentru a obține performanță ridicată la un cost mai mic, fără a sacrifica precizia analizei.</p>",
+    "body_en": "<h2>Beyond Public Benchmarks</h2><p>Public benchmarks are a useful starting point for understanding model capabilities, but at today’s capability levels, benchmark margins alone can’t tell the whole story. Advanced models are starting to saturate many benchmarks. On a subset of SWE-bench Pro, for example, Claude Opus 5.5 solved 89.9% of tasks, while Claude Fable 5.2 solved 93%. Sometimes these small gaps are due to infrastructure noise, not performance.</p><h2>Building Evals from Real Work</h2><p>To understand how a model will perform on your work, build your eval with real-world tasks and grade against the standard your own people are expected to meet. Companies like Rogo and Walleye Capital design their evals this way by creating tasks, reference answers, and rubrics with domain experts who actually do the work. Rogo built BigFinance Bench, with 928 open-ended research tasks written by finance professionals, to assess the rigor of the analysis rather than simply the accuracy of the final answer.</p><h2>Balancing Quality and Cost</h2><p>When a new model lands, you’ll want to revisit your effort settings, which determine how much a model reasons, checks, and explores before it answers. More effort often equals more tokens, so finding the right default setting for your work is how you balance quality and cost. Optiver, Deloitte, and Factory each found that a new model at a lower effort setting matched or beat an earlier model at a higher effort.</p><h2>Lessons for Your AI Workflow</h2><p>Internal testing, such as Optiver’s use of intern exams, provides a clear picture of efficiency. In their tests, Opus 5.5 at medium effort scored 75.7%, beating Opus 5 at extra-high effort (75.0%), while using 53% fewer output tokens. This approach proves that optimizing effort settings is the key to achieving high performance at a lower cost without sacrificing analytical precision.</p>",
+    "highlights_ro": [
+      "Benchmark-urile publice nu mai sunt suficiente pentru a evalua performanța reală a modelelor AI avansate.",
+      "Șase echipe de top folosesc sarcini din lumea reală, criterii de notare detaliate și analize de cost-eficiență.",
+      "Testarea proprie pe fluxuri de lucru specifice este singura metodă de a înțelege utilitatea reală a unui model."
+    ],
+    "highlights_en": [
+      "Public benchmarks are no longer sufficient to evaluate the real performance of advanced AI models.",
+      "Six top teams use real-world tasks, detailed grading rubrics, and cost-efficiency analysis.",
+      "Internal testing on specific workflows is the only way to understand a model's true utility."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-17T18:38:58+00:00",
+    "source_names": [
+      "Anthropic Newsroom"
+    ],
+    "images": [
+      "assets/images/2026-12-17-how-to-evaluate-ai-models-professionally_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-17-lovable-native-ai-app-builder",
     "slug_ro": "lovable-creare-aplicatii-native-ai",
     "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
