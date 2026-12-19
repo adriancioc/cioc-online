@@ -177,6 +177,40 @@
     ]
   },
   {
+    "slug": "2026-12-18-ftc-doj-crackdown-ai-reverse-acquihires",
+    "slug_ro": "ftc-doj-reglementeaza-achizitiile-ai",
+    "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+    "category": "TECH",
+    "virality_score": 5,
+    "focus_keyword_ro": "antitrust AI",
+    "focus_keyword_en": "antitrust AI",
+    "title_ro": "FTC și DOJ vizează achizițiile de tip „reverse acquihire” în AI",
+    "title_en": "FTC and DOJ Target AI Reverse Acquihires",
+    "summary": "FTC and DOJ mandate antitrust reporting for reverse acquihires involving talent and technology, targeting major tech consolidation strategies.",
+    "summary_ro": "FTC și DOJ anunță că achizițiile de talente și tehnologie AI trebuie raportate conform legilor antitrust, vizând practicile marilor companii tech.",
+    "summary_en": "FTC and DOJ mandate antitrust reporting for reverse acquihires involving talent and technology, targeting major tech consolidation strategies.",
+    "body_ro": "<h2>O nouă eră a controlului antitrust în AI</h2><p>Autoritățile de reglementare din Statele Unite, Federal Trade Commission (FTC) și Departamentul de Justiție (DOJ), au emis o declarație de politică ce vizează direct modul în care giganții tehnologici achiziționează startup-uri de inteligență artificială. Practica cunoscută sub numele de „reverse acquihire” – prin care o companie mare angajează majoritatea echipei unui startup și licențiază tehnologia acestuia pentru a evita fuziunile tradiționale – va fi acum sub lupă.</p><p>Conform noilor directive, aceste tranzacții nu mai pot trece neobservate. Autoritățile susțin că, atunci când un acord implică atât transferul de personal calificat, cât și accesul la tehnologie, acesta trebuie raportat conform Legii Hart-Scott-Rodino (HSR). Această lege a fost creată special pentru a permite guvernului să analizeze impactul fuziunilor asupra pieței înainte ca acestea să fie finalizate.</p><h2>De ce contează pentru viitorul AI</h2><p>În ultimii ani, companii precum Microsoft au utilizat structuri complexe pentru a integra echipe de elită din AI, cum a fost cazul acordului cu Inflection AI. Aceste mișcări au permis giganților să își consolideze poziția pe piață fără a declanșa procesele standard de verificare antitrust. FTC și DOJ consideră acum că aceste „achiziții de active” sunt exact tipul de tranzacții pe care Congresul a dorit să le monitorizeze.</p><p>Oficialii americani au avertizat că nerespectarea acestor obligații de raportare poate duce la acțiuni legale severe. Mesajul este clar: companiile nu pot eluda controlul antitrust prin simpla reîncadrare a achizițiilor ca fiind „angajări” sau „licențieri tehnologice”.</p><h2>Impactul asupra ecosistemului tech</h2><p>Această schimbare de abordare ar putea încetini ritmul consolidărilor în industria AI. Startup-urile care sperau la o ieșire rapidă prin „acqui-hire” ar putea întâmpina dificultăți, deoarece cumpărătorii vor fi acum mult mai precauți din cauza riscurilor juridice asociate. În același timp, autoritățile de reglementare încearcă să asigure un mediu competitiv, prevenind concentrarea excesivă a talentelor și a proprietății intelectuale în mâinile câtorva jucători dominanți.</p><p>Rămâne de văzut cum vor reacționa marile corporații și dacă această politică va descuraja cu adevărat strategiile actuale de expansiune în domeniul inteligenței artificiale. Cert este că „epoca de aur” a achizițiilor netransparente în AI pare să fi ajuns la un punct de cotitură major.</p>",
+    "body_en": "<h2>A New Era of Antitrust Oversight in AI</h2><p>United States regulators, the Federal Trade Commission (FTC) and the Department of Justice (DOJ), have issued a policy statement directly targeting how tech giants acquire AI startups. The practice known as 'reverse acquihire'—where a large company hires the majority of a startup's team and licenses its technology to avoid traditional merger reviews—will now face strict scrutiny.</p><p>Under the new guidelines, these transactions can no longer fly under the radar. Regulators argue that when an agreement involves the transfer of both skilled personnel and technology, it must be reported under the Hart-Scott-Rodino (HSR) Act. This law was specifically designed to allow the government to assess the market impact of mergers before they are finalized.</p><h2>Why This Matters for the Future of AI</h2><p>In recent years, companies like Microsoft have utilized complex structures to integrate elite AI teams, such as the deal with Inflection AI. These moves allowed giants to solidify their market position without triggering standard antitrust review processes. The FTC and DOJ now maintain that these 'asset acquisitions' are exactly the type of transactions Congress intended to monitor.</p><p>US officials have warned that failing to comply with these reporting obligations could result in severe legal action. The message is clear: companies cannot bypass antitrust oversight by simply reframing acquisitions as 'hiring' or 'technology licensing' deals.</p><h2>Impact on the Tech Ecosystem</h2><p>This shift in approach could slow the pace of consolidation in the AI industry. Startups hoping for a quick exit via 'acqui-hire' may face hurdles, as buyers will now be much more cautious due to the associated legal risks. At the same time, regulators are attempting to ensure a competitive environment, preventing the excessive concentration of talent and intellectual property in the hands of a few dominant players.</p><p>It remains to be seen how major corporations will react and whether this policy will truly discourage current expansion strategies in the field of artificial intelligence. What is certain is that the era of opaque AI acquisitions appears to have reached a major turning point.</p>",
+    "highlights_ro": [
+      "FTC și DOJ au emis o declarație oficială privind „reverse acquihires” în sectorul AI.",
+      "Tranzacțiile care implică transferul simultan de talente și tehnologie trebuie raportate obligatoriu.",
+      "Companiile tech nu mai pot evita controlul antitrust prin structuri complexe de angajare și licențiere."
+    ],
+    "highlights_en": [
+      "The FTC and DOJ issued a policy statement on 'reverse acquihires' in the AI sector.",
+      "Deals involving both talent and technology transfers must now be reported under antitrust law.",
+      "Tech giants can no longer bypass antitrust scrutiny through complex hiring and licensing schemes."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-18T22:37:33+00:00",
+    "source_names": [
+      "The Verge"
+    ],
+    "images": [
+      "assets/images/2026-12-18-ftc-doj-crackdown-ai-reverse-acquihires_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-18-gemini-skills-better-coding",
     "slug_ro": "gemini-skills-codare-mai-buna",
     "url": "https://github.com/google-gemini/gemini-skills",

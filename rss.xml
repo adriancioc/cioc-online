@@ -40,6 +40,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-18-gemini-google-messages-integration_1.jpg" medium="image" />
   </item>
   <item>
+    <title>FTC and DOJ Target AI Reverse Acquihires</title>
+    <link>https://cioc.online/en/posts/2026-12-18-ftc-doj-crackdown-ai-reverse-acquihires/</link>
+    <guid>https://cioc.online/en/posts/2026-12-18-ftc-doj-crackdown-ai-reverse-acquihires/</guid>
+    <description>FTC and DOJ mandate antitrust reporting for reverse acquihires involving talent and technology, targeting major tech consolidation strategies.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-18-ftc-doj-crackdown-ai-reverse-acquihires_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Gemini Skills: Improving AI Code Generation</title>
     <link>https://cioc.online/en/posts/2026-12-18-gemini-skills-better-coding/</link>
     <guid>https://cioc.online/en/posts/2026-12-18-gemini-skills-better-coding/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-18-meta-ai-data-center-energy-law/</guid>
     <description>Meta&#x27;s project to build seven gas plants for its data center is the first major test of the new BAAJA energy law in the US.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-18-meta-ai-data-center-energy-law_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google knew the risks of Gemini in schools</title>
-    <link>https://cioc.online/en/posts/2026-12-18-google-gemini-schools-controversy/</link>
-    <guid>https://cioc.online/en/posts/2026-12-18-google-gemini-schools-controversy/</guid>
-    <description>Internal documents reveal Google ignored warnings about Gemini in schools, leading to a $1 billion FTC settlement. Read the full story.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-18-google-gemini-schools-controversy_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

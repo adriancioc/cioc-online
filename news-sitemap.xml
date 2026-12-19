@@ -112,6 +112,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-18-ftc-doj-crackdown-ai-reverse-acquihires/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T22:37:33+00:00</news:publication_date>
+      <news:title>FTC and DOJ Target AI Reverse Acquihires</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-18-ftc-doj-crackdown-ai-reverse-acquihires/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T22:37:33+00:00</news:publication_date>
+      <news:title>FTC și DOJ vizează achizițiile de tip „reverse acquihire” în AI</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-18-gemini-skills-better-coding/</loc>
     <news:news>
       <news:publication>
