@@ -1,5 +1,42 @@
 [
   {
+    "slug": "2026-12-19-samsung-galaxy-s26-ultra-us-deal",
+    "slug_ro": "samsung-galaxy-s26-ultra-oferta-sua",
+    "url": "https://www.gsmarena.com/deal_the_samsung_galaxy_s26_ultra_is_under_1000_again-news-75976.php",
+    "category": "GADGETURI",
+    "virality_score": 5,
+    "focus_keyword_ro": "Samsung Galaxy S26 Ultra",
+    "focus_keyword_en": "Samsung Galaxy S26 Ultra",
+    "title_ro": "Samsung Galaxy S26 Ultra: Reduceri de preț pe piața din SUA",
+    "title_en": "Samsung Galaxy S26 Ultra: Price drops in the US market",
+    "summary": "The Samsung Galaxy S26 Ultra is back under $1,000 in the US. We analyze the current state of the flagship and the return of Nomad cases for Android.",
+    "summary_ro": "Samsung Galaxy S26 Ultra revine sub pragul de 1.000 dolari în SUA. Analizăm starea actuală a flagship-ului și revenirea huselor Nomad pentru Android.",
+    "summary_en": "The Samsung Galaxy S26 Ultra is back under $1,000 in the US. We analyze the current state of the flagship and the return of Nomad cases for Android.",
+    "body_ro": "<h2>Contextul actual pentru Galaxy S26 Ultra</h2><p>Samsung Galaxy S26 Ultra a parcurs un drum lung de la lansarea sa inițială, când prețurile de pornire au fost de 1.300 dolari pentru varianta de 256GB și 1.500 dolari pentru cea de 512GB. Ulterior, din cauza costurilor componentelor, aceste prețuri au fost ajustate la 1.400 dolari, respectiv 1.600 dolari. În prezent, piața din SUA oferă din nou oportunități de achiziție sub pragul psihologic de 1.000 dolari, o scădere semnificativă față de prețurile oficiale de listă.</p><h2>Revenirea accesoriilor premium</h2><p>Un aspect notabil pentru posesorii acestui dispozitiv este revenirea brandului Nomad pe platforma Android. După ani de absență, Nomad a lansat o gamă de huse din piele Horween tăbăcită vegetal, special concepute pentru S26 Ultra. Acestea nu doar că oferă protecție la căderi de până la 8 picioare, dar integrează și un modul magnetic, rezolvând astfel una dintre frustrările majore ale utilizatorilor: lipsa suportului nativ pentru accesorii magnetice pe telefonul Samsung.</p><h2>Experiența de utilizare pe termen lung</h2><p>După aproape un an de utilizare, Galaxy S26 Ultra rămâne un etalon pentru ecosistemul Android, deși designul său „boxy” și colțurile rotunjite continuă să împartă comunitatea. Funcția de privacy display, deși inovatoare, a fost dezactivată de mulți utilizatori din cauza efectului de estompare a ecranului. De asemenea, S Pen-ul a devenit o componentă ignorată de o mare parte a bazei de utilizatori, ridicând semne de întrebare cu privire la necesitatea sa în generațiile viitoare.</p><h2>Concluzii și perspective</h2><p>În timp ce performanța rămâne impecabilă, lipsa magneților pentru accesorii este considerată un punct slab major pentru un dispozitiv premium. Utilizatorii sunt nevoiți să apeleze la huse terțe pentru a beneficia de funcționalități precum încărcarea magnetică sau suporturile auto. Rămâne de văzut dacă Samsung va integra aceste tehnologii în viitorul model S27 Ultra, având în vedere presiunea constantă a pieței și așteptările ridicate ale fanilor.</p>",
+    "body_en": "<h2>Current market status for Galaxy S26 Ultra</h2><p>The Samsung Galaxy S26 Ultra has seen significant price fluctuations since its launch. Initially priced at $1,300 for the 256GB model and $1,500 for the 512GB version, component costs eventually pushed these prices to $1,400 and $1,600 respectively. Currently, the US market is seeing deals that bring the base model back under the $1,000 threshold, offering a much more accessible entry point for potential buyers.</p><h2>The return of premium accessories</h2><p>A major highlight for S26 Ultra owners is the return of Nomad to the Android ecosystem. After years of focusing exclusively on Apple accessories, Nomad has introduced a line of Horween leather cases for Samsung's flagship. These cases feature a built-in magnetic module, effectively adding MagSafe-like functionality to the device, which addresses a common user complaint regarding the lack of native magnetic accessory support on the S26 Ultra.</p><h2>Long-term user experience</h2><p>After nearly a year on the market, the Galaxy S26 Ultra remains the standard-bearer for Android flagships. While the design language is consistent, some users have expressed mixed feelings about the rounded corners and the utility of the privacy display, which many have disabled due to screen clarity issues. Furthermore, the S Pen has seen diminishing utility, with many long-term users rarely utilizing it, leading to speculation about its future in the S27 lineup.</p><h2>Final thoughts</h2><p>Despite its premium status, the lack of native magnetic attachments remains a frustration for users who prefer a caseless experience. While third-party solutions like those from Nomad provide a workaround, there is a growing sentiment that Samsung should address this hardware limitation in future iterations. As we look toward the next generation, the S26 Ultra remains a powerful, albeit imperfect, device that continues to define the high-end Android experience.</p>",
+    "highlights_ro": [
+      "Samsung Galaxy S26 Ultra are din nou un preț sub 1.000 dolari pe piața americană.",
+      "Producătorul de accesorii Nomad a lansat primele huse din piele pentru acest model.",
+      "Utilizatorii raportează o experiență stabilă, dar critică lipsa magneților nativi pentru accesorii."
+    ],
+    "highlights_en": [
+      "Samsung Galaxy S26 Ultra is available for under $1,000 in the US market.",
+      "Nomad has returned to the Android space with premium leather cases for the S26 Ultra.",
+      "Long-term users praise performance but criticize the lack of native magnetic accessory support."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-19T19:01:03+00:00",
+    "source_names": [
+      "GSMArena",
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-19-samsung-galaxy-s26-ultra-us-deal_1.jpg",
+      "assets/images/2026-12-19-samsung-galaxy-s26-ultra-us-deal_2.jpg",
+      "assets/images/2026-12-19-samsung-galaxy-s26-ultra-us-deal_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-19-claude-code-best-practices-guide",
     "slug_ro": "ghid-claude-code-best-practices",
     "url": "https://github.com/shanraisshan/claude-code-best-practice",

@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Samsung Galaxy S26 Ultra: Price drops in the US market</title>
+    <link>https://cioc.online/en/posts/2026-12-19-samsung-galaxy-s26-ultra-us-deal/</link>
+    <guid>https://cioc.online/en/posts/2026-12-19-samsung-galaxy-s26-ultra-us-deal/</guid>
+    <description>The Samsung Galaxy S26 Ultra is back under $1,000 in the US. We analyze the current state of the flagship and the return of Nomad cases for Android.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-19-samsung-galaxy-s26-ultra-us-deal_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Mastering Claude Code: The Ultimate Best Practices Guide</title>
     <link>https://cioc.online/en/posts/2026-12-19-claude-code-best-practices-guide/</link>
     <guid>https://cioc.online/en/posts/2026-12-19-claude-code-best-practices-guide/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-18-google-pixel-11a-leaked-specs/</guid>
     <description>Google Pixel 11a details leaked at a retail store. Discover the new Tensor G6 processor, display improvements, and battery life upgrades.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-18-google-pixel-11a-leaked-specs_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>OpenAI Launches Skydive: AI That Controls Your Computer</title>
-    <link>https://cioc.online/en/posts/2026-12-18-openai-launches-skydive-ai/</link>
-    <guid>https://cioc.online/en/posts/2026-12-18-openai-launches-skydive-ai/</guid>
-    <description>OpenAI introduces Skydive, a new AI agent for macOS that performs desktop tasks up to 26x faster than previous computer use capabilities.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-18-openai-launches-skydive-ai_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
