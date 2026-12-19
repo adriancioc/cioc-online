@@ -571,6 +571,42 @@
     ]
   },
   {
+    "slug": "2026-12-18-anthropic-security-projects-defenders",
+    "slug_ro": "proiecte-securitate-cibernetica-anthropic",
+    "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+    "category": "SECURITATE",
+    "virality_score": 5,
+    "focus_keyword_ro": "securitate cibernetică",
+    "focus_keyword_en": "cybersecurity projects",
+    "title_ro": "7 Proiecte de Securitate Cibernetică Recomandate de Anthropic",
+    "title_en": "7 Cybersecurity Projects Recommended by Anthropic",
+    "summary": "Anthropic shares seven strategic cybersecurity projects to help security teams harden defenses against AI-enabled attacks.",
+    "summary_ro": "Anthropic propune șapte proiecte esențiale pentru echipele de securitate, menite să întărească apărarea împotriva atacurilor asistate de AI.",
+    "summary_en": "Anthropic shares seven strategic cybersecurity projects to help security teams harden defenses against AI-enabled attacks.",
+    "body_ro": "<h2>Strategii pentru o apărare cibernetică modernă</h2><p>Într-o lume în care atacurile cibernetice devin tot mai sofisticate, echipele de securitate trebuie să evolueze constant. Anthropic, prin vocea liderului său de securitate Michael Moore, a prezentat o serie de șapte proiecte strategice menite să ajute organizațiile să se protejeze mai eficient împotriva amenințărilor asistate de AI. Aceste inițiative nu sunt idei noi, dar necesitatea lor a crescut exponențial pe măsură ce timpul de răspuns al apărătorilor a devenit critic.</p><h2>Vizibilitatea datelor și centralizarea log-urilor</h2><p>Unul dintre pilonii principali ai noii strategii este îmbunătățirea accesibilității și completitudinii datelor. Anthropic recomandă centralizarea log-urilor nu doar de la endpoint-uri, ci și de la dispozitivele de rețea, cum ar fi VPN-urile și routerele, care adesea lipsesc din sistemele de detecție. Mai mult, normalizarea acestor date conform unor scheme standardizate, precum OCSF, este esențială pentru ca sistemele AI să poată analiza corect evenimentele.</p><p>Echipele ar trebui să ofere agenților AI acces la contextul necesar pentru investigații, cum ar fi inventarul de active, topologia rețelei și codul sursă. Totuși, acest acces trebuie gestionat cu grijă, tratând datele furnizate către AI ca pe o intrare neîncredere, pentru a preveni compromiterea infrastructurii de observabilitate.</p><h2>Inventarul de active: O hartă mereu actualizată</h2><p>Un inventar de active incomplet sau învechit este o vulnerabilitate majoră în timpul unui incident. Anthropic sugerează construirea unei hărți complete a tuturor activelor, inclusiv dispozitivele de rețea și tehnologiile operaționale (OT). Această hartă trebuie să fie menținută „evergreen” prin automatizare, folosind agenți care reconciliază datele din diverse surse, precum providerii de identitate și scanările de rețea.</p><h2>Limitarea impactului și recuperarea rapidă</h2><p>Ultimul punct critic discutat este capacitatea de a limita daunele și de a recupera rapid serviciile critice. Anthropic recomandă testarea timpului necesar pentru a reconstrui un serviciu de la zero, fără a depinde de infrastructura de identitate de producție. Această abordare asigură că, în cazul în care un atacator reușește să pătrundă în sistem, impactul este limitat, iar organizația poate reveni la funcționare într-un timp optim.</p><p>Implementarea acestor proiecte necesită investiții de timp și buget, dar beneficiile pe termen lung în ceea ce privește reziliența cibernetică sunt incontestabile. Prin utilizarea inteligenței artificiale pentru a prelua sarcinile repetitive, echipele de securitate pot deveni mult mai eficiente în fața provocărilor actuale.</p>",
+    "body_en": "<h2>Strategies for Modern Cyber Defense</h2><p>In an era where cyberattacks are becoming increasingly sophisticated, security teams must constantly evolve. Anthropic, through its Cybersecurity Lead Michael Moore, has outlined seven strategic projects designed to help organizations defend more effectively against AI-enabled threats. These initiatives are not new concepts, but their necessity has grown exponentially as the response time for defenders has become critical.</p><h2>Data Visibility and Log Centralization</h2><p>A cornerstone of the new strategy is improving data accessibility and completeness. Anthropic recommends centralizing logs not just from endpoints, but also from network devices like VPNs and routers, which often lack endpoint detection telemetry. Furthermore, normalizing this data according to standardized schemas, such as OCSF, is essential for AI systems to accurately analyze events.</p><p>Teams should provide AI agents with access to the context required for investigations, such as asset inventories, network topology, and source code. However, this access must be managed carefully, treating data provided to AI as untrusted input to prevent the compromise of observability infrastructure.</p><h2>Asset Inventory: An Evergreen Map</h2><p>An incomplete or outdated asset inventory is a major vulnerability during an incident. Anthropic suggests building a complete map of all assets, including network devices and operational technology (OT). This map must be kept 'evergreen' through automation, using agents that reconcile data from various sources, such as identity providers and network scans.</p><h2>Limiting Impact and Rapid Recovery</h2><p>The final critical point discussed is the ability to limit damage and rapidly recover critical services. Anthropic recommends testing the time required to rebuild a service from scratch without relying on the production identity provider. This approach ensures that if an attacker manages to breach the system, the impact is limited, and the organization can return to operation in an optimal timeframe.</p><p>Implementing these projects requires investment in time and budget, but the long-term benefits for cyber resilience are undeniable. By using artificial intelligence to handle repetitive tasks, security teams can become far more efficient in the face of current challenges.</p>",
+    "highlights_ro": [
+      "Anthropic a publicat o listă cu șapte proiecte pe termen lung pentru echipele de securitate.",
+      "Focusul este pe vizibilitatea datelor, inventarul de active și reducerea timpului de răspuns la incidente.",
+      "Utilizarea AI poate automatiza sarcinile repetitive, permițând experților să se concentreze pe decizii critice."
+    ],
+    "highlights_en": [
+      "Anthropic released a list of seven long-term projects for security teams.",
+      "The focus is on data visibility, asset inventory, and reducing incident response time.",
+      "AI can automate repetitive tasks, allowing experts to focus on critical decision-making."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-18T18:08:46+00:00",
+    "source_names": [
+      "Anthropic Newsroom"
+    ],
+    "images": [
+      "assets/images/2026-12-18-anthropic-security-projects-defenders_1.jpg",
+      "assets/images/2026-12-18-anthropic-security-projects-defenders_2.jpg",
+      "assets/images/2026-12-18-anthropic-security-projects-defenders_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-18-chatgpt-iphone-gets-live-video",
     "slug_ro": "chatgpt-iphone-primeste-video-live",
     "url": "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/",
