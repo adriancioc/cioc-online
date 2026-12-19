@@ -246,6 +246,44 @@
     ]
   },
   {
+    "slug": "2026-12-18-local-ai-inference-consumer-gpu",
+    "slug_ro": "inferenta-ai-pe-gpu-consumer",
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "inferenta AI locala",
+    "focus_keyword_en": "local AI inference",
+    "title_ro": "AI local pe un singur GPU: 95B parametri pe RTX 3090",
+    "title_en": "Run 95B AI Models on a Single RTX 3090",
+    "summary": "Run massive 95B parameter AI models on a single 24GB RTX 3090. Discover how chonk.cpp is revolutionizing local AI inference.",
+    "summary_ro": "Rulează modele AI gigantice de 95B parametri pe un singur RTX 3090. Află cum chonk.cpp schimbă regulile inferenței AI locale.",
+    "summary_en": "Run massive 95B parameter AI models on a single 24GB RTX 3090. Discover how chonk.cpp is revolutionizing local AI inference.",
+    "body_ro": "<h2>Revoluția inferenței AI pe hardware de consum</h2><p>Până recent, rularea unui model de limbaj de mari dimensiuni (LLM) cu 95 de miliarde de parametri necesita infrastructură de server costisitoare. Proiectul open-source <strong>chonk.cpp</strong> schimbă complet această paradigmă, demonstrând că poți rula modele de tip Mixture-of-Experts (MoE) pe un singur GPU de consum, precum NVIDIA RTX 3090, cu performanțe remarcabile.</p><h2>Cum funcționează chonk.cpp</h2><p>Chonk.cpp este construit ca un upgrade pentru <em>llama.cpp</em>, optimizat special pentru a gestiona modele sparse de dimensiuni mari. Secretul constă în gestionarea eficientă a memoriei VRAM și a fluxului de date, permițând modelului NemoChonk-Nano-95B să ruleze la o viteză de peste 107 tok/s pe un RTX 3090 echipat cu 24 GB VRAM. Această realizare tehnică elimină bariera de intrare pentru dezvoltatorii și entuziaștii care doresc să experimenteze cu modele AI avansate fără a investi mii de euro în hardware enterprise.</p><h2>Performanță și scalabilitate</h2><p>Testele arată că eficiența nu se oprește la seria 30. Pe un RTX 5090, viteza crește la 171.4 tok/s, în timp ce pe un NVIDIA RTX PRO 6000 Max-Q cu 96 GB VRAM, sistemul atinge 266.3 tok/s pentru un singur utilizator. Chonk.cpp include binare pre-compilate pentru CUDA 12.8 și Vulkan, oferind o experiență de instalare simplificată prin comenzi directe, detectând automat configurația hardware a utilizatorului.</p><h2>Impactul asupra comunității AI</h2><p>Această inovație demonstrează că optimizarea software poate depăși limitările hardware impuse de producătorii de plăci video. Prin utilizarea tehnicilor de cuantizare avansată și a unei arhitecturi de memorie optimizate, chonk.cpp oferă o fidelitate ridicată a modelului, menținând performanța la un nivel utilizabil pentru aplicații în timp real. Este un pas înainte pentru democratizarea inteligenței artificiale, aducând puterea modelelor de 95B în calculatoarele personale.</p>",
+    "body_en": "<h2>The AI Inference Revolution on Consumer Hardware</h2><p>Until recently, running a Large Language Model (LLM) with 95 billion parameters required expensive server-grade infrastructure. The open-source project <strong>chonk.cpp</strong> is completely changing this paradigm, proving that you can run Mixture-of-Experts (MoE) models on a single consumer GPU, such as the NVIDIA RTX 3090, with remarkable performance.</p><h2>How chonk.cpp Works</h2><p>Chonk.cpp is built as a drop-in upgrade for <em>llama.cpp</em>, specifically optimized to handle large sparse models. The secret lies in efficient management of VRAM and data throughput, allowing the NemoChonk-Nano-95B model to run at speeds exceeding 107 tokens per second on an RTX 3090 with 24 GB of VRAM. This technical achievement removes the entry barrier for developers and enthusiasts who want to experiment with advanced AI models without investing thousands of dollars in enterprise hardware.</p><h2>Performance and Scalability</h2><p>Benchmarks show that the efficiency doesn't stop at the 30-series. On an RTX 5090, speeds climb to 171.4 tok/s, while on an NVIDIA RTX PRO 6000 Max-Q with 96 GB VRAM, the system achieves 266.3 tok/s for a single user. Chonk.cpp includes pre-built binaries for CUDA 12.8 and Vulkan, offering a simplified installation experience via direct commands that automatically detect the user's hardware configuration.</p><h2>Impact on the AI Community</h2><p>This innovation proves that software optimization can overcome hardware limitations imposed by GPU manufacturers. By utilizing advanced quantization techniques and an optimized memory architecture, chonk.cpp delivers high model fidelity while keeping performance at a level usable for real-time applications. It is a significant step forward for the democratization of artificial intelligence, bringing the power of 95B models to personal computers.</p>",
+    "highlights_ro": [
+      "Proiectul open-source chonk.cpp permite rularea modelelor MoE de 95B pe GPU-uri cu 24GB VRAM.",
+      "Performanța atinge 107.9 tok/s pe un RTX 3090, depășind limitările hardware tradiționale.",
+      "O soluție revoluționară pentru entuziaștii AI care vor putere de server pe hardware de consum."
+    ],
+    "highlights_en": [
+      "The open-source chonk.cpp project enables running 95B MoE models on 24GB VRAM GPUs.",
+      "Performance reaches 107.9 tok/s on an RTX 3090, shattering traditional hardware constraints.",
+      "A game-changing solution for AI enthusiasts seeking server-grade power on consumer hardware."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-18T19:57:18+00:00",
+    "source_names": [
+      "Hacker News Viral"
+    ],
+    "images": [
+      "assets/images/2026-12-18-local-ai-inference-consumer-gpu_1.jpg",
+      "assets/images/2026-12-18-local-ai-inference-consumer-gpu_2.jpg",
+      "assets/images/2026-12-18-local-ai-inference-consumer-gpu_3.jpg",
+      "assets/images/2026-12-18-local-ai-inference-consumer-gpu_4.jpg",
+      "assets/images/2026-12-18-local-ai-inference-consumer-gpu_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-18-1password-extension-vulnerability",
     "slug_ro": "vulnerabilitate-extensie-1password",
     "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
