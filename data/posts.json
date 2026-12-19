@@ -211,6 +211,40 @@
     ]
   },
   {
+    "slug": "2026-12-18-samsung-galaxy-store-developer-warnings",
+    "slug_ro": "samsung-galaxy-store-avertizari-dezvoltatori",
+    "url": "https://www.androidauthority.com/samsung-galaxy-store-unverified-developer-messages-3748487/",
+    "category": "SECURITATE",
+    "virality_score": 6,
+    "focus_keyword_ro": "Samsung Galaxy Store securitate",
+    "focus_keyword_en": "Samsung Galaxy Store security",
+    "title_ro": "Samsung introduce avertizări noi pentru aplicații în Galaxy Store",
+    "title_en": "Samsung adds new security warnings to Galaxy Store apps",
+    "summary": "Samsung is updating Galaxy Store with clearer warnings for unverified apps. Learn how these new security requirements affect your device.",
+    "summary_ro": "Samsung actualizează Galaxy Store cu avertizări clare pentru aplicațiile de la dezvoltatori neverificați. Află ce înseamnă noile reguli de securitate.",
+    "summary_en": "Samsung is updating Galaxy Store with clearer warnings for unverified apps. Learn how these new security requirements affect your device.",
+    "body_ro": "<h2>Securitate sporită în Galaxy Store</h2><p>Samsung pregătește o actualizare importantă pentru Galaxy Store, menită să ofere utilizatorilor mai multă claritate în ceea ce privește siguranța aplicațiilor instalate. Conform informațiilor descoperite în versiunea 4.6.14.5 a magazinului, gigantul sud-coreean introduce mesaje de eroare specifice pentru aplicațiile care nu îndeplinesc cerințele de verificare impuse de Google.</p><h2>Ce se schimbă pentru utilizatori</h2><p>Până în prezent, mesajele de eroare erau destul de vagi, lăsând utilizatorii în ceață cu privire la motivul pentru care o aplicație nu mai poate fi accesată. Noile notificări vor explica clar dacă o aplicație este indisponibilă din cauza lipsei verificării dezvoltatorului sau dacă actualizarea acesteia a fost blocată din același motiv.</p><p>Este important de reținut că, deși aplicațiile deja instalate vor putea fi utilizate în continuare, acestea nu vor mai primi actualizări prin intermediul Galaxy Store. Mai mult, în cazul în care ștergeți o astfel de aplicație, nu o veți mai putea reinstala ulterior dacă dezvoltatorul nu a parcurs procesul de verificare necesar.</p><h2>Contextul global și implementarea</h2><p>Aceste schimbări fac parte dintr-o strategie mai amplă de securitate a ecosistemului Android. Google a început deja implementarea acestor reguli în piețe precum Brazilia, Indonezia, Singapore și Thailanda. Lansarea globală a acestor noi standarde de verificare este programată să înceapă în ianuarie 2027 și se va desfășura pe parcursul a mai multor luni.</p><p>Această mișcare subliniază eforturile Samsung de a menține un magazin de aplicații mai sigur, reducând riscurile asociate cu software-ul provenit de la surse neconfirmate. Deși poate părea o restricție pentru unii utilizatori, măsura este un pas necesar pentru a asigura integritatea datelor pe dispozitivele Galaxy, mai ales în contextul creșterii numărului de amenințări cibernetice care vizează platformele mobile.</p><p>Pentru utilizatorii obișnuiți, acest lucru înseamnă că, pe viitor, vor vedea mai puține aplicații „fantomă” și vor fi mai bine informați cu privire la originea software-ului pe care îl instalează pe telefoanele lor.</p>",
+    "body_en": "<h2>Enhanced Security in Galaxy Store</h2><p>Samsung is preparing a significant update for the Galaxy Store, designed to provide users with more transparency regarding the safety of installed applications. According to findings in version 4.6.14.5 of the store, the South Korean tech giant is introducing specific error messages for apps that do not meet the verification requirements imposed by Google.</p><h2>What changes for users</h2><p>Previously, error messages were somewhat vague, leaving users confused about why an app might be inaccessible. The new notifications will clearly explain whether an app is unavailable due to the developer's lack of verification or if updates have been blocked for the same reason.</p><p>It is important to note that while already installed apps will remain functional, they will no longer receive updates through the Galaxy Store. Furthermore, if you uninstall such an app, you will not be able to reinstall it unless the developer completes the necessary verification process.</p><h2>Global context and rollout</h2><p>These changes are part of a broader security strategy for the Android ecosystem. Google has already begun implementing these rules in markets such as Brazil, Indonesia, Singapore, and Thailand. The global rollout of these new verification standards is scheduled to begin in January 2027 and will take several months to complete.</p><p>This move highlights Samsung's efforts to maintain a more secure app store, reducing risks associated with software from unconfirmed sources. While it may seem like a restriction to some users, the measure is a necessary step to ensure data integrity on Galaxy devices, especially as cyber threats targeting mobile platforms continue to rise.</p><p>For the average user, this means that in the future, you will see fewer 'ghost' apps and be better informed about the origin of the software you install on your phones.</p>",
+    "highlights_ro": [
+      "Samsung introduce mesaje de eroare mai clare în Galaxy Store pentru aplicațiile neverificate.",
+      "Utilizatorii nu vor mai putea actualiza sau reinstala aplicațiile care nu respectă noile cerințe Google.",
+      "Măsura face parte din alinierea Samsung la noile standarde globale de verificare a dezvoltatorilor Android."
+    ],
+    "highlights_en": [
+      "Samsung is adding clearer error messages to the Galaxy Store for unverified developer apps.",
+      "Users will be unable to update or reinstall apps that fail to meet new Android verification standards.",
+      "The rollout is part of a global security initiative starting in early 2027."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-18T22:07:17+00:00",
+    "source_names": [
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-18-samsung-galaxy-store-developer-warnings_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-18-gemini-skills-better-coding",
     "slug_ro": "gemini-skills-codare-mai-buna",
     "url": "https://github.com/google-gemini/gemini-skills",
