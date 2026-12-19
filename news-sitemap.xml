@@ -46,6 +46,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-19-samsung-ends-updates-galaxy-a04/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T08:00:00+00:00</news:publication_date>
+      <news:title>Samsung ends software support for Galaxy A04 and M04 series</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-19-samsung-ends-updates-galaxy-a04/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T08:00:00+00:00</news:publication_date>
+      <news:title>Samsung oprește actualizările pentru seria Galaxy A04 și M04</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-19-how-to-read-secret-wars-ipad/</loc>
     <news:news>
       <news:publication>

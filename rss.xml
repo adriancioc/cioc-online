@@ -19,6 +19,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-19-arm-mali-g2-ultra-nx-gaming_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Samsung ends software support for Galaxy A04 and M04 series</title>
+    <link>https://cioc.online/en/posts/2026-12-19-samsung-ends-updates-galaxy-a04/</link>
+    <guid>https://cioc.online/en/posts/2026-12-19-samsung-ends-updates-galaxy-a04/</guid>
+    <description>Samsung has officially ended software support for the Galaxy A04, A04e, and M04. Learn what this means for your device security.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-19-samsung-ends-updates-galaxy-a04_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>How to read Marvel Secret Wars on iPhone and iPad</title>
     <link>https://cioc.online/en/posts/2026-12-19-how-to-read-secret-wars-ipad/</link>
     <guid>https://cioc.online/en/posts/2026-12-19-how-to-read-secret-wars-ipad/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-18-chatgpt-apple-watch-dots-agents/</guid>
     <description>OpenAI launches its first ChatGPT app for Apple Watch, bringing personal AI agents to your wrist. Here is what you need to know about the new features.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-18-chatgpt-apple-watch-dots-agents_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>OpenAI Launches GPT-Live-1.2 with Full-Duplex Video</title>
-    <link>https://cioc.online/en/posts/2026-12-18-openai-launches-gpt-live-1-2/</link>
-    <guid>https://cioc.online/en/posts/2026-12-18-openai-launches-gpt-live-1-2/</guid>
-    <description>OpenAI introduces GPT-Live-1.2, a new AI model with native full-duplex video support, allowing real-time interaction on iOS and Android.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-18-openai-launches-gpt-live-1-2_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

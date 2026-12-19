@@ -72,6 +72,41 @@
     ]
   },
   {
+    "slug": "2026-12-19-samsung-ends-updates-galaxy-a04",
+    "slug_ro": "samsung-opreste-actualizarile-galaxy-a04",
+    "url": "https://zonait.ro/galaxy-a04-samsung/",
+    "category": "SECURITATE",
+    "virality_score": 6,
+    "focus_keyword_ro": "Samsung Galaxy A04 actualizări",
+    "focus_keyword_en": "Samsung Galaxy A04 end of support",
+    "title_ro": "Samsung oprește actualizările pentru seria Galaxy A04 și M04",
+    "title_en": "Samsung ends software support for Galaxy A04 and M04 series",
+    "summary": "Samsung has officially ended software support for the Galaxy A04, A04e, and M04. Learn what this means for your device security.",
+    "summary_ro": "Samsung a încetat oficial suportul software pentru Galaxy A04, A04e și M04. Află ce înseamnă acest lucru pentru securitatea dispozitivului tău.",
+    "summary_en": "Samsung has officially ended software support for the Galaxy A04, A04e, and M04. Learn what this means for your device security.",
+    "body_ro": "<h2>Sfârșitul suportului pentru seria Galaxy A04</h2><p>Utilizatorii telefoanelor Samsung Galaxy A04, A04e și M04 au primit o veste mai puțin plăcută din partea producătorului sud-coreean. După patru ani de la lansarea pe piață, aceste modele extrem de populare în segmentul de buget au intrat oficial în etapa de final de viață software. Aceasta înseamnă că nu vor mai primi nicio actualizare de sistem sau, mai important, patch-uri de securitate.</p><h2>Impactul asupra securității dispozitivului</h2><p>Ultima actualizare primită de aceste modele a fost cea din luna noiembrie 2026, care a corectat 179 de vulnerabilități. De acum înainte, orice breșă de securitate descoperită în sistemul de operare Android va rămâne necorectată pe aceste terminale. În contextul actual, în care atacurile cibernetice asistate de inteligența artificială sunt tot mai frecvente, utilizarea unui telefon fără patch-uri de securitate devine un risc major pentru datele personale.</p><h2>Ce trebuie să știe utilizatorii</h2><p>Deși telefoanele vor continua să funcționeze fizic, riscurile cresc exponențial. Pe măsură ce aplicațiile populare, precum WhatsApp sau Facebook, vor începe să necesite versiuni mai noi de Android pentru a rula, compatibilitatea va deveni o problemă. Utilizatorii sunt acum expuși la malware care poate exploata vulnerabilități pe care Samsung nu le va mai repara niciodată.</p><h2>Situația modelului Galaxy A04s</h2><p>În timp ce seria de bază a ieșit deja din suport, modelul Galaxy A04s se află într-o situație similară, având suportul limitat până la jumătatea anului viitor. Este un semnal clar că dispozitivele din gama de intrare au o durată de viață software foarte scurtă, forțând utilizatorii să ia în considerare un upgrade mult mai devreme decât și-ar dori, mai ales că prețurile pentru modelele vechi rămân nejustificat de ridicate în anumite magazine locale.</p>",
+    "body_en": "<h2>End of support for the Galaxy A04 series</h2><p>Users of the Samsung Galaxy A04, A04e, and M04 smartphones have received unfortunate news from the manufacturer. Four years after their market debut, these popular budget-friendly models have officially reached their end-of-life stage. This means they will no longer receive any system updates or, more importantly, security patches.</p><h2>Impact on device security</h2><p>The last update these models received was in November 2026, which addressed 179 vulnerabilities. From now on, any security flaws discovered in the Android operating system will remain unpatched on these devices. In the current landscape, where AI-assisted cyberattacks are becoming increasingly common, using a phone without security patches becomes a major risk for personal data.</p><h2>What users need to know</h2><p>While the phones will continue to function physically, the risks are growing exponentially. As popular applications, such as WhatsApp or Facebook, begin to require newer versions of Android to run, compatibility will become an issue. Users are now exposed to malware that can exploit vulnerabilities that Samsung will never fix again.</p><h2>The situation of the Galaxy A04s</h2><p>While the base series has already exited support, the Galaxy A04s model is in a similar situation, with support limited until the middle of next year. It is a clear signal that entry-level devices have a very short software lifespan, forcing users to consider an upgrade much sooner than they would like, especially since prices for older models remain unjustifiably high in some local stores.</p>",
+    "highlights_ro": [
+      "Samsung a oprit oficial actualizările de securitate pentru seria Galaxy A04, A04e și M04.",
+      "Dispozitivele au rămas blocate la Android 14/One UI 6.1, primind ultimul patch în noiembrie 2026.",
+      "Utilizatorii rămân vulnerabili la noi amenințări malware, fără posibilitatea de a primi remedii software."
+    ],
+    "highlights_en": [
+      "Samsung has officially ended security updates for the Galaxy A04, A04e, and M04 series.",
+      "The devices are stuck on Android 14/One UI 6.1, with the final patch released in November 2026.",
+      "Users are now vulnerable to new malware threats without any further security patches."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-19T08:00:00+00:00",
+    "source_names": [
+      "Zona IT"
+    ],
+    "images": [
+      "assets/images/2026-12-19-samsung-ends-updates-galaxy-a04_1.jpg",
+      "assets/images/2026-12-19-samsung-ends-updates-galaxy-a04_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-19-how-to-read-secret-wars-ipad",
     "slug_ro": "cum-sa-citesti-secret-wars-ipad",
     "url": "https://9to5mac.com/2026/12/18/avengers-doomsday-read-secret-wars-iphone-ipad/",
