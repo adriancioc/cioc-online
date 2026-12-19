@@ -186,6 +186,44 @@
     ]
   },
   {
+    "slug": "2026-12-19-best-android-calendar-app-not-on",
+    "slug_ro": "cea-mai-buna-aplicatie-calendar-android",
+    "url": "https://www.androidauthority.com/best-android-calendar-app-not-on-play-store-3745874/",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "MA Calendar Android",
+    "focus_keyword_en": "MA Calendar Android",
+    "title_ro": "Cea mai bună aplicație de calendar pentru Android nu e în Play Store",
+    "title_en": "The Best Android Calendar App Isn't on the Play Store",
+    "summary": "Discover MA Calendar, an open-source Android alternative featuring Material You design, privacy-first features, and no subscription fees.",
+    "summary_ro": "Descoperă MA Calendar, o alternativă open-source pentru Android cu design Material You, fără reclame și cu opțiuni avansate de personalizare.",
+    "summary_en": "Discover MA Calendar, an open-source Android alternative featuring Material You design, privacy-first features, and no subscription fees.",
+    "body_ro": "<h2>O alternativă modernă la Google Calendar</h2><p>Majoritatea utilizatorilor de Android se bazează pe Google Calendar pentru gestionarea timpului, însă aplicația a devenit tot mai aglomerată și limitată în ceea ce privește personalizarea. Pentru cei care caută o experiență mai curată și axată pe estetică, <strong>MA Calendar</strong> apare ca o soluție open-source surprinzător de bine finisată.</p><h2>Design Material You și funcționalitate</h2><p>Spre deosebire de multe aplicații open-source care par blocate în designul din 2015, MA Calendar adoptă limbajul vizual <strong>Material You</strong>. Aceasta preia culorile dinamice din fundalul telefonului tău și le aplică în întreaga interfață, oferind un aspect nativ și modern. Navigarea este intuitivă, iar funcțiile de bază nu sunt ascunse în meniuri complicate.</p><p>Aplicația oferă multiple moduri de vizualizare, inclusiv rezumate pentru săptămâna de lucru și vizualizarea lună plus agendă. Un mare avantaj este compatibilitatea cu sistemul de calendar integrat în Android. Aceasta înseamnă că poți importa fără efort evenimentele din Google Calendar, Microsoft Exchange sau conturi CalDAV, fără a fi nevoie de setări suplimentare.</p><h2>Instalare și confidențialitate</h2><p>Deoarece nu se află în Google Play Store, instalarea se face prin descărcarea fișierului APK de pe GitHub sau prin magazine alternative. <strong>Obtainium</strong> este metoda recomandată, deoarece permite monitorizarea directă a repository-ului GitHub pentru actualizări automate. Aplicația este complet gratuită, nu necesită conturi și pune accent pe confidențialitate, fiind o alegere excelentă pentru cei care doresc să se detașeze de ecosistemele comerciale.</p><h2>Integrare AI locală</h2><p>Pentru utilizatorii avansați, MA Calendar include o funcție unică de integrare cu <strong>MA OpenAssistant</strong>. Aceasta permite interogarea calendarului folosind un model AI local, precum Gemma, direct pe dispozitiv. Deși nu este o funcție esențială pentru toți, disponibilitatea acesteia demonstrează flexibilitatea proiectului. Dacă ești în căutarea unei experiențe de calendar mai simple, private și estetice, MA Calendar merită cu siguranță testată.</p>",
+    "body_en": "<h2>A Modern Alternative to Google Calendar</h2><p>Most Android users rely on Google Calendar for time management, but the app has become increasingly cluttered and limited in customization options. For those seeking a cleaner, aesthetic-focused experience, <strong>MA Calendar</strong> emerges as a surprisingly polished open-source solution.</p><h2>Material You Design and Functionality</h2><p>Unlike many open-source apps that feel stuck in 2015, MA Calendar embraces the <strong>Material You</strong> design language. It pulls dynamic colors from your wallpaper and applies them throughout the interface, creating a native and modern feel. Navigation is intuitive, and core functions are never buried under layers of menus.</p><p>The app offers multiple view options, including work week summaries and a month-plus-agenda view. A major advantage is its compatibility with Android’s built-in calendar system. This means you can effortlessly import events from Google Calendar, Microsoft Exchange, or CalDAV accounts without any additional setup.</p><h2>Installation and Privacy</h2><p>Since it is not on the Google Play Store, installation is done via the APK file from GitHub or alternative app stores. <strong>Obtainium</strong> is the recommended method, as it allows you to monitor the GitHub repository directly for automatic updates. The app is completely free, requires no accounts, and prioritizes privacy, making it an excellent choice for those looking to move away from commercial ecosystems.</p><h2>Local AI Integration</h2><p>For power users, MA Calendar includes a unique integration with <strong>MA OpenAssistant</strong>. This allows you to query your calendar using a local AI model, such as Gemma, directly on your device. While not a necessity for everyone, this feature highlights the project's flexibility. If you are looking for a simpler, private, and better-looking calendar experience, MA Calendar is definitely worth a try.</p>",
+    "highlights_ro": [
+      "MA Calendar este o aplicație open-source care înlocuiește Google Calendar fără a sacrifica estetica.",
+      "Aplicația oferă suport pentru Material You, widget-uri dinamice și integrare cu conturile existente.",
+      "Poate fi instalată prin F-Droid sau Obtainium, oferind o experiență privată și fără abonamente."
+    ],
+    "highlights_en": [
+      "MA Calendar is an open-source app that replaces Google Calendar with a modern, clean interface.",
+      "It features Material You theming, dynamic widgets, and full support for existing calendar accounts.",
+      "Installation is easy via F-Droid or Obtainium, ensuring a private and ad-free experience."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-19T10:00:06+00:00",
+    "source_names": [
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-19-best-android-calendar-app-not-on_1.jpg",
+      "assets/images/2026-12-19-best-android-calendar-app-not-on_2.jpg",
+      "assets/images/2026-12-19-best-android-calendar-app-not-on_3.jpg",
+      "assets/images/2026-12-19-best-android-calendar-app-not-on_4.jpg",
+      "assets/images/2026-12-19-best-android-calendar-app-not-on_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-19-arm-mali-g2-ultra-nx-gaming",
     "slug_ro": "arm-mali-g2-ultra-nx-gaming",
     "url": "https://www.tomsguide.com/phones/android-phones/i-went-inside-arms-hq-to-play-the-future-of-android-gaming-mali-g2-ultra-nx-just-gave-mobile-its-real-desktop-graphics-moment",
