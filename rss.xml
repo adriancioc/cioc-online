@@ -82,6 +82,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-18-google-introduces-gemini-helium_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Morgan Stanley deploys Claude AI agents for financial operations</title>
+    <link>https://cioc.online/en/posts/2026-12-18-morgan-stanley-adopts-claude-ai/</link>
+    <guid>https://cioc.online/en/posts/2026-12-18-morgan-stanley-adopts-claude-ai/</guid>
+    <description>Morgan Stanley is using Anthropic&#x27;s Claude-powered agents to automate financial reconciliation and fund administration processes.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-18-morgan-stanley-adopts-claude-ai_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>AirPods Max 2 Return to $399 Holiday Price in the US</title>
     <link>https://cioc.online/en/posts/2026-12-18-airpods-max-2-price-drop/</link>
     <guid>https://cioc.online/en/posts/2026-12-18-airpods-max-2-price-drop/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-17-apple-releases-safari-technology-preview-259/</guid>
     <description>Apple has released Safari Technology Preview 259. Learn about the latest fixes and performance improvements for this experimental browser.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-17-apple-releases-safari-technology-preview-259_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>AirPods Pro Hearing Aid Feature Launches in Mexico</title>
-    <link>https://cioc.online/en/posts/2026-12-17-airpods-pro-hearing-aid-mexico/</link>
-    <guid>https://cioc.online/en/posts/2026-12-17-airpods-pro-hearing-aid-mexico/</guid>
-    <description>Apple expands Hearing Test and Hearing Aid features for AirPods Pro 2 and 3 to Mexico, enabling clinical-grade hearing assistance on iPhone.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-17-airpods-pro-hearing-aid-mexico_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
