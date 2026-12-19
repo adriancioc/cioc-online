@@ -37,6 +37,44 @@
     ]
   },
   {
+    "slug": "2026-12-19-github-malware-fake-fixes",
+    "slug_ro": "atac-malware-github-comentarii-false",
+    "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+    "category": "SECURITATE",
+    "virality_score": 6,
+    "focus_keyword_ro": "malware GitHub",
+    "focus_keyword_en": "GitHub malware attack",
+    "title_ro": "Atac malware pe GitHub: Comentarii false cu soluții capcană",
+    "title_en": "GitHub Malware Attack: Fake Fixes Push Malicious Code",
+    "summary": "Attackers are using fake GitHub issue comments to trick developers into running malicious PowerShell commands. Stay safe with these tips.",
+    "summary_ro": "Atacatorii folosesc comentarii false pe GitHub pentru a păcăli dezvoltatorii să ruleze comenzi PowerShell malițioase. Află cum să te ferești.",
+    "summary_en": "Attackers are using fake GitHub issue comments to trick developers into running malicious PowerShell commands. Stay safe with these tips.",
+    "body_ro": "<h2>Atacuri sofisticate pe GitHub</h2><p>O nouă campanie de atacuri vizează comunitatea de dezvoltatori software prin intermediul platformei GitHub. Atacatorii monitorizează secțiunile de 'Issues' ale unor proiecte populare, precum OpenAI Codex sau Anthropic Claude Code, și răspund la bug-urile raportate cu așa-zise soluții care ascund cod malițios.</p><p>Această metodă este extrem de periculoasă deoarece mesajele sunt personalizate pentru fiecare problemă în parte. Atacatorii preiau erorile și numerele de versiune din raportul original, creând iluzia că sunt alți dezvoltatori care au întâmpinat aceeași problemă și au găsit rezolvarea.</p><h2>Cum funcționează capcana</h2><p>Odată ce un utilizator este convins de veridicitatea soluției, acesta este îndemnat să deschidă PowerShell și să ruleze o comandă de o singură linie. Această comandă este construită pentru a evita filtrele de securitate, asamblând fragmente de text pentru a forma un domeniu web malițios. Odată executată, comanda descarcă un loader codificat care instalează un fișier executabil ce se deghizează în utilitarul WinObj de la Microsoft.</p><p>Cercetătorii în securitate au identificat zeci de conturi implicate în această campanie, care au postat sute de comentarii malițioase în zeci de depozite software. Este suspectat faptul că mesajele sunt generate cu ajutorul inteligenței artificiale, având în vedere viteza cu care acestea apar după deschiderea unui tichet de suport.</p><h2>Măsuri de protecție esențiale</h2><p>Pentru a evita compromiterea sistemelor, dezvoltatorii trebuie să adopte o atitudine sceptică față de orice soluție oferită în secțiunile de comentarii ale platformelor de cod. Regula de aur este să nu rulezi niciodată comenzi primite prin copy-paste din surse neoficiale, indiferent cât de convingătoare par explicațiile.</p><ul><li>Nu rula comenzi PowerShell primite în comentarii pe GitHub.</li><li>Verifică întotdeauna istoricul și reputația contului care oferă soluția.</li><li>Folosește instrumente de analiză pentru a verifica scripturile înainte de execuție.</li><li>Raportează imediat comentariile suspecte către echipa de mentenanță a proiectului.</li></ul><p>Această campanie subliniază vulnerabilitatea proceselor de colaborare deschisă în fața atacurilor de inginerie socială. Deși platformele precum GitHub implementează filtre, ingeniozitatea atacatorilor și utilizarea AI-ului pentru a personaliza mesajele fac ca vigilența utilizatorului să rămână principala barieră de securitate.</p>",
+    "body_en": "<h2>Sophisticated Attacks on GitHub</h2><p>A new wave of attacks is targeting the software development community via GitHub. Threat actors are monitoring the 'Issues' sections of popular projects, such as OpenAI Codex and Anthropic Claude Code, and responding to bug reports with fake fixes that hide malicious code.</p><p>This method is highly dangerous because the messages are tailored to each specific issue. Attackers scrape the error strings and version numbers from the original report, creating the illusion that they are fellow developers who encountered the same bug and found a solution.</p><h2>How the Trap Works</h2><p>Once a user is convinced of the solution's legitimacy, they are urged to open PowerShell and run a one-line command. This command is constructed to evade security filters by assembling fragments of text to form a malicious web domain. Once executed, the command fetches a base64-encoded loader that installs an executable posing as Microsoft's WinObj utility.</p><p>Security researchers have identified dozens of accounts involved in this campaign, posting hundreds of malicious comments across numerous software repositories. It is suspected that these messages are generated using AI, given the speed at which they appear after a support ticket is opened.</p><h2>Essential Protection Measures</h2><p>To avoid system compromise, developers must adopt a skeptical attitude toward any solution offered in the comments sections of code platforms. The golden rule is to never run commands copied and pasted from unofficial sources, no matter how convincing the explanations may seem.</p><ul><li>Never run PowerShell commands found in GitHub comments.</li><li>Always verify the history and reputation of the account providing the fix.</li><li>Use analysis tools to inspect scripts before execution.</li><li>Report suspicious comments immediately to the project maintainers.</li></ul><p>This campaign highlights the vulnerability of open collaboration processes to social engineering attacks. While platforms like GitHub implement filters, the ingenuity of attackers and the use of AI to personalize messages make user vigilance the primary security barrier.</p>",
+    "highlights_ro": [
+      "Atacatorii postează soluții false la bug-uri pe GitHub pentru a distribui malware.",
+      "Comenzile PowerShell rulează un loader care descarcă un executabil mascat drept utilitar Microsoft.",
+      "Verifică întotdeauna sursa codului și nu rula niciodată scripturi primite în comentarii."
+    ],
+    "highlights_en": [
+      "Attackers are posting fake bug fixes on GitHub to distribute malware.",
+      "The PowerShell commands execute a loader that installs a fake Microsoft utility.",
+      "Always verify code sources and never run unverified scripts from comments."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-19T15:26:32+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-19-github-malware-fake-fixes_1.jpg",
+      "assets/images/2026-12-19-github-malware-fake-fixes_2.jpg",
+      "assets/images/2026-12-19-github-malware-fake-fixes_3.jpg",
+      "assets/images/2026-12-19-github-malware-fake-fixes_4.jpg",
+      "assets/images/2026-12-19-github-malware-fake-fixes_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-19-verge-kids-gift-guide-2026",
     "slug_ro": "ghid-cadouri-tech-copii-2026",
     "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
