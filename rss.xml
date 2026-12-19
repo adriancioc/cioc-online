@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Critical Security Flaw: 37 Million Govee Devices Exposed</title>
+    <link>https://cioc.online/en/posts/2026-12-19-critical-security-flaw-govee-devices/</link>
+    <guid>https://cioc.online/en/posts/2026-12-19-critical-security-flaw-govee-devices/</guid>
+    <description>A major security flaw in the Govee app exposed 37 million smart home devices. Learn how to secure your smart home and protect your data today.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-19-critical-security-flaw-govee-devices_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Samsung Galaxy S27 Reportedly Sticking to LPDDR5X and UFS 4.x</title>
     <link>https://cioc.online/en/posts/2026-12-19-samsung-galaxy-s27-skips-new-memory/</link>
     <guid>https://cioc.online/en/posts/2026-12-19-samsung-galaxy-s27-skips-new-memory/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-17-google-better-together-update-sync/</guid>
     <description>Google is rolling out improvements to the Better Together suite on Android and Googlebook, focusing on notification sync and app casting.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-17-google-better-together-update-sync_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple&#x27;s Top Free iPhone Apps of 2026 Revealed</title>
-    <link>https://cioc.online/en/posts/2026-12-17-most-popular-iphone-apps-2026/</link>
-    <guid>https://cioc.online/en/posts/2026-12-17-most-popular-iphone-apps-2026/</guid>
-    <description>Apple has revealed the most downloaded free iPhone apps of 2026. AI tools like ChatGPT and Gemini lead the pack in a changing digital landscape.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-17-most-popular-iphone-apps-2026_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
