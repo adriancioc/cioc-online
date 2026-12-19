@@ -24,6 +24,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-19-opus-5-5-bioinformatics-limitations/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T18:29:30+00:00</news:publication_date>
+      <news:title>Opus 5.5 Refuses Bio-Adjacent Code: Safety Filter Issues</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-19-opus-5-5-bioinformatics-limitations/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T18:29:30+00:00</news:publication_date>
+      <news:title>Opus 5.5 blochează codul pentru bioinformatică: Probleme de siguranță</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-19-github-malware-fake-fixes/</loc>
     <news:news>
       <news:publication>

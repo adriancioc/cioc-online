@@ -12,6 +12,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-19-samsung-galaxy-s26-ultra-us-deal_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Opus 5.5 Refuses Bio-Adjacent Code: Safety Filter Issues</title>
+    <link>https://cioc.online/en/posts/2026-12-19-opus-5-5-bioinformatics-limitations/</link>
+    <guid>https://cioc.online/en/posts/2026-12-19-opus-5-5-bioinformatics-limitations/</guid>
+    <description>Users report that Opus 5.5 is blocking bioinformatics code due to overly aggressive safety filters, hindering scientific research workflows.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-19-opus-5-5-bioinformatics-limitations_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>GitHub Malware Attack: Fake Fixes Push Malicious Code</title>
     <link>https://cioc.online/en/posts/2026-12-19-github-malware-fake-fixes/</link>
     <guid>https://cioc.online/en/posts/2026-12-19-github-malware-fake-fixes/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-18-tech-review-2026-google-apple/</guid>
     <description>We analyze Google&#x27;s AI breakthroughs and Apple&#x27;s major 2026 product launches, from the MacBook Neo to the iPhone Duo.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-18-tech-review-2026-google-apple_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google Introduces Gemini Helium: Faster and More Efficient AI</title>
-    <link>https://cioc.online/en/posts/2026-12-18-google-introduces-gemini-helium/</link>
-    <guid>https://cioc.online/en/posts/2026-12-18-google-introduces-gemini-helium/</guid>
-    <description>Google launches Gemini Helium, a new AI model optimized for speed, efficiency, and complex coding tasks. Learn about its key features.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-18-google-introduces-gemini-helium_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

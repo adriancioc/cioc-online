@@ -37,6 +37,40 @@
     ]
   },
   {
+    "slug": "2026-12-19-opus-5-5-bioinformatics-limitations",
+    "slug_ro": "opus-5-5-limite-bioinformatica",
+    "url": "https://news.ycombinator.com/item?id=50968353",
+    "category": "AI",
+    "virality_score": 6,
+    "focus_keyword_ro": "Opus 5.5 limitări AI",
+    "focus_keyword_en": "Opus 5.5 AI limitations",
+    "title_ro": "Opus 5.5 blochează codul pentru bioinformatică: Probleme de siguranță",
+    "title_en": "Opus 5.5 Refuses Bio-Adjacent Code: Safety Filter Issues",
+    "summary": "Users report that Opus 5.5 is blocking bioinformatics code due to overly aggressive safety filters, hindering scientific research workflows.",
+    "summary_ro": "Utilizatorii raportează că modelul Opus 5.5 refuză să proceseze cod legat de biologie, invocând filtre de siguranță excesive și erori nejustificate.",
+    "summary_en": "Users report that Opus 5.5 is blocking bioinformatics code due to overly aggressive safety filters, hindering scientific research workflows.",
+    "body_ro": "<h2>Probleme de cenzură în cercetarea științifică</h2><p>Utilizatorii platformelor de AI raportează o problemă majoră cu modelul Opus 5.5, care a început să refuze procesarea oricărui cod sau solicitare legată de domeniul bioinformaticii. Deși instrumentele de inteligență artificială au devenit esențiale pentru echipele de cercetare, noile restricții impuse de filtrele de siguranță fac ca modelul să devină inutilizabil pentru sarcini legitime.</p><h2>Filtrele de siguranță care blochează productivitatea</h2><p>Cercetătorii care utilizează Claude pentru analiză științifică au observat că sesiunile sunt marcate ca fiind nesigure fără un motiv întemeiat. Un exemplu anecdotic subliniază absurditatea situației: filtrele au fost declanșate pur și simplu pentru că termenul „virus oncolitic” apărea în mesajele de commit incluse în promptul de sistem. Această sensibilitate excesivă transformă un instrument de productivitate într-un obstacol birocratic digital.</p><h2>Dezbaterea despre reglementarea AI</h2><p>Această situație a reaprins discuția despre echilibrul dintre siguranță și utilitate. În timp ce companiile precum Anthropic încearcă să prevină utilizarea modelelor pentru crearea de arme biologice, rezultatul direct este o „supra-protecție” care afectează cercetătorii care lucrează cu date de rutină. Criticii susțin că intervenția guvernamentală și presiunea mediatică forțează companiile să implementeze restricții care limitează accesul liber la tehnologie.</p><h2>Impactul asupra fluxului de lucru</h2><p>Dincolo de blocaje, utilizatorii raportează că modelele actuale fac numeroase erori de interpretare, necesitând o verificare manuală constantă a lucrărilor științifice. În loc să accelereze cercetarea, AI-ul devine o sursă suplimentară de muncă pentru corectarea interpretărilor greșite. Această realitate contrazice viziunea optimistă în care AI-ul ar fi o utilitate universală, similară cu electricitatea, demonstrând că, în prezent, „centrala electrică” refuză să alimenteze anumite fabrici din motive de siguranță discutabile.</p>",
+    "body_en": "<h2>AI Safety Filters Hindering Scientific Research</h2><p>Users are reporting significant issues with the Opus 5.5 model, which has begun refusing to touch any code related to bioinformatics. While AI tools have become standard for scientific teams, the recent tightening of safety protocols has rendered the model effectively useless for legitimate research tasks, even when analyzing steady-state data from healthy donors.</p><h2>The Problem with Over-Correction</h2><p>Researchers have noted that sessions are being flagged as safety violations without any actual biological threat. In one notable case, the system prompt was triggered by the inclusion of the term \"oncolytic virus\" within commit messages, causing the AI to refuse even basic inputs. This excessive sensitivity demonstrates how safety guardrails can inadvertently cripple professional workflows.</p><h2>The Regulation Debate</h2><p>This incident has reignited the debate over the balance between AI safety and open access. Companies are under immense pressure to prevent their models from being used to design biological weapons, leading to a \"big show\" of safety measures. However, critics argue that this approach is counterproductive, as it restricts legitimate scientific innovation while failing to provide reliable, error-free assistance.</p><h2>AI as a Utility or a Gatekeeper?</h2><p>Beyond the outright blocks, users are finding that the models are prone to misinterpretations, requiring constant manual correction of scientific papers. The vision of AI as a universal utility, comparable to electricity, is being challenged by the reality that these \"power plants\" are increasingly acting as gatekeepers. Whether through government regulation or corporate policy, the trend is moving toward restricted access rather than the unfettered innovation that many early adopters expected.</p>",
+    "highlights_ro": [
+      "Modelul Opus 5.5 a început să refuze sistematic sarcini de codare legate de bioinformatică.",
+      "Filtrele de siguranță sunt declanșate eronat chiar și de mesaje inofensive sau termeni medicali comuni.",
+      "Utilizatorii critică supra-reglementarea și impactul negativ asupra productivității în cercetarea științifică."
+    ],
+    "highlights_en": [
+      "Opus 5.5 is systematically refusing to process code related to bioinformatics.",
+      "Safety filters are triggered by benign terms, causing significant workflow disruptions.",
+      "The situation highlights the tension between AI safety measures and scientific utility."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-19T18:29:30+00:00",
+    "source_names": [
+      "Hacker News Viral"
+    ],
+    "images": [
+      "assets/images/2026-12-19-opus-5-5-bioinformatics-limitations_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-19-github-malware-fake-fixes",
     "slug_ro": "atac-malware-github-comentarii-false",
     "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
