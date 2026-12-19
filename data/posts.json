@@ -141,6 +141,45 @@
     ]
   },
   {
+    "slug": "2026-12-19-hidden-apple-maps-ios-27-features",
+    "slug_ro": "functii-ascunse-apple-maps-ios-27",
+    "url": "https://www.tomsguide.com/computing/mobile-apps/9-hidden-apple-maps-features-to-help-you-survive-holiday-travel",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "Apple Maps funcții ascunse",
+    "focus_keyword_en": "Apple Maps hidden features",
+    "title_ro": "Funcții Apple Maps și iOS 27 care îți fac viața mai ușoară",
+    "title_en": "Hidden Apple Maps and iOS 27 Features You Should Use",
+    "summary": "Master your iPhone with these hidden Apple Maps navigation tips and the new iOS 27 Call Context feature for better productivity.",
+    "summary_ro": "Descoperă funcțiile ascunse din Apple Maps și noul Call Context din iOS 27 pentru a naviga mai ușor și a nu uita evenimentele importante.",
+    "summary_en": "Master your iPhone with these hidden Apple Maps navigation tips and the new iOS 27 Call Context feature for better productivity.",
+    "body_ro": "<h2>Navigare inteligentă cu Apple Maps</h2><p>Călătoriile, fie că sunt lungi sau prin oraș, pot deveni stresante în perioadele aglomerate. Apple Maps oferă o serie de funcții mai puțin cunoscute care pot simplifica procesul. Una dintre cele mai utile este posibilitatea de a descărca hărți pentru utilizare offline. Dacă mergi într-o zonă cu semnal slab, accesează profilul tău în aplicație, selectează Offline Maps și descarcă zona dorită.</p><p>Mai mult, aplicația poate învăța rutele tale obișnuite pentru a te avertiza în timp real despre traficul care se formează pe drumul tău zilnic. Această setare poate fi activată din Settings > Maps > Location, unde poți activa opțiunile pentru rute preferate și destinații predictibile.</p><h2>Hărți de interior și planuri detaliate</h2><p>Apple Maps nu este util doar pentru șosele. Aplicația oferă hărți detaliate pentru interiorul clădirilor mari, cum ar fi aeroporturile sau mall-urile. Când cauți o locație, verifică dacă apare eticheta Look Inside. Aceasta îți permite să navighezi între etaje și să vezi exact unde se află magazinele sau porțile de îmbarcare, economisind timp prețios în timpul călătoriilor.</p><h2>Call Context: Noua funcție din iOS 27</h2><p>Odată cu lansarea iOS 27, Apple a introdus Call Context, o funcție care integrează informații din Calendar, Mail și Wallet direct în interfața de apel. Aceasta este extrem de utilă pentru a nu uita aniversări sau pentru a avea la îndemână detalii despre zboruri atunci când suni la o companie aeriană.</p><p>Pentru a beneficia de Call Context, ai nevoie de un dispozitiv compatibil cu Apple Intelligence, precum iPhone 15 Pro sau modelele mai noi. Funcția trebuie activată din Settings > Apps > Phone > Apple Intelligence & Siri. Odată activată, telefonul va afișa automat informațiile relevante în timpul apelului, fiind un asistent personal discret care te ajută să fii mereu informat.</p>",
+    "body_en": "<h2>Navigate Smarter with Apple Maps</h2><p>Traveling can be stressful, but Apple Maps has several hidden features to make your journey smoother. One of the most critical tools is the ability to download maps for offline use. If you are heading to an area with spotty cellular coverage, simply tap your profile icon in the app, select Offline Maps, and download the specific area you need.</p><p>Additionally, the app can learn your frequent routes to provide proactive traffic alerts. You can manage this by navigating to Settings > Maps > Location, where you can toggle on Preferred Route and Predicted Destinations. This ensures you are always aware of delays before you even leave your house.</p><h2>Indoor Maps and Floor Plans</h2><p>Apple Maps is not just for road navigation. It offers detailed indoor maps for large buildings like airports and shopping malls. When searching for a location, look for the Look Inside label. This feature allows you to switch between different floors, providing a clear view of everything inside the building, which is incredibly helpful when navigating large terminals or complex shopping centers.</p><h2>Call Context in iOS 27</h2><p>The iOS 27 update brings Call Context, a powerful feature that pulls relevant information from apps like Mail, Calendar, and Wallet during phone calls. This is designed to help you stay organized, whether it is remembering a birthday or accessing flight confirmation numbers while talking to an airline agent.</p><p>To use Call Context, you need an Apple Intelligence-compatible device, such as the iPhone 15 Pro or later. You can enable it by going to Settings > Apps > Phone > Apple Intelligence & Siri. Once enabled, your iPhone will intelligently surface relevant data during calls, acting as a personal assistant that ensures you have all the necessary information right when you need it.</p>",
+    "highlights_ro": [
+      "Apple Maps include acum hărți offline și planuri detaliate pentru interiorul aeroporturilor și mall-urilor.",
+      "iOS 27 introduce Call Context, o funcție care afișează informații relevante din calendar sau mail în timpul apelurilor.",
+      "Aceste funcții sunt disponibile pe dispozitivele compatibile cu Apple Intelligence și versiunile software actualizate."
+    ],
+    "highlights_en": [
+      "Apple Maps now supports offline maps and detailed indoor floor plans for airports and malls.",
+      "iOS 27 introduces Call Context, surfacing relevant calendar and mail info during phone calls.",
+      "These features require Apple Intelligence-compatible hardware and the latest iOS 27 update."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-19T05:30:00+00:00",
+    "source_names": [
+      "Tom's Guide",
+      "Engadget"
+    ],
+    "images": [
+      "assets/images/2026-12-19-hidden-apple-maps-ios-27-features_1.jpg",
+      "assets/images/2026-12-19-hidden-apple-maps-ios-27-features_2.jpg",
+      "assets/images/2026-12-19-hidden-apple-maps-ios-27-features_3.jpg",
+      "assets/images/2026-12-19-hidden-apple-maps-ios-27-features_4.jpg",
+      "assets/images/2026-12-19-hidden-apple-maps-ios-27-features_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-19-how-to-read-secret-wars-ipad",
     "slug_ro": "cum-sa-citesti-secret-wars-ipad",
     "url": "https://9to5mac.com/2026/12/18/avengers-doomsday-read-secret-wars-iphone-ipad/",
