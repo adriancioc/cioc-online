@@ -26,6 +26,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-18-apple-iphone-18-and-future-outlook_1.jpg" medium="image" />
   </item>
   <item>
+    <title>How to Enable Gemini Integration in Google Messages</title>
+    <link>https://cioc.online/en/posts/2026-12-18-gemini-google-messages-integration/</link>
+    <guid>https://cioc.online/en/posts/2026-12-18-gemini-google-messages-integration/</guid>
+    <description>Learn how to enable the new Gemini integration with Google Messages on Android to let AI summarize chats and pull details from your conversations.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-18-gemini-google-messages-integration_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Gemini Skills: Improving AI Code Generation</title>
     <link>https://cioc.online/en/posts/2026-12-18-gemini-skills-better-coding/</link>
     <guid>https://cioc.online/en/posts/2026-12-18-gemini-skills-better-coding/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-17-airpods-pro-hearing-aid-mexico/</guid>
     <description>Apple expands Hearing Test and Hearing Aid features for AirPods Pro 2 and 3 to Mexico, enabling clinical-grade hearing assistance on iPhone.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-17-airpods-pro-hearing-aid-mexico_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Google Better Together Update Improves Sync Features</title>
-    <link>https://cioc.online/en/posts/2026-12-17-google-better-together-update-sync/</link>
-    <guid>https://cioc.online/en/posts/2026-12-17-google-better-together-update-sync/</guid>
-    <description>Google is rolling out improvements to the Better Together suite on Android and Googlebook, focusing on notification sync and app casting.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-17-google-better-together-update-sync_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

@@ -106,6 +106,40 @@
     ]
   },
   {
+    "slug": "2026-12-18-gemini-google-messages-integration",
+    "slug_ro": "integrare-gemini-google-messages",
+    "url": "https://9to5google.com/2026/12/18/gemini-integration-google-messages-android/",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Gemini Google Messages",
+    "focus_keyword_en": "Gemini Google Messages integration",
+    "title_ro": "Gemini primește acces la Google Messages: Cum activezi funcția",
+    "title_en": "How to Enable Gemini Integration in Google Messages",
+    "summary": "Learn how to enable the new Gemini integration with Google Messages on Android to let AI summarize chats and pull details from your conversations.",
+    "summary_ro": "Află cum să activezi integrarea Gemini cu Google Messages pentru a extrage detalii din conversații și a fi la curent cu mesajele tale pe Android.",
+    "summary_en": "Learn how to enable the new Gemini integration with Google Messages on Android to let AI summarize chats and pull details from your conversations.",
+    "body_ro": "<h2>O nouă eră pentru inteligența personală pe Android</h2><p>Google a început lansarea unei funcții extrem de așteptate pentru utilizatorii de Android: integrarea profundă a aplicației Gemini cu Google Messages. Această actualizare transformă istoricul tău de mesaje într-o bază de date pe care AI-ul o poate interoga, similar cu modul în care accesează deja Gmail, Google Calendar sau Google Keep.</p><p>Până în prezent, Gemini putea ajuta la redactarea mesajelor, dar nu avea contextul conversațiilor anterioare. Noua funcție schimbă radical acest aspect, permițând AI-ului să extragă detalii despre planurile făcute cu prietenii sau să îți ofere rezumate ale discuțiilor recente, direct din interfața Gemini.</p><h2>Cum activezi integrarea Gemini cu Google Messages</h2><p>Procesul de activare este simplu și poate fi realizat direct din aplicația Gemini de pe telefonul tău. Urmează acești pași pentru a începe:</p><ul><li>Deschide aplicația Gemini și accesează panoul lateral.</li><li>Apasă pe butonul <strong>More</strong> (Mai multe).</li><li>Navighează către secțiunea <strong>Connectors</strong> (Conectori).</li><li>Selectează <strong>Installed</strong> și caută cardul <strong>Google Messages</strong>.</li><li>Apasă pe <strong>Connect</strong> și confirmă acțiunea pentru a permite sincronizarea.</li></ul><p>După activare, sistemul va începe procesul de indexare a mesajelor. Este recomandat să menții telefonul conectat la o rețea Wi-Fi și la o sursă de alimentare pentru ca sincronizarea inițială să se finalizeze rapid.</p><h2>Confidențialitate și securitate</h2><p>Google a pus accent pe protecția datelor în cadrul acestei lansări. Conform specificațiilor, istoricul mesajelor rămâne privat în cadrul <em>Private AI Compute</em>. Gemini va accesa doar fragmentele de conversație relevante pentru a răspunde solicitărilor tale specifice, fără a expune întregul istoric în mod necontrolat.</p><p>Această integrare marchează un pas important în evoluția asistenților AI, transformându-i din simple unelte de chat în parteneri capabili să înțeleagă contextul vieții tale digitale. Dacă folosești intens Google Messages, această funcție îți va economisi timp prețios în căutarea informațiilor pierdute prin mii de mesaje.</p>",
+    "body_en": "<h2>Deepening Personal Intelligence on Android</h2><p>Google is rolling out a significant update for Android users: a deeper integration between the Gemini app and Google Messages. This feature turns your message history into a searchable corpus of information, allowing Gemini to function similarly to how it interacts with Gmail, Google Calendar, or Google Keep.</p><p>Previously, Gemini could assist in drafting texts, but it lacked awareness of your conversation history. This new integration addresses that gap, enabling the AI to pull details from your chats, help you remember plans, or provide summaries of recent discussions directly within the Gemini interface.</p><h2>How to Enable Gemini and Google Messages Integration</h2><p>Activating this feature is straightforward and can be done directly within the Gemini app. Follow these steps to get started:</p><ul><li>Open the Gemini app and access the side panel.</li><li>Tap on <strong>More</strong>.</li><li>Navigate to the <strong>Connectors</strong> section.</li><li>Select <strong>Installed</strong> and locate the <strong>Google Messages</strong> card.</li><li>Tap <strong>Connect</strong> to authorize the integration.</li></ul><p>Once enabled, the system will begin syncing your messages. It is recommended to keep your device on Wi-Fi and charging to ensure the initial sync completes efficiently. You may experience a short delay before the AI can answer questions about your latest threads while the background sync finishes.</p><h2>Privacy and Data Handling</h2><p>Google emphasizes that privacy remains a priority with this update. According to the company, your message history remains private within <em>Private AI Compute</em>. Gemini is designed to access only the relevant messages needed to assist with your specific request, ensuring that your data is handled securely.</p><p>This integration represents a major step forward in AI utility, moving beyond simple text generation to becoming a context-aware assistant. By leveraging your existing SMS and RCS conversations, Gemini becomes significantly more useful for managing your daily life and staying organized without having to manually search through long conversation threads.</p>",
+    "highlights_ro": [
+      "Gemini se integrează acum direct cu Google Messages pe Android.",
+      "Funcția permite AI-ului să acceseze istoricul conversațiilor pentru a oferi context și informații.",
+      "Activarea se face din meniul Connectors al aplicației Gemini."
+    ],
+    "highlights_en": [
+      "Gemini is now integrating directly with Google Messages on Android.",
+      "The feature allows AI to access message history for better context and information retrieval.",
+      "Enable it via the Connectors menu within the Gemini app."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-18T23:41:00+00:00",
+    "source_names": [
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-18-gemini-google-messages-integration_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-18-gemini-skills-better-coding",
     "slug_ro": "gemini-skills-codare-mai-buna",
     "url": "https://github.com/google-gemini/gemini-skills",
