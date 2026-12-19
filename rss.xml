@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Arm Mali G2-Ultra NX: Desktop Graphics on Mobile</title>
+    <link>https://cioc.online/en/posts/2026-12-19-arm-mali-g2-ultra-nx-gaming/</link>
+    <guid>https://cioc.online/en/posts/2026-12-19-arm-mali-g2-ultra-nx-gaming/</guid>
+    <description>Arm introduces the Mali G2-Ultra NX GPU, bringing DLSS-like AI upscaling to Android for true 60 FPS mobile gaming.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-19-arm-mali-g2-ultra-nx-gaming_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Meta to use Muse AI conversations for Facebook and Instagram ads</title>
     <link>https://cioc.online/en/posts/2026-12-19-meta-uses-muse-ai-chats-for/</link>
     <guid>https://cioc.online/en/posts/2026-12-19-meta-uses-muse-ai-chats-for/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-18-samsung-galaxy-xcover8-pro-scan/</guid>
     <description>Samsung is working on the Galaxy XCover8 Pro Scan, a rugged smartphone featuring a dedicated laser barcode scanner and RFID reader for enterprise.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-18-samsung-galaxy-xcover8-pro-scan_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>ChatGPT Launches on Apple Watch with Dots Agent Support</title>
-    <link>https://cioc.online/en/posts/2026-12-18-chatgpt-apple-watch-dots-launch/</link>
-    <guid>https://cioc.online/en/posts/2026-12-18-chatgpt-apple-watch-dots-launch/</guid>
-    <description>OpenAI brings ChatGPT to Apple Watch. Access your AI Dots agents directly from your wrist or Mac menu bar with new task-oriented features.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-18-chatgpt-apple-watch-dots-launch_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-19-arm-mali-g2-ultra-nx-gaming/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T09:45:00+00:00</news:publication_date>
+      <news:title>Arm Mali G2-Ultra NX: Desktop Graphics on Mobile</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-19-arm-mali-g2-ultra-nx-gaming/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T09:45:00+00:00</news:publication_date>
+      <news:title>Arm Mali G2-Ultra NX: Grafică de desktop pe telefonul tău</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-19-meta-uses-muse-ai-chats-for/</loc>
     <news:news>
       <news:publication>
@@ -1297,138 +1319,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T13:15:00+00:00</news:publication_date>
       <news:title>Apple pregateste anul 2027: iPhone 20 si ochelari smart</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-17-windows-update-failure-reinstall/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T12:21:42+00:00</news:publication_date>
-      <news:title>Microsoft: Windows update failures may require a reinstall</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-17-windows-update-failure-reinstall/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T12:21:42+00:00</news:publication_date>
-      <news:title>Microsoft: Erorile de update Windows 11 pot necesita reinstalare</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-17-samsung-galaxy-z-trifold-2-leaks/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T12:21:02+00:00</news:publication_date>
-      <news:title>Samsung Galaxy Z TriFold 2: New Design and Display Details</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-17-samsung-galaxy-z-trifold-2-leaks/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T12:21:02+00:00</news:publication_date>
-      <news:title>Samsung Galaxy Z TriFold 2: Detalii noi despre design și ecran</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-17-tesla-quits-car-business-for-robots/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T12:00:00+00:00</news:publication_date>
-      <news:title>Tesla quits car business: Model S, X, and Cybertruck axed</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-17-tesla-quits-car-business-for-robots/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T12:00:00+00:00</news:publication_date>
-      <news:title>Tesla renunță la mașini: Model S, X și Cybertruck dispar</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-17-critical-php-security-update-december/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T08:47:35+00:00</news:publication_date>
-      <news:title>Critical PHP Security Update: What You Need to Know</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-17-critical-php-security-update-december/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T08:47:35+00:00</news:publication_date>
-      <news:title>Update critic de securitate pentru PHP: Ce trebuie să știi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-17-samsung-unveils-smart-kitchen-lineup-ces/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T08:00:00+00:00</news:publication_date>
-      <news:title>Samsung Unveils New Smart Kitchen Lineup at CES 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-17-samsung-unveils-smart-kitchen-lineup-ces/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T08:00:00+00:00</news:publication_date>
-      <news:title>Samsung lansează noi electrocasnice inteligente la CES 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-17-claude-custom-ai-widgets/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T05:15:00+00:00</news:publication_date>
-      <news:title>Claude AI can now build custom widgets for your phone</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-17-claude-custom-ai-widgets/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T05:15:00+00:00</news:publication_date>
-      <news:title>Claude AI poate crea acum widget-uri personalizate pentru telefon</news:title>
     </news:news>
   </url>
 </urlset>
