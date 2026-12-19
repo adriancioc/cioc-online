@@ -82,6 +82,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-19-samsung-ends-updates-galaxy-a04_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Critical Linux Kernel Flaw Discovered by Google</title>
+    <link>https://cioc.online/en/posts/2026-12-19-critical-linux-kernel-flaw/</link>
+    <guid>https://cioc.online/en/posts/2026-12-19-critical-linux-kernel-flaw/</guid>
+    <description>Google researchers found a new way to trigger a critical Linux kernel flaw without needing Multipath TCP. Patch is available.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-19-critical-linux-kernel-flaw_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Hidden Apple Maps and iOS 27 Features You Should Use</title>
     <link>https://cioc.online/en/posts/2026-12-19-hidden-apple-maps-ios-27-features/</link>
     <guid>https://cioc.online/en/posts/2026-12-19-hidden-apple-maps-ios-27-features/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-18-anthropic-security-projects-defenders/</guid>
     <description>Anthropic shares seven strategic cybersecurity projects to help security teams harden defenses against AI-enabled attacks.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-18-anthropic-security-projects-defenders_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>ChatGPT on iPhone gets live video and screen sharing</title>
-    <link>https://cioc.online/en/posts/2026-12-18-chatgpt-iphone-gets-live-video/</link>
-    <guid>https://cioc.online/en/posts/2026-12-18-chatgpt-iphone-gets-live-video/</guid>
-    <description>OpenAI brings live video and screen sharing to ChatGPT for iPhone with the new GPT-Live-1.2 model update.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-18-chatgpt-iphone-gets-live-video_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
