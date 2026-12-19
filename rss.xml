@@ -19,6 +19,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-19-arm-mali-g2-ultra-nx-gaming_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Wix Locking Accounts and Claiming Ownership of Domains</title>
+    <link>https://cioc.online/en/posts/2026-12-19-wix-account-and-domain-lockouts/</link>
+    <guid>https://cioc.online/en/posts/2026-12-19-wix-account-and-domain-lockouts/</guid>
+    <description>Users report Wix locking accounts and claiming domain ownership following transaction refunds, causing significant operational issues.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-19-wix-account-and-domain-lockouts_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Samsung ends software support for Galaxy A04 and M04 series</title>
     <link>https://cioc.online/en/posts/2026-12-19-samsung-ends-updates-galaxy-a04/</link>
     <guid>https://cioc.online/en/posts/2026-12-19-samsung-ends-updates-galaxy-a04/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-18-are-smart-tvs-spying/</guid>
     <description>Discover how smart TVs collect data through ACR technology and why opting out doesn&#x27;t always stop the tracking process.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-18-are-smart-tvs-spying_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Samsung developing XR smart glasses with screens for 2027</title>
-    <link>https://cioc.online/en/posts/2026-12-18-samsung-xr-glasses-2027-launch/</link>
-    <guid>https://cioc.online/en/posts/2026-12-18-samsung-xr-glasses-2027-launch/</guid>
-    <description>Samsung is working on XR smart glasses codenamed Haean, featuring OLEDoS or microLED displays, expected to launch in October 2027.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-18-samsung-xr-glasses-2027-launch_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

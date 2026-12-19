@@ -72,6 +72,40 @@
     ]
   },
   {
+    "slug": "2026-12-19-wix-account-and-domain-lockouts",
+    "slug_ro": "wix-blocheaza-conturi-si-domenii",
+    "url": "https://news.ycombinator.com/item?id=50962809",
+    "category": "SECURITATE",
+    "virality_score": 6,
+    "focus_keyword_ro": "Wix blocare domeniu",
+    "focus_keyword_en": "Wix domain lockout",
+    "title_ro": "Wix blochează conturi și revendică domenii după rambursări",
+    "title_en": "Wix Locking Accounts and Claiming Ownership of Domains",
+    "summary": "Users report Wix locking accounts and claiming domain ownership following transaction refunds, causing significant operational issues.",
+    "summary_ro": "Utilizatorii Wix raportează blocări nejustificate ale conturilor și pierderea controlului asupra domeniilor după rambursări ale tranzacțiilor.",
+    "summary_en": "Users report Wix locking accounts and claiming domain ownership following transaction refunds, causing significant operational issues.",
+    "body_ro": "<h2>Probleme grave de administrare la Wix</h2><p>O situație alarmantă a apărut recent în comunitatea tech, unde utilizatorii raportează blocări nejustificate ale conturilor pe platforma Wix. Totul pornește de la procesul de transfer al domeniilor web. În momentul în care o tranzacție este rambursată, fie din motive tehnice, fie prin intervenția băncii, Wix pare să blocheze complet accesul utilizatorului la contul său.</p><p>Mai mult, compania susține în mod eronat că, odată ce plata a fost returnată, domeniul nu mai aparține clientului, ci devine proprietatea Wix. Această abordare contrazice normele standard din industria registrarelor de domenii, unde un transfer eșuat ar trebui să readucă domeniul la starea inițială, sub controlul proprietarului legitim.</p><h2>De ce apar aceste blocaje?</h2><p>Experții din domeniu sugerează că suportul tehnic de primă linie al Wix nu are autoritatea necesară pentru a rezolva astfel de dispute complexe. Această lipsă de putere decizională lasă utilizatorii blocați într-un cerc vicios birocratic. În multe cazuri, sistemele automate de fraudă pot declanșa rambursări care duc ulterior la aceste blocaje, fără ca utilizatorul să fi încălcat vreo regulă.</p><p>Utilizatorii afectați se plâng că nu pot accesa setările DNS sau panoul de administrare, ceea ce le pune în pericol afacerile sau proiectele online. Această situație subliniază riscul de a centraliza prea multe servicii critice la un singur furnizor care nu oferă transparență în gestionarea incidentelor de securitate și proprietate.</p><h2>Cum să reacționezi dacă ești afectat</h2><p>Dacă te confrunți cu o astfel de problemă, soluțiile imediate sunt limitate. Prima recomandare este să eviți discuțiile lungi cu suportul standard și să trimiți o notificare oficială către departamentul juridic al Wix. Aceștia au, de obicei, competența de a analiza situația din perspectiva drepturilor de proprietate intelectuală.</p><p>Dacă problema persistă, consultarea unui avocat specializat în dreptul domeniilor web poate fi necesară. De asemenea, pentru viitor, este recomandat să utilizezi registrari care oferă proceduri KYC (Know Your Customer) clare și care nu condiționează accesul la domeniu de procese de plată automatizate, care pot fi oricând revocate de bănci sau sisteme de procesare.</p>",
+    "body_en": "<h2>Wix Domain Management Controversies</h2><p>A concerning trend has emerged regarding Wix's handling of domain transfers and account management. Users have reported that after a transaction is refunded—whether due to technical issues or bank-initiated chargebacks—Wix locks their accounts and claims ownership of the domains involved. This practice is causing significant alarm within the domain management community.</p><p>Under standard industry practices, if a domain transfer fails or is refunded, the domain should revert to the original registrar or remain under the control of the registrant. Wix's current stance, which asserts that a refund equates to a transfer of ownership to the platform, is being heavily criticized by domain experts as legally and technically unsound.</p><h2>The Root of the Issue</h2><p>The core problem appears to be a disconnect between Wix's automated fraud systems and their frontline support staff. When a payment is reversed, the system automatically triggers a lockout, and support agents often lack the authorization or the technical tools to override these decisions. This leaves legitimate domain owners unable to manage their DNS settings or access their digital assets.</p><p>This situation highlights the dangers of relying on all-in-one platforms that do not provide clear, transparent paths for resolving ownership disputes. Users who have built businesses or personal projects on these domains find themselves held hostage by automated policies that fail to account for the nuances of domain ownership rights.</p><h2>Steps to Resolve Lockouts</h2><p>For those currently locked out of their accounts, standard support channels are often ineffective. The most recommended course of action is to bypass general support and contact Wix's legal department directly. Legal teams are more likely to understand the implications of domain ownership laws and can authorize the restoration of access.</p><p>In extreme cases, engaging legal counsel specializing in domain law may be necessary to force a resolution. Moving forward, it is highly recommended to use domain registrars that prioritize clear ownership policies and robust identity verification processes. Avoiding platforms that conflate payment processing with domain title ownership is a critical step in protecting your digital presence.</p>",
+    "highlights_ro": [
+      "Wix blochează accesul utilizatorilor la conturi și domenii după rambursarea tranzacțiilor.",
+      "Platforma susține că domeniile îi aparțin acum, deși transferurile au fost anulate.",
+      "Experții recomandă contactarea departamentului juridic sau a unui avocat specializat."
+    ],
+    "highlights_en": [
+      "Wix is locking user accounts and domains after transaction refunds occur.",
+      "The platform claims ownership of domains despite failed transfers.",
+      "Affected users are advised to contact legal departments for resolution."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-19T08:04:59+00:00",
+    "source_names": [
+      "Hacker News Viral"
+    ],
+    "images": [
+      "assets/images/2026-12-19-wix-account-and-domain-lockouts_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-19-samsung-ends-updates-galaxy-a04",
     "slug_ro": "samsung-opreste-actualizarile-galaxy-a04",
     "url": "https://zonait.ro/galaxy-a04-samsung/",
