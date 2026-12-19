@@ -46,6 +46,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-19-10-useful-gadgets-under-100-ron/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T17:32:45+00:00</news:publication_date>
+      <news:title>10 Useful Gadgets You Can Buy for Under 100 RON</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-19-10-useful-gadgets-under-100-ron/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T17:32:45+00:00</news:publication_date>
+      <news:title>10 Gadgeturi utile pe care le poți cumpăra cu sub 100 lei</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-19-github-malware-fake-fixes/</loc>
     <news:news>
       <news:publication>
