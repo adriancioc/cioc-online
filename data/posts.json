@@ -181,6 +181,45 @@
     ]
   },
   {
+    "slug": "2026-12-18-tech-review-2026-google-apple",
+    "slug_ro": "bilant-tech-2026-google-apple",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "category": "TECH",
+    "virality_score": 9,
+    "focus_keyword_ro": "bilant tech 2026",
+    "focus_keyword_en": "tech review 2026",
+    "title_ro": "Bilanț Tech 2026: Era AI și surprizele Apple",
+    "title_en": "Tech Review 2026: The Agentic AI Era and Apple's Moves",
+    "summary": "We analyze Google's AI breakthroughs and Apple's major 2026 product launches, from the MacBook Neo to the iPhone Duo.",
+    "summary_ro": "Analizăm progresele AI de la Google și cele mai importante lansări Apple din 2026, de la MacBook Neo la iPhone Duo.",
+    "summary_en": "We analyze Google's AI breakthroughs and Apple's major 2026 product launches, from the MacBook Neo to the iPhone Duo.",
+    "body_ro": "<h2>Era AI Agentic: Google redefinește cercetarea</h2><p>Anul 2026 a fost definit de o accelerare fără precedent în domeniul inteligenței artificiale. Google a pus accent pe ceea ce numește „era agentică”, o schimbare de paradigmă în care modelele AI nu doar generează conținut, ci rezolvă probleme complexe și ajută în descoperiri medicale și științifice. Această abordare responsabilă, susținută de echipa Google DeepMind, urmărește integrarea AI în fluxurile de lucru zilnice pentru a îmbunătăți productivitatea umană.</p><h2>Apple: De la MacBook Neo la iPhone Duo</h2><p>Pe partea de hardware, Apple a dominat discuțiile cu lansări neașteptate. MacBook Neo a surprins piața cu un preț de pornire de 599 USD, aducând performanța cipului A18 Pro într-un format accesibil și fanless. În același timp, compania a renunțat la linia Mac Pro, încheind o eră de 20 de ani pentru stațiile de lucru modulare. iPhone Duo, lansat în septembrie la 1.999 USD, a introdus un factor de formă complet nou, fiind considerat cea mai importantă inovație hardware de la AirPods încoace.</p><h2>Provocări și costuri în creștere</h2><p>Nu totul a fost despre inovație pură. Utilizatorii au resimțit creșterea costurilor de deținere a ecosistemului Apple. Din cauza deficitului global de memorie, prețurile hardware-ului au crescut, iar abonamentele precum Apple Music și Apple One au devenit mai scumpe. Dispozitivul HomeView, deși promițător, a scos la iveală limitările actuale ale Siri AI în gestionarea contextului complex din mesaje, demonstrând că software-ul are nevoie de mai mult timp pentru a ajunge la maturitate.</p><h2>Concluzii pentru viitorul tehnologic</h2><p>Privind în urmă, 2026 a fost un an de tranziție. Google a pus bazele pentru un viitor în care AI-ul acționează ca un partener activ, în timp ce Apple a încercat să echilibreze inovația hardware cu presiunile economice globale. Pentru consumatori, acest lucru înseamnă produse mai diverse, dar și o necesitate mai mare de a evalua valoarea reală a serviciilor și dispozitivelor pe care le folosim zilnic.</p>",
+    "body_en": "<h2>The Agentic AI Era: Google's Research Focus</h2><p>The year 2026 was defined by unprecedented acceleration in artificial intelligence. Google highlighted the \"agentic era,\" a paradigm shift where AI models move beyond content generation to solving complex problems and accelerating scientific discovery. This responsible approach, championed by Google DeepMind, focuses on embedding AI into daily workflows to enhance human productivity and safety.</p><h2>Apple: From MacBook Neo to iPhone Duo</h2><p>On the hardware front, Apple dominated the conversation with unexpected releases. The MacBook Neo surprised the market with a 599 USD starting price, bringing A18 Pro performance to an accessible, fanless form factor. Simultaneously, the company discontinued the Mac Pro, ending a 20-year run for modular desktop towers. The iPhone Duo, launched in September at 1.999 USD, introduced an entirely new form factor, marking the most significant hardware innovation since the original AirPods.</p><h2>Challenges and Rising Costs</h2><p>Not everything was about pure innovation. Users felt the rising cost of the Apple ecosystem. Due to a global memory shortage, hardware prices increased, and subscription services like Apple Music and Apple One saw price hikes. The HomeView smart display, while promising, highlighted the current limitations of Siri AI in managing complex context, proving that software requires more time to reach full maturity.</p><h2>Looking Ahead</h2><p>Looking back, 2026 was a year of transition. Google laid the groundwork for a future where AI acts as an active partner, while Apple attempted to balance hardware innovation with global economic pressures. For consumers, this means more diverse product choices, but also a greater need to evaluate the real value of the services and devices we use every day.</p>",
+    "highlights_ro": [
+      "Google a marcat 2026 prin progrese majore în AI agentic și cercetare științifică.",
+      "Apple a lansat MacBook Neo la 599 USD și iPhone Duo la 1.999 USD, marcând noi direcții hardware.",
+      "Industria tech se concentrează pe integrarea AI în fluxurile de lucru zilnice și pe noi formate hardware."
+    ],
+    "highlights_en": [
+      "Google focused on agentic AI breakthroughs and scientific research advancements throughout 2026.",
+      "Apple launched the 599 USD MacBook Neo and the 1.999 USD iPhone Duo, shifting its hardware strategy.",
+      "The industry is balancing rapid AI integration with rising hardware and service costs."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-18T16:00:00+00:00",
+    "source_names": [
+      "Google The Keyword",
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-18-tech-review-2026-google-apple_1.jpg",
+      "assets/images/2026-12-18-tech-review-2026-google-apple_2.jpg",
+      "assets/images/2026-12-18-tech-review-2026-google-apple_3.jpg",
+      "assets/images/2026-12-18-tech-review-2026-google-apple_4.jpg",
+      "assets/images/2026-12-18-tech-review-2026-google-apple_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-18-google-introduces-gemini-helium",
     "slug_ro": "google-lanseaza-gemini-helium",
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
