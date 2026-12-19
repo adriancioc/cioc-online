@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2026-12-19-claude-code-best-practices-guide",
+    "slug_ro": "ghid-claude-code-best-practices",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Claude Code best practices",
+    "focus_keyword_en": "Claude Code best practices",
+    "title_ro": "Ghid complet: Cum să optimizezi Claude Code pentru eficiență maximă",
+    "title_en": "Mastering Claude Code: The Ultimate Best Practices Guide",
+    "summary": "Learn how to transition from vibe coding to agentic engineering with this comprehensive guide on Claude Code workflows and best practices.",
+    "summary_ro": "Învață cum să folosești Claude Code pentru a trece de la vibe coding la inginerie agentică cu acest set de bune practici și fluxuri de lucru.",
+    "summary_en": "Learn how to transition from vibe coding to agentic engineering with this comprehensive guide on Claude Code workflows and best practices.",
+    "body_ro": "<h2>Evoluția de la Vibe Coding la Inginerie Agentică</h2><p>Pe măsură ce uneltele de inteligență artificială devin tot mai capabile, modul în care scriem cod se schimbă radical. Nu mai este vorba doar despre a cere unui model să scrie o funcție, ci despre a orchestra agenți care pot planifica, executa și revizui întregul ciclu de dezvoltare. Repository-ul <strong>claude-code-best-practice</strong> a apărut ca un punct de referință pentru cei care vor să stăpânească acest nou mod de lucru.</p><h2>Arhitectura fluxului de lucru</h2><p>Secretul eficienței în Claude Code nu constă în prompturi lungi, ci în structură. Toate fluxurile majore prezentate în acest ghid converg către un model arhitectural clar: <strong>Research → Plan → Execute → Review → Ship</strong>. Această abordare iterativă asigură că AI-ul nu doar scrie cod, ci înțelege contextul proiectului și verifică rezultatele înainte de a finaliza task-ul.</p><p>Un aspect crucial este utilizarea sub-buclelor. Acestea sunt etape care se repetă în interiorul unui pas principal, cum ar fi verificarea condițiilor sau testarea unitară, până când codul atinge standardul dorit. Această metodologie transformă Claude Code dintr-un simplu asistent într-un inginer autonom capabil să livreze cod de producție.</p><h2>Integrare Multi-Model</h2><p>Ghidul nu se limitează doar la Claude. O metodologie interesantă propusă este fluxul <strong>Cross-Model</strong>. Acesta implică utilizarea Claude Code pentru planificare și generare, în timp ce alte modele precum Codex, Gemini, GPT sau DeepSeek sunt folosite pentru QA și revizuire. Această strategie de „doi terminale” reduce rata de eroare și oferă o perspectivă diversificată asupra soluțiilor tehnice.</p><h2>Resurse pentru dezvoltatori</h2><p>Repository-ul funcționează ca o bibliotecă curată de fișiere SKILL.md și definiții pentru sub-agenți. Dezvoltatorii pot accesa:</p><ul><li><strong>Prompting și Planning:</strong> Tehnici pentru a ghida agentul în sarcini complexe.</li><li><strong>Context și Sesiuni:</strong> Gestionarea memoriei agentului pentru proiecte mari.</li><li><strong>Workflow-uri avansate:</strong> Integrare cu Git, PR-uri și debugging automatizat.</li></ul><p>Pentru cei care doresc să treacă la nivelul următor, acest ghid oferă nu doar teorie, ci și structuri practice pe care le poți implementa imediat în mediul tău de dezvoltare. Este, fără îndoială, cea mai bună resursă curentă pentru a înțelege cum să integrezi Claude Code în fluxul tău zilnic de lucru.</p>",
+    "body_en": "<h2>From Vibe Coding to Agentic Engineering</h2><p>As AI coding tools evolve, the way we write software is shifting from simple prompt-response interactions to complex agentic workflows. The <strong>claude-code-best-practice</strong> repository has emerged as a vital resource for developers looking to master this transition. It moves beyond basic usage and dives into the architecture of autonomous coding.</p><h2>The Core Workflow Pattern</h2><p>Efficiency in Claude Code is built on a repeatable architectural pattern: <strong>Research → Plan → Execute → Review → Ship</strong>. By breaking down tasks into these distinct phases, developers can ensure that the AI maintains focus and quality throughout the process. The guide emphasizes the use of sub-loops—repetitive steps inside a parent task—which are crucial for verifying conditions and ensuring code reliability.</p><h2>Cross-Model Methodology</h2><p>One of the most powerful features of this guide is the <strong>Cross-Model Workflow</strong>. Instead of relying on a single AI, the repository suggests a two-terminal flow where Claude Code handles the heavy lifting of planning and execution, while other models like Gemini, GPT, or DeepSeek are brought in for QA and code review. This multi-model approach significantly improves the robustness of the final output.</p><h2>Key Repository Features</h2><p>The repository acts as a curated library for developers to improve their AI-assisted coding setup. Key areas covered include:</p><ul><li><strong>Sub-agent Definitions:</strong> Custom configurations for specialized tasks.</li><li><strong>Workflow Orchestration:</strong> Detailed patterns for managing complex codebases.</li><li><strong>Advanced Debugging:</strong> Strategies for using AI to troubleshoot and fix issues autonomously.</li><li><strong>Git and PR Integration:</strong> Automating the lifecycle of software contributions.</li></ul><p>Whether you are a solo developer or part of a larger team, implementing these best practices can drastically reduce the time spent on boilerplate and manual testing. By treating AI as an agent rather than a tool, you can unlock a new level of productivity in your software engineering projects.</p>",
+    "highlights_ro": [
+      "Repository-ul shanraisshan/claude-code-best-practice centralizează metode avansate pentru utilizarea Claude Code.",
+      "Include fluxuri de lucru de tip Research-Plan-Execute-Review-Ship și integrare multi-model cu Gemini, GPT sau DeepSeek.",
+      "Resursa este esențială pentru dezvoltatorii care vor să automatizeze sarcini complexe folosind agenți AI."
+    ],
+    "highlights_en": [
+      "The shanraisshan/claude-code-best-practice repo provides a centralized hub for advanced Claude Code usage.",
+      "It features the Research-Plan-Execute-Review-Ship workflow and multi-model integration strategies.",
+      "A must-have resource for developers looking to automate complex software engineering tasks."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-19T12:30:15.170865+00:00",
+    "source_names": [
+      "GitHub Trending"
+    ],
+    "images": [
+      "assets/images/2026-12-19-claude-code-best-practices-guide_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-19-arm-mali-g2-ultra-nx-gaming",
     "slug_ro": "arm-mali-g2-ultra-nx-gaming",
     "url": "https://www.tomsguide.com/phones/android-phones/i-went-inside-arms-hq-to-play-the-future-of-android-gaming-mali-g2-ultra-nx-just-gave-mobile-its-real-desktop-graphics-moment",

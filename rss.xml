@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Mastering Claude Code: The Ultimate Best Practices Guide</title>
+    <link>https://cioc.online/en/posts/2026-12-19-claude-code-best-practices-guide/</link>
+    <guid>https://cioc.online/en/posts/2026-12-19-claude-code-best-practices-guide/</guid>
+    <description>Learn how to transition from vibe coding to agentic engineering with this comprehensive guide on Claude Code workflows and best practices.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-19-claude-code-best-practices-guide_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Arm Mali G2-Ultra NX: Desktop Graphics on Mobile</title>
     <link>https://cioc.online/en/posts/2026-12-19-arm-mali-g2-ultra-nx-gaming/</link>
     <guid>https://cioc.online/en/posts/2026-12-19-arm-mali-g2-ultra-nx-gaming/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-18-samsung-nvidia-hdr10-plus-gaming/</guid>
     <description>Samsung and NVIDIA partner to bring HDR10+ Gaming and HDR10+ Adaptive to GeForce NOW cloud gaming, launching in the first half of 2027.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-18-samsung-nvidia-hdr10-plus-gaming_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>GTA VI is now playable on Samsung Smart TVs via Cloud</title>
-    <link>https://cioc.online/en/posts/2026-12-18-gta-vi-on-samsung-smart-tv/</link>
-    <guid>https://cioc.online/en/posts/2026-12-18-gta-vi-on-samsung-smart-tv/</guid>
-    <description>Play Grand Theft Auto VI directly on your Samsung TV via Xbox Cloud Gaming. Learn how it works and what you need for this gaming experience.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-18-gta-vi-on-samsung-smart-tv_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
