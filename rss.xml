@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Apple Update: iPhone 18 Details and Vision Pro Outlook</title>
+    <link>https://cioc.online/en/posts/2026-12-18-apple-iphone-18-and-future-outlook/</link>
+    <guid>https://cioc.online/en/posts/2026-12-18-apple-iphone-18-and-future-outlook/</guid>
+    <description>We analyze the latest insights regarding the upcoming iPhone 18 and the future direction of Apple&#x27;s Vision Pro within the ecosystem.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-18-apple-iphone-18-and-future-outlook_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Gemini Skills: Improving AI Code Generation</title>
     <link>https://cioc.online/en/posts/2026-12-18-gemini-skills-better-coding/</link>
     <guid>https://cioc.online/en/posts/2026-12-18-gemini-skills-better-coding/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-17-samsung-galaxy-watch-sleep-apnea-study/</guid>
     <description>A Stanford Medicine study confirms that the Samsung Galaxy Watch sleep apnea feature detects signs of the condition in 94% of affected participants.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-17-samsung-galaxy-watch-sleep-apnea-study_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple designates iPhone XS Max and 6s Plus as obsolete</title>
-    <link>https://cioc.online/en/posts/2026-12-17-iphone-xs-max-now-obsolete/</link>
-    <guid>https://cioc.online/en/posts/2026-12-17-iphone-xs-max-now-obsolete/</guid>
-    <description>Apple has updated its obsolete products list. iPhone XS Max and iPhone 6s Plus are no longer eligible for official hardware repairs.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-17-iphone-xs-max-now-obsolete_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

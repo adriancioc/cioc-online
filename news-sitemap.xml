@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-18-apple-iphone-18-and-future-outlook/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T23:46:40+00:00</news:publication_date>
+      <news:title>Apple Update: iPhone 18 Details and Vision Pro Outlook</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-18-apple-iphone-18-and-future-outlook/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T23:46:40+00:00</news:publication_date>
+      <news:title>Noutăți Apple: Ce știm despre iPhone 18 și viitorul Vision Pro</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-18-gemini-skills-better-coding/</loc>
     <news:news>
       <news:publication>
