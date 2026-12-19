@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Meta to use Muse AI conversations for Facebook and Instagram ads</title>
+    <link>https://cioc.online/en/posts/2026-12-19-meta-uses-muse-ai-chats-for/</link>
+    <guid>https://cioc.online/en/posts/2026-12-19-meta-uses-muse-ai-chats-for/</guid>
+    <description>Meta is introducing an &#x27;Interests&#x27; connector that shares Muse AI conversation summaries with Facebook and Instagram for ad targeting.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-19-meta-uses-muse-ai-chats-for_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Critical Security Flaw: 37 Million Govee Devices Exposed</title>
     <link>https://cioc.online/en/posts/2026-12-19-critical-security-flaw-govee-devices/</link>
     <guid>https://cioc.online/en/posts/2026-12-19-critical-security-flaw-govee-devices/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-18-google-gemini-schools-controversy/</guid>
     <description>Internal documents reveal Google ignored warnings about Gemini in schools, leading to a $1 billion FTC settlement. Read the full story.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-18-google-gemini-schools-controversy_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple Releases Safari Technology Preview 259: What&#x27;s New</title>
-    <link>https://cioc.online/en/posts/2026-12-17-apple-releases-safari-technology-preview-259/</link>
-    <guid>https://cioc.online/en/posts/2026-12-17-apple-releases-safari-technology-preview-259/</guid>
-    <description>Apple has released Safari Technology Preview 259. Learn about the latest fixes and performance improvements for this experimental browser.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-17-apple-releases-safari-technology-preview-259_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

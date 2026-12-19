@@ -1,5 +1,42 @@
 [
   {
+    "slug": "2026-12-19-meta-uses-muse-ai-chats-for",
+    "slug_ro": "meta-foloseste-conversatii-muse-pentru-reclame",
+    "url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "Meta Muse AI reclame",
+    "focus_keyword_en": "Meta Muse AI ads",
+    "title_ro": "Meta va folosi conversatiile tale cu AI-ul Muse pentru reclame",
+    "title_en": "Meta to use Muse AI conversations for Facebook and Instagram ads",
+    "summary": "Meta is introducing an 'Interests' connector that shares Muse AI conversation summaries with Facebook and Instagram for ad targeting.",
+    "summary_ro": "Meta introduce funcția 'Interests' prin care rezumatele conversațiilor cu AI-ul Muse vor fi folosite pentru targetarea reclamelor pe Facebook și Instagram.",
+    "summary_en": "Meta is introducing an 'Interests' connector that shares Muse AI conversation summaries with Facebook and Instagram for ad targeting.",
+    "body_ro": "<h2>Meta integrează AI-ul Muse în sistemul publicitar</h2><p>Meta a anunțat lansarea unei noi funcționalități numite <strong>Interests</strong>, menită să conecteze agentul său AI, Muse, cu ecosistemul mai larg de aplicații al companiei. Această mișcare permite Meta să utilizeze rezumatele conversațiilor purtate de utilizatori cu AI-ul pentru a rafina targetarea publicitară pe Facebook și Instagram.</p><p>Conform oficialilor Meta, noul conector va analiza preferințele, hobby-urile și interesele exprimate în discuțiile cu Muse. De exemplu, dacă un utilizator discută cu AI-ul despre drumeții, acesta ar putea vedea ulterior în feed-ul de Instagram mai multe reclame pentru echipament montan sau recomandări de trasee turistice.</p><h2>Controlul datelor și setările de confidențialitate</h2><p>Deși funcția este prezentată ca fiind opțională, Meta a ales să o activeze <strong>implicit pentru toți utilizatorii noi</strong>. Cei care utilizează deja Muse vor avea opțiunea de a activa manual acest conector. Compania a precizat că datele sensibile, precum convingerile religioase sau orientarea sexuală, vor fi filtrate și nu vor fi incluse în rezumatele trimise către sistemul publicitar.</p><p>Utilizatorii vor avea posibilitatea de a vizualiza și edita aceste rezumate direct din setările Muse. Este important de menționat că, deși dezactivarea funcției oprește colectarea de noi date, Meta ar putea continua să utilizeze informațiile deja procesate înainte de dezactivare. De asemenea, compania a confirmat că nu va folosi aceste date pentru personalizarea reclamelor înainte de 31 martie 2027.</p><h2>Strategia de monetizare a Meta</h2><p>Vishal Shah, șeful departamentului de produse AI din cadrul Meta, a subliniat că, în prezent, nu există planuri pentru introducerea de reclame direct în interfața Muse. Totuși, compania explorează activ diverse metode de monetizare a inteligenței artificiale, inclusiv abonamente și funcționalități de comerț electronic. Această integrare reprezintă un pas logic în strategia Meta de a transforma AI-ul într-un motor de creștere pentru veniturile din publicitate.</p><p>Rămâne de văzut cum va fi primită această schimbare de către utilizatorii preocupați de confidențialitate. Deși Meta oferă instrumente de control, activarea implicită a funcției pentru noii utilizatori ar putea genera controverse în rândul comunității tech, punând din nou sub lupă modul în care giganții tehnologici gestionează datele generate în interacțiunile cu sistemele AI.</p>",
+    "body_en": "<h2>Meta integrates Muse AI into its advertising system</h2><p>Meta has announced the rollout of a new feature called <strong>Interests</strong>, designed to connect its Muse AI agent with the company's broader app ecosystem. This move allows Meta to use summaries of user conversations with the AI to refine ad targeting on Facebook and Instagram.</p><p>According to Meta, the new connector will analyze preferences, hobbies, and interests expressed in chats with Muse. For instance, if a user discusses hiking with the AI, they might subsequently see more ads for hiking gear or trail recommendations in their Instagram feed.</p><h2>Data control and privacy settings</h2><p>Although the feature is presented as optional, Meta has chosen to enable it <strong>by default for all new users</strong>. Existing Muse users will have the option to manually enable this connector. The company stated that sensitive information, such as religious beliefs or sexual orientation, will be filtered out and not included in the summaries sent to the advertising system.</p><p>Users will have the ability to view and edit these summaries directly within Muse settings. It is important to note that while disabling the feature stops the collection of new data, Meta may continue to use information already processed before deactivation. Furthermore, the company confirmed it will not use this data for ad personalization before March 31, 2027.</p><h2>Meta's monetization strategy</h2><p>Vishal Shah, Meta's head of AI products, emphasized that there are currently no plans to introduce ads directly into the Muse interface. However, the company is actively exploring various ways to monetize AI, including subscriptions and e-commerce features. This integration represents a logical step in Meta's strategy to turn AI into a growth engine for advertising revenue.</p><p>It remains to be seen how this change will be received by privacy-conscious users. While Meta provides control tools, the default activation for new users may spark controversy within the tech community, once again highlighting how tech giants manage data generated during interactions with AI systems.</p>",
+    "highlights_ro": [
+      "Meta lansează 'Interests', un conector care trimite rezumatele conversațiilor cu AI-ul Muse către Facebook și Instagram.",
+      "Datele despre hobby-uri și preferințe vor fi folosite pentru personalizarea reclamelor și recomandărilor de shopping.",
+      "Funcția este activată implicit pentru utilizatorii noi, dar poate fi dezactivată sau editată din setările Muse."
+    ],
+    "highlights_en": [
+      "Meta is rolling out 'Interests', a connector that shares Muse AI conversation summaries with Facebook and Instagram.",
+      "User preferences and hobbies will be used to personalize ads and shopping recommendations.",
+      "The feature is enabled by default for new users but can be disabled or edited in Muse settings."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-19T02:24:49+00:00",
+    "source_names": [
+      "Engadget",
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-19-meta-uses-muse-ai-chats-for_1.jpg",
+      "assets/images/2026-12-19-meta-uses-muse-ai-chats-for_2.jpg",
+      "assets/images/2026-12-19-meta-uses-muse-ai-chats-for_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-19-critical-security-flaw-govee-devices",
     "slug_ro": "vulnerabilitate-critica-dispozitive-govee",
     "url": "https://www.macrumors.com/2026/12/18/govee-security-flaws/",
