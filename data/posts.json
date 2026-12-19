@@ -37,6 +37,45 @@
     ]
   },
   {
+    "slug": "2026-12-19-ios-27-3-released-features",
+    "slug_ro": "ios-27-3-lansat-functii-noi",
+    "url": "https://www.macrumors.com/2026/12/19/top-stories-ios-27-3-released/",
+    "category": "TECH",
+    "virality_score": 9,
+    "focus_keyword_ro": "iOS 27.3",
+    "focus_keyword_en": "iOS 27.3",
+    "title_ro": "iOS 27.3 este disponibil: Ce aduce nou pentru iPhone",
+    "title_en": "iOS 27.3 Released: New Features for iPhone",
+    "summary": "Apple has released iOS 27.3. Discover the new Siri AI capabilities, the redesigned Health app, and the new Safari Adaptive Dark Mode.",
+    "summary_ro": "Apple a lansat iOS 27.3. Află totul despre noile funcții Siri AI, aplicația Health redesenată și modul Safari pentru pagini web întunecate.",
+    "summary_en": "Apple has released iOS 27.3. Discover the new Siri AI capabilities, the redesigned Health app, and the new Safari Adaptive Dark Mode.",
+    "body_ro": "<h2>iOS 27.3: Ce este nou</h2><p>Apple a lansat oficial iOS 27.3, aducând o serie de actualizări importante pentru utilizatorii de iPhone. Această versiune se concentrează pe extinderea capabilităților Apple Intelligence și pe rafinarea experienței utilizatorului în aplicațiile native.</p><h2>Siri AI și Safari</h2><p>Siri AI a primit funcții noi, printre care capacitatea de a răspunde la întrebări despre conținutul unei pagini web din Safari, chiar dacă informația nu este vizibilă imediat pe ecran. Această funcție, numită <strong>Ask About Page</strong>, permite transformarea ghidurilor lungi în liste de sarcini în Notes fără a fi nevoie de scroll manual. În plus, Safari introduce <strong>Adaptive Dark Mode</strong>, care întunecă automat paginile web ce nu au o temă întunecată nativă, protejând ochii în timpul utilizării pe timp de noapte.</p><h2>Aplicația Health redesenată</h2><p>Aplicația Health a primit o schimbare majoră de interfață, incluzând tab-uri noi precum <em>Insights</em> și <em>Longevity</em>. Acestea oferă sugestii personalizate bazate pe somn și activitate fizică. Este important de menționat că aceste funcții avansate necesită un iPhone compatibil cu Apple Intelligence (iPhone 15 Pro sau mai nou) și nu sunt disponibile în toate regiunile.</p><h2>iOS 27.4 deja în testare</h2><p>Odată cu lansarea versiunii 27.3, Apple a început deja testarea iOS 27.4. Primele indicii din codul sursă sugerează funcții precum căutarea de imagini în Safari, opțiuni noi de wallpaper dinamic pentru iPhone Duo și extinderea suportului pentru Apple Intelligence în opt limbi noi, printre care poloneza și indoneziana. De asemenea, se lucrează la integrarea Siri AI pe HomePod-ul de generația a doua.</p>",
+    "body_en": "<h2>iOS 27.3: What's New</h2><p>Apple has officially released iOS 27.3, bringing a series of significant updates to iPhone users. This version focuses on expanding Apple Intelligence capabilities and refining the user experience across native applications.</p><h2>Siri AI and Safari</h2><p>Siri AI has received new features, including the ability to answer questions about the content of a Safari webpage, even if the information is not immediately visible on the screen. This feature, called <strong>Ask About Page</strong>, allows users to turn long guides into checklists in Notes without manual scrolling. Additionally, Safari introduces <strong>Adaptive Dark Mode</strong>, which automatically darkens web pages that do not have a native dark theme, protecting eyes during nighttime use.</p><h2>Redesigned Health App</h2><p>The Health app has received a major interface overhaul, including new tabs like <em>Insights</em> and <em>Longevity</em>. These provide personalized suggestions based on sleep and physical activity. It is important to note that these advanced features require an Apple Intelligence-compatible iPhone (iPhone 15 Pro or newer) and are not available in all regions.</p><h2>iOS 27.4 in Testing</h2><p>With the release of version 27.3, Apple has already begun testing iOS 27.4. Early code snippets suggest features such as image search in Safari, new dynamic wallpaper options for iPhone Duo, and the expansion of Apple Intelligence support to eight new languages, including Polish and Indonesian. Work is also underway to integrate Siri AI into the second-generation HomePod.</p>",
+    "highlights_ro": [
+      "Apple a lansat oficial iOS 27.3 cu îmbunătățiri majore pentru Siri AI și aplicația Health.",
+      "Update-ul introduce Adaptive Dark Mode în Safari și funcții noi pentru iPhone Duo.",
+      "Aplicația Health necesită un iPhone compatibil cu Apple Intelligence pentru noile funcții."
+    ],
+    "highlights_en": [
+      "Apple officially released iOS 27.3 with major upgrades for Siri AI and the Health app.",
+      "The update introduces Adaptive Dark Mode for Safari and new features for iPhone Duo.",
+      "The redesigned Health app requires an Apple Intelligence-compatible iPhone."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-19T14:00:12+00:00",
+    "source_names": [
+      "MacRumors",
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-19-ios-27-3-released-features_1.jpg",
+      "assets/images/2026-12-19-ios-27-3-released-features_2.jpg",
+      "assets/images/2026-12-19-ios-27-3-released-features_3.jpg",
+      "assets/images/2026-12-19-ios-27-3-released-features_4.jpg",
+      "assets/images/2026-12-19-ios-27-3-released-features_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-19-claude-code-best-practices-guide",
     "slug_ro": "ghid-claude-code-best-practices",
     "url": "https://github.com/shanraisshan/claude-code-best-practice",

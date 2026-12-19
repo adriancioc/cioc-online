@@ -24,6 +24,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-19-ios-27-3-released-features/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T14:00:12+00:00</news:publication_date>
+      <news:title>iOS 27.3 Released: New Features for iPhone</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-19-ios-27-3-released-features/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T14:00:12+00:00</news:publication_date>
+      <news:title>iOS 27.3 este disponibil: Ce aduce nou pentru iPhone</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-19-claude-code-best-practices-guide/</loc>
     <news:news>
       <news:publication>
