@@ -284,6 +284,44 @@
     ]
   },
   {
+    "slug": "2026-12-18-googlebooks-linux-apps-lab-support",
+    "slug_ro": "googlebooks-primesc-suport-linux-apps-lab",
+    "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+    "category": "TECH",
+    "virality_score": 7,
+    "focus_keyword_ro": "Googlebooks Linux Apps Lab",
+    "focus_keyword_en": "Googlebooks Linux Apps Lab",
+    "title_ro": "Googlebooks primesc suport pentru aplicații Linux prin Apps Lab",
+    "title_en": "Googlebooks get Linux app support via Apps Lab",
+    "summary": "Google introduces Apps Lab for Googlebooks, enabling full desktop browser and Linux app support for better productivity.",
+    "summary_ro": "Google lansează Apps Lab pentru Googlebooks, permițând rularea browserelor desktop și a aplicațiilor Linux pentru o productivitate sporită.",
+    "summary_en": "Google introduces Apps Lab for Googlebooks, enabling full desktop browser and Linux app support for better productivity.",
+    "body_ro": "<h2>O nouă eră pentru Googlebooks</h2><p>Google a lansat oficial Apps Lab, o funcționalitate care adresează una dintre cele mai mari critici aduse platformei Googlebooks: limitarea la aplicații mobile. Această actualizare permite utilizatorilor să instaleze și să ruleze aplicații desktop Linux, transformând radical modul în care aceste dispozitive pot fi utilizate pentru sarcini complexe.</p><h2>Productivitate la nivel desktop</h2><p>Până acum, utilizatorii de Googlebooks erau blocați în versiuni mobile ale browserelor, care lipseau de funcții esențiale precum profilurile multiple de Chrome sau extensiile avansate. Cu Apps Lab, poți instala versiunea completă de Chrome pentru Linux, oferind o experiență identică cu cea de pe un PC sau laptop cu distribuție Linux dedicată. Instalarea este simplă: descarci fișierul .deb, îl plasezi în folderul Apps Lab și sistemul se ocupă de restul.</p><h2>Aplicații esențiale și limitări curente</h2><p>Dincolo de browser, Apps Lab aduce suport pentru aplicații de productivitate precum Slack și Discord. Acestea rulează nativ, eliminând nevoia de a folosi versiunile web ineficiente. Mai mult, aplicațiile Linux se integrează în launcher-ul sistemului și pot trimite notificări la fel ca aplicațiile Android.</p><p>Totuși, fiind o versiune timpurie, există limitări. Nu toate browserele funcționează corect; în timp ce Chrome și Helium rulează fără probleme, Firefox și derivatele sale se confruntă cu erori la deschiderea tab-urilor noi. De asemenea, suportul pentru gaming, cum este cazul Steam, este încă instabil, necesitând ajustări manuale prin Wine sau alte soluții de compatibilitate.</p><h2>Concluzia editorului</h2><p>Apps Lab reprezintă un pas imens pentru ecosistemul Googlebooks. Deși nu rezolvă toate problemele sistemului de operare, adăugarea aplicațiilor desktop Linux face ca dispozitive precum Asus Googlebook 14 să devină, în sfârșit, mașini de lucru capabile pentru sarcini zilnice serioase. Rămâne de văzut cum va evolua stabilitatea acestui instrument în versiunile viitoare.</p>",
+    "body_en": "<h2>A new chapter for Googlebooks</h2><p>Google has officially launched Apps Lab, a feature that addresses one of the biggest criticisms of the Googlebooks platform: the reliance on mobile-only apps. This update allows users to install and run Linux desktop applications, fundamentally changing how these devices can be used for complex tasks.</p><h2>Desktop-class productivity</h2><p>Until now, Googlebooks users were restricted to mobile browser versions, which lacked essential features like multiple Chrome profiles or advanced extensions. With Apps Lab, you can now install the full Linux version of Chrome, providing an experience identical to that on a desktop PC or a dedicated Linux laptop. Installation is straightforward: download the .deb file, place it in the Apps Lab folder, and the system handles the rest.</p><h2>Essential apps and current limitations</h2><p>Beyond the browser, Apps Lab brings support for productivity apps like Slack and Discord. These run natively, eliminating the need to rely on inefficient web versions. Furthermore, Linux apps integrate into the system launcher and can send notifications just like Android apps.</p><p>However, as an early preview, there are limitations. Not all browsers work correctly; while Chrome and Helium run smoothly, Firefox and its derivatives crash when opening new tabs. Additionally, gaming support, such as Steam, remains unstable, requiring manual troubleshooting via Wine or other compatibility layers.</p><h2>Editor's takeaway</h2><p>Apps Lab is a massive step for the Googlebooks ecosystem. While it doesn't solve every issue with the OS, the addition of Linux desktop apps finally makes devices like the Asus Googlebook 14 capable machines for serious daily work. It will be interesting to see how the stability of this tool evolves in future updates.</p>",
+    "highlights_ro": [
+      "Google a lansat Apps Lab pentru Googlebooks, permițând instalarea aplicațiilor desktop Linux.",
+      "Utilizatorii pot rula acum versiuni desktop de Chrome, Slack și Discord direct pe laptopurile lor.",
+      "Deși este o versiune preview, Apps Lab transformă Googlebooks în unelte de lucru reale."
+    ],
+    "highlights_en": [
+      "Google launched Apps Lab for Googlebooks, allowing the installation of desktop Linux apps.",
+      "Users can now run full desktop versions of Chrome, Slack, and Discord on their laptops.",
+      "Although in early preview, Apps Lab makes Googlebooks viable for serious daily work."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-18T23:47:42+00:00",
+    "source_names": [
+      "The Verge"
+    ],
+    "images": [
+      "assets/images/2026-12-18-googlebooks-linux-apps-lab-support_1.jpg",
+      "assets/images/2026-12-18-googlebooks-linux-apps-lab-support_2.jpg",
+      "assets/images/2026-12-18-googlebooks-linux-apps-lab-support_3.jpg",
+      "assets/images/2026-12-18-googlebooks-linux-apps-lab-support_4.jpg",
+      "assets/images/2026-12-18-googlebooks-linux-apps-lab-support_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-18-apple-iphone-18-and-future-outlook",
     "slug_ro": "noutati-apple-iphone-18-si-viitor",
     "url": "https://9to5mac.com/2026/12/18/daily-december-18-2026/",

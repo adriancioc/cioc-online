@@ -61,6 +61,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-19-samsung-galaxy-s27-skips-new-memory_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Googlebooks get Linux app support via Apps Lab</title>
+    <link>https://cioc.online/en/posts/2026-12-18-googlebooks-linux-apps-lab-support/</link>
+    <guid>https://cioc.online/en/posts/2026-12-18-googlebooks-linux-apps-lab-support/</guid>
+    <description>Google introduces Apps Lab for Googlebooks, enabling full desktop browser and Linux app support for better productivity.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-18-googlebooks-linux-apps-lab-support_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple Update: iPhone 18 Details and Vision Pro Outlook</title>
     <link>https://cioc.online/en/posts/2026-12-18-apple-iphone-18-and-future-outlook/</link>
     <guid>https://cioc.online/en/posts/2026-12-18-apple-iphone-18-and-future-outlook/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-18-google-gemini-free-mac-control/</guid>
     <description>Google adds desktop control to the Gemini Mac app, offering a free alternative to OpenAI&#x27;s expensive $100/month Skydive feature.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-18-google-gemini-free-mac-control_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Are Smart TVs Spying on You? The Truth About ACR Data</title>
-    <link>https://cioc.online/en/posts/2026-12-18-are-smart-tvs-spying/</link>
-    <guid>https://cioc.online/en/posts/2026-12-18-are-smart-tvs-spying/</guid>
-    <description>Discover how smart TVs collect data through ACR technology and why opting out doesn&#x27;t always stop the tracking process.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-18-are-smart-tvs-spying_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
