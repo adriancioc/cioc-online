@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Samsung Galaxy S27 Reportedly Sticking to LPDDR5X and UFS 4.x</title>
+    <link>https://cioc.online/en/posts/2026-12-19-samsung-galaxy-s27-skips-new-memory/</link>
+    <guid>https://cioc.online/en/posts/2026-12-19-samsung-galaxy-s27-skips-new-memory/</guid>
+    <description>Samsung Galaxy S27 may skip LPDDR6 and UFS 5.0 to manage costs. Here is how this decision impacts performance and the future of Galaxy flagships.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-19-samsung-galaxy-s27-skips-new-memory_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple Update: iPhone 18 Details and Vision Pro Outlook</title>
     <link>https://cioc.online/en/posts/2026-12-18-apple-iphone-18-and-future-outlook/</link>
     <guid>https://cioc.online/en/posts/2026-12-18-apple-iphone-18-and-future-outlook/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-17-most-popular-iphone-apps-2026/</guid>
     <description>Apple has revealed the most downloaded free iPhone apps of 2026. AI tools like ChatGPT and Gemini lead the pack in a changing digital landscape.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-17-most-popular-iphone-apps-2026_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Samsung Galaxy Watch Detects Sleep Apnea Signs</title>
-    <link>https://cioc.online/en/posts/2026-12-17-samsung-galaxy-watch-sleep-apnea-study/</link>
-    <guid>https://cioc.online/en/posts/2026-12-17-samsung-galaxy-watch-sleep-apnea-study/</guid>
-    <description>A Stanford Medicine study confirms that the Samsung Galaxy Watch sleep apnea feature detects signs of the condition in 94% of affected participants.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-17-samsung-galaxy-watch-sleep-apnea-study_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
