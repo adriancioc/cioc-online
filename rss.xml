@@ -117,6 +117,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-18-google-introduces-gemini-helium_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Android 18 Beta 2: New Gaming and Control Features</title>
+    <link>https://cioc.online/en/posts/2026-12-18-android-18-beta-2-features/</link>
+    <guid>https://cioc.online/en/posts/2026-12-18-android-18-beta-2-features/</guid>
+    <description>Google has released Android 18 Beta 2. Discover the new features for gamepad control, stick sensitivity, and the new cursor mode.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-18-android-18-beta-2-features_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Morgan Stanley deploys Claude AI agents for financial operations</title>
     <link>https://cioc.online/en/posts/2026-12-18-morgan-stanley-adopts-claude-ai/</link>
     <guid>https://cioc.online/en/posts/2026-12-18-morgan-stanley-adopts-claude-ai/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-18-gta-vi-on-samsung-smart-tv/</guid>
     <description>Play Grand Theft Auto VI directly on your Samsung TV via Xbox Cloud Gaming. Learn how it works and what you need for this gaming experience.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-18-gta-vi-on-samsung-smart-tv_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Samsung Galaxy XCover8 Pro Scan: Rugged Phone with Laser Scanner</title>
-    <link>https://cioc.online/en/posts/2026-12-18-samsung-galaxy-xcover8-pro-scan/</link>
-    <guid>https://cioc.online/en/posts/2026-12-18-samsung-galaxy-xcover8-pro-scan/</guid>
-    <description>Samsung is working on the Galaxy XCover8 Pro Scan, a rugged smartphone featuring a dedicated laser barcode scanner and RFID reader for enterprise.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-18-samsung-galaxy-xcover8-pro-scan_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

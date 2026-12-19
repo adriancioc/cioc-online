@@ -579,6 +579,45 @@
     ]
   },
   {
+    "slug": "2026-12-18-android-18-beta-2-features",
+    "slug_ro": "android-18-beta-2-noutati",
+    "url": "https://www.androidauthority.com/android-18-3747696/",
+    "category": "TECH",
+    "virality_score": 8,
+    "focus_keyword_ro": "Android 18 Beta 2",
+    "focus_keyword_en": "Android 18 Beta 2",
+    "title_ro": "Android 18 Beta 2: Noutăți importante pentru gaming și control",
+    "title_en": "Android 18 Beta 2: New Gaming and Control Features",
+    "summary": "Google has released Android 18 Beta 2. Discover the new features for gamepad control, stick sensitivity, and the new cursor mode.",
+    "summary_ro": "Google a lansat Android 18 Beta 2. Află ce funcții noi aduce pentru controlul gamepad-urilor, sensibilitatea stick-urilor și modul cursor.",
+    "summary_en": "Google has released Android 18 Beta 2. Discover the new features for gamepad control, stick sensitivity, and the new cursor mode.",
+    "body_ro": "<h2>Android 18 Beta 2: Ce aduce nou pentru utilizatori</h2><p>Google a lansat oficial Android 18 Beta 2, marcând un pas important în ciclul de dezvoltare al următoarei versiuni majore a sistemului de operare. Această actualizare vine la doar două săptămâni după prima versiune beta și introduce îmbunătățiri semnificative, în special pentru utilizatorii care folosesc controllere de gaming pe dispozitivele lor.</p><p>Deși Google a renunțat la denumirile publice de deserturi, numele de cod intern pentru Android 18 este „Daifuku”. Această versiune continuă strategia Google de a testa funcționalități noi mult mai devreme decât în anii precedenți, oferind dezvoltatorilor și entuziaștilor posibilitatea de a explora viitorul interfeței Android.</p><h2>Control avansat pentru gamepad-uri</h2><p>Una dintre cele mai interesante noutăți descoperite în Android 18 Beta 2 vizează personalizarea controllerelor. Google plănuiește să extindă suportul pentru gamepad-uri, oferind utilizatorilor posibilitatea de a ajusta independent sensibilitatea și zona moartă (deadzone) pentru stick-urile analogice. Această funcționalitate este esențială pentru jucătorii care doresc o precizie mai mare sau care vor să compenseze fenomenul de „stick drift”.</p><ul><li><strong>Sensibilitate și Deadzone:</strong> Utilizatorii vor putea vizualiza grafice în timp real pentru a vedea cum răspunde controllerul la ajustări.</li><li><strong>Inversare axe:</strong> Vor exista opțiuni pentru a inversa mișcările orizontale și verticale pe fiecare stick în parte.</li><li><strong>Profiluri multiple:</strong> Se lucrează la suportul pentru profiluri de controller separate, permițând configurări diferite pentru jocuri de tip shooter, racing sau simulatoare.</li></ul><h2>Modul Cursor: Navigare mai ușoară</h2><p>O altă funcție majoră este „Cursor Mode”. Aceasta permite utilizarea controllerului pentru a controla un cursor de mouse pe ecranul Android-ului. Această inovație rezolvă o problemă veche: dificultatea de a naviga prin interfața sistemului folosind doar un gamepad. Activarea se va face prin menținerea butonului „Select” apăsat timp de cinci secunde, transformând experiența de utilizare în aplicațiile care nu au suport nativ pentru controllere.</p><p>Deși aceste funcții sunt încă în stadiu de lucru, ele demonstrează angajamentul Google de a transforma Android-ul într-o platformă mult mai prietenoasă pentru gaming-ul avansat. Este important de reținut că, fiind o versiune beta, pot apărea erori, iar Google recomandă repornirea dispozitivului înainte de instalarea oricărei actualizări pentru a evita problemele de afișare.</p>",
+    "body_en": "<h2>Android 18 Beta 2: What's New for Users</h2><p>Google has officially released Android 18 Beta 2, marking a significant step in the development cycle of the next major operating system version. This update arrives just two weeks after the first beta, introducing significant improvements, especially for users who utilize game controllers on their devices.</p><p>Although Google has dropped public dessert names, the internal codename for Android 18 is 'Daifuku'. This version continues Google's strategy of testing new functionality much earlier than in previous years, giving developers and enthusiasts the opportunity to explore the future of the Android interface.</p><h2>Advanced Gamepad Control</h2><p>One of the most interesting additions discovered in Android 18 Beta 2 concerns controller customization. Google plans to expand gamepad support, offering users the ability to independently adjust the sensitivity and deadzone of analog sticks. This functionality is essential for gamers who want higher precision or want to compensate for 'stick drift'.</p><ul><li><strong>Sensitivity and Deadzone:</strong> Users will be able to view real-time graphs to see how the controller responds to adjustments.</li><li><strong>Inverted Axes:</strong> Options will exist to invert horizontal and vertical movements on each stick individually.</li><li><strong>Multiple Profiles:</strong> Work is underway on support for separate controller profiles, allowing different configurations for shooters, racing games, or simulators.</li></ul><h2>Cursor Mode: Easier Navigation</h2><p>Another major feature is 'Cursor Mode'. This allows the use of a controller to control a mouse cursor on the Android screen. This innovation solves an old problem: the difficulty of navigating the system interface using only a gamepad. Activation will be done by holding the 'Select' button for five seconds, transforming the user experience in apps that lack native controller support.</p><p>Although these features are still a work-in-progress, they demonstrate Google's commitment to making Android a much friendlier platform for advanced gaming. It is important to note that, as this is a beta version, bugs may occur, and Google recommends rebooting the device before installing any update to avoid display issues.</p>",
+    "highlights_ro": [
+      "Google a lansat Android 18 Beta 2, accelerând ciclul de dezvoltare.",
+      "Include setări avansate pentru gamepad-uri: sensibilitate, deadzone și mod cursor.",
+      "Funcțiile sunt în curs de dezvoltare și ar putea suferi modificări până la lansarea finală."
+    ],
+    "highlights_en": [
+      "Google released Android 18 Beta 2, accelerating the development cycle.",
+      "Includes advanced gamepad settings: sensitivity, deadzones, and cursor mode.",
+      "These features are work-in-progress and subject to change before the final release."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-18T15:17:44+00:00",
+    "source_names": [
+      "Android Authority",
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-18-android-18-beta-2-features_1.jpg",
+      "assets/images/2026-12-18-android-18-beta-2-features_2.jpg",
+      "assets/images/2026-12-18-android-18-beta-2-features_3.jpg",
+      "assets/images/2026-12-18-android-18-beta-2-features_4.jpg",
+      "assets/images/2026-12-18-android-18-beta-2-features_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-18-morgan-stanley-adopts-claude-ai",
     "slug_ro": "morgan-stanley-adopta-claude-ai",
     "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
