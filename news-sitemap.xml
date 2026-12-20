@@ -68,6 +68,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-20-are-8gb-ram-laptops-viable-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T10:00:00+00:00</news:publication_date>
+      <news:title>Are 8GB RAM laptops still viable in 2027?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-20-are-8gb-ram-laptops-viable-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T10:00:00+00:00</news:publication_date>
+      <news:title>Mai sunt viabile laptopurile cu 8GB RAM în 2027?</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-20-xiaomi-18-might-outperform-pro/</loc>
     <news:news>
       <news:publication>
@@ -945,314 +967,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T22:07:17+00:00</news:publication_date>
       <news:title>Samsung introduce avertizări noi pentru aplicații în Galaxy Store</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-gemini-skills-better-coding/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T20:30:19.201865+00:00</news:publication_date>
-      <news:title>Gemini Skills: Improving AI Code Generation</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-gemini-skills-better-coding/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T20:30:19.201865+00:00</news:publication_date>
-      <news:title>Gemini Skills: Cum să obții cod mai bun cu AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-local-ai-inference-consumer-gpu/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T19:57:18+00:00</news:publication_date>
-      <news:title>Run 95B AI Models on a Single RTX 3090</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-local-ai-inference-consumer-gpu/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T19:57:18+00:00</news:publication_date>
-      <news:title>AI local pe un singur GPU: 95B parametri pe RTX 3090</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-1password-extension-vulnerability/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T19:54:51+00:00</news:publication_date>
-      <news:title>1Password Browser Extension Vulnerability Explained</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-1password-extension-vulnerability/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T19:54:51+00:00</news:publication_date>
-      <news:title>Vulnerabilitate în extensia 1Password: Datele pot fi expuse</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-moto-razr-flex-week-51-roundup/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T19:51:02+00:00</news:publication_date>
-      <news:title>Moto Razr Flex and iPhone 18 leaks: Week 51 Tech Roundup</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-moto-razr-flex-week-51-roundup/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T19:51:02+00:00</news:publication_date>
-      <news:title>Moto Razr Flex și viitorul iPhone 18: Noutăți din Săptămâna 51</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-google-launches-gemini-helium/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T19:38:56+00:00</news:publication_date>
-      <news:title>Google Launches Gemini Helium: Faster and More Efficient AI Model</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-google-launches-gemini-helium/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T19:38:56+00:00</news:publication_date>
-      <news:title>Google lansează Gemini Helium: noul model AI mai rapid și eficient</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-android-app-deals-december-roundup/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T18:37:08+00:00</news:publication_date>
-      <news:title>Best Android App Deals and Freebies: December Roundup</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-android-app-deals-december-roundup/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T18:37:08+00:00</news:publication_date>
-      <news:title>Reduceri și jocuri gratuite pe Google Play: Top oferte decembrie</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-anthropic-security-projects-defenders/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T18:08:46+00:00</news:publication_date>
-      <news:title>7 Cybersecurity Projects Recommended by Anthropic</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-anthropic-security-projects-defenders/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T18:08:46+00:00</news:publication_date>
-      <news:title>7 Proiecte de Securitate Cibernetică Recomandate de Anthropic</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-chatgpt-iphone-gets-live-video/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T16:15:00+00:00</news:publication_date>
-      <news:title>ChatGPT on iPhone gets live video and screen sharing</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-chatgpt-iphone-gets-live-video/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T16:15:00+00:00</news:publication_date>
-      <news:title>ChatGPT pe iPhone primește funcții video live și screen sharing</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-tech-review-2026-google-apple/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T16:00:00+00:00</news:publication_date>
-      <news:title>Tech Review 2026: The Agentic AI Era and Apple&#x27;s Moves</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-tech-review-2026-google-apple/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T16:00:00+00:00</news:publication_date>
-      <news:title>Bilanț Tech 2026: Era AI și surprizele Apple</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-google-introduces-gemini-helium/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T16:00:00+00:00</news:publication_date>
-      <news:title>Google Introduces Gemini Helium: Faster and More Efficient AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-google-introduces-gemini-helium/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T16:00:00+00:00</news:publication_date>
-      <news:title>Google lansează Gemini Helium: AI mai rapid și mai eficient</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-android-18-beta-2-features/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T15:17:44+00:00</news:publication_date>
-      <news:title>Android 18 Beta 2: New Gaming and Control Features</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-android-18-beta-2-features/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T15:17:44+00:00</news:publication_date>
-      <news:title>Android 18 Beta 2: Noutăți importante pentru gaming și control</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-morgan-stanley-adopts-claude-ai/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T15:00:08+00:00</news:publication_date>
-      <news:title>Morgan Stanley deploys Claude AI agents for financial operations</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-morgan-stanley-adopts-claude-ai/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T15:00:08+00:00</news:publication_date>
-      <news:title>Morgan Stanley integrează agenți Claude AI în operațiunile financiare</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-airpods-max-2-price-drop/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T14:22:03+00:00</news:publication_date>
-      <news:title>AirPods Max 2 Return to $399 Holiday Price in the US</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-airpods-max-2-price-drop/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T14:22:03+00:00</news:publication_date>
-      <news:title>AirPods Max 2 revin la prețul minim de 399 dolari în SUA</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-google-pixel-11a-leaked-specs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T14:18:28+00:00</news:publication_date>
-      <news:title>Google Pixel 11a Leaked Specs: Tensor G6 and Brighter Screen</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-google-pixel-11a-leaked-specs/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T14:18:28+00:00</news:publication_date>
-      <news:title>Google Pixel 11a: Specificatii scurse si procesor Tensor G6</news:title>
     </news:news>
   </url>
 </urlset>

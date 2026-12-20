@@ -26,6 +26,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-20-openai-solves-millennium-math-problem_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Are 8GB RAM laptops still viable in 2027?</title>
+    <link>https://cioc.online/en/posts/2026-12-20-are-8gb-ram-laptops-viable-2027/</link>
+    <guid>https://cioc.online/en/posts/2026-12-20-are-8gb-ram-laptops-viable-2027/</guid>
+    <description>We analyze if 8GB RAM laptops can still handle modern workloads in 2027, considering Apple and Microsoft software optimizations.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-20-are-8gb-ram-laptops-viable-2027_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Xiaomi 18 might be more popular than the Pro model</title>
     <link>https://cioc.online/en/posts/2026-12-20-xiaomi-18-might-outperform-pro/</link>
     <guid>https://cioc.online/en/posts/2026-12-20-xiaomi-18-might-outperform-pro/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-19-wix-account-and-domain-lockouts/</guid>
     <description>Users report Wix locking accounts and claiming domain ownership following transaction refunds, causing significant operational issues.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-19-wix-account-and-domain-lockouts_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Samsung ends software support for Galaxy A04 and M04 series</title>
-    <link>https://cioc.online/en/posts/2026-12-19-samsung-ends-updates-galaxy-a04/</link>
-    <guid>https://cioc.online/en/posts/2026-12-19-samsung-ends-updates-galaxy-a04/</guid>
-    <description>Samsung has officially ended software support for the Galaxy A04, A04e, and M04. Learn what this means for your device security.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-19-samsung-ends-updates-galaxy-a04_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
