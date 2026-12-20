@@ -90,6 +90,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-20-samsung-voip-call-recording-one-ui/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T08:00:00+00:00</news:publication_date>
+      <news:title>Samsung adds VoIP call recording in One UI 9.5</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-20-samsung-voip-call-recording-one-ui/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T08:00:00+00:00</news:publication_date>
+      <news:title>Samsung aduce înregistrarea apelurilor VoIP în One UI 9.5</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-19-essential-apple-tv-windows-settings/</loc>
     <news:news>
       <news:publication>

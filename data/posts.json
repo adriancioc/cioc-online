@@ -144,6 +144,41 @@
     ]
   },
   {
+    "slug": "2026-12-20-samsung-voip-call-recording-one-ui",
+    "slug_ro": "inregistrare-apeluri-voip-one-ui-9",
+    "url": "https://zonait.ro/samsung-inregistrare-apeluri/",
+    "category": "TELEFOANE",
+    "virality_score": 8,
+    "focus_keyword_ro": "inregistrare apeluri Samsung",
+    "focus_keyword_en": "Samsung VoIP call recording",
+    "title_ro": "Samsung aduce înregistrarea apelurilor VoIP în One UI 9.5",
+    "title_en": "Samsung adds VoIP call recording in One UI 9.5",
+    "summary": "Samsung introduces native VoIP call recording for apps like WhatsApp and Telegram in One UI 9.5. Learn how the new feature works.",
+    "summary_ro": "Samsung introduce suport pentru înregistrarea apelurilor în aplicații precum WhatsApp și Telegram prin One UI 9.5. Află cum funcționează noua funcție.",
+    "summary_en": "Samsung introduces native VoIP call recording for apps like WhatsApp and Telegram in One UI 9.5. Learn how the new feature works.",
+    "body_ro": "<h2>Samsung extinde funcțiile de înregistrare în One UI 9.5</h2><p>Samsung a început să implementeze o funcție mult așteptată în interfața sa proprietară, One UI 9.5. Este vorba despre posibilitatea de a înregistra apelurile vocale efectuate prin aplicații de mesagerie terțe, precum WhatsApp, Telegram, Google Meet sau Facebook Messenger. Această actualizare aduce un plus de utilitate pentru utilizatorii care depind de apelurile VoIP în activitatea lor zilnică.</p><p>Funcționalitatea este integrată direct în aplicația Samsung Phone, unde utilizatorii pot selecta aplicațiile compatibile pentru care doresc să activeze înregistrarea. Odată activată, în timpul unui apel VoIP, pe ecran va apărea un buton plutitor dedicat. La apăsarea acestuia, înregistrarea începe, iar fișierele rezultate sunt salvate automat în aplicația Telefon sau în Înregistratorul vocal.</p><h2>Limitări legale și notificări obligatorii</h2><p>Deși tehnologia este disponibilă în firmware-ul One UI 9.5, implementarea sa este strict condiționată de legislația locală privind protecția vieții private. În Uniunea Europeană, reglementările stricte au forțat anterior eliminarea înregistrării apelurilor telefonice standard. Noua funcție pentru apeluri VoIP respectă aceleași rigori, ceea ce înseamnă că interlocutorul va fi notificat automat atunci când înregistrarea este pornită.</p><p>Această măsură de transparență este integrată la nivel de sistem, asigurându-se că utilizatorii nu pot înregistra conversații în mod clandestin. Este un aspect esențial pentru conformitatea cu normele GDPR și alte legi europene care protejează confidențialitatea comunicațiilor.</p><h2>Transcrieri și alternative pentru utilizatorii din România</h2><p>Pentru utilizatorii din regiunile unde înregistrarea directă a apelurilor VoIP nu este activată nativ, Samsung oferă o alternativă prin meniul <em>Settings > Call recordings and transcripts</em>. Aici, utilizatorii pot accesa opțiunea <em>Record calls in other apps</em>. Chiar și în absența înregistrării audio propriu-zise, sistemul poate genera transcrieri ale conversațiilor folosind tehnologii avansate de recunoaștere vocală.</p><p>Această abordare hibridă permite utilizatorilor să păstreze un istoric al discuțiilor importante fără a încălca legislația locală. Este o soluție pragmatică, care pune accent pe utilitatea funcției de transcriere, transformând vocea în text editabil, ușor de căutat și de arhivat ulterior.</p>",
+    "body_en": "<h2>Samsung expands recording capabilities in One UI 9.5</h2><p>Samsung has begun rolling out a highly requested feature in its proprietary interface, One UI 9.5. The update introduces the ability to record voice calls made through third-party messaging apps, such as WhatsApp, Telegram, Google Meet, and Facebook Messenger. This update provides significant utility for users who rely on VoIP calls for their daily communication.</p><p>The functionality is integrated directly into the Samsung Phone app, where users can select compatible applications for which they wish to enable recording. Once enabled, a dedicated floating button appears on the screen during a VoIP call. Upon tapping it, the recording begins, and the resulting files are automatically saved within the Phone app or the Voice Recorder.</p><h2>Legal limitations and mandatory notifications</h2><p>Although the technology is available within the One UI 9.5 firmware, its implementation is strictly conditioned by local legislation regarding privacy protection. In the European Union, strict regulations previously forced the removal of standard phone call recording. The new VoIP call recording feature adheres to the same standards, meaning the other party will be automatically notified when recording starts.</p><p>This transparency measure is integrated at the system level, ensuring that users cannot record conversations clandestinely. It is an essential aspect for compliance with GDPR and other European laws that protect the confidentiality of communications.</p><h2>Transcriptions and alternatives for global users</h2><p>For users in regions where direct VoIP call recording is not natively enabled, Samsung offers an alternative through the <em>Settings > Call recordings and transcripts</em> menu. Here, users can access the <em>Record calls in other apps</em> option. Even in the absence of direct audio recording, the system can generate transcripts of the conversations using advanced voice recognition technologies.</p><p>This hybrid approach allows users to keep a history of important discussions without violating local laws. It is a pragmatic solution that emphasizes the utility of the transcription feature, turning voice into editable text that is easy to search and archive for later use.</p>",
+    "highlights_ro": [
+      "Samsung introduce înregistrarea apelurilor VoIP în One UI 9.5 pentru aplicații precum WhatsApp și Telegram.",
+      "Funcția adaugă un buton plutitor de înregistrare, dar notifică automat interlocutorul despre proces.",
+      "Disponibilitatea este limitată de legislația regională, deși transcrierea rămâne o opțiune globală."
+    ],
+    "highlights_en": [
+      "Samsung is adding VoIP call recording support for apps like WhatsApp and Telegram in One UI 9.5.",
+      "The feature adds a floating record button, but automatically notifies the other party during the call.",
+      "Availability is restricted by regional laws, though transcription remains a global alternative."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-20T08:00:00+00:00",
+    "source_names": [
+      "Zona IT"
+    ],
+    "images": [
+      "assets/images/2026-12-20-samsung-voip-call-recording-one-ui_1.jpg",
+      "assets/images/2026-12-20-samsung-voip-call-recording-one-ui_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-19-essential-apple-tv-windows-settings",
     "slug_ro": "setari-esentiale-apple-tv-si-windows",
     "url": "https://www.engadget.com/2345315/use-keyboard-settings-apple-tv-4k-faster-typing/",

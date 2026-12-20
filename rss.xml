@@ -33,6 +33,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-20-xiaomi-18-might-outperform-pro_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Samsung adds VoIP call recording in One UI 9.5</title>
+    <link>https://cioc.online/en/posts/2026-12-20-samsung-voip-call-recording-one-ui/</link>
+    <guid>https://cioc.online/en/posts/2026-12-20-samsung-voip-call-recording-one-ui/</guid>
+    <description>Samsung introduces native VoIP call recording for apps like WhatsApp and Telegram in One UI 9.5. Learn how the new feature works.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-20-samsung-voip-call-recording-one-ui_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Essential Apple TV and Windows Settings You Should Check</title>
     <link>https://cioc.online/en/posts/2026-12-19-essential-apple-tv-windows-settings/</link>
     <guid>https://cioc.online/en/posts/2026-12-19-essential-apple-tv-windows-settings/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-19-samsung-ends-updates-galaxy-a04/</guid>
     <description>Samsung has officially ended software support for the Galaxy A04, A04e, and M04. Learn what this means for your device security.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-19-samsung-ends-updates-galaxy-a04_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Critical Linux Kernel Flaw Discovered by Google</title>
-    <link>https://cioc.online/en/posts/2026-12-19-critical-linux-kernel-flaw/</link>
-    <guid>https://cioc.online/en/posts/2026-12-19-critical-linux-kernel-flaw/</guid>
-    <description>Google researchers found a new way to trigger a critical Linux kernel flaw without needing Multipath TCP. Patch is available.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-19-critical-linux-kernel-flaw_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
