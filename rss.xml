@@ -61,6 +61,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-20-openai-solves-millennium-math-problem_1.jpg" medium="image" />
   </item>
   <item>
+    <title>What is Auracast and How Bluetooth Audio Sharing Works</title>
+    <link>https://cioc.online/en/posts/2026-12-20-what-is-auracast-bluetooth/</link>
+    <guid>https://cioc.online/en/posts/2026-12-20-what-is-auracast-bluetooth/</guid>
+    <description>Learn about Auracast technology: how to broadcast audio from your phone to multiple devices and which smartphones support this standard.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-20-what-is-auracast-bluetooth_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Are 8GB RAM laptops still viable in 2027?</title>
     <link>https://cioc.online/en/posts/2026-12-20-are-8gb-ram-laptops-viable-2027/</link>
     <guid>https://cioc.online/en/posts/2026-12-20-are-8gb-ram-laptops-viable-2027/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-19-exhibitly-export-imessage-legal-pdf/</guid>
     <description>Learn how Exhibitly for Mac converts iPhone messages into organized PDF documents, perfect for legal evidence or professional archiving.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-19-exhibitly-export-imessage-legal-pdf_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>iOS 27.3 Released: New Features for iPhone</title>
-    <link>https://cioc.online/en/posts/2026-12-19-ios-27-3-released-features/</link>
-    <guid>https://cioc.online/en/posts/2026-12-19-ios-27-3-released-features/</guid>
-    <description>Apple has released iOS 27.3. Discover the new Siri AI capabilities, the redesigned Health app, and the new Safari Adaptive Dark Mode.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-19-ios-27-3-released-features_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
