@@ -222,6 +222,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-19-apple-store-king-of-prussia-renovations/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T15:34:35+00:00</news:publication_date>
+      <news:title>Apple Store King of Prussia Closing for Renovations</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-19-apple-store-king-of-prussia-renovations/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T15:34:35+00:00</news:publication_date>
+      <news:title>Apple Store King of Prussia intră în renovare din ianuarie</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-19-github-malware-fake-fixes/</loc>
     <news:news>
       <news:publication>
@@ -1055,248 +1077,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T14:18:28+00:00</news:publication_date>
       <news:title>Google Pixel 11a: Specificatii scurse si procesor Tensor G6</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-openai-launches-skydive-ai/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T12:23:28.581733+00:00</news:publication_date>
-      <news:title>OpenAI Launches Skydive: AI That Controls Your Computer</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-openai-launches-skydive-ai/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T12:23:28.581733+00:00</news:publication_date>
-      <news:title>OpenAI lansează Skydive: AI-ul care îți controlează computerul</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-greyhound-2-apple-tv-release-date/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T12:19:08+00:00</news:publication_date>
-      <news:title>Greyhound 2: Apple announces release date for the sequel</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-greyhound-2-apple-tv-release-date/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T12:19:08+00:00</news:publication_date>
-      <news:title>Greyhound 2: Apple anunță data de lansare pentru continuarea filmului</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-google-gemini-free-mac-control/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T12:07:55+00:00</news:publication_date>
-      <news:title>Google Gemini brings free Mac desktop control to challenge OpenAI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-google-gemini-free-mac-control/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T12:07:55+00:00</news:publication_date>
-      <news:title>Google Gemini oferă control gratuit pe Mac, rivalizând cu OpenAI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-are-smart-tvs-spying/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T12:00:00+00:00</news:publication_date>
-      <news:title>Are Smart TVs Spying on You? The Truth About ACR Data</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-are-smart-tvs-spying/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T12:00:00+00:00</news:publication_date>
-      <news:title>Televizoarele smart te spionează? Ce este ACR și cum te afectează</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-samsung-xr-glasses-2027-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T11:48:33+00:00</news:publication_date>
-      <news:title>Samsung developing XR smart glasses with screens for 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-samsung-xr-glasses-2027-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T11:48:33+00:00</news:publication_date>
-      <news:title>Samsung pregătește ochelari XR cu ecran integrat pentru 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-critical-barracuda-esg-vulnerability/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T11:24:48+00:00</news:publication_date>
-      <news:title>Critical Barracuda ESG Zero-Day Vulnerability Exploited in Attacks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-critical-barracuda-esg-vulnerability/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T11:24:48+00:00</news:publication_date>
-      <news:title>Vulnerabilitate critică în Barracuda ESG: Exploatare zero-day activă</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-chatgpt-apple-watch-dots-agents/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T09:02:13+00:00</news:publication_date>
-      <news:title>ChatGPT on Apple Watch: Dots Personal Agents Are Now Available</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-chatgpt-apple-watch-dots-agents/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T09:02:13+00:00</news:publication_date>
-      <news:title>ChatGPT pe Apple Watch: Agenții AI Dots sunt acum pe încheietura ta</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-openai-launches-gpt-live-1-2/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T08:00:00+00:00</news:publication_date>
-      <news:title>OpenAI Launches GPT-Live-1.2 with Full-Duplex Video</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-openai-launches-gpt-live-1-2/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T08:00:00+00:00</news:publication_date>
-      <news:title>OpenAI lansează GPT-Live-1.2 cu suport video full-duplex</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-samsung-nvidia-hdr10-plus-gaming/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T08:00:00+00:00</news:publication_date>
-      <news:title>Samsung and NVIDIA Bring HDR10+ Gaming to GeForce NOW</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-samsung-nvidia-hdr10-plus-gaming/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T08:00:00+00:00</news:publication_date>
-      <news:title>Samsung și NVIDIA aduc HDR10+ Gaming pe GeForce NOW</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-gta-vi-on-samsung-smart-tv/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T08:00:00+00:00</news:publication_date>
-      <news:title>GTA VI is now playable on Samsung Smart TVs via Cloud</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-gta-vi-on-samsung-smart-tv/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T08:00:00+00:00</news:publication_date>
-      <news:title>GTA VI este acum disponibil pe televizoarele Samsung prin cloud</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-samsung-galaxy-xcover8-pro-scan/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T06:01:02+00:00</news:publication_date>
-      <news:title>Samsung Galaxy XCover8 Pro Scan: Rugged Phone with Laser Scanner</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-samsung-galaxy-xcover8-pro-scan/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T06:01:02+00:00</news:publication_date>
-      <news:title>Samsung Galaxy XCover8 Pro Scan: Telefonul cu scaner laser</news:title>
     </news:news>
   </url>
 </urlset>

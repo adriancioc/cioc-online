@@ -75,6 +75,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-19-amazon-super-saturday-holiday-deals_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Apple Store King of Prussia Closing for Renovations</title>
+    <link>https://cioc.online/en/posts/2026-12-19-apple-store-king-of-prussia-renovations/</link>
+    <guid>https://cioc.online/en/posts/2026-12-19-apple-store-king-of-prussia-renovations/</guid>
+    <description>Apple is temporarily closing its King of Prussia mall location in Pennsylvania for renovations starting January 9.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-19-apple-store-king-of-prussia-renovations_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>GitHub Malware Attack: Fake Fixes Push Malicious Code</title>
     <link>https://cioc.online/en/posts/2026-12-19-github-malware-fake-fixes/</link>
     <guid>https://cioc.online/en/posts/2026-12-19-github-malware-fake-fixes/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-18-apple-iphone-18-and-future-outlook/</guid>
     <description>We analyze the latest insights regarding the upcoming iPhone 18 and the future direction of Apple&#x27;s Vision Pro within the ecosystem.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-18-apple-iphone-18-and-future-outlook_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>How to Enable Gemini Integration in Google Messages</title>
-    <link>https://cioc.online/en/posts/2026-12-18-gemini-google-messages-integration/</link>
-    <guid>https://cioc.online/en/posts/2026-12-18-gemini-google-messages-integration/</guid>
-    <description>Learn how to enable the new Gemini integration with Google Messages on Android to let AI summarize chats and pull details from your conversations.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-18-gemini-google-messages-integration_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
