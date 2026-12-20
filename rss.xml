@@ -68,6 +68,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-19-ios-27-3-released-features_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Are TV Manufacturers Gaming Benchmarks? Rtings Investigation</title>
+    <link>https://cioc.online/en/posts/2026-12-19-tv-manufacturers-gaming-benchmarks/</link>
+    <guid>https://cioc.online/en/posts/2026-12-19-tv-manufacturers-gaming-benchmarks/</guid>
+    <description>Rtings investigation finds suspicious firmware references in LG, Samsung, and TCL TVs, raising questions about benchmark integrity.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-19-tv-manufacturers-gaming-benchmarks_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Mastering Claude Code: The Ultimate Best Practices Guide</title>
     <link>https://cioc.online/en/posts/2026-12-19-claude-code-best-practices-guide/</link>
     <guid>https://cioc.online/en/posts/2026-12-19-claude-code-best-practices-guide/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-18-local-ai-inference-consumer-gpu/</guid>
     <description>Run massive 95B parameter AI models on a single 24GB RTX 3090. Discover how chonk.cpp is revolutionizing local AI inference.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-18-local-ai-inference-consumer-gpu_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>1Password Browser Extension Vulnerability Explained</title>
-    <link>https://cioc.online/en/posts/2026-12-18-1password-extension-vulnerability/</link>
-    <guid>https://cioc.online/en/posts/2026-12-18-1password-extension-vulnerability/</guid>
-    <description>A side-channel vulnerability in the 1Password browser extension could leak user data. Learn how to secure your vault.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-18-1password-extension-vulnerability_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

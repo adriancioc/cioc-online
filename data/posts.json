@@ -338,6 +338,41 @@
     ]
   },
   {
+    "slug": "2026-12-19-tv-manufacturers-gaming-benchmarks",
+    "slug_ro": "producatori-tv-triseaza-benchmark-uri",
+    "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+    "category": "GADGETURI",
+    "virality_score": 6,
+    "focus_keyword_ro": "benchmark-uri TV",
+    "focus_keyword_en": "TV benchmarks",
+    "title_ro": "Producătorii TV trișează în benchmark-uri? Investigație Rtings",
+    "title_en": "Are TV Manufacturers Gaming Benchmarks? Rtings Investigation",
+    "summary": "Rtings investigation finds suspicious firmware references in LG, Samsung, and TCL TVs, raising questions about benchmark integrity.",
+    "summary_ro": "O investigație Rtings a descoperit referințe suspecte în firmware-ul televizoarelor LG, Samsung și TCL, ridicând semne de întrebare privind benchmark-urile.",
+    "summary_en": "Rtings investigation finds suspicious firmware references in LG, Samsung, and TCL TVs, raising questions about benchmark integrity.",
+    "body_ro": "<h2>Suspiciuni privind manipularea testelor TV</h2><p>O investigație recentă realizată de site-ul de testare Rtings a scos la iveală detalii tehnice îngrijorătoare ascunse în firmware-ul televizoarelor de la mari producători precum LG, Samsung, Hisense și TCL. Analiza a vizat prezența numelui Rtings în codul sursă al dispozitivelor, ridicând întrebări despre modul în care acești producători își optimizează produsele pentru a obține scoruri mai bune în recenzii.</p><p>Echipa Rtings a utilizat instrumente de inginerie inversă pentru a decripta firmware-ul și a căuta referințe specifice. Deși prezența numelui unui site de recenzii în cod nu este automat un semn de rea-voință, anumite secțiuni, în special cele legate de gestionarea judder-ului (sacadarea imaginii), au atras atenția experților.</p><h2>Problema testului de judder</h2><p>Cea mai incriminatoare descoperire vizează televizoarele LG. Rtings a observat că firmware-ul conținea un detector de histogramă care identifica momentul în care era rulat testul lor specific de judder. Acest mecanism permitea televizorului să își ajusteze procesarea imaginii doar în timpul testului, oferind rezultate artificial superioare față de performanța în conținutul real.</p><p>Atunci când testerii au modificat parametrii vizuali ai testului, \"optimizarea\" LG a încetat să mai funcționeze, confirmând suspiciunea că televizorul recunoștea mediul de testare. LG a reacționat ulterior, lansând un update de firmware care rezolvă problema judder-ului în conținutul real, susținând că referințele din cod au fost utilizate pentru dezvoltarea tehnică și nu pentru a trișa.</p><h2>Inovație sau manipulare?</h2><p>În afara cazului LG, majoritatea referințelor găsite la ceilalți producători par a fi inofensive, reprezentând note interne ale inginerilor care încercau să corecteze problemele identificate anterior în recenziile Rtings. Aceasta este, în esență, modul în care ar trebui să funcționeze relația dintre producători și testeri: feedback-ul public duce la îmbunătățirea produselor pentru consumatorul final.</p><p>Totuși, cazul LG subliniază o problemă mai largă în industria tech: ingineria orientată către atingerea unor ținte specifice de benchmark, în detrimentul experienței reale de utilizare. Când un televizor este optimizat să \"treacă\" un test, dar eșuează în redarea filmelor, consumatorul este cel care pierde. Rămâne de văzut dacă această investigație va duce la o mai mare transparență în dezvoltarea firmware-ului TV pe viitor.</p>",
+    "body_en": "<h2>Suspicion over TV benchmark manipulation</h2><p>A recent investigation by product testing site Rtings has uncovered concerning technical details hidden within the firmware of TVs from major manufacturers including LG, Samsung, Hisense, and TCL. The analysis focused on the presence of the Rtings name within device source code, raising questions about how these manufacturers optimize their products to achieve better review scores.</p><p>The Rtings team used reverse-engineering tools to decrypt firmware and search for specific references. While the presence of a review site's name in code is not automatically a sign of malice, certain sections, particularly those related to judder management, caught the experts' attention.</p><h2>The judder test issue</h2><p>The most incriminating finding concerns LG TVs. Rtings observed that the firmware contained a histogram detector that identified when their specific judder test was running. This mechanism allowed the TV to adjust its image processing only during the test, providing artificially superior results compared to performance in real-world content.</p><p>When testers modified the test's visual parameters, LG's \"fix\" stopped working, confirming the suspicion that the TV recognized the testing environment. LG subsequently reached out, releasing a firmware update that addresses the judder issue in real content, claiming the code references were used for technical development rather than cheating.</p><h2>Innovation or manipulation?</h2><p>Outside of the LG case, most references found at other manufacturers appear innocuous, representing internal notes from engineers trying to correct issues previously identified in Rtings reviews. This is essentially how the relationship between manufacturers and testers should work: public feedback leads to product improvements for the end consumer.</p><p>However, the LG case highlights a broader issue in the tech industry: engineering aimed at hitting specific benchmark targets at the expense of real-world usage. When a TV is optimized to \"pass\" a test but fails in rendering movies, the consumer loses. It remains to be seen if this investigation will lead to greater transparency in TV firmware development moving forward.</p>",
+    "highlights_ro": [
+      "Rtings a găsit cod în firmware-ul unor televizoare care menționează testele lor de performanță.",
+      "LG a fost prins folosind un detector de histogramă pentru a optimiza artificial rezultatele testului de judder.",
+      "Deși majoritatea referințelor sunt inofensive, optimizarea specifică pentru teste ridică probleme de integritate."
+    ],
+    "highlights_en": [
+      "Rtings discovered their name in the firmware of various TVs linked to performance tests.",
+      "LG was caught using a histogram detector to artificially optimize judder test results.",
+      "While most references are harmless, specific test optimization raises serious integrity concerns."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-19T14:00:00+00:00",
+    "source_names": [
+      "The Verge"
+    ],
+    "images": [
+      "assets/images/2026-12-19-tv-manufacturers-gaming-benchmarks_1.jpg",
+      "assets/images/2026-12-19-tv-manufacturers-gaming-benchmarks_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-19-claude-code-best-practices-guide",
     "slug_ro": "ghid-claude-code-best-practices",
     "url": "https://github.com/shanraisshan/claude-code-best-practice",

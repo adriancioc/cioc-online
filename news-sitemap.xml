@@ -200,6 +200,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-19-tv-manufacturers-gaming-benchmarks/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T14:00:00+00:00</news:publication_date>
+      <news:title>Are TV Manufacturers Gaming Benchmarks? Rtings Investigation</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-19-tv-manufacturers-gaming-benchmarks/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T14:00:00+00:00</news:publication_date>
+      <news:title>Producătorii TV trișează în benchmark-uri? Investigație Rtings</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-19-claude-code-best-practices-guide/</loc>
     <news:news>
       <news:publication>
