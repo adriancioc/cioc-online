@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>3 New AI Features for Apple Watch You Should Try</title>
+    <link>https://cioc.online/en/posts/2026-12-20-new-apple-watch-ai-features/</link>
+    <guid>https://cioc.online/en/posts/2026-12-20-new-apple-watch-ai-features/</guid>
+    <description>Explore the new AI features on Apple Watch Series 12 and Ultra 4, including Audio Intelligence, Siri Recap, and Live Rewind for better productivity.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-20-new-apple-watch-ai-features_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Samsung Galaxy Studio and Buds Active: Certification Details</title>
     <link>https://cioc.online/en/posts/2026-12-20-samsung-galaxy-studio-buds-active-certified/</link>
     <guid>https://cioc.online/en/posts/2026-12-20-samsung-galaxy-studio-buds-active-certified/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-19-tv-manufacturers-gaming-benchmarks/</guid>
     <description>Rtings investigation finds suspicious firmware references in LG, Samsung, and TCL TVs, raising questions about benchmark integrity.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-19-tv-manufacturers-gaming-benchmarks_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Mastering Claude Code: The Ultimate Best Practices Guide</title>
-    <link>https://cioc.online/en/posts/2026-12-19-claude-code-best-practices-guide/</link>
-    <guid>https://cioc.online/en/posts/2026-12-19-claude-code-best-practices-guide/</guid>
-    <description>Learn how to transition from vibe coding to agentic engineering with this comprehensive guide on Claude Code workflows and best practices.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-19-claude-code-best-practices-guide_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

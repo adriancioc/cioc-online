@@ -1,5 +1,42 @@
 [
   {
+    "slug": "2026-12-20-new-apple-watch-ai-features",
+    "slug_ro": "functii-ai-apple-watch-noi",
+    "url": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
+    "category": "GADGETURI",
+    "virality_score": 8,
+    "focus_keyword_ro": "functii AI Apple Watch",
+    "focus_keyword_en": "Apple Watch AI features",
+    "title_ro": "3 funcții AI pe Apple Watch care schimbă modul în care îl folosești",
+    "title_en": "3 New AI Features for Apple Watch You Should Try",
+    "summary": "Explore the new AI features on Apple Watch Series 12 and Ultra 4, including Audio Intelligence, Siri Recap, and Live Rewind for better productivity.",
+    "summary_ro": "Descoperă noile funcții AI de pe Apple Watch Series 12 și Ultra 4: Audio Intelligence, Siri Recap și Live Rewind pentru o experiență mai inteligentă.",
+    "summary_en": "Explore the new AI features on Apple Watch Series 12 and Ultra 4, including Audio Intelligence, Siri Recap, and Live Rewind for better productivity.",
+    "body_ro": "<h2>Inteligența artificială ajunge pe încheietura mâinii</h2><p>Apple a introdus o serie de funcții bazate pe inteligență artificială pentru cele mai noi modele de ceasuri inteligente, Apple Watch Series 12 și Apple Watch Ultra 4. Acestea nu sunt doar simple actualizări, ci transformă dispozitivul dintr-un simplu tracker de fitness într-un asistent personal capabil să proceseze informații audio în timp real.</p><h2>Audio Intelligence: Sunete și muzică</h2><p>Componenta centrală a acestor noutăți este Audio Intelligence. Aceasta permite ceasului să identifice sunete ambientale precum alarme, sirene sau sonerii, oferind alerte imediate. Această capabilitate este extrem de utilă pentru persoanele cu deficiențe de auz, funcționând independent de iPhone. De asemenea, recunoașterea muzicii prin Shazam este acum automatizată: ceasul detectează melodia din fundal și afișează artistul și titlul direct în Smart Stack, fără a fi nevoie de interacțiune manuală.</p><h2>Live Rewind și Siri Recap</h2><p>Pentru momentele în care ai pierdut firul unei discuții, funcția Live Rewind îți permite să accesezi o transcriere a ultimelor 15 secunde de conversație printr-o dublă apăsare a Digital Crown. Pe de altă parte, Siri Recap analizează conversațiile zilnice pentru a genera rezumate inteligente. Acestea pot fi salvate sau setate să se șteargă automat după șapte zile, oferind un control sporit asupra datelor personale.</p><h2>Confidențialitate și cerințe tehnice</h2><p>Apple a pus accent pe securitate, precizând că nicio înregistrare audio nu este stocată sau trimisă către servere externe. Toată procesarea are loc în Secure Exclave, un buffer dedicat care garantează că datele rămân private. Pentru a utiliza aceste funcții, ai nevoie de un Apple Watch Series 12 sau Ultra 4 și un iPhone compatibil cu iOS 27. Funcțiile de transcriere și rezumat sunt momentan disponibile în versiune beta, exclusiv pentru limba engleză.</p>",
+    "body_en": "<h2>AI arrives on your wrist</h2><p>Apple has introduced a suite of artificial intelligence features for its latest smartwatches, the Apple Watch Series 12 and Apple Watch Ultra 4. These updates shift the device from a simple fitness tracker to a more capable companion, utilizing on-device processing to handle complex audio tasks in real-time.</p><h2>Audio Intelligence: Sound and Music</h2><p>The core of these updates is Audio Intelligence. This allows the watch to identify environmental sounds like sirens, alarms, or doorbells, providing immediate alerts. This feature is particularly beneficial for those with hearing impairments, as it works independently of the iPhone. Additionally, music recognition via Shazam is now fully automated. The watch detects background music and displays the artist and song title in the Smart Stack without requiring any manual input.</p><h2>Live Rewind and Siri Recap</h2><p>For moments when you miss a detail in a conversation, the Live Rewind feature provides a transcript of the last 15 seconds of audio when you double-press the Digital Crown. Furthermore, Siri Recap analyzes your daily conversations to create high-level summaries. These can be saved or set to delete automatically after seven days, ensuring you maintain control over your personal data.</p><h2>Privacy and Requirements</h2><p>Apple has emphasized privacy, stating that no audio recordings are created or stored. All processing occurs within the Secure Exclave, a dedicated buffer that ensures data remains inaccessible to third parties. To use these features, you need an Apple Watch Series 12 or Ultra 4 paired with an iPhone running iOS 27. Note that the transcription and recap features are currently in beta and limited to English.</p>",
+    "highlights_ro": [
+      "Apple Watch Series 12 și Ultra 4 primesc funcții avansate de Audio Intelligence.",
+      "Include recunoașterea sunetelor, Live Rewind pentru transcriere și Siri Recap pentru rezumatul conversațiilor.",
+      "Funcțiile necesită iPhone 11 sau mai nou cu iOS 27 și procesare securizată locală."
+    ],
+    "highlights_en": [
+      "Apple Watch Series 12 and Ultra 4 introduce advanced Audio Intelligence features.",
+      "Key tools include sound recognition, Live Rewind transcription, and Siri Recap summaries.",
+      "Requires iPhone 11 or later running iOS 27 with on-device secure processing."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-20T19:30:00+00:00",
+    "source_names": [
+      "Engadget"
+    ],
+    "images": [
+      "assets/images/2026-12-20-new-apple-watch-ai-features_1.jpg",
+      "assets/images/2026-12-20-new-apple-watch-ai-features_2.jpg",
+      "assets/images/2026-12-20-new-apple-watch-ai-features_3.jpg",
+      "assets/images/2026-12-20-new-apple-watch-ai-features_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-20-samsung-galaxy-studio-buds-active-certified",
     "slug_ro": "samsung-galaxy-studio-buds-active-certificare",
     "url": "https://www.gsmarena.com/samsung_galaxy_studio_galaxy_buds_active_bluetooth_sig_certified-news-75994.php",
