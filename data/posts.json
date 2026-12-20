@@ -1,5 +1,43 @@
 [
   {
+    "slug": "2026-12-19-essential-apple-tv-windows-settings",
+    "slug_ro": "setari-esentiale-apple-tv-si-windows",
+    "url": "https://www.engadget.com/2345315/use-keyboard-settings-apple-tv-4k-faster-typing/",
+    "category": "TECH",
+    "virality_score": 7,
+    "focus_keyword_ro": "setari Apple TV Windows",
+    "focus_keyword_en": "essential Apple TV Windows settings",
+    "title_ro": "Setări esențiale pentru Apple TV și Windows pe care să le verifici",
+    "title_en": "Essential Apple TV and Windows Settings You Should Check",
+    "summary": "Boost your Apple TV 4K typing speed and secure your Windows 11 PC with these hidden settings tweaks.",
+    "summary_ro": "Îmbunătățește viteza de tastare pe Apple TV 4K și securizează PC-ul cu Windows 11 folosind aceste setări ascunse în meniuri.",
+    "summary_en": "Boost your Apple TV 4K typing speed and secure your Windows 11 PC with these hidden settings tweaks.",
+    "body_ro": "<h2>Optimizează tastarea pe Apple TV 4K</h2><p>Tastarea pe un Apple TV 4K poate fi o experiență frustrantă dacă te bazezi pe tastatura liniară implicită. Aceasta necesită navigarea prin fiecare literă folosind butoanele telecomenzii, ceea ce consumă timp prețios. Din fericire, Apple oferă o alternativă mai eficientă: tastatura de tip grid.</p><p>Pentru a schimba acest layout, accesează <strong>Settings > General > Keyboard Layout</strong>. Aici poți selecta varianta <em>Grid</em>, care reduce distanța de parcurs între caractere, făcând căutarea conținutului mult mai rapidă. Un alt truc util pentru introducerea parolelor este utilizarea butonului Play/Pause în timp ce scrii; acesta comută rapid între litere mici, mari și simboluri, eliminând necesitatea de a naviga prin meniuri secundare.</p><h2>Securizează-ți PC-ul cu Windows 11</h2><p>Windows 11 vine cu setări de securitate care, deși utile, sunt adesea ignorate sau ascunse. Una dintre cele mai importante este vizibilitatea extensiilor de fișiere. Implicit, Windows ascunde extensiile (ex: .exe, .pdf), ceea ce permite atacatorilor să deghizeze fișiere malware ca fiind documente inofensive, precum <em>Document.docx.exe</em>.</p><p>Pentru a activa vizibilitatea acestora, deschide <strong>File Explorer</strong>, mergi la <strong>View > Show</strong> și bifează <strong>File name extensions</strong>. Această setare simplă îți permite să identifici imediat fișierele suspecte care încearcă să te păcălească.</p><h2>Blocarea automată a sistemului</h2><p>Un alt aspect critic de securitate este blocarea ecranului atunci când nu ești lângă PC. Deși combinația <em>Windows + L</em> este cea mai rapidă metodă manuală, funcția <strong>Dynamic Lock</strong> automatizează procesul. Aceasta utilizează semnalul Bluetooth al telefonului tău pentru a detecta când te îndepărtezi de computer.</p><p>Configurează această opțiune din <strong>Settings > Accounts > Sign-in options > Dynamic lock</strong>. Bifând <em>Allow Windows to automatically lock your device while you're away</em>, te asiguri că datele tale rămân protejate chiar și atunci când uiți să blochezi manual dispozitivul. Aceste mici ajustări, deși par banale, contribuie semnificativ la siguranța și eficiența utilizării zilnice a tehnologiei tale.</p>",
+    "body_en": "<h2>Optimize Typing on Apple TV 4K</h2><p>Typing on an Apple TV 4K can be a tedious experience if you rely on the default linear keyboard. Navigating through every character using the remote's directional buttons is slow and inefficient. Fortunately, Apple includes a more efficient alternative: the grid keyboard layout.</p><p>To switch to this layout, navigate to <strong>Settings > General > Keyboard Layout</strong>. Selecting the <em>Grid</em> option reduces the distance between characters, making it much faster to select letters. Additionally, when entering passwords, press the Play/Pause button on your remote to toggle between lowercase, uppercase, and symbols, saving you from navigating through extra menus.</p><h2>Tighten Windows 11 Security</h2><p>Windows 11 has several security settings that are often overlooked or buried deep within menus. One of the most critical is the visibility of file extensions. By default, Windows hides extensions (like .exe or .pdf), which allows attackers to disguise malicious files as harmless documents, such as <em>Document.docx.exe</em>.</p><p>To fix this, open <strong>File Explorer</strong>, click <strong>View > Show</strong>, and enable <strong>File name extensions</strong>. This simple change allows you to immediately spot suspicious files that are trying to masquerade as legitimate documents.</p><h2>Automate System Locking</h2><p>Another vital security practice is locking your computer when you step away. While using the <em>Windows + L</em> shortcut is the fastest manual method, <strong>Dynamic Lock</strong> can automate this process. It uses your phone's Bluetooth signal to detect when you are no longer in proximity to your PC.</p><p>You can enable this by going to <strong>Settings > Accounts > Sign-in options > Dynamic lock</strong>. By checking <em>Allow Windows to automatically lock your device while you're away</em>, you ensure your data remains protected even if you forget to lock your screen manually. These minor adjustments provide a significant boost to both your daily efficiency and your overall digital security.</p>",
+    "highlights_ro": [
+      "Apple TV 4K permite schimbarea tastaturii din liniar în grid pentru o selecție mai rapidă a literelor.",
+      "Windows 11 ascunde extensiile de fișiere, facilitând deghizarea malware-ului sub formă de documente sigure.",
+      "Folosește funcția Dynamic Lock în Windows pentru a bloca automat PC-ul când te îndepărtezi cu telefonul."
+    ],
+    "highlights_en": [
+      "Apple TV 4K supports a grid keyboard layout that is significantly faster than the default linear one.",
+      "Windows 11 hides file extensions by default, which can be exploited by malware creators to disguise malicious files.",
+      "Enable Dynamic Lock in Windows to automatically secure your PC based on your phone's Bluetooth proximity."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-19T23:00:00+00:00",
+    "source_names": [
+      "Engadget"
+    ],
+    "images": [
+      "assets/images/2026-12-19-essential-apple-tv-windows-settings_1.jpg",
+      "assets/images/2026-12-19-essential-apple-tv-windows-settings_2.jpg",
+      "assets/images/2026-12-19-essential-apple-tv-windows-settings_3.jpg",
+      "assets/images/2026-12-19-essential-apple-tv-windows-settings_4.jpg",
+      "assets/images/2026-12-19-essential-apple-tv-windows-settings_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-19-samsung-galaxy-s26-ultra-us-deal",
     "slug_ro": "samsung-galaxy-s26-ultra-oferta-sua",
     "url": "https://www.gsmarena.com/deal_the_samsung_galaxy_s26_ultra_is_under_1000_again-news-75976.php",

@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-19-essential-apple-tv-windows-settings/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T23:00:00+00:00</news:publication_date>
+      <news:title>Essential Apple TV and Windows Settings You Should Check</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-19-essential-apple-tv-windows-settings/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T23:00:00+00:00</news:publication_date>
+      <news:title>Setări esențiale pentru Apple TV și Windows pe care să le verifici</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-19-samsung-galaxy-s26-ultra-us-deal/</loc>
     <news:news>
       <news:publication>
@@ -1077,204 +1099,6 @@
       </news:publication>
       <news:publication_date>2026-12-18T06:01:02+00:00</news:publication_date>
       <news:title>Samsung Galaxy XCover8 Pro Scan: Telefonul cu scaner laser</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-chatgpt-apple-watch-dots-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T02:58:07+00:00</news:publication_date>
-      <news:title>ChatGPT Launches on Apple Watch with Dots Agent Support</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-chatgpt-apple-watch-dots-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T02:58:07+00:00</news:publication_date>
-      <news:title>ChatGPT vine pe Apple Watch: Agenții AI Dots sunt acum la încheietură</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-nubia-z90-specs-global-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T02:34:02+00:00</news:publication_date>
-      <news:title>Nubia Z90: Specs and Global Launch Date Revealed</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-nubia-z90-specs-global-launch/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T02:34:02+00:00</news:publication_date>
-      <news:title>Nubia Z90: Specificații de top și lansare globală confirmată</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-meta-ai-data-center-energy-law/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T02:01:55+00:00</news:publication_date>
-      <news:title>Meta&#x27;s AI data center tests new energy permitting law</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-meta-ai-data-center-energy-law/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T02:01:55+00:00</news:publication_date>
-      <news:title>Meta și testul legii energetice: 7 noi centrale pe gaz pentru AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-google-gemini-schools-controversy/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T00:09:49+00:00</news:publication_date>
-      <news:title>Google knew the risks of Gemini in schools</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-google-gemini-schools-controversy/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T00:09:49+00:00</news:publication_date>
-      <news:title>Google știa riscurile integrării Gemini în școli</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-17-apple-releases-safari-technology-preview-259/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T22:44:08+00:00</news:publication_date>
-      <news:title>Apple Releases Safari Technology Preview 259: What&#x27;s New</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-17-apple-releases-safari-technology-preview-259/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T22:44:08+00:00</news:publication_date>
-      <news:title>Apple lansează Safari Technology Preview 259: Ce este nou</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-17-airpods-pro-hearing-aid-mexico/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T22:35:28+00:00</news:publication_date>
-      <news:title>AirPods Pro Hearing Aid Feature Launches in Mexico</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-17-airpods-pro-hearing-aid-mexico/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T22:35:28+00:00</news:publication_date>
-      <news:title>AirPods Pro primesc funcția de aparat auditiv în Mexic</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-17-google-better-together-update-sync/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T22:31:48+00:00</news:publication_date>
-      <news:title>Google Better Together Update Improves Sync Features</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-17-google-better-together-update-sync/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T22:31:48+00:00</news:publication_date>
-      <news:title>Update pentru Google Better Together: Sincronizare mai bună</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-17-most-popular-iphone-apps-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T21:00:00+00:00</news:publication_date>
-      <news:title>Apple&#x27;s Top Free iPhone Apps of 2026 Revealed</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-17-most-popular-iphone-apps-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T21:00:00+00:00</news:publication_date>
-      <news:title>Topul Apple: Cele mai descărcate aplicații iPhone în 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-17-samsung-galaxy-watch-sleep-apnea-study/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T21:00:00+00:00</news:publication_date>
-      <news:title>Samsung Galaxy Watch Detects Sleep Apnea Signs</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-17-samsung-galaxy-watch-sleep-apnea-study/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T21:00:00+00:00</news:publication_date>
-      <news:title>Samsung Galaxy Watch poate detecta semnele de apnee în somn</news:title>
     </news:news>
   </url>
 </urlset>
