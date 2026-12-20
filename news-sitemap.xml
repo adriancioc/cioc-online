@@ -112,6 +112,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-20-martin-casado-ai-westworld-security/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T16:10:00+00:00</news:publication_date>
+      <news:title>Martin Casado: Why AI Won&#x27;t Cause a Cyber Apocalypse</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-20-martin-casado-ai-westworld-security/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T16:10:00+00:00</news:publication_date>
+      <news:title>Martin Casado: De ce AI-ul nu va cauza o apocalipsă cibernetică</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-20-sonos-ace-headphones-deal/</loc>
     <news:news>
       <news:publication>
