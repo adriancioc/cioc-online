@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Samsung Galaxy Studio and Buds Active: Certification Details</title>
+    <link>https://cioc.online/en/posts/2026-12-20-samsung-galaxy-studio-buds-active-certified/</link>
+    <guid>https://cioc.online/en/posts/2026-12-20-samsung-galaxy-studio-buds-active-certified/</guid>
+    <description>Samsung is preparing to launch Galaxy Studio and Galaxy Buds Active. Check out the latest Bluetooth SIG certification details for these new headphones.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-20-samsung-galaxy-studio-buds-active-certified_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Proxies on Netflix and The Game Awards 2026 highlights</title>
     <link>https://cioc.online/en/posts/2026-12-20-proxies-netflix-and-game-awards/</link>
     <guid>https://cioc.online/en/posts/2026-12-20-proxies-netflix-and-game-awards/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-19-best-android-calendar-app-not-on/</guid>
     <description>Discover MA Calendar, an open-source Android alternative featuring Material You design, privacy-first features, and no subscription fees.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-19-best-android-calendar-app-not-on_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Arm Mali G2-Ultra NX: Desktop Graphics on Mobile</title>
-    <link>https://cioc.online/en/posts/2026-12-19-arm-mali-g2-ultra-nx-gaming/</link>
-    <guid>https://cioc.online/en/posts/2026-12-19-arm-mali-g2-ultra-nx-gaming/</guid>
-    <description>Arm introduces the Mali G2-Ultra NX GPU, bringing DLSS-like AI upscaling to Android for true 60 FPS mobile gaming.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-19-arm-mali-g2-ultra-nx-gaming_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
