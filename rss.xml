@@ -40,6 +40,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-19-10-useful-gadgets-under-100-ron_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Top 3 Netflix Movies to Watch This Weekend</title>
+    <link>https://cioc.online/en/posts/2026-12-19-best-netflix-movies-to-watch/</link>
+    <guid>https://cioc.online/en/posts/2026-12-19-best-netflix-movies-to-watch/</guid>
+    <description>Looking for something to watch on Netflix? Here are 3 top-rated movies recently added to the platform, perfect for a relaxing weekend.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-19-best-netflix-movies-to-watch_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>GitHub Malware Attack: Fake Fixes Push Malicious Code</title>
     <link>https://cioc.online/en/posts/2026-12-19-github-malware-fake-fixes/</link>
     <guid>https://cioc.online/en/posts/2026-12-19-github-malware-fake-fixes/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-18-1password-extension-vulnerability/</guid>
     <description>A side-channel vulnerability in the 1Password browser extension could leak user data. Learn how to secure your vault.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-18-1password-extension-vulnerability_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Moto Razr Flex and iPhone 18 leaks: Week 51 Tech Roundup</title>
-    <link>https://cioc.online/en/posts/2026-12-18-moto-razr-flex-week-51-roundup/</link>
-    <guid>https://cioc.online/en/posts/2026-12-18-moto-razr-flex-week-51-roundup/</guid>
-    <description>Moto Razr Flex debuts in January, iPhone 18 details emerge, and vivo S70 is official. Here is everything you need to know from the tech world.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-18-moto-razr-flex-week-51-roundup_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
