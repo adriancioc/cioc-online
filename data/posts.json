@@ -37,6 +37,40 @@
     ]
   },
   {
+    "slug": "2026-12-20-openai-solves-millennium-math-problem",
+    "slug_ro": "openai-rezolva-problema-matematica-mileniului",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "category": "AI",
+    "virality_score": 9,
+    "focus_keyword_ro": "OpenAI problema matematica",
+    "focus_keyword_en": "OpenAI math problem solution",
+    "title_ro": "OpenAI susține că a rezolvat o problemă matematică a mileniului",
+    "title_en": "OpenAI Claims Solution to Millennium Prize Math Problem",
+    "summary": "OpenAI claims to have solved the Birch and Swinnerton-Dyer conjecture, a Millennium Prize problem. The math community remains skeptical.",
+    "summary_ro": "OpenAI anunță rezolvarea conjecturii Birch și Swinnerton-Dyer, una dintre cele șapte probleme ale mileniului. Comunitatea matematică rămâne sceptică.",
+    "summary_en": "OpenAI claims to have solved the Birch and Swinnerton-Dyer conjecture, a Millennium Prize problem. The math community remains skeptical.",
+    "body_ro": "<h2>O nouă frontieră pentru AI în matematică</h2><p>OpenAI a surprins comunitatea științifică anunțând rezolvarea conjecturii Birch și Swinnerton-Dyer, una dintre cele șapte probleme ale mileniului care au sfidat matematicienii timp de decenii. Anunțul, făcut printr-o postare pe rețelele sociale, marchează un moment critic în evoluția inteligenței artificiale, care pare să accelereze descoperirile în domenii fundamentale ale științei.</p><h2>Ce este conjectura Birch și Swinnerton-Dyer?</h2><p>Această problemă, veche de aproximativ 60 de ani, se concentrează pe ecuațiile care descriu curbele eliptice. Este considerată una dintre cele mai dificile provocări din matematică, iar Clay Mathematics Institute a stabilit o recompensă de 1 milion de dolari pentru oricine reușește să o demonstreze corect. Până în prezent, doar una dintre cele șapte probleme ale mileniului a fost rezolvată oficial.</p><h2>Metodologia OpenAI și provocările verificării</h2><p>Soluția propusă de OpenAI constă într-un manuscris de 900 de pagini, generat cu ajutorul unui model AI intern. Pentru a valida rezultatul, cercetătorii au utilizat limbajul de programare Lean, care permite verificarea formală a demonstrațiilor matematice fără a fi nevoie de urmărirea raționamentului uman tradițional. Totuși, validarea oficială este un proces de durată.</p><p>Conform regulilor Clay Mathematics Institute, orice propunere trebuie să fie publicată și să reziste unei perioade de cel puțin doi ani de examinare riguroasă din partea comunității matematice globale. În acest interval, soluția trebuie să primească acceptarea generală a experților, un proces care se dovedește a fi extrem de complicat în contextul actual, unde AI-ul generează un volum masiv de cercetări.</p><h2>Scepticismul comunității științifice</h2><p>Anunțul OpenAI vine la scurt timp după ce Anthropic a susținut rezolvarea ipotezei Riemann. Această avalanșă de „descoperiri” AI a generat critici din partea oamenilor de știință, care se tem că volumul mare de date generate de AI, uneori denumit peiorativ „slop”, pune o presiune imensă pe comunitatea academică pentru verificare. În plus, rămâne incert dacă soluțiile asistate de AI sunt eligibile pentru premiile mileniului, regulile acestora fiind concepute într-o eră pre-AI.</p><p>Dacă rezultatul va fi confirmat, acesta va reprezenta o victorie istorică pentru inteligența artificială. Însă, până la validarea finală, comunitatea matematică va analiza cu prudență fiecare pagină a acestui manuscris digital, marcând un test decisiv pentru viitorul colaborării dintre om și mașină în științele exacte.</p>",
+    "body_en": "<h2>A New Frontier for AI in Mathematics</h2><p>OpenAI has stunned the scientific community by announcing a solution to the Birch and Swinnerton-Dyer conjecture, one of the seven Millennium Prize problems that have eluded mathematicians for decades. The announcement, made via social media, marks a critical moment in the evolution of artificial intelligence, which appears to be accelerating breakthroughs in fundamental scientific fields.</p><h2>What is the Birch and Swinnerton-Dyer Conjecture?</h2><p>This problem, roughly 60 years old, focuses on equations describing elliptic curves. It is considered one of the most formidable challenges in mathematics, and the Clay Mathematics Institute has established a $1 million bounty for anyone who can correctly prove it. To date, only one of the seven Millennium Prize problems has been officially solved.</p><h2>OpenAI's Methodology and Verification Challenges</h2><p>The solution proposed by OpenAI consists of a 900-page manuscript generated with the help of an internal AI model. To validate the result, researchers used the Lean programming language, which allows for the formal verification of mathematical proofs without requiring traditional human reasoning. However, official validation remains a long-term process.</p><p>According to the Clay Mathematics Institute's rules, any proposal must be published and withstand at least two years of rigorous scrutiny by the global mathematics community. During this time, the solution must receive general acceptance, a process proving increasingly complex in the current context, where AI is generating a massive volume of research.</p><h2>Scientific Community Skepticism</h2><p>OpenAI's announcement comes shortly after Anthropic claimed to have solved the Riemann hypothesis. This deluge of AI-driven \"discoveries\" has drawn criticism from scientists who fear that the sheer volume of AI-generated research, sometimes pejoratively called \"slop,\" places immense pressure on the academic community to vet results. Furthermore, it remains unclear whether AI-assisted solutions are eligible for Millennium Prizes, as the rules were established in a pre-AI era.</p><p>If confirmed, this result would represent a historic victory for artificial intelligence. However, until final validation, the mathematical community will cautiously analyze every page of this digital manuscript, marking a decisive test for the future of human-machine collaboration in the exact sciences.</p>",
+    "highlights_ro": [
+      "OpenAI a anunțat rezolvarea conjecturii Birch și Swinnerton-Dyer, o problemă matematică nerezolvată de 60 de ani.",
+      "Soluția include un manuscris de 900 de pagini generat cu ajutorul unui model AI intern și verificat prin limbajul Lean.",
+      "Clay Mathematics Institute impune o perioadă de verificare de doi ani înainte ca orice soluție să fie acceptată oficial."
+    ],
+    "highlights_en": [
+      "OpenAI announced a solution to the Birch and Swinnerton-Dyer conjecture, unsolved for 60 years.",
+      "The solution includes a 900-page manuscript generated by an internal AI model and verified via Lean.",
+      "The Clay Mathematics Institute requires a two-year scrutiny period for any proposed solution."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-20T11:59:15+00:00",
+    "source_names": [
+      "The Verge"
+    ],
+    "images": [
+      "assets/images/2026-12-20-openai-solves-millennium-math-problem_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-19-essential-apple-tv-windows-settings",
     "slug_ro": "setari-esentiale-apple-tv-si-windows",
     "url": "https://www.engadget.com/2345315/use-keyboard-settings-apple-tv-4k-faster-typing/",

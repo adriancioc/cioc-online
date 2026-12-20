@@ -12,6 +12,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-20-2026-climate-record-analysis_1.jpg" medium="image" />
   </item>
   <item>
+    <title>OpenAI Claims Solution to Millennium Prize Math Problem</title>
+    <link>https://cioc.online/en/posts/2026-12-20-openai-solves-millennium-math-problem/</link>
+    <guid>https://cioc.online/en/posts/2026-12-20-openai-solves-millennium-math-problem/</guid>
+    <description>OpenAI claims to have solved the Birch and Swinnerton-Dyer conjecture, a Millennium Prize problem. The math community remains skeptical.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-20-openai-solves-millennium-math-problem_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Essential Apple TV and Windows Settings You Should Check</title>
     <link>https://cioc.online/en/posts/2026-12-19-essential-apple-tv-windows-settings/</link>
     <guid>https://cioc.online/en/posts/2026-12-19-essential-apple-tv-windows-settings/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-19-critical-security-flaw-govee-devices/</guid>
     <description>A major security flaw in the Govee app exposed 37 million smart home devices. Learn how to secure your smart home and protect your data today.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-19-critical-security-flaw-govee-devices_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Samsung Galaxy S27 Reportedly Sticking to LPDDR5X and UFS 4.x</title>
-    <link>https://cioc.online/en/posts/2026-12-19-samsung-galaxy-s27-skips-new-memory/</link>
-    <guid>https://cioc.online/en/posts/2026-12-19-samsung-galaxy-s27-skips-new-memory/</guid>
-    <description>Samsung Galaxy S27 may skip LPDDR6 and UFS 5.0 to manage costs. Here is how this decision impacts performance and the future of Galaxy flagships.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-19-samsung-galaxy-s27-skips-new-memory_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
