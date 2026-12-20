@@ -1,5 +1,42 @@
 [
   {
+    "slug": "2026-12-20-2026-climate-record-analysis",
+    "slug_ro": "2026-anul-recordurilor-climatice",
+    "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+    "category": "TECH",
+    "virality_score": 6,
+    "focus_keyword_ro": "incalzire globala 2026",
+    "focus_keyword_en": "2026 global warming record",
+    "title_ro": "2026: Anul în care planeta a depășit pragul critic de 2°C",
+    "title_en": "2026: The Year Earth Crossed the 2°C Warming Threshold",
+    "summary": "In November 2026, Earth's temperature exceeded 2°C above preindustrial levels. We analyze the causes, from El Niño to human-driven climate change.",
+    "summary_ro": "2026 a marcat un record istoric: temperatura globală a depășit cu 2°C nivelul preindustrial. Iată cauzele și impactul acestui fenomen asupra planetei.",
+    "summary_en": "In November 2026, Earth's temperature exceeded 2°C above preindustrial levels. We analyze the causes, from El Niño to human-driven climate change.",
+    "body_ro": "<h2>Un prag istoric depășit</h2><p>Luna noiembrie 2026 a rămas în istorie ca momentul în care planeta a atins un prag critic de temperatură. Pentru prima dată de la începutul monitorizărilor moderne, media globală a temperaturii la suprafață a depășit cu peste 2°C nivelul din era preindustrială. Deși cifra poate părea mică, consecințele sunt deja vizibile în viața de zi cu zi, afectând ecosisteme și economii la nivel mondial.</p><h2>Cauzele încălzirii: Dincolo de El Niño</h2><p>Deși fenomenul natural El Niño a jucat un rol semnificativ în 2026, acesta este doar o parte a ecuației. Motorul principal rămâne activitatea umană. Prin arderea combustibililor fosili, am creat un efect de seră care captează căldura în atmosferă. Gazele precum dioxidul de carbon persistă decenii la rând, acumulându-se și reducând cantitatea de energie care scapă înapoi în spațiu.</p><p>Studiile recente indică faptul că activitățile umane au contribuit cu aproximativ 1,2°C până la 1,9°C la încălzirea din ultimul deceniu. Deși aerosolii produși tot de activitățile umane au avut un ușor efect de răcire, reflectând radiația solară, aceștia nu au putut compensa acumularea masivă de gaze cu efect de seră.</p><h2>Impactul economic și uman</h2><p>Anul 2026 a fost marcat de evenimente meteorologice extreme cu costuri umane și financiare uriașe. În Statele Unite, au fost înregistrate 21 de dezastre climatice, fiecare provocând pagube de peste 1 miliard de dolari, totalizând peste 50 de miliarde de dolari și pierderea a peste 200 de vieți. Europa nu a fost nici ea scutită, valurile de căldură din timpul verii fiind asociate cu aproximativ 50.000 de decese premature și o scădere a output-ului economic de circa 128 de miliarde de dolari.</p><p>Un alt eveniment tragic a avut loc în Himalaya, unde prăbușirea unui ghețar a declanșat inundații catastrofale în Nepal și China, soldate cu aproape 5.400 de victime. Deși legătura directă cu schimbările climatice este complexă, instabilitatea ghețarilor cauzată de încălzirea globală face ca astfel de dezastre să devină tot mai probabile în viitor.</p><h2>Concluzii pentru viitor</h2><p>2026 servește ca un avertisment clar asupra fragilității echilibrului energetic al planetei. Echilibrul dintre energia primită de la Soare și cea radiată înapoi în spațiu este perturbat, iar planeta acumulează căldură într-un ritm accelerat. Fără o schimbare fundamentală în modul în care gestionăm emisiile, viitorul va fi definit de fenomene meteorologice tot mai imprevizibile și costisitoare.</p>",
+    "body_en": "<h2>A Historic Climate Threshold</h2><p>November 2026 marked a sobering milestone in modern climate history. For the first time since recordkeeping began, the average global surface air temperature for an entire month was more than 2°C (3.6°F) warmer than preindustrial levels. While two degrees might seem like a minor fluctuation, the real-world consequences are increasingly severe, impacting everything from food security to infrastructure.</p><h2>Beyond El Niño: The Human Factor</h2><p>While 2026 was a strong El Niño year, which naturally boosts temperatures, it is only part of the story. The fundamental driver of this warming is the human-induced greenhouse effect. Since the late 1800s, the large-scale burning of coal, oil, and natural gas has released carbon dioxide into the atmosphere. These gases trap infrared radiation that would otherwise escape into space, effectively wrapping the planet in a heat-retaining blanket.</p><p>Research suggests that human activities contributed roughly 1.2°C to 1.9°C of warming during the 2010s. While human-produced aerosols have provided a slight cooling effect by reflecting sunlight, they have not been enough to offset the warming caused by accumulated greenhouse gases, which linger in the atmosphere for centuries.</p><h2>Economic and Human Toll</h2><p>The year 2026 was defined by extreme weather events with devastating costs. The United States faced 21 separate 'billion-dollar disasters,' resulting in over $50 billion in damages and more than 200 lives lost. In Europe, severe summer heat waves were linked to approximately 50,000 excess deaths and an estimated $128 billion reduction in economic output.</p><p>In the Himalayas, a massive glacier collapse in August triggered flash floods in Nepal and China, claiming nearly 5,400 lives and causing $4.8 billion in recovery costs. While the direct link between climate change and specific disasters remains complex, warming is clearly increasing glacier instability, making such catastrophic events more frequent and dangerous.</p><h2>The Future Outlook</h2><p>The events of 2026 highlight the planet's disrupted energy balance. Earth is accumulating more heat than it radiates back into space, leading to more frequent heat waves, heavier rainfall, and rising sea levels. As we look forward, the data from 2026 serves as a critical indicator that the climate system is under unprecedented stress, requiring urgent attention to the drivers of global warming.</p>",
+    "highlights_ro": [
+      "În noiembrie 2026, temperatura medie globală a depășit pentru prima dată pragul de 2°C peste nivelul preindustrial.",
+      "Fenomenul El Niño a amplificat încălzirea cauzată de emisiile de gaze cu efect de seră acumulate istoric.",
+      "Impactul a inclus 21 de dezastre de miliarde de dolari în SUA și pierderi economice masive în Europa din cauza valurilor de căldură."
+    ],
+    "highlights_en": [
+      "In November 2026, global surface temperatures averaged more than 2°C above preindustrial levels for the first time.",
+      "The warming was driven by a combination of strong El Niño patterns and long-term greenhouse gas accumulation.",
+      "The year saw over $50 billion in damages in the US and massive economic losses across Europe due to extreme heat."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-20T12:05:36+00:00",
+    "source_names": [
+      "Ars Technica"
+    ],
+    "images": [
+      "assets/images/2026-12-20-2026-climate-record-analysis_1.jpg",
+      "assets/images/2026-12-20-2026-climate-record-analysis_2.jpg",
+      "assets/images/2026-12-20-2026-climate-record-analysis_3.jpg",
+      "assets/images/2026-12-20-2026-climate-record-analysis_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-19-essential-apple-tv-windows-settings",
     "slug_ro": "setari-esentiale-apple-tv-si-windows",
     "url": "https://www.engadget.com/2345315/use-keyboard-settings-apple-tv-4k-faster-typing/",

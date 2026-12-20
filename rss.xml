@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>2026: The Year Earth Crossed the 2°C Warming Threshold</title>
+    <link>https://cioc.online/en/posts/2026-12-20-2026-climate-record-analysis/</link>
+    <guid>https://cioc.online/en/posts/2026-12-20-2026-climate-record-analysis/</guid>
+    <description>In November 2026, Earth&#x27;s temperature exceeded 2°C above preindustrial levels. We analyze the causes, from El Niño to human-driven climate change.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-20-2026-climate-record-analysis_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Essential Apple TV and Windows Settings You Should Check</title>
     <link>https://cioc.online/en/posts/2026-12-19-essential-apple-tv-windows-settings/</link>
     <guid>https://cioc.online/en/posts/2026-12-19-essential-apple-tv-windows-settings/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-18-googlebooks-linux-apps-lab-support/</guid>
     <description>Google introduces Apps Lab for Googlebooks, enabling full desktop browser and Linux app support for better productivity.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-18-googlebooks-linux-apps-lab-support_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Apple Update: iPhone 18 Details and Vision Pro Outlook</title>
-    <link>https://cioc.online/en/posts/2026-12-18-apple-iphone-18-and-future-outlook/</link>
-    <guid>https://cioc.online/en/posts/2026-12-18-apple-iphone-18-and-future-outlook/</guid>
-    <description>We analyze the latest insights regarding the upcoming iPhone 18 and the future direction of Apple&#x27;s Vision Pro within the ecosystem.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-18-apple-iphone-18-and-future-outlook_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
