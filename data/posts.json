@@ -402,6 +402,42 @@
     ]
   },
   {
+    "slug": "2026-12-19-konami-data-breach-2-million-accounts",
+    "slug_ro": "breach-masiv-konami-2-milioane-conturi",
+    "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+    "category": "SECURITATE",
+    "virality_score": 6,
+    "focus_keyword_ro": "breach Konami",
+    "focus_keyword_en": "Konami data breach",
+    "title_ro": "Breach masiv la Konami: Peste 2 milioane de conturi afectate",
+    "title_en": "Konami Data Breach Impacts Over 2 Million Accounts",
+    "summary": "Konami confirms a security breach affecting 2.24 million user accounts and 6 million shipping records on its Konami Style store.",
+    "summary_ro": "Konami a confirmat o breșă de securitate ce a expus datele a peste 2,24 milioane de utilizatori ai magazinului Konami Style din Japonia.",
+    "summary_en": "Konami confirms a security breach affecting 2.24 million user accounts and 6 million shipping records on its Konami Style store.",
+    "body_ro": "<h2>Atac cibernetic asupra infrastructurii Konami</h2><p>Gigantul japonez din industria jocurilor video, Konami, a anunțat recent o breșă de securitate semnificativă care a vizat sistemele magazinului său online, Konami Style. Incidentul a expus datele clienților acumulate pe o perioadă extinsă, începând din anul 2003 și până în decembrie 2026.</p><p>Conform raportului oficial, atacatorii au reușit să acceseze baze de date ce conțin informații despre înregistrările utilizatorilor și istoricul tranzacțiilor de livrare. Impactul este considerabil: până la 2,24 milioane de înregistrări de conturi și aproximativ 6 milioane de înregistrări privind livrările au fost potențial compromise.</p><h2>Ce date au fost expuse?</h2><p>Deși cifrele par alarmante, Konami a clarificat natura datelor accesate. Înregistrările de livrare expuse conțin exclusiv nume, numere de telefon și adrese fizice. Compania a subliniat un aspect crucial pentru siguranța utilizatorilor: <strong>parolele nu au fost incluse în datele compromise</strong>, iar sistemele de plată au rămas intacte.</p><ul><li>Nu au fost expuse informații despre cardurile bancare.</li><li>Parolele utilizatorilor rămân securizate.</li><li>Atacatorii ar fi putut obține coduri de jocuri digitale deja vândute.</li></ul><h2>Măsuri luate și recomandări</h2><p>Imediat după detectarea accesului neautorizat, Konami a blocat accesul atacatorilor la rețea și a suspendat temporar serviciul afectat pentru a efectua lucrări de mentenanță de urgență. Compania a raportat incidentul Comisiei pentru Protecția Informațiilor Personale din Japonia și a demarat o investigație internă.</p><p>Utilizatorii afectați vor fi notificați individual prin e-mail. În acest context, Konami recomandă prudență maximă față de orice comunicare nesolicitată care pretinde a fi din partea companiei. Este esențial să nu accesați link-uri suspecte și să nu oferiți date personale în urma unor mesaje primite prin e-mail sau SMS care par a fi legate de acest incident.</p><h2>Contextul atacurilor asupra companiilor japoneze</h2><p>Acest incident nu este unul izolat în industria jocurilor din Japonia. În ultimele luni, alte companii majore au raportat breșe similare. Capcom a anunțat în octombrie compromiterea serviciului CAPCOM ID, afectând 11,7 milioane de conturi, în timp ce SEGA a raportat în noiembrie scurgerea adreselor de e-mail a 2,2 milioane de abonați prin intermediul unui furnizor terț.</p><p>Aceste evenimente subliniază vulnerabilitatea constantă a marilor conglomerate de divertisment în fața atacurilor cibernetice sofisticate, indiferent de măsurile de protecție implementate anterior.</p>",
+    "body_en": "<h2>Cyberattack on Konami Infrastructure</h2><p>Japanese gaming giant Konami has disclosed a significant security breach affecting its official online store, Konami Style. The incident involved unauthorized access to systems storing customer data dating back to 2003, spanning up to December 2026.</p><p>According to the company's official announcement, the breach impacts up to 2.24 million customer registration records and approximately 6 million shipping transaction records. The attackers may have also obtained digital game codes that had already been sold.</p><h2>What Data Was Exposed?</h2><p>While the scale of the breach is large, Konami has provided specific details regarding the nature of the exposed information. The shipping records involved contain only names, telephone numbers, and physical addresses. Crucially, the company confirmed that <strong>passwords were not included</strong> in the compromised data, and no credit card information was leaked.</p><ul><li>No financial or credit card data was accessed.</li><li>User account passwords remain secure.</li><li>The breach was limited to the Konami Style store infrastructure.</li></ul><h2>Response and Security Measures</h2><p>Upon detecting the unauthorized access, Konami immediately blocked the attackers from its network and suspended the affected service to initiate emergency maintenance. The company has reported the event to Japan's Personal Information Protection Commission and is currently conducting a thorough investigation.</p><p>Affected customers will be notified individually via email. Konami advises users to exercise extreme caution regarding unsolicited communications that may impersonate the company. Users are urged to refrain from clicking on suspicious links or disclosing personal information in response to emails or messages related to this incident.</p><h2>Broader Industry Context</h2><p>This incident follows a series of high-profile data breaches affecting major Japanese gaming companies in recent months. In October, Capcom reported a breach of its CAPCOM ID service, which exposed data associated with 11.7 million accounts. Similarly, in November, SEGA confirmed that a breach at a third-party newsletter provider exposed the email addresses of 2.2 million subscribers.</p><p>These recurring events highlight the persistent challenges faced by major entertainment conglomerates in securing their digital infrastructure against increasingly sophisticated cyber threats.</p>",
+    "highlights_ro": [
+      "Konami a suferit un atac cibernetic asupra magazinului online Konami Style.",
+      "Sunt afectate 2,24 milioane de conturi și 6 milioane de înregistrări de livrare din 2003 până în 2026.",
+      "Nu au fost compromise parole sau date bancare, conform declarațiilor oficiale ale companiei."
+    ],
+    "highlights_en": [
+      "Konami suffered a cyberattack on its official Konami Style online store.",
+      "Up to 2.24 million accounts and 6 million shipping records dating back to 2003 were exposed.",
+      "No passwords or credit card information were compromised in the incident."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-19T15:17:34+00:00",
+    "source_names": [
+      "BleepingComputer"
+    ],
+    "images": [
+      "assets/images/2026-12-19-konami-data-breach-2-million-accounts_1.jpg",
+      "assets/images/2026-12-19-konami-data-breach-2-million-accounts_2.jpg",
+      "assets/images/2026-12-19-konami-data-breach-2-million-accounts_3.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-19-verge-kids-gift-guide-2026",
     "slug_ro": "ghid-cadouri-tech-copii-2026",
     "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
