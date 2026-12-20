@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Proxies on Netflix and The Game Awards 2026 highlights</title>
+    <link>https://cioc.online/en/posts/2026-12-20-proxies-netflix-and-game-awards/</link>
+    <guid>https://cioc.online/en/posts/2026-12-20-proxies-netflix-and-game-awards/</guid>
+    <description>We review the Spanish thriller Proxies on Netflix and cover the biggest announcements and trailers from The Game Awards 2026.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-20-proxies-netflix-and-game-awards_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>2026: The Year Earth Crossed the 2°C Warming Threshold</title>
     <link>https://cioc.online/en/posts/2026-12-20-2026-climate-record-analysis/</link>
     <guid>https://cioc.online/en/posts/2026-12-20-2026-climate-record-analysis/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-19-arm-mali-g2-ultra-nx-gaming/</guid>
     <description>Arm introduces the Mali G2-Ultra NX GPU, bringing DLSS-like AI upscaling to Android for true 60 FPS mobile gaming.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-19-arm-mali-g2-ultra-nx-gaming_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Wix Locking Accounts and Claiming Ownership of Domains</title>
-    <link>https://cioc.online/en/posts/2026-12-19-wix-account-and-domain-lockouts/</link>
-    <guid>https://cioc.online/en/posts/2026-12-19-wix-account-and-domain-lockouts/</guid>
-    <description>Users report Wix locking accounts and claiming domain ownership following transaction refunds, causing significant operational issues.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-19-wix-account-and-domain-lockouts_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
