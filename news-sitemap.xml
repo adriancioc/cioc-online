@@ -24,6 +24,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-20-google-search-ai-photo-editing/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T12:00:19+00:00</news:publication_date>
+      <news:title>Edit Photos with AI Directly in Google Search: How It Works</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-20-google-search-ai-photo-editing/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T12:00:19+00:00</news:publication_date>
+      <news:title>Editare foto cu AI direct în Google Search: Cum funcționează</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-20-openai-solves-millennium-math-problem/</loc>
     <news:news>
       <news:publication>

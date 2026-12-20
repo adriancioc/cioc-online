@@ -37,6 +37,44 @@
     ]
   },
   {
+    "slug": "2026-12-20-google-search-ai-photo-editing",
+    "slug_ro": "editare-foto-ai-google-search",
+    "url": "https://www.androidauthority.com/google-search-ai-photo-editing-3748154/",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "editare foto AI Google Search",
+    "focus_keyword_en": "Google Search AI photo editing",
+    "title_ro": "Editare foto cu AI direct în Google Search: Cum funcționează",
+    "title_en": "Edit Photos with AI Directly in Google Search: How It Works",
+    "summary": "Google brings AI photo editing to Search and Lens. Learn how to use Nano Banana 3 for generative edits and understand its current limitations.",
+    "summary_ro": "Google introduce editarea foto prin AI în Google Search și Lens. Află cum poți modifica imagini folosind modelul Nano Banana 3 și care sunt limitele.",
+    "summary_en": "Google brings AI photo editing to Search and Lens. Learn how to use Nano Banana 3 for generative edits and understand its current limitations.",
+    "body_ro": "<h2>Editarea foto prin AI ajunge în Google Search</h2><p>Google a extins capabilitățile modelului său AI, Nano Banana 3, direct în interfața Google Search și Google Lens. Această funcție permite utilizatorilor să modifice fotografii folosind comenzi text, fără a fi nevoie de aplicații complexe de editare. Tot ce trebuie să faci este să accesezi butonul Create din Lens, să încarci o fotografie și să descrii modificările dorite.</p><h2>Cum poți folosi noile funcții</h2><p>Procesul este simplu: deschizi Google Lens, selectezi opțiunea Create și încarci imaginea dorită. AI-ul va procesa cerința ta și va genera o versiune modificată a fotografiei. Poți continua să rafinezi rezultatul prin comenzi suplimentare în fereastra de chat. Această metodă este ideală pentru vizualizarea unor idei de design interior sau pentru eliminarea obiectelor nedorite din peisaje, unde rezultatele sunt surprinzător de precise.</p><h2>Limitări tehnice și calitatea imaginii</h2><p>Deși tehnologia impresionează prin capacitatea de a înțelege instrucțiuni complexe, există probleme majore. În primul rând, rezoluția finală este limitată la aproximativ 1000 x 800 pixeli, ceea ce face ca imaginile să fie inutilizabile pentru print sau arhivare de înaltă calitate. În al doilea rând, AI-ul eșuează lamentabil când vine vorba de portrete. Trăsăturile feței sunt adesea distorsionate, rezultând persoane care nu seamănă cu subiectul original.</p><h2>Când să folosești acest instrument</h2><p>Google oferă gratuit până la 25 de editări pe zi, ceea ce este suficient pentru experimente rapide. Totuși, pentru corecții foto personale, cum ar fi pozele de familie, instrumentele consacrate precum Magic Editor din Google Photos rămân superioare. Nano Banana 3 este un instrument excelent pentru vizualizarea rapidă a unor concepte, dar nu înlocuiește încă editarea foto tradițională pentru utilizatorii care pun preț pe detalii și rezoluție.</p>",
+    "body_en": "<h2>AI Photo Editing Comes to Google Search</h2><p>Google has expanded the capabilities of its Nano Banana 3 AI model directly into the Google Search and Lens interface. This feature allows users to edit photos using text prompts, bypassing the need for complex editing software. By accessing the Create button within Lens, users can upload an image and describe the specific changes they want to see, making AI editing more accessible than ever.</p><h2>How to Use the New Features</h2><p>The workflow is straightforward: open Google Lens, select the Create option, and upload your photo. The AI processes your prompt and generates a modified version of the image. You can continue to refine the output with follow-up prompts in the chat window. This tool shines when visualizing interior design concepts or removing unwanted distractions from landscapes, where the model demonstrates impressive precision and consistency.</p><h2>Technical Limitations and Image Quality</h2><p>Despite the impressive ability to follow complex instructions, there are significant drawbacks. The final output resolution is capped at approximately 1000 x 800 pixels, rendering the images unsuitable for high-quality printing or archival purposes. Furthermore, the model struggles significantly with portraits. Facial features are often distorted, resulting in unrecognizable faces, regardless of how minor the other edits might be.</p><h2>When to Use This Tool</h2><p>Google allows up to 25 free edits per day, which is sufficient for quick experiments. However, for personal photo corrections, such as family portraits, established tools like Magic Editor in Google Photos remain superior. Nano Banana 3 is an excellent tool for rapid conceptual visualization, but it does not yet replace traditional photo editing for users who prioritize detail, resolution, and accurate facial representation.</p>",
+    "highlights_ro": [
+      "Google a integrat modelul Nano Banana 3 în Google Search și Lens pentru editare foto generativă.",
+      "Poți face până la 25 de editări zilnice gratuit, descriind modificările dorite prin comenzi text.",
+      "Rezoluția scăzută și dificultățile în redarea detaliilor fac funcția utilă pentru concepte, nu pentru portrete."
+    ],
+    "highlights_en": [
+      "Google integrated the Nano Banana 3 model into Google Search and Lens for generative photo editing.",
+      "Users get up to 25 free daily edits by describing changes through text prompts.",
+      "Low resolution and face distortion issues make it better for conceptual work than personal photos."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-20T12:00:19+00:00",
+    "source_names": [
+      "Android Authority"
+    ],
+    "images": [
+      "assets/images/2026-12-20-google-search-ai-photo-editing_1.jpg",
+      "assets/images/2026-12-20-google-search-ai-photo-editing_2.jpg",
+      "assets/images/2026-12-20-google-search-ai-photo-editing_3.jpg",
+      "assets/images/2026-12-20-google-search-ai-photo-editing_4.jpg",
+      "assets/images/2026-12-20-google-search-ai-photo-editing_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-20-openai-solves-millennium-math-problem",
     "slug_ro": "openai-rezolva-problema-matematica-mileniului",
     "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
