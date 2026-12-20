@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Immich: The Ultimate Self-Hosted Google Photos Alternative</title>
+    <link>https://cioc.online/en/posts/2026-12-20-immich-self-hosted-google-photos-alternative/</link>
+    <guid>https://cioc.online/en/posts/2026-12-20-immich-self-hosted-google-photos-alternative/</guid>
+    <description>Discover Immich, the powerful open-source platform for storing and organizing your photos without relying on big tech cloud services.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-20-immich-self-hosted-google-photos-alternative_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>3 New AI Features for Apple Watch You Should Try</title>
     <link>https://cioc.online/en/posts/2026-12-20-new-apple-watch-ai-features/</link>
     <guid>https://cioc.online/en/posts/2026-12-20-new-apple-watch-ai-features/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-19-1password-breach-fake-interview/</guid>
     <description>1Password suffered a security breach after a developer was tricked by a fake job interview. Learn how customer data was compromised.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-19-1password-breach-fake-interview_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Xiaomi 18 Pro: Is the new flagship worth it?</title>
-    <link>https://cioc.online/en/posts/2026-12-19-xiaomi-18-pro-flagship-review/</link>
-    <guid>https://cioc.online/en/posts/2026-12-19-xiaomi-18-pro-flagship-review/</guid>
-    <description>We analyze the Xiaomi 18 Pro: top specs, Snapdragon 8 Elite Gen 6 processor, and Leica camera performance. Is it worth the investment?</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-19-xiaomi-18-pro-flagship-review_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

@@ -1,5 +1,40 @@
 [
   {
+    "slug": "2026-12-20-immich-self-hosted-google-photos-alternative",
+    "slug_ro": "immich-alternativa-self-hosted-google-photos",
+    "url": "https://github.com/immich-app/immich",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "Immich",
+    "focus_keyword_en": "Immich",
+    "title_ro": "Immich: Alternativa self-hosted pentru Google Photos",
+    "title_en": "Immich: The Ultimate Self-Hosted Google Photos Alternative",
+    "summary": "Discover Immich, the powerful open-source platform for storing and organizing your photos without relying on big tech cloud services.",
+    "summary_ro": "Descopera Immich, solutia open-source pentru stocarea si organizarea fotografiilor tale, fara a depinde de cloud-ul marilor companii.",
+    "summary_en": "Discover Immich, the powerful open-source platform for storing and organizing your photos without relying on big tech cloud services.",
+    "body_ro": "<h2>Ce este Immich si de ce conteaza?</h2><p>In era in care serviciile de stocare in cloud devin tot mai scumpe si mai restrictive, Immich se impune ca o alternativa puternica si complet open-source. Aceasta platforma permite utilizatorilor sa isi construiasca propriul server de stocare a fotografiilor, oferind o experienta aproape identica cu cea oferita de Google Photos, dar cu control total asupra datelor.</p><p>Proiectul a castigat o popularitate imensa pe GitHub datorita usurintei in utilizare si a interfetei moderne. Spre deosebire de alte solutii, Immich nu este doar un simplu manager de fisiere, ci un ecosistem complet care include aplicatii mobile pentru iOS si Android, capabile sa faca backup automat in timp real pe serverul tau personal.</p><h2>Functionalitati principale si backup</h2><p>Pilonul central al Immich este siguranta datelor. Dezvoltatorii pun un accent major pe strategia de backup 3-2-1, incurajand utilizatorii sa isi protejeze amintirile digitale prin redundanta. Aplicatia suporta recunoasterea faciala, cautarea inteligenta si organizarea automata a albumelor, totul ruland local pe hardware-ul tau.</p><ul><li><strong>Backup automat:</strong> Aplicatia mobila sincronizeaza fotografiile imediat ce sunt capturate.</li><li><strong>Interfata intuitiva:</strong> Designul este curat, rapid si optimizat pentru navigare usoara.</li><li><strong>Control total:</strong> Datele tale nu parasesc niciodata reteaua ta locala sau serverul privat.</li></ul><h2>Cum poti incepe sa folosesti Immich</h2><p>Pentru a rula Immich, ai nevoie de un server care suporta Docker. Instalarea este documentata detaliat pe site-ul oficial, iar comunitatea ofera suport constant pentru configurari complexe. Este important de mentionat ca, fiind o solutie self-hosted, responsabilitatea mentenantei si a securitatii serverului revine exclusiv utilizatorului.</p><p>Daca esti pasionat de tehnologie si vrei sa scapi de abonamentele lunare pentru stocare, Immich reprezinta, probabil, cea mai matura si capabila solutie disponibila astazi. Este recomandat sa testezi platforma folosind instanta demo oferita de dezvoltatori inainte de a trece la o implementare permanenta pe propriul hardware.</p>",
+    "body_en": "<h2>What is Immich and why does it matter?</h2><p>In an era where cloud storage services are becoming increasingly expensive and restrictive, Immich has emerged as a powerful, fully open-source alternative. This platform allows users to build their own photo storage server, offering an experience nearly identical to Google Photos while maintaining total control over their data.</p><p>The project has gained immense popularity on GitHub due to its ease of use and modern interface. Unlike other solutions, Immich is not just a simple file manager; it is a complete ecosystem that includes mobile apps for iOS and Android, capable of real-time automatic backup to your personal server.</p><h2>Key features and backup</h2><p>The core pillar of Immich is data security. The developers place a major emphasis on the 3-2-1 backup strategy, encouraging users to protect their digital memories through redundancy. The app supports facial recognition, smart search, and automatic album organization, all running locally on your hardware.</p><ul><li><strong>Automatic Backup:</strong> The mobile app syncs photos as soon as they are captured.</li><li><strong>Intuitive Interface:</strong> The design is clean, fast, and optimized for easy navigation.</li><li><strong>Total Control:</strong> Your data never leaves your local network or private server.</li></ul><h2>How to get started with Immich</h2><p>To run Immich, you need a server that supports Docker. Installation is documented in detail on the official website, and the community provides constant support for complex setups. It is important to note that as a self-hosted solution, the responsibility for server maintenance and security rests entirely with the user.</p><p>If you are a tech enthusiast looking to ditch monthly storage subscriptions, Immich is arguably the most mature and capable solution available today. It is recommended to test the platform using the demo instance provided by the developers before moving to a permanent implementation on your own hardware.</p>",
+    "highlights_ro": [
+      "Immich este o platforma open-source pentru gestionarea fotografiilor si videoclipurilor.",
+      "Permite stocarea locala completa, oferind functionalitati similare cu Google Photos.",
+      "Este solutia ideala pentru utilizatorii care vor control total asupra datelor personale."
+    ],
+    "highlights_en": [
+      "Immich is an open-source platform for managing photos and videos.",
+      "It provides a complete local storage solution with features similar to Google Photos.",
+      "It is the ideal choice for users who want full control over their personal data."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-20T20:30:32.561989+00:00",
+    "source_names": [
+      "GitHub Trending"
+    ],
+    "images": [
+      "assets/images/2026-12-20-immich-self-hosted-google-photos-alternative_1.jpg",
+      "assets/images/2026-12-20-immich-self-hosted-google-photos-alternative_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-20-new-apple-watch-ai-features",
     "slug_ro": "functii-ai-apple-watch-noi",
     "url": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
