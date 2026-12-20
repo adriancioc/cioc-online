@@ -586,6 +586,40 @@
     ]
   },
   {
+    "slug": "2026-12-19-exhibitly-export-imessage-legal-pdf",
+    "slug_ro": "exhibitly-exporta-imessage-pdf-juridic",
+    "url": "https://9to5mac.com/2026/12/19/exhibitly-turns-iphone-text-messages-into-court-ready-pdfs-on-your-mac/",
+    "category": "APLICAȚII",
+    "virality_score": 6,
+    "focus_keyword_ro": "export iMessage PDF",
+    "focus_keyword_en": "export iMessage to PDF",
+    "title_ro": "Exhibitly transformă conversațiile iMessage în documente PDF juridice",
+    "title_en": "Exhibitly turns iMessage conversations into legal-ready PDFs",
+    "summary": "Learn how Exhibitly for Mac converts iPhone messages into organized PDF documents, perfect for legal evidence or professional archiving.",
+    "summary_ro": "Află cum aplicația Exhibitly pentru Mac convertește mesajele de pe iPhone în PDF-uri organizate, ideale pentru dovezi în instanță sau arhivare.",
+    "summary_en": "Learn how Exhibitly for Mac converts iPhone messages into organized PDF documents, perfect for legal evidence or professional archiving.",
+    "body_ro": "<h2>O soluție pentru arhivarea conversațiilor</h2><p>iMessage a devenit un instrument de comunicare esențial în mediul de afaceri, însă gestionarea acestor conversații atunci când devin dovezi în instanță este o provocare. Capturile de ecran obișnuite sunt adesea insuficiente, deoarece omit contextul, marcajele temporale sau informațiile despre expeditor. Aplicația Exhibitly pentru macOS vine să rezolve această problemă tehnică.</p><h2>Cum funcționează Exhibitly</h2><p>Spre deosebire de metodele clasice de export, Exhibitly citește direct din backup-urile de iPhone realizate prin Finder. Utilizatorii pot selecta conversații întregi, intervale de date specifice sau mesaje individuale. Aplicația generează un document PDF numerotat, un fișier Excel și un folder cu toate atașamentele originale, păstrând totul local pe Mac, fără a trimite datele în cloud.</p><h2>Securitate și integritate</h2><p>Un aspect crucial pentru utilizarea în scopuri juridice este integritatea datelor. Exhibitly atribuie fiecărui atașament un fingerprint SHA-256, generând o pagină de verificare care confirmă că fișierele nu au fost modificate după export. Aplicația funcționează în regim read-only, ceea ce înseamnă că backup-ul original rămâne intact. În plus, utilizatorii pot redacta informații sensibile, cum ar fi adrese sau date private, înainte de a finaliza exportul.</p><h2>Suport pentru WhatsApp și limitări</h2><p>Versiunea 1.1.0 a aplicației a adăugat suport și pentru conversațiile WhatsApp, fie prin fișiere exportate, fie direct din backup-ul iPhone. Este important de menționat că Exhibitly nu recuperează mesaje șterse și nu oferă consultanță juridică privind admisibilitatea probelor. Aplicația este un instrument de organizare și prezentare a dovezilor, facilitând munca departamentelor IT și a profesioniștilor care au nevoie de o arhivă digitală structurată și verificabilă.</p>",
+    "body_en": "<h2>A professional solution for message archiving</h2><p>iMessage has become a de facto business tool, but managing these conversations when they need to be produced as evidence is notoriously difficult. Standard screenshots often lack context, hide timestamps, and fail to provide a verifiable record. Exhibitly for macOS addresses this gap by providing a structured way to export message history.</p><h2>How Exhibitly works</h2><p>Exhibitly reads directly from iPhone backups created via Finder. Users can export entire threads, specific date ranges, or individual messages. The app generates a numbered PDF, an Excel file, and a folder containing all original attachments. Crucially, the entire process happens locally on your Mac, ensuring that sensitive data never leaves your device.</p><h2>Security and data integrity</h2><p>For legal or professional use, data integrity is paramount. Exhibitly assigns a SHA-256 fingerprint to every attachment and generates a verification page that lists the source databases and export settings. This allows anyone to confirm that the files have not been altered since the export. The app operates in a read-only mode, ensuring the original backup remains untouched. Users can also redact sensitive information, such as addresses or personal details, before finalizing the export.</p><h2>WhatsApp support and limitations</h2><p>Version 1.1.0 of the app introduced support for WhatsApp chats, either from exported chat files or directly from iPhone backups. It is important to note that Exhibitly does not recover deleted messages and does not determine the admissibility of evidence. It serves as a powerful tool for organizing and presenting existing data in a format that is easy to review and verify, making it an essential utility for IT departments and legal professionals.</p>",
+    "highlights_ro": [
+      "Exhibitly este o aplicație pentru Mac care transformă backup-urile de iPhone în documente PDF și Excel.",
+      "Include funcții de redacție, marcaje temporale, atașamente și semnături digitale SHA-256 pentru integritatea datelor.",
+      "Este o soluție offline, sigură, care nu modifică datele originale și oferă context complet conversațiilor."
+    ],
+    "highlights_en": [
+      "Exhibitly is a Mac app that converts iPhone backups into structured PDF and Excel files.",
+      "It includes redaction tools, timestamps, attachment support, and SHA-256 hashing for data integrity.",
+      "The app operates entirely offline and never modifies your original message database."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-19T14:25:00+00:00",
+    "source_names": [
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-19-exhibitly-export-imessage-legal-pdf_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-19-ios-27-3-released-features",
     "slug_ro": "ios-27-3-lansat-functii-noi",
     "url": "https://www.macrumors.com/2026/12/19/top-stories-ios-27-3-released/",
