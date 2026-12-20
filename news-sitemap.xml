@@ -398,6 +398,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-19-1password-breach-fake-interview/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T15:15:45+00:00</news:publication_date>
+      <news:title>1Password Breach: Fake Job Interview Leads to Customer Data Theft</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-19-1password-breach-fake-interview/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T15:15:45+00:00</news:publication_date>
+      <news:title>Breșă 1Password: Un interviu fals a dus la furtul datelor clienților</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-19-xiaomi-18-pro-flagship-review/</loc>
     <news:news>
       <news:publication>

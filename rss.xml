@@ -131,6 +131,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-19-konami-data-breach-2-million-accounts_1.jpg" medium="image" />
   </item>
   <item>
+    <title>1Password Breach: Fake Job Interview Leads to Customer Data Theft</title>
+    <link>https://cioc.online/en/posts/2026-12-19-1password-breach-fake-interview/</link>
+    <guid>https://cioc.online/en/posts/2026-12-19-1password-breach-fake-interview/</guid>
+    <description>1Password suffered a security breach after a developer was tricked by a fake job interview. Learn how customer data was compromised.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-19-1password-breach-fake-interview_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Xiaomi 18 Pro: Is the new flagship worth it?</title>
     <link>https://cioc.online/en/posts/2026-12-19-xiaomi-18-pro-flagship-review/</link>
     <guid>https://cioc.online/en/posts/2026-12-19-xiaomi-18-pro-flagship-review/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-19-critical-linux-kernel-flaw/</guid>
     <description>Google researchers found a new way to trigger a critical Linux kernel flaw without needing Multipath TCP. Patch is available.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-19-critical-linux-kernel-flaw_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Hidden Apple Maps and iOS 27 Features You Should Use</title>
-    <link>https://cioc.online/en/posts/2026-12-19-hidden-apple-maps-ios-27-features/</link>
-    <guid>https://cioc.online/en/posts/2026-12-19-hidden-apple-maps-ios-27-features/</guid>
-    <description>Master your iPhone with these hidden Apple Maps navigation tips and the new iOS 27 Call Context feature for better productivity.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-19-hidden-apple-maps-ios-27-features_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

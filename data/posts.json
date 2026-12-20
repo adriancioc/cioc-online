@@ -651,6 +651,46 @@
     ]
   },
   {
+    "slug": "2026-12-19-1password-breach-fake-interview",
+    "slug_ro": "1password-breach-interviu-fals",
+    "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+    "category": "SECURITATE",
+    "virality_score": 9,
+    "focus_keyword_ro": "1Password breșă securitate",
+    "focus_keyword_en": "1Password security breach",
+    "title_ro": "Breșă 1Password: Un interviu fals a dus la furtul datelor clienților",
+    "title_en": "1Password Breach: Fake Job Interview Leads to Customer Data Theft",
+    "summary": "1Password suffered a security breach after a developer was tricked by a fake job interview. Learn how customer data was compromised.",
+    "summary_ro": "1Password a suferit o breșă de securitate după ce un dezvoltator a fost păcălit la un interviu fals. Află cum au fost compromise datele clienților.",
+    "summary_en": "1Password suffered a security breach after a developer was tricked by a fake job interview. Learn how customer data was compromised.",
+    "body_ro": "<h2>Cum a început atacul asupra 1Password</h2><p>Un incident de securitate major a lovit 1Password, demonstrând cât de vulnerabile pot fi companiile tech în fața ingineriei sociale. Totul a început când un dezvoltator a fost contactat pe LinkedIn pentru un rol fictiv la o firmă fintech europeană. În timpul procesului de recrutare, acesta a descărcat un „test de codare” care conținea malware, compromițându-și computerul personal.</p><h2>Pivotarea către infrastructura corporativă</h2><p>Atacatorii au profitat de o conexiune SSH existentă pentru a trece de la dispozitivul personal la stația de lucru Linux a dezvoltatorului. Această mașină nu avea setul complet de unelte de securitate obligatorii, ceea ce a permis intrușilor să fure un token de autentificare GitHub CLI. Cu acest acces, atacatorii au clonat depozite private și au obținut secrete CI/CD.</p><h2>Impactul asupra clienților</h2><p>Codul malițios a fost introdus în producție prin bypass-ul regulilor de aprobare a tag-urilor. Timp de 24 de minute, atacatorii au avut acces la datele clienților, inclusiv nume, adrese de email, metadate de cont și token-uri de recuperare. 1Password a confirmat că datele furate provin exclusiv din mediul de operare din SUA. Compania a precizat că nu există dovezi că seifurile criptate cu parole au fost accesate.</p><h2>Măsuri drastice de securitate</h2><p>În urma acestui incident, 1Password a anunțat că va retrage complet dispozitivele Linux din flota sa internă. De asemenea, au fost revizuite procesele de deployment pentru a preveni rularea codului neaprobat. Incidentul servește drept avertisment pentru toate companiile tech: chiar și cele mai sigure platforme pot fi compromise prin erori umane și protocoale de securitate incomplete.</p>",
+    "body_en": "<h2>How the 1Password Attack Started</h2><p>A major security incident has hit 1Password, highlighting how vulnerable tech companies remain to sophisticated social engineering. The breach began when a developer was contacted on LinkedIn for a fake role at a major European fintech firm. During the application process, the developer downloaded a malicious coding challenge that infected their personal computer.</p><h2>Pivoting to Corporate Infrastructure</h2><p>The attackers leveraged an existing SSH connection to pivot from the infected personal device to the developer's corporate Linux machine. This machine lacked the full suite of mandatory security tools, allowing the intruders to steal a GitHub CLI authentication token. With this access, they cloned private repositories and obtained CI/CD secrets.</p><h2>Impact on Customers</h2><p>The malicious code was pushed to production by bypassing tag approval rules. For 24 minutes, the attackers had access to customer records, including names, email addresses, account metadata, and recovery tokens. 1Password confirmed that the stolen records were limited to its US environment. The company stated there is no evidence that encrypted password vaults were accessed or downloaded.</p><h2>Drastic Security Measures</h2><p>Following the incident, 1Password announced it is retiring all Linux devices from its internal fleet. The company has also overhauled its deployment processes to prevent unreviewed code from reaching production. This incident serves as a stark warning for the tech industry: even the most secure platforms can be compromised through human error and incomplete security protocols.</p>",
+    "highlights_ro": [
+      "Un dezvoltator 1Password a fost infectat cu malware printr-un interviu fals pe LinkedIn.",
+      "Atacatorii au accesat codul sursă și au extras date precum nume, email-uri și token-uri de recuperare.",
+      "1Password renunță la dispozitivele Linux interne și își revizuiește procesele de securitate CI/CD."
+    ],
+    "highlights_en": [
+      "A 1Password developer was infected with malware via a fake LinkedIn job interview.",
+      "Attackers gained access to source code and extracted customer names, emails, and recovery tokens.",
+      "1Password is retiring internal Linux devices and tightening CI/CD security protocols."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-19T15:15:45+00:00",
+    "source_names": [
+      "Hacker News Viral",
+      "BleepingComputer",
+      "The Hacker News"
+    ],
+    "images": [
+      "assets/images/2026-12-19-1password-breach-fake-interview_1.jpg",
+      "assets/images/2026-12-19-1password-breach-fake-interview_2.jpg",
+      "assets/images/2026-12-19-1password-breach-fake-interview_3.jpg",
+      "assets/images/2026-12-19-1password-breach-fake-interview_4.jpg",
+      "assets/images/2026-12-19-1password-breach-fake-interview_5.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-19-xiaomi-18-pro-flagship-review",
     "slug_ro": "xiaomi-18-pro-analiza-flagship",
     "url": "https://gadget.ro/5-motive-pentru-care-xiaomi-18-pro-merita-a-fi-luat-in-calcul-pentru-o-eventuala-achizitie-pe-zona-de-smartphone-uri-premium/",
