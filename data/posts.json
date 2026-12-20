@@ -257,6 +257,43 @@
     ]
   },
   {
+    "slug": "2026-12-19-amazon-super-saturday-holiday-deals",
+    "slug_ro": "amazon-super-saturday-reduceri-sezon",
+    "url": "https://www.macrumors.com/2026/12/19/amazons-super-saturday-sale/",
+    "category": "TECH",
+    "virality_score": 4,
+    "focus_keyword_ro": "reduceri Amazon Super Saturday",
+    "focus_keyword_en": "Amazon Super Saturday deals",
+    "title_ro": "Amazon lansează campania Super Saturday înainte de Crăciun",
+    "title_en": "Amazon Kicks Off Super Saturday Holiday Sale",
+    "summary": "Amazon has launched its Super Saturday event featuring deals on electronics and accessories. Here is what you need to know about the final holiday push.",
+    "summary_ro": "Amazon a început evenimentul Super Saturday cu reduceri la electronice și accesorii. Iată ce trebuie să știi despre ofertele de final de an.",
+    "summary_en": "Amazon has launched its Super Saturday event featuring deals on electronics and accessories. Here is what you need to know about the final holiday push.",
+    "body_ro": "<h2>Amazon marchează finalul cumpărăturilor de sărbători</h2><p>Amazon a lansat oficial evenimentul Super Saturday, o campanie de reduceri care marchează ultima sâmbătă disponibilă pentru cumpărăturile de ultim moment înainte de Crăciun. Această inițiativă aduce o varietate de oferte pe platforma americană, vizând categorii populare de produse electronice și accesorii.</p><h2>Ce categorii de produse sunt vizate</h2><p>Printre produsele care beneficiază de reduceri în cadrul acestui eveniment se numără televizoare de ultimă generație, încărcătoare pentru dispozitive mobile, căști audio și diverse titluri de jocuri video. De asemenea, oferta include și jucării sau alte idei de cadouri potrivite pentru sezonul festiv. Este un moment în care retailerul încearcă să lichideze stocurile înainte de finalul anului.</p><h2>Contextul ofertelor pentru utilizatorii din România</h2><p>Este important de menționat că aceste promoții sunt specifice platformei Amazon din Statele Unite. Pentru utilizatorii din România, disponibilitatea acestor oferte este limitată, având în vedere costurile de transport internațional și taxele vamale care pot anula beneficiile discounturilor. Deși platforma oferă o gamă largă de produse, campaniile de tip Super Saturday sunt gândite pentru piața nord-americană.</p><h2>Cum să navighezi ofertele de final de an</h2><p>Dacă ești în căutarea unor reduceri, este recomandat să verifici întotdeauna disponibilitatea livrării către România și să calculezi costul total, incluzând taxele de import. De multe ori, prețurile finale pot fi mai ridicate decât cele afișate inițial pe site-urile din afara Uniunii Europene. Pentru cumpărăturile de sărbători, rămâne esențială verificarea termenelor de livrare pentru a te asigura că produsele ajung la timp.</p>",
+    "body_en": "<h2>Amazon Launches Final Holiday Shopping Event</h2><p>Amazon has officially kicked off its Super Saturday event, marking the final Saturday for holiday shopping before Christmas arrives next week. This event is packed with gift ideas across numerous categories, aiming to capture the last-minute rush of shoppers looking for electronics and accessories.</p><h2>Key Categories on Sale</h2><p>The event features significant discounts on a wide range of products. Shoppers on the platform can find deals on TVs, chargers, headphones, video games, and toys. As the holiday season reaches its peak, Amazon is utilizing these promotions to drive traffic and clear inventory before the end of the calendar year.</p><h2>Understanding Regional Limitations</h2><p>It is important to note that these promotions are primarily targeted at the United States market. While the deals are extensive, international shoppers should be aware of shipping costs, import duties, and regional compatibility issues that may apply. For those outside the US, the perceived value of these discounts can often be offset by the logistics of cross-border shipping.</p><h2>Shopping Strategy for the Holidays</h2><p>When browsing through holiday sales, it is always wise to compare total costs, including shipping and taxes, rather than just the face value of the discount. As the holiday deadline approaches, shipping times become a critical factor. Ensuring that items can arrive before the festive period is essential for any last-minute shopping strategy.</p>",
+    "highlights_ro": [
+      "Amazon a dat startul campaniei Super Saturday, ultima sâmbătă de cumpărături înainte de Crăciun.",
+      "Reducerile vizează televizoare, încărcătoare, căști și jocuri video pe platforma americană.",
+      "Aceste promoții sunt adresate pieței din SUA și nu sunt disponibile direct în România."
+    ],
+    "highlights_en": [
+      "Amazon has kicked off its Super Saturday event, the final shopping Saturday before Christmas.",
+      "Discounts are available across categories including TVs, chargers, headphones, and video games.",
+      "These deals are primarily focused on the US market and carry specific regional limitations."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-19T15:39:08+00:00",
+    "source_names": [
+      "MacRumors"
+    ],
+    "images": [
+      "assets/images/2026-12-19-amazon-super-saturday-holiday-deals_1.jpg",
+      "assets/images/2026-12-19-amazon-super-saturday-holiday-deals_2.jpg",
+      "assets/images/2026-12-19-amazon-super-saturday-holiday-deals_3.jpg",
+      "assets/images/2026-12-19-amazon-super-saturday-holiday-deals_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-19-github-malware-fake-fixes",
     "slug_ro": "atac-malware-github-comentarii-false",
     "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",

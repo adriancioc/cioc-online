@@ -54,6 +54,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-19-best-netflix-movies-to-watch_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Amazon Kicks Off Super Saturday Holiday Sale</title>
+    <link>https://cioc.online/en/posts/2026-12-19-amazon-super-saturday-holiday-deals/</link>
+    <guid>https://cioc.online/en/posts/2026-12-19-amazon-super-saturday-holiday-deals/</guid>
+    <description>Amazon has launched its Super Saturday event featuring deals on electronics and accessories. Here is what you need to know about the final holiday push.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-19-amazon-super-saturday-holiday-deals_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>GitHub Malware Attack: Fake Fixes Push Malicious Code</title>
     <link>https://cioc.online/en/posts/2026-12-19-github-malware-fake-fixes/</link>
     <guid>https://cioc.online/en/posts/2026-12-19-github-malware-fake-fixes/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-18-samsung-galaxy-store-developer-warnings/</guid>
     <description>Samsung is updating Galaxy Store with clearer warnings for unverified apps. Learn how these new security requirements affect your device.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-18-samsung-galaxy-store-developer-warnings_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Gemini Skills: Improving AI Code Generation</title>
-    <link>https://cioc.online/en/posts/2026-12-18-gemini-skills-better-coding/</link>
-    <guid>https://cioc.online/en/posts/2026-12-18-gemini-skills-better-coding/</guid>
-    <description>Google releases Gemini Skills on GitHub to boost AI coding accuracy. Learn how to integrate these tools into your development workflow.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-18-gemini-skills-better-coding_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

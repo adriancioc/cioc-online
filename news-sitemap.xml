@@ -156,6 +156,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-19-amazon-super-saturday-holiday-deals/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T15:39:08+00:00</news:publication_date>
+      <news:title>Amazon Kicks Off Super Saturday Holiday Sale</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-19-amazon-super-saturday-holiday-deals/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T15:39:08+00:00</news:publication_date>
+      <news:title>Amazon lansează campania Super Saturday înainte de Crăciun</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-19-github-malware-fake-fixes/</loc>
     <news:news>
       <news:publication>
