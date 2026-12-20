@@ -12,6 +12,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-19-essential-apple-tv-windows-settings_1.jpg" medium="image" />
   </item>
   <item>
+    <title>Are you overpaying for Anthropic Claude API?</title>
+    <link>https://cioc.online/en/posts/2026-12-19-claude-api-cost-inefficiency/</link>
+    <guid>https://cioc.online/en/posts/2026-12-19-claude-api-cost-inefficiency/</guid>
+    <description>A deep dive into why Anthropic&#x27;s Claude API is significantly more expensive per task than OpenAI&#x27;s models due to token consumption.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-19-claude-api-cost-inefficiency_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple Developing Next-Generation AI Agents for Siri</title>
     <link>https://cioc.online/en/posts/2026-12-19-apple-developing-next-gen-siri-ai/</link>
     <guid>https://cioc.online/en/posts/2026-12-19-apple-developing-next-gen-siri-ai/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-18-ftc-doj-crackdown-ai-reverse-acquihires/</guid>
     <description>FTC and DOJ mandate antitrust reporting for reverse acquihires involving talent and technology, targeting major tech consolidation strategies.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-18-ftc-doj-crackdown-ai-reverse-acquihires_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Samsung adds new security warnings to Galaxy Store apps</title>
-    <link>https://cioc.online/en/posts/2026-12-18-samsung-galaxy-store-developer-warnings/</link>
-    <guid>https://cioc.online/en/posts/2026-12-18-samsung-galaxy-store-developer-warnings/</guid>
-    <description>Samsung is updating Galaxy Store with clearer warnings for unverified apps. Learn how these new security requirements affect your device.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-18-samsung-galaxy-store-developer-warnings_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
