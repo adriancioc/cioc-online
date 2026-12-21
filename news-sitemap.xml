@@ -24,6 +24,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-21-nvidia-launches-physicsnemo-ai/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T04:30:33.654378+00:00</news:publication_date>
+      <news:title>NVIDIA Launches PhysicsNeMo: Advanced AI for Physics</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-21-nvidia-launches-physicsnemo-ai/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T04:30:33.654378+00:00</news:publication_date>
+      <news:title>NVIDIA lansează PhysicsNeMo: AI avansat pentru simulări fizice</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-21-motorola-razr-flex-27-details/</loc>
     <news:news>
       <news:publication>

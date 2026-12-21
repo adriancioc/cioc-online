@@ -12,6 +12,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-21-samsung-teaser-ces-2027_1.jpg" medium="image" />
   </item>
   <item>
+    <title>NVIDIA Launches PhysicsNeMo: Advanced AI for Physics</title>
+    <link>https://cioc.online/en/posts/2026-12-21-nvidia-launches-physicsnemo-ai/</link>
+    <guid>https://cioc.online/en/posts/2026-12-21-nvidia-launches-physicsnemo-ai/</guid>
+    <description>NVIDIA introduces PhysicsNeMo, an open-source PyTorch framework for scientific machine learning and complex physics simulations.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-21-nvidia-launches-physicsnemo-ai_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Motorola Razr Flex 27: Everything We Know</title>
     <link>https://cioc.online/en/posts/2026-12-21-motorola-razr-flex-27-details/</link>
     <guid>https://cioc.online/en/posts/2026-12-21-motorola-razr-flex-27-details/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-19-samsung-galaxy-s26-ultra-us-deal/</guid>
     <description>The Samsung Galaxy S26 Ultra is back under $1,000 in the US. We analyze the current state of the flagship and the return of Nomad cases for Android.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-19-samsung-galaxy-s26-ultra-us-deal_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Opus 5.5 Refuses Bio-Adjacent Code: Safety Filter Issues</title>
-    <link>https://cioc.online/en/posts/2026-12-19-opus-5-5-bioinformatics-limitations/</link>
-    <guid>https://cioc.online/en/posts/2026-12-19-opus-5-5-bioinformatics-limitations/</guid>
-    <description>Users report that Opus 5.5 is blocking bioinformatics code due to overly aggressive safety filters, hindering scientific research workflows.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-19-opus-5-5-bioinformatics-limitations_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>

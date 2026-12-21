@@ -34,6 +34,41 @@
     ]
   },
   {
+    "slug": "2026-12-21-nvidia-launches-physicsnemo-ai",
+    "slug_ro": "nvidia-lanseaza-physicsnemo-ai-stiinta",
+    "url": "https://github.com/NVIDIA/physicsnemo",
+    "category": "AI",
+    "virality_score": 8,
+    "focus_keyword_ro": "NVIDIA PhysicsNeMo",
+    "focus_keyword_en": "NVIDIA PhysicsNeMo",
+    "title_ro": "NVIDIA lansează PhysicsNeMo: AI avansat pentru simulări fizice",
+    "title_en": "NVIDIA Launches PhysicsNeMo: Advanced AI for Physics",
+    "summary": "NVIDIA introduces PhysicsNeMo, an open-source PyTorch framework for scientific machine learning and complex physics simulations.",
+    "summary_ro": "NVIDIA a lansat PhysicsNeMo, un framework open-source bazat pe PyTorch pentru AI în știință, inginerie și simulări fizice complexe.",
+    "summary_en": "NVIDIA introduces PhysicsNeMo, an open-source PyTorch framework for scientific machine learning and complex physics simulations.",
+    "body_ro": "<h2>O nouă eră pentru AI în știință</h2><p>NVIDIA a făcut un pas important în domeniul inteligenței artificiale aplicate în știință prin lansarea PhysicsNeMo. Acest framework open-source, construit pe baza PyTorch, este conceput pentru a facilita dezvoltarea, antrenarea și scalarea modelelor de AI care simulează fenomene fizice complexe. Este o resursă esențială pentru cercetătorii și inginerii care lucrează în domeniul științelor computaționale.</p><h2>Ce aduce PhysicsNeMo pentru cercetători</h2><p>Framework-ul nu este doar o simplă bibliotecă de cod, ci un ecosistem complet. Acesta oferă componente reutilizabile și rețete de antrenament end-to-end, permițând utilizatorilor să adapteze modelele la datele și constrângerile lor specifice. PhysicsNeMo este structurat pe straturi, ceea ce înseamnă că fluxurile de lucru de nivel înalt pot refolosi blocuri de construcție științifice fundamentale fără a crea dependențe inutile.</p><p>Printre funcționalitățile cheie se numără suportul pentru diverse domenii fizice și o catalogare extinsă a modelelor. Utilizatorii pot alege familii de modele bazate pe modul în care sunt reprezentate datele lor, facilitând rezolvarea unor sarcini complexe de simulare. De asemenea, framework-ul include module experimentale, cum ar fi AeroJEPA, și utilitare pentru cuantificarea incertitudinii sau fine-tuning eficient prin tehnica LoRA.</p><h2>Integrare și performanță</h2><p>PhysicsNeMo este optimizat pentru a lucra cu infrastructura NVIDIA, oferind suport pentru CUDA 12 și 13. Arhitectura sa modulară permite o integrare ușoară în fluxurile de lucru existente, fiind compatibilă cu agenți de codare precum Claude Code sau Codex. Această flexibilitate este crucială pentru echipele care doresc să accelereze cercetarea în domenii precum dinamica fluidelor, structura materialelor sau alte aplicații de inginerie.</p><p>Prin lansarea acestui proiect ca open-source, NVIDIA își propune să standardizeze modul în care AI-ul este utilizat pentru a rezolva probleme de fizică, oferind comunității științifice instrumentele necesare pentru a depăși limitele simulărilor tradiționale. Documentația completă și exemplele disponibile pe GitHub oferă un punct de plecare solid pentru oricine dorește să exploreze potențialul AI-ului în știință.</p>",
+    "body_en": "<h2>A New Era for AI in Science</h2><p>NVIDIA has taken a significant step in the field of artificial intelligence applied to science with the launch of PhysicsNeMo. This open-source framework, built on PyTorch, is designed to facilitate the development, training, and scaling of AI models that simulate complex physical phenomena. It is an essential resource for researchers and engineers working in computational sciences.</p><h2>What PhysicsNeMo Brings to Researchers</h2><p>The framework is not just a simple code library but a complete ecosystem. It provides reusable components and end-to-end training recipes, allowing users to adapt models to their specific data and constraints. PhysicsNeMo is layered, meaning high-level workflows can reuse fundamental scientific building blocks without creating unnecessary dependencies.</p><p>Key features include support for various physical domains and an extensive model catalog. Users can choose model families based on how their data is represented, making it easier to solve complex simulation tasks. The framework also includes experimental modules, such as AeroJEPA, and utilities for uncertainty quantification or efficient fine-tuning using LoRA techniques.</p><h2>Integration and Performance</h2><p>PhysicsNeMo is optimized to work with NVIDIA infrastructure, offering support for CUDA 12 and 13. Its modular architecture allows for easy integration into existing workflows, being compatible with coding agents like Claude Code or Codex. This flexibility is crucial for teams looking to accelerate research in fields such as fluid dynamics, material structure, or other engineering applications.</p><p>By releasing this project as open-source, NVIDIA aims to standardize how AI is used to solve physics problems, providing the scientific community with the tools needed to push the boundaries of traditional simulations. The full documentation and examples available on GitHub provide a solid starting point for anyone looking to explore the potential of AI in science.</p>",
+    "highlights_ro": [
+      "NVIDIA a lansat PhysicsNeMo, un nou framework open-source bazat pe PyTorch.",
+      "Instrumentul este dedicat cercetării științifice, ingineriei și simulărilor fizice complexe prin machine learning.",
+      "PhysicsNeMo oferă componente reutilizabile și rețete de antrenament pentru modele AI specializate."
+    ],
+    "highlights_en": [
+      "NVIDIA has released PhysicsNeMo, a new open-source framework based on PyTorch.",
+      "The tool is designed for scientific research, engineering, and complex physics simulations using machine learning.",
+      "PhysicsNeMo provides reusable library components and end-to-end training recipes for AI models."
+    ],
+    "story_type": "official_launch",
+    "published_at": "2026-12-21T04:30:33.654378+00:00",
+    "source_names": [
+      "GitHub Trending"
+    ],
+    "images": [
+      "assets/images/2026-12-21-nvidia-launches-physicsnemo-ai_1.jpg",
+      "assets/images/2026-12-21-nvidia-launches-physicsnemo-ai_2.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-21-motorola-razr-flex-27-details",
     "slug_ro": "motorola-razr-flex-27-detalii",
     "url": "https://www.androidauthority.com/motorola-razr-flex-27-hands-on-video-leak-3748510/",
