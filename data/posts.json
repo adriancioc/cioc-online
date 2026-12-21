@@ -108,6 +108,43 @@
     ]
   },
   {
+    "slug": "2026-12-20-apple-ios-hidden-word-list",
+    "slug_ro": "lista-secreta-cuvinte-blocate-ios",
+    "url": "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/",
+    "category": "APLICAȚII",
+    "virality_score": 8,
+    "focus_keyword_ro": "lista secreta iOS",
+    "focus_keyword_en": "Apple iOS hidden list",
+    "title_ro": "Lista secretă din iOS: Apple blochează 100.000 de cuvinte",
+    "title_en": "Apple's Secret iOS List: 100,000 Blocked Words",
+    "summary": "A hidden list in iOS prevents the keyboard from suggesting over 100,000 words and phrases. Here is what you need to know about the 'gray list'.",
+    "summary_ro": "O listă ascunsă în iOS conține peste 100.000 de cuvinte și fraze pe care tastatura Apple refuză să le sugereze. Află ce este 'gray list'.",
+    "summary_en": "A hidden list in iOS prevents the keyboard from suggesting over 100,000 words and phrases. Here is what you need to know about the 'gray list'.",
+    "body_ro": "<h2>Ce este lista ascunsă din iOS?</h2><p>Utilizatorii de iPhone care folosesc funcția de autocompletare au observat de mult timp că anumite cuvinte sau fraze pur și simplu nu apar în sugestii, indiferent cât de des sunt folosite. Un cercetător independent a confirmat recent existența unei liste masive, denumită intern 'gray list', care conține aproximativ 100.000 de intrări pe care sistemul de operare Apple refuză să le sugereze.</p><p>Această descoperire a fost facilitată de utilizarea instrumentelor de AI, precum Claude Code și Codex, care au ajutat la scanarea fișierelor de sistem. Deși Apple nu a recunoscut oficial existența acestei liste, datele arată că aceasta crește constant cu fiecare actualizare majoră de iOS, ajungând la peste 4.500 de intrări doar pentru limba engleză în versiunea iOS 27.</p><h2>Ce conține această listă?</h2><p>Conținutul listei este variat și, pe alocuri, surprinzător. Majoritatea termenilor blocați sunt legați de conținut sexual, droguri sau violență, ceea ce ar putea fi justificat prin dorința Apple de a menține un mediu sigur pentru utilizatori. Totuși, lista include și numeroase fraze politice sensibile, cum ar fi 'Tibetan independence', 'United Ireland' sau diverse sloganuri politice americane.</p><p>Mai mult, există și intrări care par să nu aibă o logică evidentă, precum 'Santa isn't real' sau 'iMessage isn't working'. Acestea sugerează că Apple a intervenit manual pentru a filtra anumite sugestii, fie pentru a proteja copiii, fie pentru a evita problemele de suport tehnic sau controversele publice.</p><h2>Poți dezactiva aceste restricții?</h2><p>Este important de reținut că această listă nu blochează scrierea cuvintelor, ci doar sugestiile automate (predictive text). Poți tasta în continuare orice cuvânt dorești, iar iPhone-ul nu va cenzura mesajul tău final. Apple a declarat pentru Reuters că tastatura este concepută pentru a evita sugestiile care pot fi considerate nepotrivite sau ofensatoare.</p><p>Dacă preferi să ai control total asupra a ceea ce îți sugerează telefonul, poți dezactiva complet funcția de predicție. Pentru a face acest lucru, accesează <strong>Configurări > General > Tastatură</strong> și dezactivează opțiunea <strong>Predictive Text</strong>. Deși vei pierde sugestiile de cuvinte, vei elimina orice intervenție a algoritmului Apple în modul în care scrii.</p>",
+    "body_en": "<h2>What is the iOS 'Gray List'?</h2><p>iPhone users who rely on predictive text have long noticed that certain words or phrases never appear in the suggestion bar. A researcher has recently confirmed the existence of a massive 'gray list' embedded within Apple's operating system, containing roughly 100,000 entries that the system is programmed to ignore.</p><p>The discovery was made using AI tools like Claude Code and Codex to analyze system files. While Apple has never publicly disclosed this list, it is clear that it grows with every major iOS update. For instance, the English-language portion of the list has expanded from 1,700 phrases in 2020 to over 4,500 in iOS 27.</p><h2>What is on the list?</h2><p>The content of this hidden database is surprisingly broad. While the majority of entries are related to sex, drugs, or violence—likely an attempt by Apple to maintain a 'safe' user experience—the list also includes numerous politically sensitive phrases. Terms like 'Tibetan independence', 'United Ireland', and various political slogans are all excluded from predictive text.</p><p>Perhaps more interesting are the everyday phrases that made the cut, such as 'Santa isn't real' or 'iMessage isn't working'. These inclusions suggest that Apple has manually curated the list for various reasons, ranging from protecting children's holiday beliefs to potentially reducing support-related queries.</p><h2>Can you disable these restrictions?</h2><p>It is crucial to understand that this list does not prevent you from typing these words; it only prevents the keyboard from suggesting them. You can still type anything you want, and your iPhone will not censor your final message. Apple stated that the keyboard is designed to avoid suggesting words that might be inappropriate or offensive.</p><p>If you prefer to have full control over your typing experience, you can disable predictive text entirely. To do this, go to <strong>Settings > General > Keyboard</strong> and toggle off <strong>Predictive Text</strong>. While you will lose the convenience of word suggestions, you will effectively bypass any algorithmic interference from Apple's hidden list.</p>",
+    "highlights_ro": [
+      "Un cercetător a descoperit o listă ascunsă de 100.000 de cuvinte și fraze pe care tastatura iOS refuză să le autocompleteze.",
+      "Lista include termeni politici, sensibili, dar și fraze banale precum 'Santa isn't real'.",
+      "Apple susține că măsura este menită să evite sugestiile ofensatoare, deși utilizatorii pot tasta manual orice cuvânt."
+    ],
+    "highlights_en": [
+      "A researcher discovered a hidden list of 100,000 words and phrases that Apple's iOS keyboard refuses to suggest.",
+      "The list includes political terms, sensitive topics, and even everyday phrases like 'Santa isn't real'.",
+      "Apple claims the feature is designed to avoid offensive suggestions, though users can still type any word manually."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-20T20:30:00+00:00",
+    "source_names": [
+      "Engadget"
+    ],
+    "images": [
+      "assets/images/2026-12-20-apple-ios-hidden-word-list_1.jpg",
+      "assets/images/2026-12-20-apple-ios-hidden-word-list_2.jpg",
+      "assets/images/2026-12-20-apple-ios-hidden-word-list_3.jpg",
+      "assets/images/2026-12-20-apple-ios-hidden-word-list_4.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-20-how-to-watch-the-other-bennet",
     "slug_ro": "cum-vezi-the-other-bennet-sister",
     "url": "https://www.tomsguide.com/entertainment/streaming/the-simple-way-to-watch-the-other-bennet-sister-christmas-special-episode-2",
