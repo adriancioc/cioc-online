@@ -5,6 +5,13 @@
   <link>https://cioc.online/en/</link>
   <description>Technology news and AI updates</description>
   <item>
+    <title>Motorola Razr Flex 27: Everything We Know</title>
+    <link>https://cioc.online/en/posts/2026-12-21-motorola-razr-flex-27-details/</link>
+    <guid>https://cioc.online/en/posts/2026-12-21-motorola-razr-flex-27-details/</guid>
+    <description>Motorola Razr Flex 27 launches January 6. Discover specs, unique textured design, and pricing for the new flagship foldable.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-21-motorola-razr-flex-27-details_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Immich: The Ultimate Self-Hosted Google Photos Alternative</title>
     <link>https://cioc.online/en/posts/2026-12-20-immich-self-hosted-google-photos-alternative/</link>
     <guid>https://cioc.online/en/posts/2026-12-20-immich-self-hosted-google-photos-alternative/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-19-github-malware-fake-fixes/</guid>
     <description>Attackers are using fake GitHub issue comments to trick developers into running malicious PowerShell commands. Stay safe with these tips.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-19-github-malware-fake-fixes_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Konami Data Breach Impacts Over 2 Million Accounts</title>
-    <link>https://cioc.online/en/posts/2026-12-19-konami-data-breach-2-million-accounts/</link>
-    <guid>https://cioc.online/en/posts/2026-12-19-konami-data-breach-2-million-accounts/</guid>
-    <description>Konami confirms a security breach affecting 2.24 million user accounts and 6 million shipping records on its Konami Style store.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-19-konami-data-breach-2-million-accounts_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
