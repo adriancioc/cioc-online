@@ -73,6 +73,40 @@
     ]
   },
   {
+    "slug": "2026-12-20-belkin-magsafe-wallet-iphone-duo",
+    "slug_ro": "portofel-magsafe-belkin-iphone-duo",
+    "url": "https://9to5mac.com/2026/12/20/belkin-magsafe-wallet-made-for-iphone-duo-hands-on/",
+    "category": "GADGETURI",
+    "virality_score": 5,
+    "focus_keyword_ro": "portofel MagSafe Belkin iPhone Duo",
+    "focus_keyword_en": "Belkin MagSafe wallet iPhone Duo",
+    "title_ro": "Portofel MagSafe Belkin pentru iPhone Duo: Design și funcționalitate",
+    "title_en": "Belkin MagSafe Wallet for iPhone Duo: Hands-on Review",
+    "summary": "Belkin releases a dedicated MagSafe wallet for iPhone Duo featuring a kickstand and 4-card capacity. Here is our take on the design and usability.",
+    "summary_ro": "Belkin lansează un portofel MagSafe dedicat iPhone Duo, cu suport tip kickstand și capacitate de 4 carduri. Află detaliile și compromisurile acestui accesoriu.",
+    "summary_en": "Belkin releases a dedicated MagSafe wallet for iPhone Duo featuring a kickstand and 4-card capacity. Here is our take on the design and usability.",
+    "body_ro": "<h2>Un accesoriu dedicat pentru iPhone Duo</h2><p>iPhone Duo a introdus un format mai compact, care a creat probleme de compatibilitate cu majoritatea accesoriilor MagSafe existente pe piață. Belkin, unul dintre cei mai importanți producători de accesorii pentru ecosistemul Apple, a lansat recent o soluție dedicată: un portofel MagSafe creat special pentru dimensiunile acestui model.</p><p>Acest portofel nu doar că se aliniază perfect cu spatele telefonului, dar adaugă și funcționalitate suplimentară, transformând dispozitivul într-un suport pentru vizionarea conținutului media.</p><h2>Design și capacitate de stocare</h2><p>Construit din piele, portofelul oferă o senzație premium și o durabilitate ridicată. În ciuda dimensiunilor sale reduse, acesta poate găzdui până la 4 carduri, o capacitate impresionantă pentru un accesoriu de acest tip. Totuși, utilizatorii trebuie să ia în calcul grosimea totală a ansamblului. Deoarece iPhone Duo este deja un telefon mai gros, adăugarea portofelului poate face ca dispozitivul să se simtă destul de voluminos în mână, aproape ca o „cărămidă”.</p><h2>Compromisuri de utilizare</h2><p>Funcția de kickstand este utilă, dar vine cu o problemă minoră de design. Datorită formei compacte a portofelului, acesta ajunge foarte aproape de modulul camerei foto. În practică, acest lucru înseamnă că ajustarea unghiului de înclinare a suportului este dificilă cât timp portofelul este atașat magnetic pe spatele telefonului.</p><p>Utilizatorii sunt nevoiți, în multe situații, să detașeze portofelul pentru a ajusta kickstand-ul, un compromis care poate deveni frustrant în utilizarea zilnică. Deși nu există o soluție evidentă pentru acest design fără a schimba radical forma kickstand-ului, este un aspect important de luat în considerare înainte de achiziție.</p><h2>Concluzii</h2><p>Pentru posesorii de iPhone Duo care caută o soluție de stocare a cardurilor cu funcție de suport integrat, opțiunea de la Belkin rămâne una dintre cele mai solide alegeri disponibile momentan. Produsul este disponibil în variantele de culoare negru și maro, oferind un echilibru între estetică și utilitate practică, în ciuda limitărilor impuse de form factor-ul telefonului.</p>",
+    "body_en": "<h2>A Tailored Accessory for iPhone Duo</h2><p>The iPhone Duo's unique, compact form factor has rendered many existing MagSafe accessories incompatible. Belkin has stepped in to address this gap with a new MagSafe wallet specifically engineered for the device. This accessory aims to provide both storage and utility without compromising the aesthetic of the phone.</p><p>By matching the height of the iPhone Duo, the wallet integrates seamlessly, offering a dedicated solution for users who want to carry essentials while maintaining the phone's compact footprint.</p><h2>Design and Storage Capabilities</h2><p>Crafted from leather, the wallet offers a premium feel and durable construction. Despite its smaller size compared to standard MagSafe wallets, it manages to hold up to 4 cards. However, users should be aware of the added thickness. Since the iPhone Duo itself is relatively thick, attaching the wallet makes the device feel significantly bulkier, which might not suit everyone's preference for a slim profile.</p><h2>Usability and Design Trade-offs</h2><p>The integrated kickstand is a welcome addition, allowing users to prop up their phone for media consumption. However, there is a minor design issue: because the wallet is shorter to fit the iPhone Duo, it sits very close to the camera bump. This proximity makes it difficult to adjust the kickstand angle while the wallet is attached to the phone.</p><p>In practice, users often need to detach the wallet to adjust the kickstand, which is a slight inconvenience. While this seems to be an inherent design limitation given the phone's dimensions, it is something potential buyers should keep in mind.</p><h2>Final Verdict</h2><p>If you are looking for a high-capacity, leather MagSafe wallet with a kickstand for your iPhone Duo, the Belkin option is currently one of the best bets on the market. It is available in black and brown, providing a functional, if slightly bulky, solution for those who prioritize utility and card storage over a slim device profile.</p>",
+    "highlights_ro": [
+      "Belkin a lansat un portofel MagSafe special conceput pentru dimensiunile reduse ale noului iPhone Duo.",
+      "Accesoriul este realizat din piele, include un suport tip kickstand și poate stoca până la 4 carduri simultan.",
+      "Designul compact vine cu un compromis: interacțiunea cu modulul camerei poate îngreuna ajustarea suportului."
+    ],
+    "highlights_en": [
+      "Belkin has introduced a MagSafe wallet specifically designed for the compact form factor of the iPhone Duo.",
+      "The leather accessory features a built-in kickstand and holds up to 4 cards securely.",
+      "The compact design causes some friction with the camera bump, making kickstand adjustments slightly cumbersome."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-20T23:40:00+00:00",
+    "source_names": [
+      "9to5Mac"
+    ],
+    "images": [
+      "assets/images/2026-12-20-belkin-magsafe-wallet-iphone-duo_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-20-immich-self-hosted-google-photos-alternative",
     "slug_ro": "immich-alternativa-self-hosted-google-photos",
     "url": "https://github.com/immich-app/immich",
