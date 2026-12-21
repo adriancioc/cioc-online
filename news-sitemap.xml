@@ -266,6 +266,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-20-google-2026-year-in-review/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T16:56:26+00:00</news:publication_date>
+      <news:title>Google 2026 Review: The Year of Catching Up</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-20-google-2026-year-in-review/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T16:56:26+00:00</news:publication_date>
+      <news:title>Bilanț Google 2026: Anul în care gigantul a recuperat terenul</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-20-proxies-netflix-and-game-awards/</loc>
     <news:news>
       <news:publication>

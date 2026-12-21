@@ -426,6 +426,40 @@
     ]
   },
   {
+    "slug": "2026-12-20-google-2026-year-in-review",
+    "slug_ro": "bilant-google-2026-anul-recuperarii",
+    "url": "https://9to5google.com/2026/12/20/2026-was-the-year-google-caught-up/",
+    "category": "TECH",
+    "virality_score": 6,
+    "focus_keyword_ro": "Google 2026",
+    "focus_keyword_en": "Google 2026 review",
+    "title_ro": "Bilanț Google 2026: Anul în care gigantul a recuperat terenul",
+    "title_en": "Google 2026 Review: The Year of Catching Up",
+    "summary": "We analyze Google's 2026 journey: from Gemini in Siri to Pixel 11, Waymo challenges, and the evolution of Android.",
+    "summary_ro": "Analizăm parcursul Google în 2026: de la integrarea Gemini în Siri și lansarea Pixel 11, până la provocările Waymo și evoluția Android.",
+    "summary_en": "We analyze Google's 2026 journey: from Gemini in Siri to Pixel 11, Waymo challenges, and the evolution of Android.",
+    "body_ro": "<h2>Un an de transformări pentru Google</h2><p>Anul 2026 a fost unul atipic pentru Google, un gigant care a început perioada sub semnul succesului Gemini 3 Pro și al unui parteneriat strategic cu Apple, dar care a fost nevoit să recupereze teren pe parcurs. Deși divizia de publicitate a continuat să genereze venituri record, schimbările aduse produsului Search au început să influențeze ritmul de creștere al companiei.</p><h2>Hardware: De la Pixel 10a la Googlebooks</h2><p>Strategia hardware a fost intensă. Pixel 10a a deschis anul în februarie, fiind un dispozitiv solid, dar care a suferit din cauza majorărilor de preț ulterioare. Ulterior, lansarea seriei Pixel 11 în august a adus patru modele bazate pe procesorul Tensor G6, cu prețuri de pornire de 899 USD (aprox. 850 EUR) pentru modelul de bază și 1.099 USD (aprox. 1.040 EUR) pentru varianta Pro.</p><p>O noutate surprinzătoare a fost lansarea Googlebooks în septembrie, un hibrid între ChromeOS și Android. Deși conceptul este ambițios, primele impresii au fost rezervate din cauza software-ului nefinisat, care a pus sub semnul întrebării prețul de pornire de 899 USD.</p><h2>Evoluția AI și provocările Waymo</h2><p>Gemini a fost pilonul central al anului. De la integrarea în Siri, anunțată în ianuarie, până la lansările succesive ale versiunii Gemini 4 (Argon, Carbon, Hydrogen și Neon), Google a demonstrat că poate ține pasul cu OpenAI și Anthropic. Versiunea Neon, lansată în noiembrie, a fost un punct de cotitură care a ajutat compania să recupereze avantajul tehnologic.</p><p>Pe de altă parte, divizia Waymo a avut un an agitat. Deși a atras investiții de 16 miliarde USD, compania s-a lovit de probleme serioase de siguranță. În noiembrie, autoritățile din California au interzis accesul vehiculelor Waymo pe autostrăzi, după mai multe incidente în zonele de construcții, marcând un obstacol major în planurile de expansiune globală.</p><h2>Concluzii pentru viitor</h2><p>2026 a demonstrat că Google rămâne un jucător dominant, dar vulnerabil în fața competiției acerbe. Integrarea AI-ului în fiecare aspect al ecosistemului său, de la Android 17 la noile ochelari inteligenți lansați în noiembrie, arată o direcție clară. Totuși, succesul pe termen lung va depinde de capacitatea companiei de a livra software stabil și de a naviga prin reglementările stricte privind siguranța și concurența.</p>",
+    "body_en": "<h2>A year of transformation for Google</h2><p>2026 was an unusual year for Google, a giant that started the period riding the success of Gemini 3 Pro and a massive deal with Apple, but found itself playing catch-up as the year progressed. While the ad business continued to rake in massive cash, moves to disrupt the core search product began to impact the company's growth metrics.</p><h2>Hardware: From Pixel 10a to Googlebooks</h2><p>The hardware strategy was aggressive. The Pixel 10a kicked off the year in February, serving as a solid device that struggled later due to price hikes. The Pixel 11 series followed in August, featuring four models powered by the Tensor G6 chip, with base pricing starting at 899 USD (approx. 850 EUR) and the Pro model at 1,099 USD (approx. 1,040 EUR).</p><p>A notable surprise was the launch of Googlebooks in September, a consolidation of ChromeOS and Android. Despite the ambitious concept, early impressions were rough, with unfinished software failing to justify the 899 USD starting price tag.</p><h2>AI Evolution and Waymo's Roadblocks</h2><p>Gemini remained the central pillar. From the Siri integration announced in January to the successive launches of Gemini 4 (Argon, Carbon, Hydrogen, and Neon), Google proved it could keep pace with OpenAI and Anthropic. The Neon release in November was a turning point that helped the company regain its state-of-the-art AI status.</p><p>Conversely, the Waymo division had a bumpy year. Despite raising 16 billion USD in funding, the company faced significant safety concerns. In November, California regulators barred Waymo from state freeways following several incidents in construction zones, marking a major hurdle for its global expansion plans.</p><h2>Looking Ahead</h2><p>2026 proved that Google remains a dominant player, yet vulnerable to fierce competition. The integration of AI into every aspect of its ecosystem, from Android 17 to the new intelligent eyewear launched in November, shows a clear path forward. However, long-term success will depend on the company's ability to deliver stable software and navigate increasingly strict safety and antitrust regulations.</p>",
+    "highlights_ro": [
+      "Google a parcurs un 2026 marcat de integrarea AI în ecosistemul Apple și lansări hardware intense.",
+      "Pixel 11 și noile Googlebooks au definit strategia hardware, în timp ce Gemini a evoluat rapid prin versiuni noi.",
+      "Waymo a atras investiții masive, dar s-a confruntat cu interdicții pe autostrăzile din California din motive de siguranță."
+    ],
+    "highlights_en": [
+      "Google had a turbulent 2026, focusing on AI integration with Apple and new hardware releases.",
+      "Pixel 11 and Googlebooks defined the hardware strategy, while Gemini 4 saw rapid iterations.",
+      "Waymo secured massive funding but faced significant regulatory hurdles regarding highway safety."
+    ],
+    "story_type": "general_tech",
+    "published_at": "2026-12-20T16:56:26+00:00",
+    "source_names": [
+      "9to5Google"
+    ],
+    "images": [
+      "assets/images/2026-12-20-google-2026-year-in-review_1.jpg"
+    ]
+  },
+  {
     "slug": "2026-12-20-proxies-netflix-and-game-awards",
     "slug_ro": "proxies-netflix-si-the-game-awards",
     "url": "https://gadget.ro/am-vazut-proxies-in-numele-altcuiva-pe-netflix-si-cred-ca-este-unul-dintre-cele-mai-bune-filme-lansate-de-platforma-in-2026/",
