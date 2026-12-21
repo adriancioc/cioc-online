@@ -54,6 +54,13 @@
     <media:content url="https://cioc.online/assets/images/2026-12-20-samsung-galaxy-studio-buds-active-certified_1.jpg" medium="image" />
   </item>
   <item>
+    <title>A 17-Year-Old macOS Bug Found in System Utilities</title>
+    <link>https://cioc.online/en/posts/2026-12-20-17-year-old-macos-bug/</link>
+    <guid>https://cioc.online/en/posts/2026-12-20-17-year-old-macos-bug/</guid>
+    <description>A long-standing bug in macOS &#x27;install -C&#x27; utility makes compressed HFS files appear empty. Here is the technical breakdown of the 17-year-old issue.</description>
+    <media:content url="https://cioc.online/assets/images/2026-12-20-17-year-old-macos-bug_1.jpg" medium="image" />
+  </item>
+  <item>
     <title>Apple to open iPhone features to third-party watches in Japan</title>
     <link>https://cioc.online/en/posts/2026-12-20-apple-opens-iphone-features-third-party/</link>
     <guid>https://cioc.online/en/posts/2026-12-20-apple-opens-iphone-features-third-party/</guid>
@@ -206,13 +213,6 @@
     <guid>https://cioc.online/en/posts/2026-12-19-best-netflix-movies-to-watch/</guid>
     <description>Looking for something to watch on Netflix? Here are 3 top-rated movies recently added to the platform, perfect for a relaxing weekend.</description>
     <media:content url="https://cioc.online/assets/images/2026-12-19-best-netflix-movies-to-watch_1.jpg" medium="image" />
-  </item>
-  <item>
-    <title>Redmi Turbo 6 Pro Max: New Name and Top Specs</title>
-    <link>https://cioc.online/en/posts/2026-12-19-redmi-turbo-6-pro-max-leaks/</link>
-    <guid>https://cioc.online/en/posts/2026-12-19-redmi-turbo-6-pro-max-leaks/</guid>
-    <description>The upcoming Redmi Turbo 6 Pro Max leaks reveal a 7-inch 185Hz 2K display, Dimensity 9 chipset, and 100W fast charging. Check out the details.</description>
-    <media:content url="https://cioc.online/assets/images/2026-12-19-redmi-turbo-6-pro-max-leaks_1.jpg" medium="image" />
   </item>
 </channel>
 </rss>
