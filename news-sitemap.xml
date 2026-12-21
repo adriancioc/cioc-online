@@ -178,6 +178,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://cioc.online/en/posts/2026-12-20-xiaomi-oppo-flagship-deals-december-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T12:31:03+00:00</news:publication_date>
+      <news:title>Flagship Deals: Xiaomi 18 Pro and Oppo Find X10 Discounts</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cioc.online/posts/2026-12-20-xiaomi-oppo-flagship-deals-december-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DC — Daniel Cioc</news:name>
+        <news:language>ro</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T12:31:03+00:00</news:publication_date>
+      <news:title>Reduceri de sezon: Xiaomi 18 Pro și Oppo Find X10 la preț redus</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://cioc.online/en/posts/2026-12-20-2026-climate-record-analysis/</loc>
     <news:news>
       <news:publication>
@@ -923,248 +945,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T05:30:00+00:00</news:publication_date>
       <news:title>Funcții Apple Maps și iOS 27 care îți fac viața mai ușoară</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-19-how-to-read-secret-wars-ipad/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T04:00:00+00:00</news:publication_date>
-      <news:title>How to read Marvel Secret Wars on iPhone and iPad</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-19-how-to-read-secret-wars-ipad/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T04:00:00+00:00</news:publication_date>
-      <news:title>Cum să citești Marvel Secret Wars pe iPhone și iPad</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-19-meta-uses-muse-ai-chats-for/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:24:49+00:00</news:publication_date>
-      <news:title>Meta to use Muse AI conversations for Facebook and Instagram ads</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-19-meta-uses-muse-ai-chats-for/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T02:24:49+00:00</news:publication_date>
-      <news:title>Meta va folosi conversatiile tale cu AI-ul Muse pentru reclame</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-19-critical-security-flaw-govee-devices/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T01:15:37+00:00</news:publication_date>
-      <news:title>Critical Security Flaw: 37 Million Govee Devices Exposed</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-19-critical-security-flaw-govee-devices/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T01:15:37+00:00</news:publication_date>
-      <news:title>Vulnerabilitate critică: 37 milioane de dispozitive Govee expuse</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-19-samsung-galaxy-s27-skips-new-memory/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T00:11:02+00:00</news:publication_date>
-      <news:title>Samsung Galaxy S27 Reportedly Sticking to LPDDR5X and UFS 4.x</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-19-samsung-galaxy-s27-skips-new-memory/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T00:11:02+00:00</news:publication_date>
-      <news:title>Samsung Galaxy S27 ar putea păstra memoriile LPDDR5X și UFS 4.x</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-googlebooks-linux-apps-lab-support/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T23:47:42+00:00</news:publication_date>
-      <news:title>Googlebooks get Linux app support via Apps Lab</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-googlebooks-linux-apps-lab-support/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T23:47:42+00:00</news:publication_date>
-      <news:title>Googlebooks primesc suport pentru aplicații Linux prin Apps Lab</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-apple-iphone-18-and-future-outlook/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T23:46:40+00:00</news:publication_date>
-      <news:title>Apple Update: iPhone 18 Details and Vision Pro Outlook</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-apple-iphone-18-and-future-outlook/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T23:46:40+00:00</news:publication_date>
-      <news:title>Noutăți Apple: Ce știm despre iPhone 18 și viitorul Vision Pro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-gemini-google-messages-integration/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T23:41:00+00:00</news:publication_date>
-      <news:title>How to Enable Gemini Integration in Google Messages</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-gemini-google-messages-integration/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T23:41:00+00:00</news:publication_date>
-      <news:title>Gemini primește acces la Google Messages: Cum activezi funcția</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-tech-gift-ideas-for-dads/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T23:36:58+00:00</news:publication_date>
-      <news:title>6 Tech Gift Ideas for the Dad Who Has Everything</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-tech-gift-ideas-for-dads/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T23:36:58+00:00</news:publication_date>
-      <news:title>6 idei de cadouri tech pentru tati care au deja totul</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-iphone-18-air-2-design-leaks/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T22:51:02+00:00</news:publication_date>
-      <news:title>iPhone 18 and Air 2: New Dummy Units Reveal Design Shifts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-iphone-18-air-2-design-leaks/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T22:51:02+00:00</news:publication_date>
-      <news:title>iPhone 18 și Air 2: Primele detalii despre design din machete</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-ftc-doj-crackdown-ai-reverse-acquihires/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T22:37:33+00:00</news:publication_date>
-      <news:title>FTC and DOJ Target AI Reverse Acquihires</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-ftc-doj-crackdown-ai-reverse-acquihires/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T22:37:33+00:00</news:publication_date>
-      <news:title>FTC și DOJ vizează achizițiile de tip „reverse acquihire” în AI</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/en/posts/2026-12-18-samsung-galaxy-store-developer-warnings/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T22:07:17+00:00</news:publication_date>
-      <news:title>Samsung adds new security warnings to Galaxy Store apps</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://cioc.online/posts/2026-12-18-samsung-galaxy-store-developer-warnings/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>DC — Daniel Cioc</news:name>
-        <news:language>ro</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T22:07:17+00:00</news:publication_date>
-      <news:title>Samsung introduce avertizări noi pentru aplicații în Galaxy Store</news:title>
     </news:news>
   </url>
 </urlset>
